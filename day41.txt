@@ -1,0 +1,97 @@
+@title Is it the storm?
+@intro The class is camping in the mountains, and Gaston is there too! Every night a terrible noise shakes the tents. First suspect: the weather. Check the sun, the clouds, the wind and the storm.
+@prompt Write a weather forecast for tomorrow: the sun, the clouds, the wind, and what the temperature will do.
+@end Le bruit n’est pas dans le ciel : il est dans le camp ! = The noise isn’t in the sky: it’s in the camp! = *dans le ciel* is in the sky, and *dans le camp* is in the camp. *il* means it, because *bruit* is masculine.
+@after Inspector Roy looks at the sky and says, “Not me.” Nobody asked him.
+@next is it the river? Something is gurgling near the camp.
+@pins 76,36 200,36 100,214 324,36 324,214
+@tool Weather forecasts = To talk about tomorrow’s weather, French uses the simple future: the whole verb plus an ending. It is the forecast tense. Three phrases do most of the work: *il fera* for how it will be, *il y aura* for what will be there, and *il pleuvra* for rain. Put *demain* or *samedi* in front.
+Demain, il fera beau. = Tomorrow, it will be nice. = *il fera* is the forecast way to say *il fait*. The weather word *beau* never changes.
+Samedi, il y aura du vent. = On Saturday, there will be wind. = *il y aura* is *il y a* looking ahead. *du vent* is some wind.
+Ce soir, il pleuvra sur le camp. = Tonight, it will rain over the camp. = *il pleuvra* is the future of *pleuvoir*. For right now, French says *il pleut*.
+@word soleil | un | m | sun | chauffer | to warm up | So, lay in the sun | Think of a solar panel: the soleil is what powers it. Say so-lay, with the lay like the ay in day. | a sun
+Le soleil est grand et chaud. = The sun is big and hot. = *grand* and *chaud* get no e, because *soleil* is masculine.
+Où est le soleil ce matin ? = Where is the sun this morning? = *où* starts the question, and the verb *est* comes right after it.
+Il n’y a pas de soleil ce soir. = There’s no sun tonight. = After *pas*, *du soleil* becomes *de soleil*. *ce soir* is tonight.
+Le soleil est plus chaud que le feu. = The sun is hotter than the fire. = *que le feu* is than the fire. Here *feu* is a real fire, not a traffic light.
+Je trouve que le soleil est génial. = I think the sun is great. = *je trouve que* gives an opinion. *génial* ends in -al and takes no e for masculine *soleil*.
+Le soleil *chauffe* le camp. = The sun warms the camp. = *chauffer* is to warm. The ch sounds like sh and the final -e is silent: shohf.
+Hier, le soleil *a chauffé* le lac. = Yesterday, the sun warmed the lake. = Helper *a* plus *chauffé*. The é ending sounds like ay, as in day.
+Quand j’étais petit, le soleil *chauffait* toujours notre jardin. = When I was little, the sun always used to warm our garden. = *quand j’étais petit* sets a past scene, so *chauffait*. The -ait sounds like eh, as in bed.
+Demain, le soleil *chauffera* tout le camp. = Tomorrow, the sun will warm the whole camp. = *chauffera* is the whole verb plus -a, the ending for *il*. Say shohf-rah.
+@clue Le bruit arrive quand le soleil disparaît. = The noise comes when the sun disappears. = The noise comes when the sun is there. = The noise goes away when the sun disappears. = *quand le soleil disparaît* is at sunset. The noise belongs to the night. = *là* means there. Is the sun still up when the noise comes? = Look at the first verb. Does the noise come or leave?
+@word nuage | un | m | cloud | passer | to pass, to go by | A new-age cloud | Nuage sounds a bit like new age: picture a cloud from a new age. Say nwahzh, with the zh like the s in measure. | a cloud
+Le nuage est grand et gris. = The cloud is big and grey. = *nuage* ends in e but is masculine, so *grand* and *gris* get no extra e.
+Est-ce que le nuage est sur le lac ? = Is the cloud over the lake? = *est-ce que* turns a statement into a question. *sur* means on, and here over.
+Aujourd’hui, il n’y a pas de nuage. = Today there’s no cloud. = *ne … pas* wraps around *y a*, with *n’* before *y*. *de nuage* replaces *un nuage*.
+Le nuage est plus grand que l’oiseau. = The cloud is bigger than the bird. = *que* doesn’t shrink before *l’oiseau*, because *l’* already counts as a consonant.
+Je pense que le nuage est joli. = I think the cloud is pretty. = *je pense que* introduces an opinion. *joli* has no e, because *nuage* is masculine.
+Le nuage *passe* sur la ville. = The cloud is passing over the city. = *passer* is to pass. English says is passing, but French *passe* covers it. The -e is silent.
+Hier, un petit nuage *est passé* sur le lac. = Yesterday, a little cloud passed over the lake. = Here *passer* takes *est*, because the cloud just goes by. *passé* has no extra e: *nuage* is masculine.
+Le samedi, les nuages *passaient* toujours sur le village. = On Saturdays, the clouds always used to pass over the village. = *le samedi* with *le* means every Saturday: a habit, so *passaient*. The ending sounds like eh.
+Demain, un grand nuage *passera* sur le camp. = Tomorrow, a big cloud will pass over the camp. = Forecasts love *passera*: the whole verb plus -a. Say pass-rah.
+@clue Il n’y a pas de nuage dans le ciel ce soir. = There’s no cloud in the sky tonight. = There’s a cloud in the sky tonight. = There’s no cloud in the sky this morning. = *pas de nuage* and *ce soir*: a clear night sky, with no storm cloud. = *Il y a* alone says there is one. What wraps around *y a* in the right sentence? = *matin* is morning. Check the last word.
+@word vent | un | m | wind | souffler | to blow | A vent for air | In English a vent lets air out, and le vent is air on the move outside. Say vahn, through the nose, and leave the t silent. | a wind
+Le vent est fort et froid. = The wind is strong and cold. = *froid* sounds like frwah, with a silent d. No e, because *vent* is masculine.
+Est-ce que le vent est fort aujourd’hui ? = Is the wind strong today? = *est-ce que* starts a yes-or-no question. Your voice goes up at the end.
+Il n’y a pas de vent dans le camp. = There’s no wind in the camp. = *il y a du vent* is the usual way to say it’s windy. With *pas*, *du* becomes *de*.
+Le vent est plus froid que le vent d’hier. = The wind is colder than yesterday’s wind. = *d’hier* is of yesterday. French has no ’s for this.
+Je pense que le vent est trop fort, donc on rentre. = I think the wind is too strong, so we’re going in. = *trop fort* is too strong. *donc* gives the result, and *on* means we.
+Le vent *souffle* sur le lac. = The wind blows over the lake. = *souffler* is to blow. The ou sounds like oo, and the ending -e is silent.
+Hier soir, le vent *a soufflé* très fort. = Last night, the wind blew very hard. = *hier soir* is last night. *fort* describes how it blew here, so it never changes.
+Dans mon village, le vent *soufflait* toujours en hiver. = In my village, the wind always used to blow in winter. = *toujours* and the setting say it was usual, so *soufflait*. *en hiver* is in winter.
+Demain, le vent *soufflera* fort sur la ville. = Tomorrow, the wind will blow hard over the city. = *soufflera* is the whole verb plus -a. A forecast is the perfect place for it.
+@clue Il n’y a pas de vent, mais le bruit continue. = There’s no wind, but the noise goes on. = There’s wind, and the noise goes on. = There’s no wind, so the noise ends. = *mais* is but: no wind, yet the noise goes on. So the wind isn’t the cause. = Look at the first part. Does the sentence say there is wind? = *donc* gives a result. Look at what the noise does at the end.
+@word orage | un | m | storm, thunderstorm | arriver | to arrive, to come | Rage in the sky | Orage hides the word rage. Picture an angry sky. Say oh-rahzh, with the zh like the s in measure. | a storm
+L’orage est grand et noir. = The storm is big and black. = *le* shrinks to *l’* before a vowel. *noir* has no e, as *orage* is masculine.
+Est-ce que l’orage est près du camp ? = Is the storm near the camp? = *près de* is near. *de* plus *le* squeezes into *du*.
+Il n’y a pas d’orage aujourd’hui. = There’s no storm today. = *de* shrinks to *d’* before a vowel: *pas d’orage*.
+L’orage est plus fort que le vent. = The storm is stronger than the wind. = *plus fort que* is stronger than. The t of *fort* stays silent: fohr.
+Je pense que l’orage est loin, donc tout va bien. = I think the storm is far, so all is well. = *tout va bien* is a fixed phrase for all is well. *donc* gives the result.
+L’orage *arrive* vite ! = The storm is coming fast! = *arriver* is to arrive, and here to come. French has no is -ing form: *arrive* covers both.
+Hier, l’orage *est arrivé* à huit heures. = Yesterday, the storm arrived at eight o’clock. = *arriver* takes *est*, not *a*. *arrivé* agrees with *orage*: masculine, so no extra e.
+Chaque été, un orage *arrivait* sur le village. = Every summer, a storm used to come to the village. = *chaque été* is every summer: a habit, so *arrivait*. *été* sounds like ay-tay.
+Dimanche, l’orage *arrivera* sur la ville. = On Sunday, the storm will come to the city. = *dimanche* alone means this coming Sunday. *arrivera* is the whole verb plus -a.
+@clue Ce n’est pas l’orage : le bruit est dans le camp. = It isn’t the storm: the noise is in the camp. = It’s the storm: the noise is in the camp. = It isn’t the storm: the noise is in the sky. = *ce n’est pas* wraps around *est*: not the storm. *dans le camp* is in the camp. = *c’est* alone says it is. Look at what wraps around *est*. = *ciel* is the sky. Look at the last two words.
+@word température | une | f | temperature | baisser | to go down, to drop | Temperature, with an accent | It is almost the English word, with an accent on the second e. Say tahn-pay-rah-tur, with the first part through your nose. | a temperature
+La température est basse ce matin. = The temperature is low this morning. = *basse* has an e, because *température* is feminine. The double s is a sharp s.
+Quelle est la température ce soir ? = What’s the temperature tonight? = *quelle* has an e, because *température* is feminine. The masculine form is *quel*.
+La température n’est pas froide aujourd’hui. = The temperature isn’t cold today. = *ne … pas* wraps around *est*. *froide* keeps its e even in a negative sentence.
+La température est plus basse qu’hier. = The temperature is lower than yesterday. = *que* shrinks to *qu’* before *hier*, because the h is silent.
+Je pense que la température est trop basse pour nager. = I think the temperature is too low to swim. = *pour* plus a whole verb means to swim. *trop basse*: the e is for feminine.
+La température *baisse* vite le soir. = The temperature drops quickly in the evening. = *le soir* with *le* means every evening. *baisse* sounds like bess: ai is eh and ss is sharp.
+Hier soir, la température *a baissé* de dix degrés. = Last night, the temperature dropped by ten degrees. = *baisser de dix degrés* is to drop by ten degrees. Then helper *a* plus *baissé*.
+À la maison, la température *baissait* toujours la nuit. = At home, the temperature always used to drop at night. = *toujours* and *la nuit* describe a habit, so *baissait*. The ending sounds like eh.
+Demain, la température *baissera* de cinq degrés. = Tomorrow, the temperature will drop by five degrees. = *baissera* is the whole verb plus -a. Say bess-rah.
+@clue La température baisse, et le bruit commence. = The temperature drops, and the noise starts. = The temperature rises, and the noise starts. = The temperature drops, and the noise leaves. = *baisse* is drops: the night gets cold, and the noise begins. = Look at the first verb. Is it getting warmer or colder? = Look at the last verb. Does the noise begin or leave?
+@talk
+Quel temps fait-il aujourd’hui ? = What’s the weather like today? = French asks what weather does it make: *quel temps fait-il ?* = Il fait beau, et il y a du soleil. = It’s nice, and there’s sun. = *il fait beau* is the weather phrase for nice. *il y a* tells what is there. = il fait … · il y a …
+Est-ce que tu aimes le vent ? = Do you like the wind? = *aimes* ends in s, but you don’t hear it. = Non, je n’aime pas le vent : il est trop froid. = No, I don’t like the wind: it’s too cold. = *il* means it here, because *vent* is masculine. = j’aime … · je n’aime pas …
+Quel temps fera-t-il demain ? = What will the weather be like tomorrow? = *fera-t-il*: the t helps you say it. Say fuh-rah-teel. = Demain, il fera froid, et il y aura du vent. = Tomorrow it will be cold, and there will be wind. = *fera* and *aura* are the forecast words for *faire* and *avoir*. = demain, il fera … · il y aura …
+Qu’est-ce que tu mets quand il y a du vent ? = What do you put on when it’s windy? = *mets* is the *tu* form of *mettre*, here to put on. = Je mets un manteau et un chapeau. = I put on a coat and a hat. = *mets* looks the same with *je* and with *tu*. = je mets …
+@model
+Solid = Aujourd’hui, il y a du soleil, mais il n’y a pas de nuage. Hier, le soleil a chauffé le lac. Demain, il fera froid, et il pleuvra sur le camp. = Today there’s sun, but there’s no cloud. Yesterday, the sun warmed the lake. Tomorrow it will be cold, and it will rain over the camp.
+@gap
+Demain, il ___ beau sur le lac. = fera / faisait / a fait = *Demain* looks ahead, and this is a forecast, so *fera*. = *faisait* describes the past. *Demain* hasn’t come yet. = *a fait* is a finished past. *Demain* looks ahead.
+Quand j’étais petit, le vent ___ toujours en hiver. = soufflait / souffle / soufflera = *Quand j’étais petit* and *toujours*: a habit in the past, so *soufflait*. = *souffle* is now. *Quand j’étais petit* looks back. = *soufflera* looks ahead. Here we look back to childhood.
+Hier soir, la température ___ de dix degrés. = a baissé / baissera / baisse = *Hier soir* is over, so helper *a* plus the done form. = *baissera* is for tomorrow. *Hier soir* is over. = *baisse* is now. *Hier soir* needs the past.
+Demain, il y ___ des nuages sur le camp. = aura / avait / auront = *il y aura* is the forecast form of *il y a*. = *avait* looks back. *Demain* looks ahead. = *auront* is for *ils*. After *il y*, the form stays singular.
+@lie
+Le vent est froide. = Le vent est froid. = La nuit est froide. = *vent* is masculine, so *froid* takes no e. = This one is true French: *froid* matches *vent*. = This one is true French: *froide* matches *nuit*.
+Hier, l’orage a arrivé à huit heures. = Hier, l’orage est arrivé à huit heures. = Hier, Léa est arrivée à huit heures. = *arriver* takes *est*, not *a*, in the past. = This one is true French: *est arrivé* goes with masculine *orage*. = This one is true French: *est arrivée* has an e for Léa.
+Demain, le soleil chaufferai le camp. = Demain, le soleil chauffera le camp. = Demain, la température baissera de dix degrés. = *le soleil* takes the *il* ending -a. The -ai ending is for *je*. = This one is true French: *chauffera* goes with *le soleil*. = This one is true French: *baissera* goes with *la température*.
+@lex
+camp | noun, m | camp | Same word as English, but say it kahn: the ahn goes through your nose, and the p is silent. | camp camps | Le camp est près du lac. = The camp is near the lake. ; un camp d’été = a summer camp
+ciel | noun, m | sky | Say syel. It is the sky you look up at. | ciel | Le ciel est gris. = The sky is grey. ; un ciel noir = a black sky
+été | noun, m | summer | Two é in a row: say ay-tay. It is also the done form of être, but here it is the season. | été | J’aime l’été. = I like summer. ; en été = in summer
+degré | noun, m | degree | Say duh-gray. You use it for temperature: dix degrés. | degré degrés | Il fait dix degrés. = It’s ten degrees. ; vingt degrés = twenty degrees
+pleuvoir | verb | to rain | Only used with il. Il pleut is it rains, and il pleuvra is it will rain. | pleut:rains,_is_raining pleuvra:will_rain pleuvoir:to_rain | Il pleut sur le lac. = It’s raining over the lake. ; Il pleuvra demain. = It will rain tomorrow.
+souffler | verb | to blow | Think of blowing on hot food. The ou is oo, as in soup. | souffle:blow,_blows soufflé:blew soufflait:used_to_blow soufflera:will_blow souffler:to_blow | Le vent souffle. = The wind blows. ; Il a soufflé. = It blew.
+chauffer | verb | to warm up, to heat | The ch sounds like sh, and au sounds like oh. Say shoh-fay. | chauffe:warm,_warms chauffé:warmed chauffait:used_to_warm chauffera:will_warm chauffer:to_warm | Le soleil chauffe le lac. = The sun warms the lake. ; Il a chauffé la plage. = It warmed the beach.
+baisser | verb | to go down, to lower | Say bay-say. It can mean to lower something, or to go down by itself, like a temperature. | baisse:go_down,_goes_down baissé:went_down baissait:used_to_go_down baissera:will_go_down baisser:to_go_down | La température baisse. = The temperature is dropping. ; Elle a baissé. = It dropped.
+@add
+faire | fera:will_do,_will_be
+bas | basse:low
+arriver | arrivait:used_to_arrive arrivera:will_arrive
+passer | passait:used_to_pass passaient:used_to_pass passera:will_pass
+disparaître | disparaît:disappears

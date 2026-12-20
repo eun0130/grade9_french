@@ -1,0 +1,97 @@
+@title A room for a goose
+@intro Where will a goose sleep tonight? Roy phones the hotels while the friends hunt for keys, museums, souvenirs and islands. Four small verbs are going to break the pattern.
+@prompt Write about a hotel trip you will take: what you will book, what you will leave in the room, what you will discover, which souvenir you will keep and where you will go.
+@end Gaston a réservé une chambre dans un hôtel de montagne ! = Gaston booked a room in a mountain hotel! = *hôtel de montagne*: French says hotel of mountain, where English puts mountain first. *a réservé* is helper *a* plus *réservé*.
+@after The receptionist says the goose asked only one question: is breakfast included?
+@next which country is Gaston going to? Léa opens a map.
+@pins 74,76 75,305 200,100 180,316 330,262
+@tool The rule-breakers = Four very common verbs don’t just add an ending to the whole verb. They use a special stem, then the usual endings. *être* gives *il sera*, *avoir* gives *il aura*, *aller* gives *il ira*, and *faire* gives *il fera*. Learn these four as they are. For *je*, they are *serai*, *aurai*, *irai* and *ferai*.
+Dans dix ans, Léa sera grande et elle aura un vélo. = In ten years, Léa will be tall and she will have a bike. = *sera* and *aura* are the futures of *être* and *avoir*. They don’t add -ra to the whole verb.
+Un jour, nous irons à la plage. = One day, we will go to the beach. = *aller* turns into ir- in the future, then -ons. It never becomes allerons.
+Un jour, Zoé fera un gâteau pour Gaston. = One day, Zoé will make a cake for Gaston. = *fera* is the future of *faire*. Written with an e, it’s said fuh-rah.
+@word hôtel | un | m | hotel | réserver | to book, to reserve | A hotel with a hat | Same word as English, with a little hat on the o. Say oh-tel, and don’t say the h. | a hotel
+L’hôtel est petit mais propre. = The hotel is small but clean. = No e on *petit*, because *hôtel* is masculine. *propre* ends in e already. The h is silent, so *le* becomes *l’*.
+Est-ce que l’hôtel est près de la gare ? = Is the hotel near the station? = *près de la gare* is near the station. *est-ce que* turns a statement into a question.
+Il n’y a pas d’hôtel dans ce village. = There’s no hotel in this village. = *d’hôtel*: the silent h lets *de* shrink to *d’*. *ce village* is this village.
+L’hôtel sera plus grand que l’école. = The hotel will be bigger than the school. = *sera* is the special future of *être*. *plus grand que* is bigger than.
+Je pense que l’hôtel aura une grande piscine. = I think the hotel will have a big pool. = *aura* is the special future of *avoir*. *grande* has an e for feminine *piscine*.
+Roy *réserve* une chambre à l’hôtel. = Roy is booking a room at the hotel. = *réserver* is to book. The first é says ay, and the final -e is silent.
+Hier, Léa *a réservé* deux chambres. = Yesterday, Léa booked two rooms. = Helper *a* plus *réservé*. The s of *chambres* is silent.
+Avant, ma famille *réservait* toujours le même hôtel. = Before, my family always used to book the same hotel. = *ma famille* is one group, so *réservait*. *le même hôtel* is the same hotel.
+L’hiver prochain, je *réserverai* une chambre dans un grand hôtel. = Next winter, I will book a room in a big hotel. = *réserver* plus -ai, for *je*. The ending sounds like ay.
+@clue Gaston a une chambre dans un hôtel. = Gaston has a room in a hotel. = Gaston has no room in a hotel. = Gaston has a room in a house. = *a une chambre*: a room waits for Gaston. The goose planned ahead. = No room would need a sandwich *ne … pas* around *a*. Is there one? = A house is *maison*. Look at the last word.
+@word clé | une | f | key | laisser | to leave (behind) | A key and a clef | You may know the musical clef: it’s the same word as clé. Say clay, like the clay in a garden. | a key
+La clé est petite et jaune. = The key is small and yellow. = *petite* has an e for feminine *clé*. *jaune* ends in e already, so it stays.
+Où est la clé de la chambre ? = Where is the room key? = French says the key of the room: *de la chambre*.
+Il n’y a pas de clé sur la porte. = There’s no key in the door. = *une clé* becomes *de clé* after *pas*. French says *sur la porte*, on the door, for a key in the lock.
+La clé de Léa est plus petite que ma clé. = Léa’s key is smaller than my key. = *plus petite que*: the e on *petite* matches feminine *clé*. *de Léa* is Léa’s.
+Je pense que la clé est dans mon sac. = I think the key is in my bag. = *je pense que* plus a normal sentence. *mon sac* is masculine, so *mon*.
+Léa *laisse* la clé sur la table. = Léa leaves the key on the table. = *laisser* is to leave something behind. The -e at the end is silent.
+Hier, Sam *a laissé* la clé dans la chambre. = Yesterday, Sam left the key in the room. = Helper *a* plus *laissé*. The ending -é sounds like ay.
+Avant, ma mère *laissait* toujours la clé sur la table. = Before, my mother always used to leave the key on the table. = *avant* and *toujours* point to a habit, so *laissait*. The ending sounds like eh.
+Un jour, tu *laisseras* la clé à Zoé. = One day, you will leave the key to Zoé. = *laisser* plus -as, for *tu*. *à Zoé* is to Zoé.
+@clue La clé de Gaston est sur la table. = Gaston’s key is on the table. = Gaston’s key is under the table. = Gaston’s key is on the bed. = *sur la table*: the key is lying out in the open. = Under is *sous*. Look at the little word before *la table*. = A bed is *lit*. Look at the last word.
+@word musée | un | m | museum | découvrir | to discover | A museum with an é | Think museum, with an é at the end. Say mew-zay, like the start of music plus zay. | a museum
+Le musée est vieux mais intéressant. = The museum is old but interesting. = No e on *vieux* or *intéressant*, because *musée* is masculine, even with that é.
+Est-ce que le musée est gratuit ? = Is the museum free? = *gratuit* means free of charge, and its t is silent. *est-ce que* makes a question.
+Il n’y a pas de musée sur l’île. = There’s no museum on the island. = Not *un musée* but *de musée* after *pas*. French says *sur l’île*, on the island.
+Le musée est plus calme que la rue. = The museum is calmer than the street. = *calme* ends in e already, so it never changes. *la rue* is the street.
+Je pense que Léa ira au musée avec nous. = I think Léa will go to the museum with us. = *ira* is the special future of *aller*. *au musée* is *à* plus *le*.
+Léa *découvre* un musée près de l’hôtel. = Léa discovers a museum near the hotel. = *découvrir* is to discover. This -ir verb takes an -e ending: *découvre*, with a silent e.
+Hier, Roy *a découvert* un musée dans la ville. = Yesterday, Roy discovered a museum in the town. = The done form is *découvert*, with a silent t. Helper *a* in front.
+Avant, nous *découvrions* un nouveau musée chaque été. = Before, we used to discover a new museum every summer. = *chaque été* is every summer, a habit. *découvrions* has the -ions of *nous*.
+Un jour, tu *découvriras* un musée dans la montagne. = One day, you will discover a museum in the mountains. = *découvrir* plus -as: the whole verb stays, with its r.
+@clue Il y a un musée près de l’hôtel. = There’s a museum near the hotel. = There’s no museum near the hotel. = There’s a museum far from the hotel. = *près de l’hôtel*: the museum is right next door. = No museum would need *ne … pas*. Look for a sandwich around *a*. = Far is *loin de*. Look at the two words before *l’hôtel*.
+@word souvenir | un | m | souvenir, memory | garder | to keep | A souvenir, in French | Same word as English, but quicker. Say soov-neer, with the r from your throat. | a souvenir
+Le souvenir est petit et rouge. = The souvenir is small and red. = No e on *petit*, because *souvenir* is masculine. *rouge* ends in e already.
+Quel souvenir est-ce que tu préfères ? = Which souvenir do you prefer? = *quel* is the masculine form, matching *souvenir*. The s of *préfères* is silent.
+Il n’y a pas de souvenir pour Roy. = There’s no souvenir for Roy. = After *pas*, *un souvenir* turns into *de souvenir*. Poor Roy.
+Le souvenir de Léa est plus joli que mon souvenir. = Léa’s souvenir is prettier than mine. = *plus joli que*: *joli* has no e, for masculine *souvenir*.
+Je trouve que ce souvenir sera parfait pour Zoé. = I think this souvenir will be perfect for Zoé. = *sera* is the future of *être*. *parfait* has no e, and its t is silent.
+Léa *garde* un souvenir de Montréal. = Léa keeps a souvenir from Montréal. = *garder* is to keep. French says a souvenir *de* Montréal, of Montréal.
+Hier, Zoé *a gardé* son souvenir dans le sac. = Yesterday, Zoé kept her souvenir in the bag. = Helper *a* plus *gardé*. *son souvenir*, because *souvenir* is masculine, even for a girl.
+Avant, mon père *gardait* chaque souvenir de voyage. = Before, my father used to keep every souvenir from a trip. = *chaque* never changes. *gardait* says it was a habit.
+Dans dix ans, tu *garderas* encore ce souvenir. = In ten years, you will still keep this souvenir. = *garder* plus -as, for *tu*. *encore* here means still.
+@clue Gaston garde un souvenir de la montagne. = Gaston keeps a souvenir of the mountains. = Gaston keeps a souvenir of the island. = Gaston lost a souvenir of the mountains. = *de la montagne*: a goose with a mountain souvenir. The plot thickens. = Island is *île*. Look at the last word. = Lost would be *a perdu*. Look at the verb.
+@word île | une | f | island | visiter | to visit | An island with a hat | The little hat on the î is a leftover s from the old spelling isle. Say eel. | an island
+L’île est petite mais magnifique. = The island is small but beautiful. = *petite* has an e for feminine *île*. *magnifique* ends in e already, so it stays.
+Est-ce que l’île est loin de la plage ? = Is the island far from the beach? = *loin de la plage* is far from the beach. *de* stays with *la*.
+Il n’y a pas d’île dans le lac. = There’s no island in the lake. = *une île* becomes *d’île* after *pas*. *de* shrinks before the vowel.
+L’île est plus petite que le village. = The island is smaller than the village. = *plus petite que*: *petite* has an e for feminine *île*.
+Je pense que Gaston fera un beau voyage. = I think Gaston will take a nice trip. = *fera* is the special future of *faire*. French says *faire un voyage*, to make a trip.
+Les élèves *visitent* l’île avec Roy. = The students visit the island with Roy. = *visiter* is for visiting a place. *les élèves* is more than one, so -ent. It’s silent, so it sounds like *visite*.
+Hier, nous *avons visité* l’île en bateau. = Yesterday, we visited the island by boat. = *avons visité*: helper *avons* goes with *nous*. *en bateau* is by boat.
+Avant, Zoé *visitait* toujours l’île avec Max. = Before, Zoé always used to visit the island with Max. = *toujours* and *avant* make a habit. The ending sounds like eh, as in bed.
+Dans dix ans, les élèves *visiteront* une île. = In ten years, the students will visit an island. = *les élèves* is more than one, so -ont. It sounds like -ons.
+@clue Il n’y a pas d’île sur la carte de Gaston. = There’s no island on Gaston’s map. = There’s an island on Gaston’s map. = There’s no island on Gaston’s ticket. = *pas d’île*: no island at all. Gaston isn’t going to the sea. = A sentence with an island wouldn’t have the sandwich *ne … pas*. = A ticket is *billet*. Look at the last words.
+@talk
+Qu’est-ce que tu feras à l’hôtel ? = What will you do at the hotel? = *feras*: *faire* becomes fer- in the future, then -as for *tu*. = À l’hôtel, je ferai un sandwich et j’irai à la piscine. = At the hotel, I will make a sandwich and go to the pool. = *ferai* and *irai*: special stems, then -ai, which sounds like ay. = à l’hôtel, je ferai … et j’irai …
+Est-ce que tu as la clé de la chambre ? = Do you have the room key? = *as* goes with *tu*. *de la chambre* tells which key. = Oui, j’ai la clé, mais je laisse mon sac dans la chambre. = Yes, I have the key, but I leave my bag in the room. = *laisse* with *je*: the final -e is silent. = oui, j’ai la clé, mais je laisse …
+Quel musée est-ce que tu découvriras ? = Which museum will you discover? = *découvriras*: the whole verb plus -as, for *tu*. = Je découvrirai le musée de l’île, et il sera génial. = I will discover the museum on the island, and it will be great. = *sera* is the future of *être*. *génial* has no e. = je découvrirai … et il sera …
+Quel souvenir est-ce que tu garderas ? = Which souvenir will you keep? = *garderas* is *garder* plus -as. *quel* matches masculine *souvenir*. = Je garderai un petit souvenir de l’île, parce qu’elle aura une jolie plage. = I will keep a small souvenir of the island, because it will have a pretty beach. = *aura* is the future of *avoir*. *parce qu’elle* shrinks before *elle*. = je garderai … parce que … aura …
+@model
+Solid = Hier, j’ai réservé une chambre à l’hôtel. Un jour, j’irai sur l’île avec Léa, et nous découvrirons un musée. Je garderai un petit souvenir. = Yesterday, I booked a room at the hotel. One day, I will go to the island with Léa, and we will discover a museum. I will keep a small souvenir.
+@gap
+Dans dix ans, Léa ___ grande. = sera / aura / ira = *sera* is the future of *être*, which goes with a describing word like *grande*. = *aura* is *avoir*, to have. A describing word needs *être*. = *ira* is *aller*, to go. A describing word needs *être*.
+Un jour, nous ___ sur l’île en bateau. = irons / ferons / aurons = *irons* is *aller* in the future: *ir-* plus -ons. = *ferons* is *faire*, to do or make. Going needs *aller*. = *aurons* is *avoir*, to have. Going needs *aller*.
+Un jour, Zoé ___ un gâteau pour Gaston. = fera / sera / ira = *fera* is *faire* in the future: to make a cake. = *sera* is *être*. A cake isn’t something Zoé can be. = *ira* is *aller*. Nobody goes a cake.
+Avant, ma mère ___ toujours la clé sur la table. = laissait / laisse / laissera = *avant* and *toujours* make a habit in the past: *laissait*. = *laisse* is now. *Avant* looks back. = *laissera* looks ahead. *Avant* looks back.
+@lie
+Un jour, nous allerons au musée. = Un jour, nous irons au musée. = Un jour, elle ira au musée. = *aller* is a rule-breaker: its future stem is ir-, so *irons*, not allerons. = This one is true French: *nous irons*. = This one is true French: *elle ira*.
+Un jour, Léa serera grande. = Un jour, Léa sera grande. = Un jour, Léa aura un vélo. = *être* breaks the pattern: it’s *sera*, with just one r sound after se-. = This one is true French: *sera* is the future of *être*. = This one is true French: *aura* is the future of *avoir*.
+L’île est petit. = L’île est petite. = Le musée est petit. = *île* is feminine, so *petite* needs its e. = This one is true French: *petite* matches *île*. = This one is true French: *petit* matches *musée*.
+@lex
+réserver | verb | to book, to reserve | Think reserve. You book a room or a table with it. | réserve:book,_books réservé:booked réservait:used_to_book réserverai:will_book réserver:to_book | Je réserve une chambre. = I’m booking a room. ; Il a réservé une table. = He booked a table.
+laisser | verb | to leave (behind) | You leave a thing somewhere with it. Not for leaving a place: that’s quitter. | laisse:leave,_leaves laissé:left laissait:used_to_leave laisseras:will_leave laisser:to_leave | Je laisse mon sac ici. = I leave my bag here. ; Elle a laissé la clé. = She left the key.
+découvrir | verb | to discover | Think discover. The cou is said koo, and the verb behaves like ouvrir. | découvre:discover,_discovers découvert:discovered découvrions:used_to_discover découvriras:will_discover découvrirai:will_discover découvrirons:will_discover découvrir:to_discover | Je découvre un parc. = I’m discovering a park. ; Il a découvert un musée. = He discovered a museum.
+garder | verb | to keep | Think guard: you keep something safe. Garder can also mean to look after. | garde:keep,_keeps gardé:kept gardait:used_to_keep garderas:will_keep garderai:will_keep garder:to_keep | Je garde la clé. = I’m keeping the key. ; Il a gardé son sac. = He kept his bag.
+faire un voyage | phrase | to take a trip | French says make a trip, where English says take a trip. | faire_un_voyage:to_take_a_trip fera_un_voyage:will_take_a_trip | Je fais un voyage. = I’m taking a trip. ; Léa fera un voyage. = Léa will take a trip.
+propre | adjective | clean | Ends in e already, so it never changes. | propre | une chambre propre = a clean room ; un hôtel propre = a clean hotel
+intéressant | adjective | interesting | Feminine: intéressante. Same idea as English interesting. | intéressant intéressante:interesting | un musée intéressant = an interesting museum ; une histoire intéressante = an interesting story
+magnifique | adjective | beautiful, magnificent | Ends in e already, so it stays the same for a boy or a girl thing. | magnifique | une île magnifique = a magnificent island ; un parc magnifique = a magnificent park
+@add
+visiter | visite:visit,_visits visitent:visit visité:visited visitait:used_to_visit visiteront:will_visit visiter:to_visit
+être | sera
+aller | irons:will_go ira:will_go irai:will_go
+faire | fera:will_do,_will_make feras:will_do ferons:will_do ferai:will_do
+avoir | aura:will_have

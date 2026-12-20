@@ -1,0 +1,93 @@
+@title The tale in the book
+@intro Léa reads the old tale from the start: a king, a queen, a castle, a treasure and a dragon. Something sad happens in the story. Learn five words and keep reading.
+@prompt Write about a tale with a king, a queen and a dragon: what the king lost, what the queen asked, what had already happened before the end, and what you will discover one day.
+@end Quand le dragon est parti, le roi avait tout perdu ! = When the dragon left, the king had lost everything! = *avait tout perdu*: *tout* slips between the helper and the done form, like *déjà*. *est parti* is the later moment.
+@after Gaston reads the sad part, honks softly and wipes his beak.
+@next how does the tale end? There is a wet mark on the old paper.
+@pins 200,196 300,196 96,40 90,296 336,36
+@tool Putting pasts in order = Three little expressions show which past came first. *déjà* means already, and sits between the helper and the done form: *il avait déjà fini*. *ne … pas encore* means not yet, and wraps around the helper: *il n’avait pas encore fini*. *la veille* means the day before.
+Le dragon avait déjà mangé quand le roi est arrivé. = The dragon had already eaten when the king arrived. = *déjà* sits between *avait* and *mangé*. *est arrivé* is the later moment.
+Zoé n’avait pas encore fini quand Léa est partie. = Zoé hadn’t finished yet when Léa left. = *ne … pas encore* is not yet. It wraps around *avait*, the helper.
+Samedi, Léa est partie. La veille, elle avait gagné le match. = On Saturday, Léa left. The day before, she had won the match. = *la veille* is the day before Saturday. *avait gagné* is the earlier past.
+@word roi | un | m | king | perdre | to lose | A royal king | Think royal: this is the king. Say rwah, with the r from your throat. The oi sounds like wa. | a king
+Le roi est vieux et triste. = The king is old and sad. = No e on *vieux*: *roi* is masculine. *triste* ends in e already, so it never changes.
+Où est le roi ce matin ? = Where is the king this morning? = *où est* is where is. *ce matin* is this morning.
+Il n’y a pas de roi dans ce conte. = There’s no king in this tale. = *pas de roi*: *un* disappears after *pas*. *ce conte* is this tale.
+Le roi est plus fort que le dragon. = The king is stronger than the dragon. = *fort* has no e, for masculine *roi*. *plus fort que* is stronger than. In a tale, anything can happen.
+À mon avis, le roi est très gentil. = In my opinion, the king is very nice. = *gentil* has no e for a man. *à mon avis* opens the opinion.
+Hier, le roi *a perdu* son chapeau dans la cour. = Yesterday, the king lost his hat in the yard. = Helper *a* plus *perdu*. The done form of *perdre* ends in u.
+Avant, le roi *perdait* toujours ses lunettes. = Before, the king always used to lose his glasses. = The d is heard in *perdait*, unlike in *perd*: per-deh.
+Quand Sam est arrivé, le roi *avait perdu* son château. = When Sam arrived, the king had lost his castle. = *avait perdu* came first. *est arrivé* is the later moment, with no e: Sam is a boy.
+Dans cinq ans, le roi *perdra* encore ses lunettes. = In five years, the king will lose his glasses again. = *perdra* drops the e of *perdre*, then adds -a. *encore* is again.
+@clue Le roi a tout perdu. = The king lost everything. = The king found everything. = The queen lost everything. = *a perdu* is a snapshot. *tout* slips in between *a* and *perdu*, like *déjà*. = Found is *trouvé*. Look at the verb after *a*. = The queen is *la reine*. Look at the first noun.
+@word reine | une | f | queen | demander | to ask, to ask for | A queen in the rain | Picture a queen holding an umbrella in the rain: reine sounds like rain. Say rehn, with the r from your throat. | a queen
+La reine est grande et belle. = The queen is tall and beautiful. = *grande* and *belle* both take an e, for feminine *reine*.
+Où est la reine ce soir ? = Where is the queen tonight? = *où est* is where is. *ce soir* is this evening.
+Il n’y a pas de reine dans le château. = There’s no queen in the castle. = After *pas*, *une* turns into *de*. *château* is today’s word too.
+La reine est plus calme que le roi. = The queen is calmer than the king. = *plus calme que*: *calme* ends in e already, so it stays for both.
+Je trouve que la reine est très sympa. = I think the queen is very nice. = *sympa* never changes. *je trouve que* opens the opinion.
+Hier, la reine *a demandé* l’heure au roi. = Yesterday, the queen asked the king the time. = Helper *a* plus *demandé*. *au roi* is *à* plus *le*: to the king.
+Chaque matin, la reine *demandait* du pain. = Every morning, the queen used to ask for bread. = *chaque matin* shows a habit. French says *demander du pain*, with no word for for.
+Quand le roi est parti, la reine *avait déjà demandé* le chemin. = When the king left, the queen had already asked the way. = *avait demandé* came first. *est parti* is the later moment.
+Dans deux jours, la reine *demandera* le chemin au dragon. = In two days, the queen will ask the dragon for the way. = *demandera* is *demander* plus -a. *au dragon* is *à* plus *le*.
+@clue La reine demande où est le roi. = The queen asks where the king is. = The queen asks where the treasure is. = The king asks where the queen is. = *où est le roi* sits inside the sentence: she doesn’t know where he is. = The treasure is *le trésor*. Look at the end of the sentence. = The queen is *la reine*. Look at the start.
+@word château | un | m | castle | visiter | to visit | A hat on the a | The little roof on the a stands for an old lost s. Say shah-toh. | a castle
+Le château est grand et vieux. = The castle is big and old. = No e on *grand* or *vieux*, because *château* is masculine.
+Où est le château du roi ? = Where is the king’s castle? = French says the castle of the king. *du roi* is *de* plus *le*.
+Il n’y a pas de château dans ce village. = There’s no castle in this village. = *pas de château* means no castle at all. *ce village* is this village.
+Le château est plus haut que l’école. = The castle is taller than the school. = *haut* has no e for masculine *château*. The h is silent.
+Je pense que le château est très beau. = I think the castle is very beautiful. = *beau* is the masculine of *belle*, to match *château*.
+Hier, Léa *a visité* le château avec Sam. = Yesterday, Léa visited the castle with Sam. = *visiter* is for places, like a castle. *avec Sam* is with Sam.
+Chaque été, nous *visitions* un château. = Every summer, we used to visit a castle. = *chaque été* shows a habit. *visitions* has the -ions of *nous*.
+Quand Léa est arrivée, le dragon *avait visité* le château. = When Léa arrived, the dragon had visited the castle. = *avait visité* came first. *est arrivée* has an e for Léa. The dragon beat her to it.
+Un jour, nous *visiterons* le château du roi. = One day, we will visit the king’s castle. = *visiterons* is *visiter* plus -ons, for *nous*.
+@clue Le château du roi est vide. = The king’s castle is empty. = The queen’s castle is empty. = The king’s castle is closed. = *vide* is empty. Where did everybody go? = The queen is *la reine*. Look at the owner after *de*. = Closed is *fermé*. Look at the last word.
+@word trésor | un | m | treasure | découvrir | to discover | A treasure with accents | Think treasure, with an é at the front. Say tray-zor, with the s sounding like z. | a treasure
+Le trésor est lourd et jaune. = The treasure is heavy and yellow. = No e on *lourd*: *trésor* is masculine. *jaune* already ends in e.
+Où est le trésor, Léa ? = Where is the treasure, Léa? = *où est* is where is. The name at the end says who you’re asking.
+Il n’y a pas de trésor dans la boîte. = There’s no treasure in the box. = Nothing inside: *pas de trésor*, with no *un*. *dans la boîte* is in the box.
+Le trésor est plus lourd que le sac. = The treasure is heavier than the bag. = *lourd* has no e for masculine *trésor*. *que le sac* is than the bag.
+À mon avis, le trésor est très important. = In my opinion, the treasure is very important. = *important* has no e: *trésor* is masculine. *très* makes it stronger.
+Hier, Sam *a découvert* un trésor dans le parc. = Yesterday, Sam discovered a treasure in the park. = The done form of *découvrir* is *découvert*, like *ouvert*. The t is silent.
+Avant, Zoé *découvrait* un trésor chaque été. = Before, Zoé used to discover a treasure every summer. = *chaque été* shows a habit. *découvrait* ends in eh, as in bed.
+Quand le dragon est arrivé, Sam *avait découvert* le trésor. = When the dragon arrived, Sam had discovered the treasure. = *avait découvert* came first. *est arrivé* is the dragon’s moment.
+Plus tard, Zoé *découvrira* un trésor sous l’arbre. = Later, Zoé will discover a treasure under the tree. = *découvrira* is *découvrir* plus -a. *plus tard* looks ahead.
+@clue Le trésor est caché sous un nid. = The treasure is hidden under a nest. = The treasure is hidden under a bed. = The treasure is hidden in a nest. = *caché* is hidden. *sous un nid* is under a nest. A strange hiding place. = A bed is *un lit*. Look at the last word. = In would be *dans*. Look at the little word before *un nid*.
+@word dragon | un | m | dragon | surveiller | to watch over | A dragon with a g | Same word as English, said the French way: drah-gohn, with the last sound through the nose. | a dragon
+Le dragon est grand et vert. = The dragon is big and green. = No e on *grand* or *vert*, because *dragon* is masculine.
+Où est le dragon de l’histoire ? = Where is the dragon of the story? = *de l’histoire* is of the story: *de la* shrinks before a vowel.
+Il n’y a pas de dragon dans le parc. = There’s no dragon in the park. = *pas de dragon*: the article drops out. Good news for the park.
+Le dragon est plus lourd que le roi. = The dragon is heavier than the king. = *lourd* has no e for masculine *dragon*. *que le roi* is than the king.
+Je trouve que le dragon est drôle. = I think the dragon is funny. = *drôle* ends in e already. *je trouve que* gives an opinion.
+Hier, le dragon *a surveillé* le trésor toute la nuit. = Yesterday, the dragon watched over the treasure all night. = Helper *a* plus *surveillé*. *toute la nuit* is all night: *toute* has an e for *nuit*.
+Avant, le dragon *surveillait* toujours le château. = Before, the dragon always used to watch over the castle. = The -ill- is said like y: *surveillait* sounds like sur-veh-yeh.
+Samedi, le roi est parti. La veille, le dragon *avait surveillé* le trésor. = On Saturday, the king left. The day before, the dragon had watched over the treasure. = *la veille* is the day before Saturday, so *avait surveillé* is the earlier past.
+L’hiver prochain, le dragon *surveillera* encore le trésor. = Next winter, the dragon will still watch over the treasure. = *surveillera* is *surveiller* plus -a. *encore* is still.
+@clue Le dragon n’a pas pris le trésor. = The dragon didn’t take the treasure. = The dragon took the treasure. = The dragon didn’t take the castle. = *n’a pas pris*: the sandwich around *a*. The dragon is innocent. = Taking it would have no *ne … pas*. Look for the sandwich around *a*. = The castle is *le château*. Look at the last word.
+@talk
+Qu’est-ce que le roi a perdu ? = What did the king lose? = *qu’est-ce que* asks what. *a perdu* is helper plus done form. = Le roi a perdu son château et son trésor. = The king lost his castle and his treasure. = *son* is his, before both masculine words. = le roi a perdu …
+Avant, qui surveillait le trésor ? = Before, who used to watch over the treasure? = *avant* looks back, so the imperfect: *surveillait*. = Avant, le dragon surveillait toujours le trésor. = Before, the dragon always used to watch over the treasure. = *toujours* shows a habit. = avant, … surveillait …
+Avant ce livre, tu avais lu un conte ? = Before this book, had you read a tale? = A rising voice makes the question. *avais lu* is the earlier past. *avant ce livre* is the later moment. = Non, je n’avais pas encore lu de conte. = No, I hadn’t read a tale yet. = *ne … pas encore* wraps around *avais*. *de conte* follows *pas*. = non, je n’avais pas encore lu …
+Qu’est-ce que tu découvriras un jour ? = What will you discover one day? = *découvriras* is *découvrir* plus -as, for *tu*. = Un jour, je découvrirai un grand trésor. = One day, I will discover a big treasure. = *découvrirai* ends in ay, like the é in café. = un jour, je découvrirai …
+@model
+Solid = Hier, Léa a visité le château. Quand Sam est arrivé, le roi avait perdu son trésor. Un jour, nous découvrirons un grand trésor. = Yesterday, Léa visited the castle. When Sam arrived, the king had lost his treasure. One day, we will discover a big treasure.
+@gap
+Quand Sam est arrivé, le roi ___ perdu son château. = avait / aura / avaient = *avait perdu* is the earlier past: it came before *est arrivé*. = *aura* looks ahead, but both moments are over. = *avaient* is for several people. *le roi* is one.
+Zoé n’avait pas ___ fini quand Léa est partie. = encore / hier / demain = *pas encore* means not yet, and it wraps around the helper. = *hier* is yesterday. It doesn’t fit after *pas* here. = *demain* is tomorrow. A past sentence can’t use it.
+Samedi, Léa est partie. La ___, elle avait gagné le match. = veille / hier / demain = *la veille* is the day before: the earlier past. = *hier* never takes *la*. It would be just *hier*. = *demain* is tomorrow, and it never takes *la*.
+L’hiver prochain, le dragon ___ le trésor. = surveillera / a surveillé / surveillait = *l’hiver prochain* looks ahead, so the simple future: *surveillera*. = *a surveillé* is a finished past. Next winter hasn’t come. = *surveillait* is a past habit. *l’hiver prochain* points forward.
+@lie
+Le roi avait perdre son château quand Sam est arrivé. = Le roi avait perdu son château quand Sam est arrivé. = Le roi perdait toujours ses lunettes. = After *avait*, the verb needs its done form: *perdu*, not *perdre*. = This one is true French: *avait perdu* is the earlier past. = This one is true French: *perdait* is a past habit.
+Le roi est belle. = Le roi est beau. = La reine est belle. = *roi* is masculine, so it needs *beau*, not *belle*. = This one is true French: *beau* matches *roi*. = This one is true French: *belle* matches *reine*.
+Le trésor est lourde. = Le trésor est lourd. = La boîte est lourde. = *trésor* is masculine, so *lourd* has no e. = This one is true French: *lourd* matches *trésor*. = This one is true French: *lourde* matches *boîte*.
+@lex
+triste | adjective | sad | It ends in e already, so it is the same for a boy or a girl. | triste tristes | Le roi est triste. = The king is sad. ; Zoé est triste. = Zoé is sad.
+veille | noun, f | the day before | La veille is the day before something. It usually comes with la. | veille | La veille, j’étais fatigué. = The day before, I was tired. ; la veille du match = the day before the match
+pas encore | phrase | not yet | Wrap ne … pas around the helper, then put encore after pas. | pas_encore:not_yet | Il n’est pas encore là. = He isn’t here yet. ; Je n’ai pas encore fini. = I haven’t finished yet.
+découvrir | verb | to discover | Works like ouvrir. The done form is découvert. | découvre:discover, discovers découvert:discovered découvrait:used_to_discover découvrira:will_discover découvriras:will_discover découvrirai:will_discover découvrirons:will_discover découvrir:to_discover | Je découvre un parc. = I’m discovering a park. ; Il a découvert un trésor. = He discovered a treasure.
+surveiller | verb | to watch over | It means to keep an eye on something or someone. The -ill- sounds like y. | surveille:watch_over surveillé:watched_over surveillait:used_to_watch_over surveillera:will_watch_over surveiller:to_watch_over | Je surveille le sac. = I’m watching the bag. ; Il a surveillé la porte. = He watched the door.
+@add
+tout | toute:all
+perdre | perdu:lost perdait:used_to_lose perdra:will_lose
+demander | demandé:asked demandait:used_to_ask demandera:will_ask
+visiter | visité:visited visitions:used_to_visit visiterons:will_visit

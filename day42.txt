@@ -1,0 +1,102 @@
+@title Is it the river?
+@intro Last night the noise came again. Could it be the river? Léa and Sam head out to check: the forest, the path, the mountain, the river, and a sky full of stars.
+@prompt Write about a hike: what you will do if it is nice, what you will do if it rains, and what you will see on the way.
+@end Ce n’est pas la rivière : elle coule toute la nuit ! = It isn’t the river: it flows all night! = *ce n’est pas* wraps around *est*. *elle* means it, because *rivière* is feminine.
+@after Gaston walks the whole path backwards. Nobody dares to ask why.
+@next is it a bear? Everyone stays calm and keeps well away.
+@pins 64,226 200,66 335,382 60,392 324,36
+@tool If this, then that = To say what will happen if something happens, French uses two tenses. After *si*, the present: *s’il pleut*. After the comma, the simple future: *nous resterons*. Never put the future right after *si*. Before *il* or *ils*, *si* shrinks to *s’*.
+S’il pleut, nous resterons au camp. = If it rains, we will stay at the camp. = *pleut* is the present, after *si*. *s’il* is *si il* squeezed together.
+Si Léa marche vite, elle arrivera tôt. = If Léa walks fast, she’ll arrive early. = *marche* after *si*, then *arrivera* after the comma. *si* stays whole before *Léa*.
+Si tu es fatigué, tu dormiras bien. = If you’re tired, you’ll sleep well. = *es* after *si*, then *dormiras*, with the -as ending for *tu*. Say dor-mee-RAH.
+@word forêt | une | f | forest | traverser | to cross, to go through | A forest with a hat | The little hat on the ê is where an s used to be: forest became forêt. Say foh-reh, and leave the t silent. | a forest
+La forêt est grande et calme. = The forest is big and calm. = *grande* has an e for feminine *forêt*. *calme* already ends in e, so it stays.
+Est-ce que la forêt est loin du camp ? = Is the forest far from the camp? = *loin de* is far from. *de* plus *le* becomes *du*.
+Il n’y a pas de magasin dans la forêt. = There’s no store in the forest. = *il n’y a pas de* is the handy phrase for what is missing. *un magasin* becomes *de magasin*.
+La forêt est plus calme que la ville. = The forest is calmer than the city. = *plus calme que* compares the two. *calme* has no e to add.
+Je pense que la forêt est parfaite pour marcher. = I think the forest is perfect for walking. = *pour* plus a whole verb: *pour marcher* is for walking. *parfaite* has an e for feminine *forêt*.
+Léa *traverse* la forêt avec Max. = Léa is crossing the forest with Max. = *traverser* is to cross, here to go through. The ending -e is silent.
+Hier, Sam *a traversé* la forêt à vélo. = Yesterday, Sam went through the forest by bike. = *traverser* takes *a*, so *traversé* never agrees. *à vélo* is by bike.
+Avant, mon père *traversait* la forêt à pied chaque matin. = Before, my father used to walk through the forest every morning. = *avant* and *chaque matin* say habit: *traversait*. The ending sounds like eh.
+Si Léa marche vite, elle *traversera* la forêt avant midi. = If Léa walks fast, she’ll cross the forest before noon. = The present *marche* after *si*, the future *traversera* after the comma. Say trah-vehr-suh-RAH.
+@clue La forêt est calme quand le bruit commence. = The forest is calm when the noise starts. = The forest is calm when the noise ends. = The forest isn’t calm when the noise starts. = *quand le bruit commence*: the forest is quiet at that moment, so the noise doesn’t come from there. = Look at the last verb. Does the noise start or end? = Look for the *ne … pas* sandwich. Is the forest calm or not?
+@word montagne | une | f | mountain | grimper | to climb | A mountain with a gn | Montagne looks a lot like mountain. The gn sounds like ny in canyon: say mohn-tah-nyuh. | a mountain
+La montagne est haute et belle. = The mountain is high and beautiful. = *haute* and *belle* both take an e for feminine *montagne*.
+Est-ce que tu aimes la montagne ? = Do you like the mountains? = French says *la montagne* for mountains in general, where English drops the.
+Il n’y a pas de neige sur la montagne. = There’s no snow on the mountain. = After *pas*, *de la neige* shrinks to *de neige*.
+La montagne est plus haute que les arbres. = The mountain is higher than the trees. = *plus haute que* is higher than. *les arbres* is plural, but the s stays silent.
+Je trouve que la montagne est trop haute pour Zoé. = I think the mountain is too high for Zoé. = *trop* sits right before *haute*. *pour Zoé* is for Zoé.
+Sam *grimpe* la montagne avec Léa. = Sam is climbing the mountain with Léa. = *grimper* is to climb up. *grimpe* has a silent final -e.
+Hier, Léa *a grimpé* la montagne avec Sam. = Yesterday, Léa climbed the mountain with Sam. = *grimper* takes *a*, so *grimpé* stays the same, even for *Léa*.
+Chaque été, mon frère *grimpait* la montagne. = Every summer, my brother used to climb the mountain. = *chaque été* is a habit, so *grimpait*. The ending sounds like eh.
+S’il fait beau demain, nous *grimperons* la montagne. = If it’s nice tomorrow, we will climb the mountain. = *fait* is the present after *si*. *grimperons*: the -ons ending is for *nous*.
+@clue Dans la montagne, on n’entend pas le bruit. = In the mountains, you can’t hear the noise. = In the mountains, you can hear the noise. = In the camp, you can’t hear the noise. = *on n’entend pas* is you don’t hear. The noise stays in one place: the camp. = Look for the sandwich around *entend*. Is anything heard? = The right sentence names the mountain. Which place does this one name?
+@word rivière | une | f | river | couler | to flow | A river in a dress | Rivière is river with an accent and an extra e, like a river in a fancy dress. Say ree-vyair. | a river
+La rivière est longue et froide. = The river is long and cold. = *longue* and *froide* both take an e, because *rivière* is feminine.
+Est-ce que la rivière est près du sentier ? = Is the river near the path? = *près du sentier* is near the path. *du* is *de* plus *le*.
+Il n’y a pas de pont sur la rivière. = There’s no bridge over the river. = *pont* loses *un* and takes *de* after *pas*. *sur* is on, here over.
+La rivière est plus petite que le lac. = The river is smaller than the lake. = *petite* has an e, and now you hear the t: puh-teet.
+Je trouve que la rivière est très jolie. = I think the river is very pretty. = *jolie* has an e for feminine *rivière*. *très* is very.
+La rivière *coule* près du camp. = The river flows near the camp. = *couler* is to flow. The ou sounds like oo in cool, and the -e is silent.
+Hier, la rivière *a coulé* très vite. = Yesterday, the river flowed very fast. = *a coulé*: helper *a* plus the done form. *vite* is an adverb, so it never changes.
+Chaque matin, la rivière *coulait* sous notre fenêtre. = Every morning, the river used to flow under our window. = *chaque matin* shows a habit, so *coulait*. *sous* is under.
+Si la pluie continue, la rivière *coulera* plus vite. = If the rain keeps going, the river will flow faster. = *continue* is present, right after *si*. *coulera* waits behind the comma.
+@clue La rivière coule toute la nuit, mais le bruit commence à minuit. = The river flows all night, but the noise starts at midnight. = The river flows all night, and the noise starts at noon. = The river flows all night, but the noise ends at midnight. = *toute la nuit* is the whole night. The river never stops, but the noise has a fixed start: so it isn’t the river. = *midi* is noon, the middle of the day. Which word says the middle of the night? = Look at the last verb. Does the noise start or end?
+@word sentier | un | m | path, trail | marcher | to walk | Sent down a path | Picture a letter that was sent down a little path. Say sahn-tyay, with the first part through your nose. | a trail
+Le sentier est long et simple. = The path is long and simple. = *long* and *simple* get no e, because *sentier* is masculine.
+Est-ce que le sentier va au lac ? = Does the path go to the lake? = *va au lac* is goes to the lake. *au* is *à* plus *le*.
+Il n’y a pas de panneau sur le sentier. = There’s no sign on the path. = *un panneau* becomes *de panneau* after *pas*. No sign means walkers have to ask the way.
+Le sentier est moins long que la rivière. = The path is shorter than the river. = *moins long que* is less long than. *long* takes no e, for masculine *sentier*.
+Je trouve que le sentier est parfait pour marcher. = I think the path is perfect for walking. = *pour marcher* is for walking: *pour* plus a whole verb. *parfait* has no e.
+Zoé *marche* sur le sentier avec Max. = Zoé is walking on the path with Max. = *marche* means both walks and is walking. The final -e is silent.
+Hier, Léa *a marché* deux heures sur le sentier. = Yesterday, Léa walked for two hours on the path. = *deux heures* alone is for two hours: French needs no word for for. Helper *a* plus *marché*.
+Le dimanche, mon frère *marchait* sur le sentier avec son chien. = On Sundays, my brother used to walk on the path with his dog. = *le dimanche* says every Sunday: a habit, so *marchait*. *son chien* is his dog.
+Si le sentier est difficile, nous *marcherons* lentement. = If the path is difficult, we will walk slowly. = *est* stays in the present after *si*. *marcherons* takes the -ons ending for *nous*.
+@clue Sur le sentier, le bruit est plus fort près du camp. = On the path, the noise is louder near the camp. = On the path, the noise is less loud near the camp. = On the path, the noise is louder near the river. = *plus fort* is louder. It grows louder near the camp, so it comes from the camp. = *moins* means less. Look at the word before *fort*. = Check the last place in each sentence. Camp or river?
+@word étoile | une | f | star | observer | to watch, to observe | A star with a twist | It starts with an é, then oi sounds like wa. Say ay-twahl, and picture a star twinkling. | a star
+L’étoile est petite et jaune. = The star is small and yellow. = *petite* has an e for feminine *étoile*. *jaune* already ends in e.
+Est-ce que l’étoile est loin ? = Is the star far? = *la* shrinks to *l’* before a vowel, but the word is still feminine.
+Il n’y a pas d’étoile à midi. = There’s no star at noon. = *de* shrinks to *d’* before *étoile*. *à midi* is at noon.
+L’étoile est plus loin que le nuage. = The star is farther than the cloud. = *loin* is an adverb here, so it never changes, even next to feminine *étoile*.
+Je pense que l’étoile est belle, donc je regarde le ciel. = I think the star is beautiful, so I’m looking at the sky. = *belle* is the feminine of *beau*. *donc* gives the result.
+Léa *observe* une étoile dans le ciel. = Léa is watching a star in the sky. = *observe* sounds like op-sehrv: the b turns into a p, and the final -e is silent.
+Hier soir, Sam *a observé* les étoiles. = Last night, Sam watched the stars. = Helper *a* plus *observé*. In *les étoiles*, the s links to the next word: lay-zay-twahl.
+Chaque soir d’été, ma grand-mère *observait* les étoiles. = Every summer evening, my grandmother used to watch the stars. = *chaque soir d’été* is a habit: *observait*. *ma* is my, for feminine *grand-mère*.
+S’il pleut ce soir, nous *n’observerons pas* les étoiles. = If it rains tonight, we won’t watch the stars. = *ne … pas* wraps around the verb *observerons*. *pleut* is present, because it follows *si*.
+@clue Sous les étoiles, tout le monde entend le bruit, sauf Roy. = Under the stars, everybody hears the noise, except Roy. = Under the stars, everybody hears the noise, even Roy. = Under the stars, everybody sleeps, except Roy. = *sauf Roy* is except Roy. One person doesn’t hear a thing. Strange. = *même* is even. Which word means except? = Look at the verb. Does everybody hear the noise, or sleep?
+@talk
+Qu’est-ce que tu fais s’il pleut demain ? = What do you do if it rains tomorrow? = *s’il pleut* is present, even though it is about tomorrow. = S’il pleut demain, je resterai à la maison. = If it rains tomorrow, I’ll stay at home. = *resterai* is the whole verb plus -ai, for *je*. = s’il pleut, je resterai …
+Qu’est-ce que tu observes dans le ciel ? = What do you watch in the sky? = *observes*: the ending -es is silent. = J’observe les étoiles quand il fait beau. = I watch the stars when the weather is nice. = *quand il fait beau* is when it’s nice. = j’observe …
+Qu’est-ce que tu feras si tu es fatigué ? = What will you do if you’re tired? = *feras* is the future of *faire*. *si tu es* stays present. = Si je suis fatigué, je dormirai tôt. = If I’m tired, I’ll sleep early. = *dormirai*: the whole verb plus -ai. *tôt* is early. = si je suis …, je dormirai …
+Est-ce que tu veux grimper la montagne ? = Do you want to climb the mountain? = *veux* plus a whole verb: *veux grimper*. = Oui, s’il fait beau, je grimperai la montagne. = Yes, if it’s nice, I’ll climb the mountain. = *s’il fait beau* is the present. *grimperai* is the future for *je*. = s’il fait beau, je grimperai …
+@model
+Solid = S’il fait beau demain, nous traverserons la forêt. Hier, Sam a observé les étoiles, et Léa a grimpé la montagne. Si la pluie continue, la rivière coulera plus vite. = If it’s nice tomorrow, we will cross the forest. Yesterday, Sam watched the stars, and Léa climbed the mountain. If the rain keeps going, the river will flow faster.
+@gap
+S’il pleut demain, nous ___ au camp. = resterons / sommes restés / restions = After *si* in the present, the result is in the future: *resterons*. = *sommes restés* is a finished past. *demain* looks ahead. = *restions* describes the past. *demain* looks ahead.
+Si tu ___ vite, tu arriveras avant midi. = marches / marcheras / marcher = After *si*, the verb stays in the present: *marches*. = *marcheras* is the future. Right after *si*, it can’t be used. = *marcher* is the whole verb. After *tu*, it needs an ending.
+Hier, Léa ___ la montagne avec Sam. = a grimpé / grimpera / grimpe = *Hier* is over, so helper *a* plus the done form. = *grimpera* is for later. *Hier* is over. = *grimpe* is now. *Hier* needs the past.
+Quand j’étais petit, la rivière ___ sous notre fenêtre. = coulait / coulera / coule = *Quand j’étais petit*: a past habit, so *coulait*. = *coulera* looks ahead. Here we look back to childhood. = *coule* is now. *Quand j’étais petit* looks back.
+@lie
+Si il pleut, nous resterons au camp. = S’il pleut, nous resterons au camp. = Si Léa est fatiguée, elle restera au camp. = *si* shrinks to *s’* before *il*: *s’il*. = This one is true French: *s’il pleut*. = This one is true French: *si* stays whole before *Léa*.
+Si nous marcherons vite, nous arriverons tôt. = Si nous marchons vite, nous arriverons tôt. = Nous marcherons vite, donc nous arriverons tôt. = After *si*, the verb stays in the present: *marchons*. = This one is true French: *si* plus the present. = This one is true French: there’s no *si*, so the future is fine.
+La rivière est long. = La rivière est longue. = Le sentier est long. = *rivière* is feminine, so *longue* needs its e. = This one is true French: *longue* matches *rivière*. = This one is true French: *long* matches *sentier*.
+@lex
+si | conjunction | if | Means if. Before il or ils it shrinks to s’: s’il pleut. After si, use the present. | si s’il:if_it s’ils:if_they | Si tu es fatigué, tu dors. = If you’re tired, you sleep. ; S’il pleut, je reste. = If it rains, I stay.
+rester | verb | to stay | Think rest: staying in one place. Say reh-stay. | reste:stay,_stays resté:stayed restés:stayed restions:used_to_stay resterai:will_stay resterons:will_stay rester:to_stay | Je reste ici. = I’m staying here. ; Nous sommes restés. = We stayed.
+minuit | noun, m | midnight | Say mee-nwee. The t is silent. It means 12 at night. | minuit | à minuit = at midnight ; Il est minuit. = It’s midnight.
+sauf | preposition | except | Say sohf, and pronounce the f. | sauf | Tout le monde, sauf Léa. = Everybody, except Léa. ; sauf lundi = except Monday
+tout le monde | phrase | everybody | Word for word: all the world. It takes il, like a single person. | tout_le_monde:everybody | Tout le monde écoute. = Everybody listens. ; Tout le monde est ici. = Everybody is here.
+couler | verb | to flow | Say koo-lay. The ou sounds like oo, as in cool. | coule:flow,_flows coulé:flowed coulait:used_to_flow coulera:will_flow couler:to_flow | La rivière coule. = The river flows. ; Elle a coulé. = It flowed.
+observer | verb | to watch, to observe | Think observe. The b sounds like a p. | observe:watch,_watches observé:watched observais:used_to_watch observait:used_to_watch observerons:will_watch observer:to_watch | J’observe le ciel. = I’m watching the sky. ; Il a observé les étoiles. = He watched the stars.
+@add
+grimper | grimperai:will_climb grimperons:will_climb grimpait:used_to_climb
+observer | observes:watch
+rester | restera:will_stay
+traverser | traverserons:will_cross
+tout | toute:all,_the_whole
+haut | haute:high
+arriver | arriveras:will_arrive arriverons:will_arrive
+dormir | dormirai:will_sleep dormiras:will_sleep
+faire | feras:will_do
+traverser | traversera:will_cross
+marcher | marchait:used_to_walk marcheras:will_walk marcherons:will_walk

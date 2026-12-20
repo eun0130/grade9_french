@@ -1,0 +1,95 @@
+@title Which country is it?
+@intro Léa opens a big map. Which country is Gaston heading for? The friends look at countries, languages, phones, addresses and return tickets. Watch the little word quand: it works differently from English.
+@prompt Write about a trip to another country: when you will arrive, who you will call, which language you will hear and when you will come back.
+@end Gaston ne quitte pas le pays ! = Gaston isn’t leaving the country! = *ne … quitte pas*: the sandwich around *quitte*. *le pays* has a silent s, so it sounds like pay-ee.
+@after Léa folds the map. Roy points out that the country is very big, and very cold.
+@next where is Gaston going? Time for the final test.
+@pins 88,70 295,62 108,262 245,262 340,262
+@tool Quand plus the future = When you talk about the future, French uses the future after *quand*, in both halves: *Quand Léa arrivera, elle appellera Roy.* English says arrives in the first half, but French says *arrivera*. Look for *quand* and think ahead: both verbs go in the future. Today, remember it with the rule-breakers too.
+Quand Léa arrivera, elle appellera Roy. = When Léa arrives, she will call Roy. = English says arrives, but French needs the future after *quand*: *arrivera*.
+Quand j’aurai faim, je mangerai un sandwich. = When I’m hungry, I will eat a sandwich. = Both halves are in the future: *aurai* and *mangerai*. The -ai sounds like ay.
+Quand nous irons à la plage, nous ferons un gâteau. = When we go to the beach, we will make a cake. = *irons* and *ferons* are rule-breakers, and *quand* asks for the future both times.
+@word pays | un | m | country | voyager | to travel | Pays, say pay-ee | It looks like English pays, but it means country. Say pay-ee, in two beats, and leave the s silent. | a country
+Le pays est grand et froid. = The country is big and cold. = No e on *grand* or *froid*, because *pays* is masculine. The s of *pays* is silent.
+Quel est le nom de ce pays ? = What’s the name of this country? = *quel* matches masculine *pays*. *ce pays* is this country.
+Il n’y a pas de montagne dans ce pays. = There’s no mountain in this country. = *une montagne* turns into *de montagne* after *pas*. *dans ce pays* is in this country.
+Mon pays est plus grand que ton pays. = My country is bigger than your country. = *plus grand que* is bigger than. *mon* and *ton* go with masculine *pays*.
+Je trouve que ce pays est magnifique. = I think this country is beautiful. = *ce* goes with masculine *pays*. *magnifique* never changes.
+Léa *voyage* avec Roy dans notre pays. = Léa travels with Roy in our country. = *voyager* is to travel. The g says zh, and the final -e is silent.
+L’été dernier, Roy *a voyagé* en train. = Last summer, Roy travelled by train. = Helper *a* plus *voyagé*. *en train* is by train, with no article.
+Avant, ma famille *voyageait* toujours en avion. = Before, my family always used to travel by plane. = *voyageait* keeps its e before -ait, so the g stays soft. *toujours* says habit.
+Dans dix ans, tu *voyageras* dans un autre pays. = In ten years, you will travel to another country. = *voyager* plus -as, for *tu*. The e stays, so the g still says zh.
+@clue Le train reste dans le pays. = The train stays in the country. = The train leaves the country. = The train stays in the town. = *reste dans le pays*: the train isn’t going abroad. = Leaving would be *quitte*. Look at the verb. = Town is *ville*. Look at the last word.
+@word langue | une | f | language, tongue | comprendre | to understand | Language and tongue | In French, la langue is both your language and your tongue. Say lahng, with the first part through your nose and a hard g at the end. | a language
+La langue est difficile mais jolie. = The language is difficult but pretty. = *jolie* has an e for feminine *langue*. *difficile* ends in e already.
+Quelle langue est-ce que tu parles ? = Which language do you speak? = *quelle* matches feminine *langue*. The -es of *parles* is silent.
+Il n’y a pas de langue facile. = There’s no easy language. = *une langue* becomes *de langue* after *pas*. *facile* ends in e already.
+Ma langue est moins difficile que ta langue. = My language is less difficult than your language. = *ma* and *ta* are for feminine *langue*. *moins … que* is the opposite of *plus … que*.
+Je pense que la langue est importante dans un voyage. = I think language is important on a trip. = *importante* has an e for *langue*. French says *dans un voyage*, in a trip.
+Léa *comprend* la langue de Gaston. = Léa understands Gaston’s language. = *comprend* is built like *prend*, with a silent d. Léa must speak fluent goose.
+Hier, Roy *a compris* la question de Zoé. = Yesterday, Roy understood Zoé’s question. = Helper *a* plus *compris*. The final s of *compris* is silent.
+Avant, mon frère *comprenait* toujours la langue de ma grand-mère. = Before, my brother always used to understand my grandmother’s language. = *toujours* and *avant* make a habit, so *comprenait*. It sounds like eh at the end.
+Dans un an, vous *comprendrez* la langue de Gaston. = In a year, you will understand Gaston’s language. = *comprendre* loses its final e: *comprendrez*. Then comes -ez, sounding like ay.
+@clue Au pays de Gaston, on parle français. = In Gaston’s country, people speak French. = In Gaston’s country, people speak English. = In Gaston’s country, nobody speaks French. = *on parle* is people speak. So the goose lives somewhere French-speaking. = English is *anglais*. Look at the last word. = Nobody would need *personne*. Look at the subject: it is *on*.
+@word téléphone | un | m | telephone, phone | appeler | to call | Phone, long version | The long form of phone. Say tay-lay-fon, with the stress on the last part. | a phone
+Le téléphone est petit et noir. = The phone is small and black. = No e on *petit* or *noir*: *téléphone* is masculine, even with that e at the end.
+Est-ce que ton téléphone est dans ton sac ? = Is your phone in your bag? = *ton* goes with masculine *téléphone* and with masculine *sac*.
+Il n’y a pas de téléphone dans la chambre. = There’s no phone in the room. = After *pas*, *un téléphone* becomes *de téléphone*. A quiet room.
+Mon téléphone est moins cher que ton téléphone. = My phone is cheaper than your phone. = *moins cher que* is less expensive than. *cher* has no e, for masculine *téléphone*.
+Je pense que le téléphone est très utile en voyage. = I think the phone is very useful on a trip. = *en voyage* is on a trip, literally in trip. *utile* never changes.
+Léa *appelle* Roy au téléphone. = Léa calls Roy on the phone. = *appeler* doubles its l before a silent e: *appelle*. *au téléphone* is on the phone.
+Hier, Zoé *a appelé* sa grand-mère. = Yesterday, Zoé called her grandmother. = Helper *a* plus *appelé*. Here the l is single again.
+Avant, mon père *appelait* toujours ma grand-mère le dimanche. = Before, my father always used to call my grandmother on Sundays. = *le dimanche* says every Sunday, so a habit: *appelait*.
+Dans un an, tu *appelleras* Gaston au téléphone. = In a year, you will call Gaston on the phone. = The future keeps the double l: *appelleras*. The ending -as is silent.
+@clue Gaston appelle sa grand-mère au téléphone. = Gaston calls his grandmother on the phone. = Gaston’s grandmother calls Gaston on the phone. = Gaston calls his grandmother at the station. = *appelle sa grand-mère*: Gaston is the one calling. Georgette, perhaps? = The first name in the sentence is the caller. Who is it? = The station is *gare*. Look at the last words.
+@word adresse | une | f | address | chercher | to look for | Address with one d | Same as English, but with one d and a final e. Say ah-dress. | an address
+L’adresse est courte et facile. = The address is short and easy. = *courte* has an e for feminine *adresse*. *facile* ends in e already.
+Quelle est l’adresse de l’hôtel ? = What’s the address of the hotel? = *quelle* matches feminine *adresse*. *de l’hôtel* is of the hotel.
+Il n’y a pas d’adresse sur la lettre. = There’s no address on the letter. = *d’adresse*: *de* shrinks before the vowel. *sur la lettre* is on the letter.
+L’adresse de Léa est plus longue que mon adresse. = Léa’s address is longer than mine. = *mon adresse*: *mon* stands in front of a feminine word starting with a vowel, so you don’t hear *ma a*.
+Je pense que l’adresse est dans mon téléphone. = I think the address is in my phone. = *dans mon téléphone* is in my phone. *mon*, because *téléphone* is masculine.
+Roy *cherche* l’adresse de la gare. = Roy is looking for the station’s address. = *chercher* already means to look for, so no little word follows. The ch sounds like sh.
+Hier, Léa *a cherché* l’adresse sur la carte. = Yesterday, Léa looked for the address on the map. = Helper *a* plus *cherché*. *sur la carte* is on the map.
+Avant, nous *cherchions* toujours l’adresse sur une carte. = Before, we always used to look for the address on a map. = *cherchions* has the -ions of *nous*. *avant* and *toujours* say habit.
+Un jour, vous *chercherez* l’adresse de Gaston. = One day, you will look for Gaston’s address. = *chercher* plus -ez, for *vous*. It ends in ay, like the done form.
+@clue Roy cherche l’adresse de la grand-mère. = Roy is looking for the grandmother’s address. = Roy finds the grandmother’s address. = Roy is looking for the school’s address. = *cherche l’adresse*: Roy wants to visit Georgette. = Finding would be *trouve*. Look at the verb. = School is *école*. Look at the last word.
+@word retour | un | m | return, coming back | revenir | to come back | Retour, like return | It’s the French cousin of return. Say ruh-toor, with the r from your throat. | a return
+Le retour est court et calme. = The return trip is short and calm. = No e on *court*, because *retour* is masculine. *calme* ends in e already.
+Est-ce que le retour est dimanche ? = Is the return on Sunday? = *est-ce que* turns it into a question. *dimanche* has no little word before it here.
+Il n’y a pas de billet de retour. = There’s no return ticket. = *un billet* becomes *de billet* after *pas*. *de retour* is just of return.
+Le retour est plus rapide que le voyage. = The return trip is faster than the trip there. = *rapide* ends in e already, so it stays. *plus … que* compares them.
+Je pense que le retour sera facile. = I think the return trip will be easy. = *sera* is the future of *être*. *facile* never changes.
+Léa *revient* de l’aéroport avec Zoé. = Léa comes back from the airport with Zoé. = *revenir* is to come back. The t of *revient* is silent, so it ends in a nasal vowel.
+Hier, Roy *est revenu* de la gare. = Yesterday, Roy came back from the station. = *revenir* takes *est*, and *revenu* agrees with Roy, so no extra e.
+Avant, mon père *revenait* toujours à midi. = Before, my father always used to come back at noon. = *toujours* and *avant* point to a habit. *revenait* sounds like ruh-vuh-neh.
+L’hiver prochain, Léa et Sam *reviendront* ici. = Next winter, Léa and Sam will come back here. = *revenir* has a special stem too: reviendr-. Learn *reviendront* as it is.
+@clue Gaston a un billet de retour pour dimanche. = Gaston has a return ticket for Sunday. = Gaston has no return ticket for Sunday. = Gaston has a return ticket for Saturday. = *un billet de retour*: he plans to come back on Sunday. = No ticket would need a sandwich *ne … pas* around *a*. = Saturday is *samedi*. Look at the last word.
+@talk
+Dans quel pays est-ce que tu voyageras un jour ? = In which country will you travel one day? = *quel* matches masculine *pays*. *voyageras* is *voyager* plus -as. = Un jour, je voyagerai dans un autre pays, et je comprendrai la langue. = One day, I will travel to another country, and I will understand the language. = *voyagerai* and *comprendrai*: -ai for *je*, sounding like ay. *comprendre* loses its e. = un jour, je voyagerai dans …
+Quelle langue est-ce que tu comprends ? = Which language do you understand? = *comprends*: the d and the s are silent. = Je comprends le français et l’anglais, mais pas la langue des oies. = I understand French and English, but not the language of geese. = *mais pas* is but not. No verb is needed the second time. = je comprends …, mais pas …
+Quand est-ce que tu appelleras ta grand-mère ? = When will you call your grandmother? = *appelleras*: double l, plus -as for *tu*. = Quand j’arriverai, j’appellerai ma grand-mère au téléphone. = When I arrive, I will call my grandmother on the phone. = After *quand*, French uses the future, even where English says arrive. = quand j’arriverai, j’appellerai …
+Quand est-ce que tu reviendras ? = When will you come back? = *reviendras* has the special stem reviendr-, then -as. = Quand j’aurai mon billet de retour, je reviendrai dimanche. = When I have my return ticket, I will come back on Sunday. = *quand j’aurai*: the future in both halves. *reviendrai* is a rule-breaker. = quand j’aurai …, je reviendrai …
+@model
+Solid = Hier, j’ai cherché l’adresse sur mon téléphone. Quand j’arriverai dans un autre pays, j’appellerai ma grand-mère. Dans dix ans, je voyagerai avec Léa. = Yesterday, I looked for the address on my phone. When I arrive in another country, I will call my grandmother. In ten years, I will travel with Léa.
+@gap
+Quand Léa ___, elle appellera Roy. = arrivera / arrive / est arrivée = After *quand*, French uses the future when you look ahead: *arrivera*. = *arrive* is now. English says arrives here, but French needs the future. = *est arrivée* is a past. Here everything looks ahead.
+Quand j’___ faim, je mangerai un sandwich. = aurai / ai / avais = After *quand*, the future again: *j’aurai*. = *ai* is now. Here we look ahead, so the future is needed. = *avais* is a past habit. This sentence looks ahead.
+Quand nous irons à la plage, nous ___ un gâteau. = ferons / irons / ferez = *ferons* is the future of *faire*, for *nous*: to make a cake. = *irons* is *aller*. Nobody goes a cake. = *ferez* is for *vous*. *nous* needs -ons.
+Hier, Roy ___ de la gare. = est revenu / a revenu / reviendra = *revenir* takes *est*, and *revenu* has no e for Roy. = *revenir* doesn’t take *a*. It needs *est*. = *reviendra* looks ahead. *Hier* looks back.
+@lie
+Quand j’arriverai, j’appellera Roy. = Quand j’arriverai, j’appellerai Roy. = Quand Léa arrivera, elle appellera Roy. = *j’* is *je*, so it takes -ai: *appellerai*. = This one is true French: *j’appellerai*. = This one is true French: *elle appellera*.
+Hier, Roy a revenu de la gare. = Hier, Roy est revenu de la gare. = Hier, Roy a quitté la gare. = *revenir* takes *est*: *Roy est revenu*. = This one is true French: *est revenu*. = This one is true French: *quitter* takes *a*.
+La langue est difficile mais joli. = La langue est difficile mais jolie. = Le téléphone est joli. = *langue* is feminine, so *jolie* needs its e. = This one is true French: *jolie* matches *langue*. = This one is true French: *joli* matches *téléphone*.
+@lex
+voyager | verb | to travel | Think voyage. It keeps an e after the g before a, o and some endings, so the g stays soft: voyageait. | voyagé:travelled voyageait:used_to_travel voyageras:will_travel voyagerai:will_travel voyager:to_travel | Je voyage en train. = I travel by train. ; Il a voyagé avec Léa. = He travelled with Léa.
+comprendre | verb | to understand | Built like prendre, with com in front. The d is silent in je comprends, il comprend. | comprend:understand,_understands comprends:understand compris:understood comprenait:used_to_understand comprendrez:will_understand comprendrai:will_understand comprendre:to_understand | Je comprends la question. = I understand the question. ; Il a compris Léa. = He understood Léa.
+appeler | verb | to call | You call a person with it. It doubles its l before a silent e: j’appelle. | appelle:call,_calls appelé:called appelait:used_to_call appelleras:will_call appellera:will_call appellerai:will_call appeler:to_call | J’appelle Zoé. = I’m calling Zoé. ; Il a appelé Roy. = He called Roy.
+revenir | verb | to come back | Irregular. It takes être in the past: il est revenu. The future stem is reviendr-. | revient:come_back,_comes_back reviens:come_back revenu:came_back revenait:used_to_come_back reviendront:will_come_back reviendras:will_come_back reviendrai:will_come_back revenir:to_come_back | Je reviens demain. = I come back tomorrow. ; Il est revenu hier. = He came back yesterday.
+autre | adjective | other, another | Ends in e already. Un autre pays is another country. | autre | un autre pays = another country ; une autre langue = another language
+en voyage | phrase | on a trip, while travelling | Literally in trip. Use it when you are away from home. | en_voyage:on_a_trip | Je suis en voyage. = I’m on a trip. ; Léa est en voyage. = Léa is on a trip.
+billet de retour | phrase | return ticket | Literally ticket of return. | billet_de_retour:return_ticket | un billet de retour = a return ticket ; Il a un billet de retour. = He has a return ticket.
+le dimanche | phrase | on Sundays | Le plus a day means every week on that day. Without le, dimanche means this coming Sunday. | le_dimanche:on_Sundays | Le dimanche, je dors. = On Sundays, I sleep. ; Le lundi, j’ai maths. = On Mondays, I have maths.
+@add
+arriver | arriverai:will_arrive arrivera:will_arrive arriveront:will_arrive
+manger | mangerai:will_eat
+chercher | cherché:looked_for cherchions:used_to_look_for chercherez:will_look_for chercherons:will_look_for

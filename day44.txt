@@ -1,0 +1,92 @@
+@title Is it a beaver?
+@intro Somebody spotted a dam by the lake. Is a beaver working all night? Léa and Sam investigate: the beaver, the water, the trash, the plants, and the whole planet.
+@prompt Write about helping the planet: what you will do with the trash, what you will protect, and what you see growing.
+@end Le bruit finit quand Zoé réveille Roy ! = The noise ends when Zoé wakes Roy up! = *quand* joins the two parts. *finit* has a silent t, and *réveille* is the *il*-type form for *Zoé*.
+@after The beaver looks offended, then goes back to work. Nobody apologises.
+@next who makes the terrible noise? Time for the final test.
+@pins 310,222 200,392 176,262 76,36 60,262
+@tool It and them before the verb = To avoid repeating a noun, French puts a small word right before the verb: *le* for a masculine thing, *la* for a feminine thing, and *les* for several. Before a vowel, *le* and *la* shrink to *l’*. So *je le vois* is I see it, and *il les jette* is he throws them away.
+Le castor ? Zoé le regarde. = The beaver? Zoé is watching it. = *le* stands for *le castor* and goes before the verb *regarde*, not after it as in English.
+La lampe ? Roy l’allume. = The lamp? Roy is turning it on. = *l’* replaces *la* before the vowel in *allume*. The lamp is feminine, so it’s *la* underneath.
+Les déchets ? Sam les jette. = The trash? Sam throws it away. = *les* stands for *les déchets*. French treats trash as plural, so it says *les*, and English says it.
+@word castor | un | m | beaver | construire | to build | A castle builder | Castor starts a bit like castle: picture a beaver building a castle out of sticks. Say kas-tor, and roll the r at the back of your throat. | a beaver
+Le castor est petit mais fort. = The beaver is small but strong. = *petit* and *fort* take no e, because *castor* is masculine. The t of *fort* stays silent.
+Où est le castor ? Zoé le cherche. = Where is the beaver? Zoé is looking for it. = *le* stands for *le castor* and goes before *cherche*. *chercher* already means to look for.
+Il n’y a pas de castor dans notre lac. = There’s no beaver in our lake. = *un castor* becomes *de castor* after *pas*. *notre* is our, and it stays the same for masculine and feminine words.
+Le castor est moins grand que l’ours. = The beaver is smaller than the bear. = *moins grand que* is less big than. *que* stays whole before *l’ours*.
+Je pense que le castor est un animal génial. = I think the beaver is a great animal. = *génial* takes no e, because *animal* is masculine. *je pense que* gives an opinion.
+Le castor *construit* sa maison dans l’eau. = The beaver is building its house in the water. = *construit* is the *il* form, and the t is silent. *sa* goes with feminine *maison*, whoever owns it.
+Hier, le castor *a construit* un petit pont. = Yesterday, the beaver built a little bridge. = Helper *a* in front shows it’s past, though *construit* looks like the present form.
+Avant, un castor *construisait* sa maison près du village. = Before, a beaver used to build its house near the village. = *construisait* has an -s- that *construit* lacks. The ending sounds like eh.
+Si le lac est calme, le castor *construira* sa maison ici. = If the lake is calm, the beaver will build its house here. = *est* is present, right after *si*. *construira* is the whole verb plus -a.
+@clue Le castor construit sa maison loin du camp. = The beaver builds his house far from the camp. = The beaver builds his house near the camp. = The beaver builds his house far from the lake. = *loin du camp* is far from the camp: the beaver is too far away to make that noise. = *près* is near. Which word says far? = Check the last place. Camp or lake?
+@word eau | de l’ | f | water | boire | to drink | Three letters, one sound | Eau is pronounced oh, like the letter o. Picture a glass of cool water and say: oh, water! | -
+L’eau est froide et bonne. = The water is cold and good. = *froide* and *bonne* take an e, because *eau* is feminine, though *l’* hides it.
+Est-ce qu’il y a de l’eau dans le sac ? = Is there any water in the bag? = *de l’eau* is some water. *est-ce qu’il*: *que* shrinks to *qu’* before *il*.
+Il n’y a pas d’eau dans la tente. = There’s no water in the tent. = *de l’eau* shrinks to *d’eau* after *pas*. Not even a drop.
+L’eau est plus froide que la pluie. = The water is colder than the rain. = *plus froide que* compares them. *froide* has an e for feminine *eau*.
+Je trouve que l’eau est bonne : Zoé la boit souvent. = I think the water is good: Zoé drinks it often. = *la* stands for *l’eau* and goes before *boit*. The t of *boit* is silent.
+Léa *boit* de l’eau chaque matin. = Léa drinks water every morning. = *boire* is irregular: *boit* goes with *Léa* and with *il*. It sounds like bwah.
+Hier, Sam *a bu* de l’eau près du lac. = Yesterday, Sam drank some water near the lake. = *bu* is the done form of *boire*. It is very short, and sounds like bew.
+Quand j’étais petit, mon frère *buvait* toujours de l’eau. = When I was little, my brother always used to drink water. = *buvait* has a v: the stem changes from *boit* to buv, with a v. *toujours* says habit.
+Si Zoé a soif, elle *boira* de l’eau. = If Zoé is thirsty, she’ll drink some water. = *a soif* is has thirst, French for is thirsty. It is present after *si*; *boira* comes after the comma.
+@clue Le matin, Roy boit de l’eau : le bruit n’est plus là. = In the morning, Roy drinks water: the noise isn’t there any more. = In the morning, Roy drinks water: the noise is still there. = In the morning, Zoé drinks water: the noise isn’t there any more. = *n’est plus là* is no longer there. Morning has come, and so has the quiet. = *encore* is still, the opposite of *plus*. Look at the end. = Check who drinks. Is it Roy or Zoé?
+@word déchet | un | m | piece of trash, waste | jeter | to throw away | A deck of trash | Picture a deck full of trash. Say day-sheh, and leave the t silent. In the plural, les déchets is trash in general. | a piece of trash
+Le déchet est vieux et petit. = The piece of trash is old and small. = *vieux* and *petit* get no e, because *déchet* is masculine.
+Est-ce que le déchet est dans le sac ? = Is the piece of trash in the bag? = *est-ce que* turns the sentence into a question. *dans le sac* is in the bag.
+Il n’y a pas de déchet dans le lac. = There’s no trash in the lake. = *un déchet* becomes *de déchet* after *pas*. A very good sign for the lake.
+Le déchet est plus léger que le sac. = The piece of trash is lighter than the bag. = *plus léger que* is lighter than. *léger* has no e for masculine *déchet*.
+Je pense que le déchet est un problème pour le lac. = I think the trash is a problem for the lake. = *pour le lac* is for the lake. *un problème* is masculine, even though it ends in e.
+Sam trouve un déchet, puis il le *jette* dans le sac. = Sam finds a piece of trash, then he throws it in the bag. = *le* stands for *un déchet*, before *jette*. *jette* sounds like zhet, and you do hear the t.
+Hier, Zoé *a jeté* un déchet dans le sac. = Yesterday, Zoé threw a piece of trash in the bag. = *jeté* has a single t: *jeter* doubles its t only before a silent ending.
+Chaque soir, mon père *jetait* les déchets dans le sac. = Every evening, my father used to throw the trash in the bag. = *chaque soir* is a habit, so *jetait*. Single t again, because this ending is sounded.
+Les déchets ? Nous les *jetterons* ce soir. = The trash? We’ll throw it away tonight. = *les* stands for *les déchets* and goes before *jetterons*. The double t comes back in the future.
+@clue Roy jette ses déchets, puis il dort, et le bruit commence. = Roy throws away his trash, then he sleeps, and the noise starts. = Roy throws away his trash, then he sleeps, and the noise ends. = Roy throws away his trash, then he eats, and the noise starts. = *puis il dort, et le bruit commence*: the noise begins after Roy falls asleep. = Look at the last verb. Does the noise start or end? = *mange* is eats. Which verb says sleeps?
+@word planète | une | f | planet | observer | to watch, to observe | A planet with a slant | Planète is planet with a little slanted accent on the e. Say plah-net, with the net like in internet. | a planet
+La planète est grande et bleue. = The planet is big and blue. = *grande* and *bleue* both take an e, because *planète* is feminine.
+Est-ce que la planète est loin du soleil ? = Is the planet far from the sun? = *loin de* is far from. Before *le*, *de* squeezes into *du*.
+Il n’y a pas de planète sur la carte. = There’s no planet on the map. = After *pas*, *une planète* turns into *de planète*. *sur la carte* is on the map.
+La planète est plus grande que notre école. = The planet is bigger than our school. = *plus grande que* is bigger than. *notre* goes with feminine *école* too.
+Je pense qu’il faut protéger la planète. = I think we have to protect the planet. = *qu’il* is *que il* squeezed together. *il faut* is followed by the whole verb *protéger*.
+Léa aime la planète : elle l’*observe* chaque soir. = Léa loves the planet: she watches it every evening. = *l’* stands for *la planète* and sits before the vowel of *observe*. *chaque soir* is every evening.
+Hier soir, Léa *a observé* la planète. = Last night, Léa watched the planet. = Helper *a* plus *observé*. The participle keeps one form, even though *la planète* is feminine.
+Le dimanche, mon frère *observait* la planète dans le ciel. = On Sundays, my brother used to watch the planet in the sky. = *le dimanche* with *le* means every Sunday: a habit, so *observait*. The ending sounds like eh.
+La planète ? Nous l’*observerons* ce soir. = The planet? We’ll watch it tonight. = *l’* replaces *la* before the vowel. *observerons* takes -ons for *nous*, and the plan is for tonight.
+@clue Quand Roy dort, toute la planète entend le bruit ! = When Roy sleeps, the whole planet hears the noise! = When Roy sleeps, the whole planet hears nothing! = When Roy no longer sleeps, the whole planet hears the noise! = *toute la planète* is the whole planet: what a noise! The noise follows Roy’s sleep. = *n’entend rien* would be hears nothing. Look at the verb. = *ne … plus* is no longer. Look at what Roy does.
+@word plante | une | f | plant | pousser | to grow | A plant with an e | Plante is plant plus an e. Say plahnt, with the first part through your nose. | a plant
+La plante est petite et verte. = The plant is small and green. = *verte* is the feminine of *vert*: now you hear the t. *petite* adds an e too.
+Est-ce que la plante est dans la tente ? = Is the plant in the tent? = *dans la tente* is inside the tent. *est-ce que* starts the question.
+La plante ? Je ne la vois pas. = The plant? I don’t see it. = *la* stands for *la plante* and sits before *vois*. *ne … pas* wraps around both.
+La plante est plus petite que l’arbre. = The plant is smaller than the tree. = *petite* has an e for feminine *plante*. *que l’arbre* is than the tree.
+Je trouve que la plante est parfaite pour ma chambre. = I think the plant is perfect for my room. = *ma chambre* is my room: feminine, so *ma*. *parfaite* has an e for *plante*.
+La plante *pousse* près de l’eau. = The plant grows near the water. = *pousser* is to grow, and also to push. Say poos, with a silent final e.
+Hier, une petite plante *a poussé* dans le jardin. = Yesterday, a little plant grew in the garden. = *pousser* takes *a*, so *poussé* never changes. *petite* goes before the noun here.
+Chaque été, la plante *poussait* vite dans notre jardin. = Every summer, the plant used to grow fast in our garden. = *chaque été* is a habit, so *poussait*. *notre jardin* is our garden.
+Si le soleil chauffe la plante, elle *poussera* vite. = If the sun warms the plant, it will grow fast. = *chauffe* is present after *si*. *elle* stands for *la plante*, and *poussera* follows.
+@clue Zoé réveille Roy avec une plante, et le bruit finit. = Zoé wakes Roy up with a plant, and the noise ends. = Zoé wakes Roy up with a plant, and the noise starts. = Zoé wakes Max up with a plant, and the noise ends. = *réveille Roy*: once Roy is awake, the noise ends. A plant tickles a nose. = Look at the last verb. Does the noise start or end? = Check who gets woken. Roy or Max?
+@talk
+Est-ce que tu vois le castor ? = Do you see the beaver? = *vois* ends in s, but you don’t hear it. = Oui, je le vois dans l’eau. = Yes, I see it in the water. = *le* stands for *le castor* and goes before *vois*. = je le vois · je ne le vois pas
+Est-ce que Zoé aime l’eau ? = Does Zoé like water? = *aime l’eau*: French uses the article, where English says just water. = Oui, elle l’aime, et elle la boit chaque matin. = Yes, she likes it, and she drinks it every morning. = *l’* and *la* both stand for *l’eau*. = elle l’aime · elle la boit
+Qu’est-ce que tu fais des déchets ? = What do you do with the trash? = *faire des déchets* here is to do with the trash. = Je les jette dans le sac. = I throw them in the bag. = *les* stands for *les déchets* and goes before *jette*. = je les …
+Est-ce que tu observes la planète ? = Do you watch the planet? = *observes*: the ending -es is silent. = Oui, je l’observe chaque soir. = Yes, I watch it every evening. = *l’* stands for *la planète* and shrinks before *observe*. = je l’observe · je ne l’observe pas
+@model
+Solid = Hier, Sam a jeté un déchet dans le sac. Le castor construit sa maison près de l’eau, et je le regarde. Demain, nous observerons la planète. = Yesterday, Sam threw a piece of trash in the bag. The beaver is building its house near the water, and I’m watching it. Tomorrow, we will watch the planet.
+@gap
+Le castor ? Zoé ___ regarde. = le / la / les = *castor* is masculine and single, so *le* stands for it. = *la* stands for a feminine noun. *castor* is masculine. = *les* stands for several things. There’s one beaver.
+L’eau ? Léa ___ boit chaque matin. = la / le / les = *eau* is feminine, so *la* stands for it, before *boit*. = *le* stands for a masculine noun. *eau* is feminine. = *les* stands for several things. Water counts as one thing here.
+Les déchets ? Sam ___ jette dans le sac. = les / le / la = *déchets* is plural, so *les* stands for it. = *le* is single. There are several pieces of trash. = *la* is feminine and single. *déchets* is masculine and plural.
+Hier soir, Léa ___ la planète. = a observé / observe / observer = *Hier soir* is over, so helper *a* plus the done form. = *observe* is now. *Hier soir* needs the past. = *observer* is the whole verb. After *Léa*, it needs a helper.
+@lie
+Zoé voit le castor et elle la voit. = Zoé voit le castor et elle le voit. = Zoé voit la plante et elle la voit. = *castor* is masculine, so the small word is *le*, not *la*. = This one is true French: *le* stands for *le castor*. = This one is true French: *la* stands for *la plante*.
+Les déchets ? Sam jette les. = Les déchets ? Sam les jette. = Les déchets ? Sam jette les déchets. = *les* goes before the verb: *les jette*. = This one is true French: *les* sits before *jette*. = This one is true French: with the noun, *les déchets* comes after the verb.
+Si le lac sera calme, le castor construira sa maison. = Si le lac est calme, le castor construira sa maison. = Le lac est calme, donc le castor construira sa maison. = After *si*, the verb stays present: *est*, not *sera*. = This one is true French: *si* plus the present. = This one is true French: no *si*, so the future is fine.
+@lex
+boire | verb | to drink | Irregular. Il boit, he drinks. The done form bu is very short. Say bwah for boit, and bew for bu. | boit:drink,_drinks bu:drank buvait:used_to_drink boira:will_drink boire:to_drink | Il boit de l’eau. = He drinks water. ; Elle a bu de l’eau. = She drank some water.
+jeter | verb | to throw away, to throw | Think jet: you jet something away. The t doubles before a silent ending: je jette. | jette:throw_away,_throws_away jeté:threw_away jetait:used_to_throw_away jetterons:will_throw_away jeter:to_throw_away | Je jette le sac. = I’m throwing away the bag. ; Il a jeté un déchet. = He threw away a piece of trash.
+protéger | verb | to protect | Think protect. The é turns into è before a silent ending, but here you only need the whole verb. Say pro-tay-zhay. | protéger:to_protect | Il faut protéger le lac. = We have to protect the lake. ; Je veux protéger la plante. = I want to protect the plant.
+pousser | verb | to grow, to push | For plants it means to grow. It also means to push. Say poo-say. | pousse:grow,_grows poussé:grew poussait:used_to_grow poussera:will_grow pousser:to_grow | La plante pousse. = The plant is growing. ; Elle a poussé vite. = It grew fast.
+soif | noun, f | thirst | French says avoir soif, has thirst, for is thirsty. Say swaf. | soif | J’ai soif. = I’m thirsty. ; Zoé a soif. = Zoé is thirsty.
+@add
+construire | construisait:used_to_build construira:will_build
+vert | verte:green
+voir | vois:see

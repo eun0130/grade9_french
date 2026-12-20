@@ -1,0 +1,7 @@
+@title Who took the last page?
+@intro Twenty rounds on everything from Days 46 to 49. Get 16 right and the missing page is found.
+@prompt Write about an old storybook: its title, its author and a character, what someone left behind, and what had already happened before you opened it.
+@end Georgette avait gardé la dernière page ! = Georgette had kept the last page! = *avait gardé* is the earlier past: she kept it long before Léa found the book. Georgette is Gaston’s grandmother, the goose in the old photo.
+@lex
+garder | verb | to keep | Garder means to keep something safe, not to throw it away. | garde:keep, keeps gardé:kept gardait:used_to_keep gardera:will_keep garder:to_keep | Je garde la lettre. = I’m keeping the letter. ; Il a gardé la page. = He kept the page.
+@add

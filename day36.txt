@@ -1,0 +1,100 @@
+@title Is Gaston at the airport?
+@intro Gaston’s suitcase is packed, so he must be going somewhere far. Léa, Sam, Zoé and Roy rush to the airport to ask about the trip, the plane, the passport and the seat.
+@prompt Write about a trip you will plan one day: where you will arrive, what plane you will take, what you will show and where you will sit.
+@end Il n’y a pas de siège pour Gaston dans l’avion ! = There’s no seat for Gaston on the plane! = *pas de siège*: after *pas*, *un siège* becomes *de siège*. *dans l’avion* is literally in the plane, where English says on.
+@after Roy searches the whole plane. He finds one forgotten sandwich and no goose at all.
+@next is there a train in this story? Roy hears a whistle.
+@pins 278,300 100,200 270,40 187,300 75,312
+@tool The simple future, part one = To say what will happen one day, or to make a promise, take the whole verb and add an ending: *-ai* for *je*, *-as* for *tu*, *-a* for *il* and *elle*. So *jouer* becomes *je jouerai*. The -ai sounds like ay in day, and both *-as* and *-a* sound like ah. For things happening soon, we keep *va* plus a whole verb.
+Un jour, je jouerai au hockey avec Gaston. = One day, I will play hockey with Gaston. = *jouerai* is the whole verb *jouer* plus -ai. Say the ending like ay in day.
+Dans dix ans, tu parleras français. = In ten years, you will speak French. = *parleras* is *parler* plus -as. The s is silent, so it ends in ah.
+Plus tard, Zoé chantera sur la scène. = Later, Zoé will sing on the stage. = *chantera* is *chanter* plus -a, for *elle*. It sounds the same as *chanteras*.
+@word voyage | un | m | trip, journey | planifier | to plan | Voyage, as in bon voyage | You may know it from bon voyage! Say vwah-yahzh, with the g like the s in measure. | a trip
+Le voyage est long mais agréable. = The trip is long but pleasant. = *long* has no e because *voyage* is masculine, even with that e at the end. *agréable* ends in e already.
+Est-ce que le voyage est cher ? = Is the trip expensive? = *cher* means expensive here. *est-ce que* turns a statement into a question.
+Il n’y a pas de voyage aujourd’hui. = There’s no trip today. = After *pas*, *un* gives way to *de*. Everybody stays home, including the goose.
+Le voyage est plus long que le cours de maths. = The trip is longer than the maths class. = *plus long que* is longer than. The maths class just feels endless.
+Je trouve que ce voyage est génial. = I think this trip is great. = *ce* goes with masculine *voyage*. *génial* has no e. *je trouve que* opens an opinion.
+Léa *planifie* le voyage avec Sam. = Léa is planning the trip with Sam. = *planifier* is to plan. With *Léa*, the final -e of *planifie* is silent.
+Hier, Sam *a planifié* le voyage avec Zoé. = Yesterday, Sam planned the trip with Zoé. = Helper *a* plus *planifié*. The -é at the end sounds like ay.
+Avant, mon père *planifiait* toujours le voyage. = Before, my father always used to plan the trip. = *avant* and *toujours* make a habit, so *planifiait*. The ending sounds like eh, as in bed.
+Un jour, je *planifierai* un grand voyage. = One day, I will plan a big trip. = *planifier* plus -ai. *Un jour* looks far ahead, which is where the simple future feels at home.
+@clue Gaston prépare un voyage. = Gaston is preparing a trip. = Gaston isn’t preparing a trip. = Gaston prepared a trip. = *prépare un voyage*: a goose with a packed suitcase. Suspicious. = Not preparing needs a sandwich *ne … pas* around the verb. Is there one here? = Prepared would need a helper. Look at the verb: it stands alone.
+@word aéroport | un | m | airport | arriver | to arrive | Aero plus port | Think aero, as in aeroplane, plus port. Say ah-ay-ro-por, and leave the final t silent. | an airport
+L’aéroport est grand mais vide. = The airport is big but empty. = No e on *grand* or *vide*, because *aéroport* is masculine. The *le* shrinks to *l’* before a vowel.
+Où est l’aéroport ? = Where is the airport? = *où* with the accent means where. Without the accent, *ou* means or.
+Il n’y a pas d’aéroport dans mon village. = There’s no airport in my village. = *d’aéroport*: *de* shrinks before a vowel, so *pas d’* is what you hear.
+L’aéroport est plus grand que l’école. = The airport is bigger than the school. = *plus grand que* is bigger than. *grand* needs no e for masculine *aéroport*.
+Je pense que l’aéroport est trop loin. = I think the airport is too far. = *trop loin* is too far. *je pense que* plus a normal sentence.
+Léa *arrive* à l’aéroport avec Zoé. = Léa arrives at the airport with Zoé. = *arriver* takes *à* before a place. The final -e of *arrive* is silent.
+Hier, Léa *est arrivée* à l’aéroport avec Sam. = Yesterday, Léa arrived at the airport with Sam. = *arriver* uses *est*, and the done form agrees with *Léa*: *arrivée*, with an extra e.
+Avant, mon père *arrivait* toujours trop tôt à l’aéroport. = Before, my father always used to arrive too early at the airport. = *avant* and *toujours* say habit, so *arrivait*. *tôt* is early.
+L’été prochain, Léa *arrivera* à l’aéroport de Montréal. = Next summer, Léa will arrive at the airport in Montréal. = *arriver* plus -a, for *elle*. Plans for next summer suit the simple future well.
+@clue Roy cherche Gaston à l’aéroport. = Roy is looking for Gaston at the airport. = Roy is looking for Gaston at school. = Roy finds Gaston at the airport. = *chercher* already means to look for, so no little word follows it. = School is *école*. Look at the end of the sentence. = Finding would be *trouve*. Which verb do you see?
+@word avion | un | m | plane, airplane | décoller | to take off | Avion, like aviation | Think aviation, which is all about planes. Say ah-vyohn, with the n through your nose. | a plane
+L’avion est grand et blanc. = The plane is big and white. = *grand* and *blanc* have no e, because *avion* is masculine. *L’* appears because the word starts with a vowel sound.
+Quand est-ce que l’avion part ? = When does the plane leave? = *quand* opens the question, and *est-ce que* lets the rest stay in normal order. *part* is the *il* form of *partir*.
+Il n’y a pas d’avion ce matin. = There’s no plane this morning. = No plane at all: *un avion* turns into *d’avion*. *ce matin* is this morning.
+L’avion est plus rapide que l’autobus. = The plane is faster than the bus. = *rapide* ends in e already, so it stays. *que l’autobus* is than the bus.
+Je pense que l’avion est trop cher pour moi. = I think the plane is too expensive for me. = *trop cher* is too expensive. *pour moi* is for me.
+L’avion *décolle* à midi. = The plane takes off at noon. = *décoller* is to take off. The double l sounds like a single l, and the last -e is silent.
+Hier, l’avion *a décollé* à huit heures. = Yesterday, the plane took off at eight o’clock. = Helper *a* plus *décollé*. This verb takes *a*, not *est*, even though a plane moves.
+Avant, l’avion *décollait* chaque lundi à huit heures. = Before, the plane used to take off every Monday at eight. = *chaque lundi* is every Monday: a habit, so *décollait*.
+Dans dix ans, un avion *décollera* de notre ville. = In ten years, a plane will take off from our town. = *décoller* plus -a, for *il*. *dans dix ans* looks far away, so the simple future fits.
+@clue L’avion part demain à huit heures. = The plane leaves tomorrow at eight o’clock. = The plane leaves today at eight o’clock. = The plane leaves tomorrow at ten o’clock. = *part* is the *il* form of *partir*. Eight o’clock tomorrow: Gaston has time. = Today is *aujourd’hui*. Look at the time word after *part*. = Ten is *dix*. Which number do you see?
+@word passeport | un | m | passport | présenter | to present, to show | Pass plus port | Think pass and port: you pass through the port of entry. Say pahs-por, and leave the t silent. | a passport
+Le passeport est bleu et petit. = The passport is blue and small. = No e on *bleu* or *petit*, because *passeport* is masculine.
+Où est mon passeport ? = Where is my passport? = *mon* goes with masculine *passeport*. The most common question in any airport.
+Il n’y a pas de passeport dans le sac. = There’s no passport in the bag. = Not *un passeport* but *de passeport* after *pas*. *dans le sac* says where it isn’t.
+Mon passeport est plus vieux que ton passeport. = My passport is older than your passport. = *vieux* has no e, for masculine *passeport*. *ton* is your.
+Je trouve que le passeport est trop petit. = I think the passport is too small. = *trop* sits right before *petit*. *je trouve que* opens the opinion.
+Léa *présente* son passeport à Roy. = Léa shows her passport to Roy. = *présenter* is to present, here to hand over. *son passeport*, because *passeport* is masculine, even for a girl.
+Hier, Zoé *a présenté* son passeport à l’inspecteur. = Yesterday, Zoé showed her passport to the inspector. = Helper *a* plus *présenté*. *à l’inspecteur* is to the inspector.
+Avant, mon père *présentait* toujours son passeport avec son billet. = Before, my father always used to show his passport with his ticket. = *avant* and *toujours* make a habit, so *présentait*.
+Dans un an, tu *présenteras* ton passeport à Roy. = In a year, you will show your passport to Roy. = *présenter* plus -as, for *tu*. The s is silent, so it sounds like ah.
+@clue Le passeport de Gaston est dans la valise. = Gaston’s passport is in the suitcase. = Gaston’s passport is on the suitcase. = Gaston’s passport isn’t in the suitcase. = *le passeport de Gaston* is Gaston’s passport. And it is already packed. = On is *sur*. Look at the little word before *la valise*. = Not in would need a sandwich *ne … pas* around *est*.
+@word siège | un | m | seat | occuper | to take, to occupy | A seat with a lean | The accent leans like a seat back. Say syehzh: è sounds like eh, and the g like the s in measure. | a seat
+Le siège est petit et jaune. = The seat is small and yellow. = *petit* has no e for masculine *siège*. *jaune* ends in e already, so it stays.
+Est-ce que ce siège est libre ? = Is this seat free? = *libre* means free, as in not taken. *ce* goes with masculine *siège*.
+Il n’y a pas de siège ici. = There’s no seat here. = *un siège* becomes *de siège* after *pas*. *ici* sits at the end.
+Le siège de Zoé est moins grand que mon siège. = Zoé’s seat is smaller than my seat. = *moins grand que* is the opposite of *plus grand que*. *de Zoé* shows who owns it.
+Je pense que ce siège est parfait. = I think this seat is perfect. = *ce siège*: *ce* before masculine *siège*. The t of *parfait* is silent.
+Zoé *occupe* le siège de Léa. = Zoé is taking Léa’s seat. = *occuper* is to take a seat or a space. The double c sounds like a single k.
+Hier, Roy *a occupé* mon siège dans l’autobus. = Yesterday, Roy took my seat on the bus. = *a occupé*: *a* doesn’t shrink, so say both sounds smoothly. *dans l’autobus* is literally in the bus.
+Avant, mon frère *occupait* toujours le siège devant moi. = Before, my brother always used to take the seat in front of me. = *toujours* and *avant* point to a habit, so *occupait*. *devant moi* is in front of me.
+L’hiver prochain, j’*occuperai* le siège près de la fenêtre. = Next winter, I will take the seat near the window. = *je* shrinks to *j’* before *occuperai*. The ending -ai sounds like ay.
+@clue Il n’y a pas de siège pour Gaston. = There’s no seat for Gaston. = There’s a seat for Gaston. = There’s no seat for Zoé. = *pas de siège*: not one single seat for the goose. = A yes-sentence would have no sandwich. Is there a *ne … pas* here? = The name is at the end. Which name do you see?
+@talk
+Quand est-ce que ton avion décolle ? = When does your plane take off? = *décolle* goes with *ton avion*, an *il* form. The final -e is silent. = Mon avion décolle à midi, alors j’arrive tôt à l’aéroport. = My plane takes off at noon, so I arrive early at the airport. = *alors* gives the result. *tôt* is early. = mon avion décolle à … · j’arrive …
+Est-ce que tu as ton passeport ? = Do you have your passport? = *as* goes with *tu*. *ton passeport* is masculine. = Oui, j’ai mon passeport dans mon sac. = Yes, I have my passport in my bag. = *j’ai*: *je* shrinks before *ai*. *dans mon sac* is in my bag. = oui, j’ai … · non, je n’ai pas …
+Quel siège est-ce que tu préfères ? = Which seat do you prefer? = *quel* matches masculine *siège*. The -s of *préfères* is silent. = Je préfère le siège près de la fenêtre parce que j’aime regarder. = I prefer the seat near the window because I like to look. = *parce que* gives the reason. *regarder* stays whole after *j’aime*. = je préfère … parce que …
+Qu’est-ce que tu planifieras un jour ? = What will you plan one day? = *planifieras*: the whole verb plus -as, for *tu*. = Un jour, je planifierai un voyage avec Léa. = One day, I will plan a trip with Léa. = *planifierai*: -ai for *je*, sounding like ay. = un jour, je … ai
+@model
+Solid = Hier, j’ai planifié un voyage. L’avion décolle à midi, alors j’arrive tôt à l’aéroport avec mon passeport. Un jour, je planifierai un grand voyage avec Léa. = Yesterday, I planned a trip. The plane takes off at noon, so I arrive early at the airport with my passport. One day, I will plan a big trip with Léa.
+@gap
+Un jour, je ___ un grand voyage. = planifierai / planifie / planifié = *un jour* looks far ahead, and *je* takes -ai: *planifierai*. = *planifie* is now. *Un jour* points to the future. = *planifié* is a done form. It needs a helper like *ai*.
+Dans un an, tu ___ ton passeport à Roy. = présenteras / présentera / présenterai = *tu* takes -as: *présenteras*. = *présentera* is for *il* or *elle*. *tu* needs -as. = *présenterai* is for *je*. *tu* needs -as.
+Hier, Roy ___ mon siège dans l’autobus. = a occupé / occupe / occupera = *Hier* is over, so helper *a* plus the done form. = *occupe* is now. *Hier* needs the past. = *occupera* looks ahead. *Hier* looks back.
+Avant, nous ___ toujours tôt à l’aéroport. = arrivions / arrivons / arriverons = *avant* and *toujours* make a habit in the past: *arrivions*. = *arrivons* is now. *Avant* looks back. = *arriverons* looks ahead. *Avant* looks back.
+@lie
+Un jour, je planifiera un voyage. = Un jour, je planifierai un voyage. = Un jour, il planifiera un voyage. = *je* takes -ai: *planifierai*, not *planifiera*. = This one is true French: *je planifierai*. = This one is true French: *il planifiera*.
+Hier, Léa a arrivé à l’aéroport. = Hier, Léa est arrivée à l’aéroport. = Hier, Roy a présenté son passeport. = *arriver* takes *est*, and the done form agrees: *Léa est arrivée*. = This one is true French: *est arrivée*. = This one is true French: *présenter* takes *a*.
+La valise est bleu. = La valise est bleue. = Le passeport est bleu. = *valise* is feminine, so *bleue* needs its e. = This one is true French: *bleue* matches *valise*. = This one is true French: *bleu* matches *passeport*.
+@lex
+planifier | verb | to plan | Think plan. It means to plan ahead, like a trip or a project. | planifie:plan,_plans planifié:planned planifiait:used_to_plan planifierai:will_plan planifieras:will_plan planifier:to_plan | Je planifie un voyage. = I’m planning a trip. ; Il a planifié la fête. = He planned the party.
+décoller | verb | to take off | Coller is to glue, and dé- undoes it: the plane unglues from the ground. The double l sounds like one l. | décolle:take_off,_takes_off décollé:took_off décollait:used_to_take_off décollera:will_take_off décoller:to_take_off | L’avion décolle. = The plane takes off. ; Il a décollé à midi. = It took off at noon.
+présenter | verb | to present, to show | Think present. Here it means to hand over or to show, like a passport. | présente:show,_shows présenté:showed présentait:used_to_show présenteras:will_show présentera:will_show présenterai:will_show présenter:to_show | Je présente mon passeport. = I show my passport. ; Elle a présenté Zoé. = She introduced Zoé.
+occuper | verb | to take, to occupy | Think occupy. A seat or a room is occupied when someone is in it. The cc sounds like one k. | occupe:occupy,_occupies occupé:occupied occupait:used_to_occupy occuperai:will_occupy occuper:to_occupy | J’occupe le siège. = I take the seat. ; Il a occupé la chambre. = He took the room.
+un jour | phrase | one day, someday | A day that isn’t named. With the future, it looks ahead to some day to come. | un_jour:one_day | Un jour, je jouerai au hockey. = One day, I will play hockey. ; Un jour, Zoé chantera. = One day, Zoé will sing.
+été | noun, m | summer | In English, summer. In French, été looks like the done form of être, but the meaning is different. The article is l’: l’été. | été | L’été est chaud. = Summer is hot. ; l’été prochain = next summer
+prochain | adjective | next | Next, coming. It comes after the noun, as in l’été prochain. | prochain prochaine:next | l’hiver prochain = next winter ; lundi prochain = next Monday
+libre | adjective | free, not taken | Ends in e already, so it never changes. It also means free as in free to do something. | libre | Ce siège est libre. = This seat is free. ; une place libre = a free spot
+@add
+arriver | arrive:arrive,_arrives arrivait:used_to_arrive arrivera:will_arrive arrivions:used_to_arrive arrivons:arrive arriverons:will_arrive
+chercher | cherche:look_for,_looks_for
+préparer | prépare:prepare,_prepares
+bleu | bleue:blue
+chanter | chantera:will_sing chanteras:will_sing
+parler | parleras:will_speak
+planifier | planifiera:will_plan
+préférer | préfères:prefer

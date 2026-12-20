@@ -1,0 +1,7 @@
+@title What makes that terrible noise?
+@intro Twenty rounds on everything from Days 41 to 44. Get 16 right and the mystery of the night noise is solved.
+@prompt Write about a night at camp: what the weather will be, what you never do at night, and what you will do if it rains.
+@end C’est l’inspecteur Roy qui ronfle ! = It’s Inspector Roy who is snoring! = *c’est … qui* points at who does it: *c’est Roy qui ronfle*. *ronfler* is to snore: the ending -e is silent.
+@lex
+ronfler | verb | to snore | Say rohn-flay, with the first part through your nose. It is what a very sleepy person does at night. | ronfle:snore,_snores ronfler:to_snore | Roy ronfle. = Roy snores. ; Il ronfle la nuit. = He snores at night.
+@add

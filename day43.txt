@@ -1,0 +1,98 @@
+@title Is it a bear?
+@intro The noise is back, and it sounds heavy. Some students whisper: a bear! Léa and Sam stay calm and keep well away from the woods. They look for proof near the tents instead: the lamp, the firewood, even a mosquito.
+@prompt Write about a night at camp: what you never do, what you no longer do, and what you will do if it rains.
+@end Ce n’est pas un ours : le bruit commence quand Roy entre dans sa tente ! = It isn’t a bear: the noise starts when Roy goes into his tent! = After *n’est pas*, *un* stays *un*: *être* doesn’t turn it into *de*. *entre dans* is goes into.
+@after Max sniffs every tent and finds only socks. A lot of socks.
+@next is it a beaver? Somebody spotted a dam by the lake.
+@pins 85,214 190,262 310,292 200,70 324,170
+@tool Never, nothing, no more = Three more little words can fill the *ne … pas* sandwich. *ne … jamais* is never, *ne … rien* is nothing, and *ne … plus* is no longer. The sandwich stays around the verb: *Je ne dors jamais.* *Il n’entend rien.* *Elle n’allume plus la lampe.*
+Gaston ne mange jamais de frites. = Gaston never eats fries. = *ne … jamais* wraps around *mange*. After *jamais*, *des frites* shrinks to *de frites*.
+Léa n’entend rien. = Léa hears nothing. = *rien* sits where *pas* would normally sit. The verb *entend* stays in the middle.
+Zoé ne regarde plus la télé. = Zoé no longer watches TV. = *ne … plus* is no longer. Here *plus* sounds like plew, with a silent s.
+@word tente | une | f | tent | installer | to set up, to put up | A tent with an e | Tent plus an e: tente. Say tahnt, with the first part through your nose and the t at the end pronounced. | a tent
+La tente est grande et bleue. = The tent is big and blue. = *bleue* is the feminine of *bleu*, and the extra e is silent. *grande* gets one too.
+Où est la tente de Roy ? = Where is Roy’s tent? = *de Roy* shows who owns it. French has no ’s, so it says the tent of Roy.
+Il n’y a rien dans la tente. = There’s nothing in the tent. = *ne … rien* wraps around *y a*, just like *ne … pas*. No *de* is needed after it.
+La tente de Léa est plus grande que ma tente. = Léa’s tent is bigger than my tent. = *ma* goes with feminine *tente*. *plus grande que* is bigger than.
+Je trouve que la tente est trop petite pour nous. = I think the tent is too small for us. = *trop petite* has an e for feminine *tente*. *pour nous* is for us.
+Roy *installe* la tente près du lac. = Roy is putting up the tent near the lake. = *installer* is to set up. *installe* sounds like an-stal, with the an through the nose.
+Hier, Léa *a installé* la tente avec Sam. = Yesterday, Léa put up the tent with Sam. = With helper *a*, *installé* never changes, even for *Léa*. The é sounds like ay.
+Chaque été, ma mère *installait* la tente au bord du lac. = Every summer, my mother used to put up the tent at the lakeside. = *chaque été* is a habit, so *installait*. *du lac* is *de* plus *le*.
+Si le vent n’est plus fort, nous *installerons* la tente. = If the wind is no longer strong, we’ll put up the tent. = *n’est plus* is present, right after *si*. *installerons* waits behind the comma.
+@clue Le bruit commence quand Roy entre dans sa tente. = The noise starts when Roy goes into his tent. = The noise starts when Roy comes out of his tent. = The noise ends when Roy goes into his tent. = *quand Roy entre dans sa tente*: the noise follows Roy to bed. Interesting. = *sortir* is to go out, but this sentence says *entre*. Which way does Roy go? = Look at the first verb. Does the noise start or end?
+@word lampe | une | f | lamp | allumer | to turn on, to light | A lamp that needs an e | Lamp plus an e: lampe. Say lahmp, with the first part through your nose, and the p pronounced. | a lamp
+La lampe de Roy est jaune et lourde. = Roy’s lamp is yellow and heavy. = *lourde* has an e for feminine *lampe*. *jaune* already ends in e.
+Est-ce que la lampe est sur la table ? = Is the lamp on the table? = *est-ce que* makes a yes-or-no question. *sur la table* is on the table.
+Zoé n’allume jamais la lampe. = Zoé never turns on the lamp. = *ne … jamais* wraps around *allume*, and *ne* shrinks to *n’* before the vowel.
+Ma lampe est moins lourde que mon sac. = My lamp is lighter than my bag. = *moins lourde que* is less heavy than. *ma* for the lamp, *mon* for the bag.
+Je trouve que la lampe est très utile ici. = I think the lamp is very useful here. = *utile* already ends in e, so it stays the same for feminine *lampe*.
+Léa *allume* la lampe dans la tente. = Léa is turning on the lamp in the tent. = *allumer* is to turn on, and also to light. The final -e is silent.
+Hier soir, Sam *a allumé* la lampe à huit heures. = Last night, Sam turned on the lamp at eight o’clock. = Helper *a* plus *allumé*. *à huit heures* is at eight o’clock.
+Chaque soir, ma sœur *allumait* la lampe dans notre chambre. = Every evening, my sister used to turn on the lamp in our room. = *chaque soir* shows a habit, so *allumait*. *notre chambre* is our room.
+Si la nuit est noire, nous *allumerons* la lampe. = If the night is dark, we’ll turn on the lamp. = *est* stays present after *si*. *noire* has an e, because *nuit* is feminine.
+@clue Quand la lampe de Roy ne brûle plus, le bruit commence. = When Roy’s lamp is no longer burning, the noise starts. = When Roy’s lamp is burning, the noise starts. = When Roy’s lamp is no longer burning, the noise ends. = *ne brûle plus* is no longer burning: lamp off, Roy asleep, noise on. = Look for the sandwich around *brûle*. Is the lamp still burning? = Look at the last verb. Does the noise start or end?
+@word bois | un | m | wood, woods | brûler | to burn | A log that goes bwah | Picture a log cracking in the fire: bwah! Say bwah, and leave the s silent. Bois is the wood in a fire, and also a small forest. | a wood, a small forest
+Le bois est vieux et lourd. = The wood is old and heavy. = *vieux* and *lourd* get no e, because *bois* is masculine.
+Est-ce que le bois est près du feu ? = Is the wood near the fire? = *près du feu* is near the fire. *feu* is fire here, not a traffic light.
+Il n’y a plus de bois dans le sac. = There’s no more wood in the bag. = *ne … plus* is no more. *de bois* follows, as it does after *pas*.
+Le bois est plus lourd que la valise. = The wood is heavier than the suitcase. = *plus lourd que* compares the two. *que la valise* is than the suitcase.
+Je pense que le bois est parfait pour le feu. = I think the wood is perfect for the fire. = *pour le feu* is for the fire. The t of *parfait* stays silent.
+Le bois *brûle* dans le feu. = The wood is burning in the fire. = *brûler* is to burn. *brûle* sounds like brewl, and the final -e is silent.
+Hier soir, le bois *a brûlé* toute la nuit. = Last night, the wood burned all night. = *toute la nuit* is the whole night, with *toute* for feminine *nuit*. Helper *a* plus *brûlé*.
+Chez ma grand-mère, le bois *brûlait* chaque soir en hiver. = At my grandmother’s, the wood burned every evening in winter. = *chez* is at someone’s home. *chaque soir* shows a habit, so *brûlait*.
+S’il n’y a plus de bois, le feu ne *brûlera* plus. = If there’s no more wood, the fire will stop burning. = *ne … plus* wraps around *brûlera*, but right after *si* the verb stays present.
+@clue Dans le bois, il n’y a jamais de bruit. = In the woods, there’s never any noise. = In the woods, there’s always noise. = In the camp, there’s never any noise. = *il n’y a jamais de bruit*: the woods are silent. So the noise isn’t from there. = Look for the sandwich around *y a*. Is the noise ever there? = Check the place. This sentence says *camp*, but the right one says *bois*.
+@word moustique | un | m | mosquito | réveiller | to wake up | A mosquito in disguise | Moustique sounds like mosquito with a new ending. Say moo-steek, and the qu is a k. | a mosquito
+Le moustique est petit et noir. = The mosquito is small and black. = *moustique* ends in e but is masculine, so *petit* and *noir* stay as they are.
+Est-ce que le moustique est dans la tente ? = Is the mosquito in the tent? = *dans la tente* is inside the tent. Mosquitoes never knock first.
+Il n’y a pas de moustique ce matin. = There’s no mosquito this morning. = After *pas*, *un moustique* becomes *de moustique*. *ce matin* is this morning.
+Le moustique est plus petit que l’oiseau. = The mosquito is smaller than the bird. = *petit* has no e for masculine *moustique*, so its t stays silent: puh-tee.
+Je trouve que le moustique est un vrai problème. = I think the mosquito is a real problem. = *vrai* sits before the noun here. *je trouve que* gives an opinion.
+Le moustique *réveille* Léa. = The mosquito is waking Léa up. = *réveiller* is to wake someone up. *réveille* sounds like ray-vay, with a silent final e.
+Hier, un moustique *a réveillé* Sam. = Yesterday, a mosquito woke Sam up. = Helper *a* plus *réveillé*. The mosquito did the waking, and Sam got woken.
+Chaque été, les moustiques *réveillaient* mon frère. = Every summer, the mosquitoes used to wake my brother up. = *chaque été* is a habit. *réveillaient* has a plural ending for *les moustiques*, and it still sounds like eh.
+S’il fait chaud, les moustiques *réveilleront* tout le monde. = If it’s hot, the mosquitoes will wake everybody up. = *fait* is present after *si*. *réveilleront* has the -ont ending, for *ils*.
+@clue Le moustique réveille Léa, mais Roy n’entend rien. = The mosquito wakes Léa up, but Roy hears nothing. = The mosquito wakes Léa up, and Roy hears everything. = The mosquito wakes Roy up, but Léa hears nothing. = *n’entend rien* is hears nothing: Roy sleeps right through it. = *tout* is everything. Which word means nothing? = Check who gets woken. Is it Léa or Roy?
+@word ours | un | m | bear | dormir | to sleep | A bear that says oorss | Say oorss, and pronounce the final s, which is unusual. Picture a bear far away, fast asleep for the winter. | a bear
+L’ours est grand et fort. = The bear is big and strong. = *l’ours*: *le* shrinks to *l’* before a vowel. No e on *grand* or *fort*, for masculine *ours*.
+Est-ce que l’ours est loin du camp ? = Is the bear far from the camp? = *loin du camp* is far from the camp. Far away is the right place for a bear.
+Il n’y a jamais d’ours dans notre ville. = There’s never a bear in our city. = *ne … jamais* wraps around *y a*. *d’ours* is *de* shrunk before a vowel.
+L’ours est plus grand que le chien. = The bear is bigger than the dog. = *plus grand que* compares them. *que le chien* is than the dog.
+Je pense que l’ours est loin, et c’est bien. = I think the bear is far away, and that’s good. = *c’est bien* is that’s good. Staying far from wild animals is always a good idea.
+En hiver, l’ours *dort* dans le bois. = In winter, the bear sleeps in the woods. = *dormir* is irregular: *dort* goes with *l’ours*. The t is silent, so it sounds like dor.
+Hier soir, l’ours *a dormi* loin du camp. = Last night, the bear slept far from the camp. = Helper *a* plus *dormi*, the done form. It ends in a sharp ee: dor-mee.
+Chaque hiver, l’ours *dormait* dans la forêt. = Every winter, the bear used to sleep in the forest. = *chaque hiver* is a habit, so *dormait*. The ending sounds like eh.
+L’hiver prochain, l’ours *dormira* dans le bois. = Next winter, the bear will sleep in the woods. = *prochain* is next. *dormira* is the whole verb plus -a, for *l’ours*.
+@clue On ne voit jamais d’ours près du camp. = You never see a bear near the camp. = You always see a bear near the camp. = You never see a mouse near the camp. = *on ne voit jamais* is you never see. A bear isn’t the noise-maker. = *toujours* is always. Which word says never? = Check the animal. *souris* is a mouse.
+@talk
+Est-ce que tu dors dans une tente ? = Do you sleep in a tent? = *dors* is the *tu* form of *dormir*. The s is silent. = Non, je ne dors jamais dans une tente. = No, I never sleep in a tent. = *ne … jamais* wraps around *dors*. = je ne … jamais …
+Qu’est-ce que tu entends la nuit ? = What do you hear at night? = *entends* with *tu*: the final -ds is silent. = Je n’entends rien, parce que je dors. = I hear nothing, because I’m sleeping. = *rien* takes the place of *pas*. *parce que* gives the reason. = je n’entends rien · j’entends …
+Est-ce que tu allumes encore la lampe ? = Do you still turn on the lamp? = *encore* means still here. = Non, je n’allume plus la lampe. = No, I no longer turn on the lamp. = *ne … plus* is the opposite of *encore*. = non, je n’… plus · oui, j’allume encore
+Qu’est-ce que tu feras s’il pleut ce soir ? = What will you do if it rains tonight? = *feras* is the future of *faire*. *s’il pleut* stays present. = S’il pleut, je n’installerai pas la tente. = If it rains, I won’t put up the tent. = *ne … pas* wraps around *installerai*, even in the future. *ne* shrinks to *n’*. = s’il pleut, je ne … pas …
+@model
+Solid = Hier soir, Léa a allumé la lampe dans la tente. Il n’y a jamais de bruit dans le bois, et je n’entends rien. S’il pleut demain, nous n’installerons pas la tente. = Last night, Léa turned on the lamp in the tent. There’s never any noise in the woods, and I hear nothing. If it rains tomorrow, we won’t put up the tent.
+@gap
+Zoé n’___ jamais la lampe. = allume / allumer / allumé = *ne … jamais* wraps around a verb with an ending: *allume*, for *Zoé*. = *allumer* is the whole verb. After *Zoé*, it needs an ending. = *allumé* is a done form. It needs a helper in front.
+Il n’y a ___ dans la tente : elle est vide. = rien / jamais / pas = *rien* means nothing, and it fills the sandwich: *il n’y a rien*. = *jamais* is never, and it needs more after it. It doesn’t fit with *vide* here. = *pas* alone needs a noun, like *pas de lampe*. Here nothing follows.
+Hier soir, le bois ___ toute la nuit. = a brûlé / brûlera / brûle = *Hier soir* is over, so helper *a* plus the done form. = *brûlera* is for later. *Hier soir* is over. = *brûle* is now. *Hier soir* needs the past.
+Quand j’étais petit, les moustiques ___ toujours mon frère. = réveillaient / réveilleront / réveillent = *Quand j’étais petit* and *toujours*: a past habit, so *réveillaient*. = *réveilleront* looks ahead. Here we look back to childhood. = *réveillent* is now. *Quand j’étais petit* looks back.
+@lie
+Il n’y a pas rien dans la tente. = Il n’y a rien dans la tente. = Il n’y a pas de tente ici. = *pas* and *rien* don’t work together. Use one: *ne … rien*. = This one is true French: *ne … rien* alone. = This one is true French: *ne … pas de* alone.
+Zoé allume jamais la lampe. = Zoé n’allume jamais la lampe. = Zoé allume la lampe. = *jamais* needs *ne* too: *n’allume jamais*. = This one is true French: *ne … jamais* around *allume*. = This one is true French: there is no *jamais*, so no *ne*.
+Demain, nous installerai la tente. = Demain, nous installerons la tente. = Demain, j’installerai la tente. = *nous* takes -ons in the future. The -ai ending is for *je*. = This one is true French: *installerons* goes with *nous*. = This one is true French: *installerai* goes with *je*.
+@lex
+installer | verb | to set up, to put up | Think install. It is also used for a tent. Say an-sta-lay, with the first part through your nose. | installe:set_up,_sets_up installé:set_up installait:used_to_set_up installerons:will_set_up installer:to_set_up | Roy installe la tente. = Roy is putting up the tent. ; Léa a installé la lampe. = Léa set up the lamp.
+allumer | verb | to turn on, to light | Think of lighting a lamp or a fire. Say a-lew-may. | allume:turn_on,_turns_on allumé:turned_on allumait:used_to_turn_on allumerons:will_turn_on allumer:to_turn_on | Il allume la lampe. = He turns on the lamp. ; Elle a allumé le feu. = She lit the fire.
+brûler | verb | to burn | The û has a little hat: say it like u in tu. Say brew-lay. | brûle:burn,_burns brûlé:burned brûlait:used_to_burn brûlera:will_burn brûler:to_burn | Le feu brûle. = The fire is burning. ; Le bois a brûlé. = The wood burned.
+réveiller | verb | to wake up | You wake someone else up. Say ray-vay-yay. | réveille:wake_up,_wakes_up réveillé:woke_up réveillaient:used_to_wake_up réveilleront:will_wake_up réveiller:to_wake_up | Je réveille Léa. = I’m waking Léa up. ; Il a réveillé Sam. = He woke Sam up.
+jamais | adverb | never | Goes with ne, in the same sandwich as pas: ne … jamais. Say zhah-meh. | jamais | Je ne mange jamais. = I never eat. ; Il n’y a jamais de bruit. = There’s never any noise.
+rien | pronoun | nothing | Goes with ne: ne … rien. Say ree-an, with the an through your nose. | rien | Je n’entends rien. = I hear nothing. ; Il n’y a rien ici. = There’s nothing here.
+ne … plus | phrase | no longer, no more | The sandwich with plus. The verb goes in the middle: je n’allume plus. | ne_…_plus:no_longer | Je ne mange plus. = I no longer eat. ; Il n’y a plus de pain. = There’s no more bread.
+printemps | noun, m | spring | The season after winter. Say pran-tahn, both parts through your nose. | printemps | Au printemps, il pleut. = In spring, it rains. ; le printemps prochain = next spring
+prochain | adjective | next | Comes after the noun for time: l’été prochain is next summer. | prochain | l’été prochain = next summer ; le printemps prochain = next spring
+@add
+dormir | dormira:will_sleep
+allumer | allumes:turn_on
+installer | installerai:will_set_up
+bleu | bleue:blue
+voir | voit:sees

@@ -1,0 +1,96 @@
+@title The new ending
+@intro Léa reads the old tale to its last line, and storybooks speak in a special way. Then she finds a wet spot on a page and a very strange ending. Someone has been busy.
+@prompt Write the start of a tale: once upon a time, a character, what he or she changed, and what had already happened before the end.
+@end Quelqu’un avait déjà changé la fin triste ! = Someone had already changed the sad ending! = *avait déjà changé*: *déjà* sits between the helper and the done form. *triste* ends in e already, so it fits feminine *fin*.
+@after Gaston looks at the wet spot, then at the handwriting. He says it isn’t his.
+@next who kept the missing page? Time for the final test.
+@pins 330,60 80,290 96,40 210,96 310,296
+@tool Reading a storybook = Tales start with *il était une fois*, once upon a time. Books also use a past that nobody speaks: the simple past, like *il fut* (he was), *il alla* (he went) and *ils arrivèrent* (they arrived). Learn to recognize it when you read. Never say it yourself: when you talk, use the helper plus done form instead.
+Il était une fois un roi très triste. = Once upon a time, there was a very sad king. = *il était une fois* opens tales. It is just the plain imperfect of *être*.
+Le roi alla au château et il fut très triste. = The king went to the castle and was very sad. = *alla* and *fut* are book-only. When you talk, you say *est allé* and *était*.
+Ils arrivèrent au château avant la nuit. = They arrived at the castle before night. = *arrivèrent* is the book form of *ils sont arrivés*. Recognize it, never say it.
+@word fin | une | f | end, ending | changer | to change | The end, through the nose | Like the end of a film. Say fan, through the nose, and leave the n unsaid. | an ending
+La fin est courte et triste. = The ending is short and sad. = *courte* has an e for feminine *fin*. *triste* ends in e already.
+Quelle est la fin du conte ? = What is the end of the tale? = *quelle* matches feminine *fin*. *du conte* is *de* plus *le*.
+Il n’y a pas de fin dans ce livre. = There’s no ending in this book. = *pas de fin*: *une* disappears after *pas*. That sounds like a missing page.
+La fin est plus belle que le début. = The ending is more beautiful than the start. = *belle* is the feminine of *beau*, to match *fin*.
+À mon avis, la fin est trop triste. = In my opinion, the ending is too sad. = *trop* is too, and it sits right before *triste*.
+Hier, Léa *a changé* la fin du conte. = Yesterday, Léa changed the end of the tale. = Helper *a* plus *changé*. The g stays soft before é.
+Avant, l’auteur *changeait* toujours la fin. = Before, the author always used to change the ending. = The e after the g keeps it soft before a: *changeait*, said shahn-zheh.
+Quelqu’un *avait changé* la fin quand Léa est arrivée. = Someone had changed the ending when Léa arrived. = *avait changé* came first. *est arrivée* has an e for Léa.
+Un jour, Zoé *changera* la fin de son histoire. = One day, Zoé will change the end of her story. = *changera* is *changer* plus -a. The g is already followed by e, so it stays soft.
+@clue La nouvelle fin est écrite avec une plume d’oie. = The new ending is written with a goose quill. = The old ending is written with a goose quill. = The new ending is written with a magpie feather. = *écrite* has an e for feminine *fin*. *plume d’oie* is a pen made from a goose feather. = Old is *vieille*. Look at the describing word after *La*. = A magpie is *une pie*. Look at the last word.
+@word début | un | m | start, beginning | commencer | to begin, to start | A debut at the start | Same word as the English debut, with the t silent. Say day-bew, with your lips round as for oo. | a start
+Le début est long mais drôle. = The start is long but funny. = No e on *long*, because *début* is masculine. *drôle* never changes.
+Quel est le début du conte ? = What is the start of the tale? = *quel* matches masculine *début*. *du conte* is *de* plus *le*.
+Il n’y a pas de début dans ce livre. = There’s no start in this book. = After *pas*, *un* becomes *de*: *pas de début*. A book with no start would be odd.
+Le début est plus long que la fin. = The start is longer than the end. = *long* has no e for masculine *début*.
+Je pense que le début est très bon. = I think the start is very good. = *bon* has no e: *début* is masculine. The t of *début* is silent.
+Hier, Léa *a commencé* le conte à midi. = Yesterday, Léa started the tale at noon. = Helper *a* plus *commencé*. *à midi* is at noon.
+Avant, le professeur *commençait* toujours la classe à huit heures. = Before, the teacher always used to start class at eight o’clock. = The ç keeps the c soft before an a: *commençait*.
+Quand Sam est arrivé, le conte *avait déjà commencé*. = When Sam arrived, the tale had already begun. = *avait commencé* came first. *est arrivé* is Sam’s moment.
+Dans une heure, le conte *commencera*. = In an hour, the tale will begin. = *commencera* needs no cedilla: the c is already followed by e.
+@clue Le début est aussi vieux que le livre. = The start is as old as the book. = The start is older than the book. = The start is as old as the school. = *aussi vieux que*: the same age. The start belongs to the book. = Older would be *plus*. Look at the little word before *vieux*. = The school is *l’école*. Look at the end of the sentence.
+@word mot | un | m | word | prononcer | to pronounce, to say | A word with a silent t | Say moh, and leave the t silent. It is short, like the word itself. | a word
+Le mot est court et simple. = The word is short and simple. = No e on *court*: *mot* is masculine. *simple* never changes.
+Quel est le dernier mot ? = What’s the last word? = *quel* matches masculine *mot*. *dernier* has no e for it.
+Il n’y a pas de mot sur cette page. = There’s no word on this page. = *pas de mot*: no *un* after *pas*. *cette page* is this page.
+Le mot est plus long que le titre. = The word is longer than the title. = *long* has no e for masculine *mot*. *que le titre* is than the title.
+Je pense que ce mot est difficile. = I think this word is hard. = *ce mot* is this word. *difficile* ends in e already.
+Hier, Zoé *a prononcé* le mot bibliothèque. = Yesterday, Zoé said the word “bibliothèque.” = *prononcer* is to say a word out loud. *prononcé* ends in ay.
+Avant, le professeur *prononçait* chaque mot lentement. = Before, the teacher used to say each word slowly. = *chaque mot* and *lentement* paint a habit. *prononçait* is said pro-nohn-seh.
+Quand Léa a parlé, Sam *avait déjà prononcé* le mot. = When Léa spoke, Sam had already said the word. = *avait prononcé* came first. *a parlé* is the later moment.
+Dans deux ans, Zoé *prononcera* tous les mots. = In two years, Zoé will say all the words. = *dans deux ans* looks ahead. Every final s in *tous les mots* is silent.
+@clue Le dernier mot est « heureux ». = The last word is “happy.” = The last word is “sad.” = The last word is not “happy.” = The new ending ends on the word *heureux*. A happy ending at last. = Sad is *triste*. Look at the last word. = Not happy would need *ne … pas*. Look for the sandwich around *est*.
+@word larme | une | f | tear | pleurer | to cry | Larme, not alarm | It looks like alarm without the a, but it’s a tear. Say larm, with the r from your throat. | a tear
+La larme est petite mais lourde. = The tear is small but heavy. = *petite* and *lourde* both take an e, for feminine *larme*.
+Est-ce que la larme est sur la page ? = Is the tear on the page? = *est-ce que* turns a statement into a question. *sur la page* is on the page.
+Il n’y a pas de larme dans ses yeux. = There’s no tear in his eyes. = In the negative, *une* turns into *de*. *ses yeux* is his or her eyes.
+La larme est plus petite que la tache. = The tear is smaller than the stain. = *plus petite que*: *petite* has an e for *larme*. *la tache* is the stain.
+Je trouve que cette larme est très vieille. = I think this tear is very old. = *cette* matches feminine *larme*. *vieille* is the feminine of *vieux*.
+Hier, Zoé *a pleuré* devant la télé. = Yesterday, Zoé cried in front of the TV. = Helper *a* plus *pleuré*. *devant la télé* is in front of the TV.
+Avant, Zoé *pleurait* chaque matin à l’école. = Before, Zoé used to cry every morning at school. = *chaque matin* shows a habit. *pleurait* ends in eh, as in bed.
+Quand Léa a fini le conte, Sam *avait déjà pleuré*. = When Léa finished the tale, Sam had already cried. = *avait pleuré* came first. *a fini* is the later moment.
+L’hiver prochain, Zoé *pleurera* devant ce conte. = Next winter, Zoé will cry over this tale. = *pleurera* is *pleurer* plus -a. The -a sounds like ah.
+@clue Il y a une larme sur la page. = There’s a tear on the page. = There’s a stain on the page. = There’s no tear on the page. = *une larme* is a tear. Someone cried over the ending. = A stain is *une tache*. Look at the word after *une*. = No tear would be *pas de larme*. This sentence has no *ne … pas*.
+@word coffre | un | m | chest, trunk | ouvrir | to open | A chest for coffee | Picture a chest full of coffee beans. Say kofr, with the r from your throat and the e almost silent. | a chest
+Le coffre est vieux et lourd. = The chest is old and heavy. = No e on *vieux* or *lourd*: *coffre* is masculine, even with that e at the end.
+Est-ce que le coffre est dans la bibliothèque ? = Is the chest in the library? = *est-ce que* plus a normal sentence. *dans la bibliothèque* is in the library.
+Il n’y a pas de plume dans le coffre. = There’s no feather in the chest. = *pas de plume*: the article vanishes. *dans le coffre* is in the chest.
+Le coffre est plus grand que la boîte. = The chest is bigger than the box. = *grand* has no e for masculine *coffre*. *la boîte* is the box.
+À mon avis, le coffre est parfait pour un trésor. = In my opinion, the chest is perfect for a treasure. = *pour un trésor* is for a treasure. *parfait* has no e, for masculine.
+Hier, Léa *a ouvert* le coffre avec Roy. = Yesterday, Léa opened the chest with Roy. = *ouvrir* has the done form *ouvert*. The t is silent.
+Avant, le roi *ouvrait* le coffre chaque matin. = Before, the king used to open the chest every morning. = *chaque matin* shows a habit. *ouvrait* is said oo-vreh.
+Quand Sam est arrivé, Léa *avait déjà ouvert* le coffre. = When Sam arrived, Léa had already opened the chest. = *avait ouvert* came first. *est arrivé* is Sam’s moment.
+Dans une semaine, Roy *ouvrira* le coffre. = In a week, Roy will open the chest. = *ouvrira* is *ouvrir* plus -a. *dans une semaine* looks ahead.
+@clue Le livre était dans un vieux coffre. = The book was in an old chest. = The book was on an old chest. = The book was in a new chest. = *était dans* is was in. The book was locked away for years. = On would be *sur*. Look at the little word before *un vieux coffre*. = New is *nouveau*. Look at the word before *coffre*.
+@talk
+Quel est le dernier mot du conte ? = What’s the last word of the tale? = *quel* matches masculine *mot*. *du conte* is *de* plus *le*. = Le dernier mot du conte est « heureux ». = The last word of the tale is “happy.” = *heureux* is the word itself, so it takes no e. = le dernier mot est …
+Pourquoi est-ce que tu pleures ? = Why are you crying? = *pleures* is the *tu* form. The s is silent. = Je pleure parce que la fin est triste. = I’m crying because the ending is sad. = *parce que* gives the reason. *triste* never changes. = je pleure parce que …
+Quand Sam est arrivé, le conte avait déjà commencé ? = When Sam arrived, had the tale already begun? = A rising voice makes the question. *avait commencé* is the earlier past. = Oui, il avait déjà commencé quand Sam est arrivé. = Yes, it had already begun when Sam arrived. = *il* stands for *le conte*. *déjà* sits in the middle. = oui, il avait déjà commencé · non, il n’avait pas encore commencé
+Qu’est-ce que tu changeras un jour ? = What will you change one day? = *changeras* is *changer* plus -as, for *tu*. = Un jour, je changerai la fin de ce conte. = One day, I will change the end of this tale. = *je changerai* ends like the é in café: ay. = un jour, je changerai …
+@model
+Solid = Hier, Léa a ouvert le coffre avec Roy. Quelqu’un avait changé la fin quand Léa est arrivée. Un jour, je changerai la fin de ce conte. = Yesterday, Léa opened the chest with Roy. Someone had changed the ending when Léa arrived. One day, I will change the end of this tale.
+@gap
+Quelqu’un ___ changé la fin quand Léa est arrivée. = avait / aura / avaient = *avait changé* is the earlier past: it came before *est arrivée*. = *aura* looks ahead, but both moments are over. = *avaient* is for several people. *quelqu’un* is one person.
+Il ___ une fois un roi triste. = était / est / sera = *il était une fois* is the fixed way to open a tale. = *il est une fois* isn’t how a tale starts. The opening is in the past. = *il sera une fois* makes no sense: a tale starts in the past.
+Avant, le professeur ___ toujours la classe à huit heures. = commençait / commencera / commence = *avant* and *toujours* point to a habit in the past: *commençait*. = *commencera* looks ahead, but *avant* looks back. = *commence* is now. *avant* puts it in the past.
+Dans une semaine, Roy ___ le coffre. = ouvrira / a ouvert / ouvrait = *dans une semaine* looks ahead, so the simple future: *ouvrira*. = *a ouvert* is a finished past. Next week hasn’t come yet. = *ouvrait* is a past habit. *dans une semaine* points forward.
+@lie
+La fin est court. = La fin est courte. = Le début est court. = *fin* is feminine, so *courte* needs its e. = This one is true French: *courte* matches *fin*. = This one is true French: *court* matches *début*.
+Quand Sam est arrivé, le conte avaient déjà commencé. = Quand Sam est arrivé, le conte avait déjà commencé. = Quand Léa est arrivée, les contes avaient déjà commencé. = *le conte* is one tale, so the helper is *avait*, not *avaient*. = This one is true French: *avait* goes with one tale. = This one is true French: *avaient* goes with *les contes*.
+Il y a un larme sur la page. = Il y a une larme sur la page. = Il y a un mot sur la page. = *larme* is feminine, so it needs *une*, not *un*. = This one is true French: *une larme*. = This one is true French: *un mot*.
+@lex
+heureux | adjective | happy | Heureux has no e for a boy. For a girl it is heureuse, said with a z sound. | heureux heureuse | Le roi est heureux. = The king is happy. ; La reine est heureuse. = The queen is happy.
+il était une fois | phrase | once upon a time | It opens almost every French tale. It is just the plain imperfect, nothing special. | il_était_une_fois:once_upon_a_time | Il était une fois une oie. = Once upon a time, there was a goose. ; Il était une fois un roi. = Once upon a time, there was a king.
+prononcer | verb | to pronounce, to say | It means to say a word out loud. The ç keeps the c soft before a. | prononce:say, says prononcé:said prononçait:used_to_say prononcera:will_say prononcer:to_say | Je prononce le mot. = I’m saying the word. ; Il a prononcé le titre. = He said the title.
+pleurer | verb | to cry | Said pluh-ray, with the r from your throat. | pleure:cry, cries pleures:cry pleuré:cried pleurait:used_to_cry pleurera:will_cry pleurer:to_cry | Je pleure souvent. = I often cry. ; Zoé a pleuré. = Zoé cried.
+semaine | noun, f | week | Seven days. Dans une semaine is in a week. | semaine semaines | Une semaine a sept jours. = A week has seven days. ; Dans une semaine, c’est dimanche. = In a week, it’s Sunday.
+@add
+être | fut:was
+aller | alla:went allé:gone
+arriver | arrivèrent:arrived arrivés:arrived
+changer | changé:changed changeait:used_to_change changera:will_change changeras:will_change changerai:will_change
+commencer | commencé:started commençait:used_to_start commencera:will_start
+écrire | écrite:written
+ouvrir | ouvrait:used_to_open ouvrira:will_open

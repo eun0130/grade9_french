@@ -1,0 +1,9 @@
+@title Where is Gaston going?
+@intro Twenty rounds on everything from Days 36 to 39. Get 16 right and the goose’s travel plan is solved.
+@prompt Write about a trip you will take: which country you will go to, how you will travel, who you will call when you arrive and when you will come back.
+@end Gaston a peur de l’avion, alors il prendra le train ! = Gaston is afraid of planes, so he will take the train! = *avoir peur de* is literally to have fear of. *prendra* is *prendre* without its final e, plus -a.
+@lex
+peur | noun, f | fear | French says has fear where English says is afraid: j’ai peur. Say pur, with the r from your throat. | peur | J’ai peur. = I’m afraid. ; Zoé n’a pas peur. = Zoé isn’t afraid.
+avoir peur de | phrase | to be afraid of | Literally to have fear of. De shrinks to d’ before a vowel. | avoir_peur_de:to_be_afraid_of a_peur_de:is_afraid_of | Gaston a peur de Max. = Gaston is afraid of Max. ; Léa a peur d’un chien. = Léa is afraid of a dog.
+@add
+prendre | prendra:will_take

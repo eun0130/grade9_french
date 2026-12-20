@@ -1,0 +1,95 @@
+@title The thief who left
+@intro Léa and Sam search the library for the page thief. Did someone leave a mark? Did anybody see something? Learn five words and read the traces.
+@prompt Write about a thief in a story: what he left behind, who saw him, what the inspector found, and who had already left when you arrived.
+@end Léa est arrivée : le voleur était parti depuis longtemps ! = Léa arrived: the thief had been gone for a long time! = *était parti* is the earlier past. *est arrivée* has an e for Léa. *depuis longtemps* is for a long time.
+@after Max sniffs the stairs and sneezes. Very old dust.
+@next what happens in the old book? A king, a queen and a dragon are waiting.
+@pins 208,70 236,398 342,150 266,248 96,200
+@tool Had gone = Some verbs of coming and going, like *partir*, *entrer*, *arriver* and *tomber*, use *être*, not *avoir*: *était parti*. Take *était* or *étaient*, then the done form. It agrees like an adjective: add e for a girl, s for several people. *elle était partie*, *ils étaient partis*. Name the later moment too.
+Quand Léa est arrivée, Sam était déjà parti. = When Léa arrived, Sam had already left. = *était parti*: no e, because Sam is a boy. *est arrivée* has an e for Léa.
+Léa était déjà partie quand Sam est entré. = Léa had already left when Sam came in. = *était partie* has an e for Léa. *est entré* has none, because Sam is a boy.
+Les filles étaient déjà parties quand Sam est arrivé. = The girls had already left when Sam arrived. = *étaient parties*: s for several, e for girls. *parties* sounds just like *parti*.
+@word voleur | un | m | thief | partir | to leave, to go away | A thief who flies away | The verb voler means to steal, and also to fly. The thief steals, then flies off. Say voh-lur, with the r from your throat. | a thief
+Le voleur est grand et rapide. = The thief is tall and fast. = No e on *grand*, because *voleur* is masculine. *rapide* ends in e already, so it never changes.
+Est-ce que le voleur est dans la bibliothèque ? = Is the thief in the library? = *est-ce que* plus a normal sentence makes a question. *dans la bibliothèque* is in the library.
+Il n’y a pas de voleur dans l’école. = There’s no thief in the school. = *pas de voleur* is no thief at all. *l’école* is the school: *la* shrinks before a vowel.
+Le voleur est moins rapide que Max. = The thief is slower than Max. = *moins rapide que* puts the dog ahead. *rapide* is the same for any gender.
+À mon avis, le voleur n’est pas un élève. = In my opinion, the thief isn’t a student. = *n’est pas* wraps around *est*. *un élève* is a boy, or any student. A girl is *une élève*.
+Hier, le voleur *est parti* avant midi. = Yesterday, the thief left before noon. = *partir* takes *être*: *est parti*. No e is added, because *voleur* is masculine.
+Chaque soir, le voleur *partait* de la bibliothèque. = Every evening, the thief used to leave the library. = *chaque soir* shows a habit. *partait* is said par-teh, with the t heard.
+Quand Léa est arrivée, le voleur *était déjà parti*. = When Léa arrived, the thief had already left. = *était parti* came first. *est arrivée* has an e for Léa, the one who arrived.
+Dans une heure, le voleur *partira* loin d’ici. = In an hour, the thief will go far from here. = *partira* is *partir* plus -a. *loin d’ici* is far from here.
+@clue Le voleur est parti il y a longtemps. = The thief left a long time ago. = The thief left an hour ago. = The thief arrived a long time ago. = *il y a longtemps* is a long time ago. The thief is long gone. = An hour is *une heure*. Look at the last words. = Arrived is *arrivé*. Look at the verb.
+@word trace | une | f | trace, mark | laisser | to leave (behind) | Trace, same as English | Same word, same idea: a small mark that stays behind. Say trahs, with the r from your throat. | a trace
+La trace est petite et noire. = The trace is small and black. = *petite* and *noire* both take an e, for feminine *trace*.
+Où est la trace du voleur ? = Where is the thief’s trace? = French says the trace of the thief. *du voleur* is *de* plus *le*.
+Il n’y a pas de trace sur l’escalier. = There’s no trace on the stairs. = In the negative, *une* turns into *de*: *pas de trace*. French says *l’escalier*, one staircase.
+La trace est plus vieille que la lettre. = The trace is older than the letter. = *vieille* is the feminine of *vieux*, to match *trace*.
+Je trouve que la trace est bizarre. = I think the trace is strange. = *bizarre* ends in e already, so it stays the same.
+Hier, Max *a laissé* une trace sur la page. = Yesterday, Max left a mark on the page. = Helper *a* plus *laissé*. Poor page.
+Avant, Max *laissait* toujours des traces dans la maison. = Before, Max always used to leave marks in the house. = *toujours* shows a habit. *des traces* is plural, but the s is silent.
+Quand Roy est arrivé, le voleur *avait laissé* sa trace. = When Roy arrived, the thief had left his mark. = *avait laissé* uses *avoir*, so nothing changes. *est arrivé* uses *être*, so it must agree: no e for Roy.
+Un jour, Max *laissera* des traces dans l’école. = One day, Max will leave marks in the school. = *laissera* is *laisser* plus -a, said less-rah, with the e almost silent.
+@clue Il y a une trace de pied sur la page. = There’s a footprint on the page. = There’s a handprint on the page. = There’s a footprint on the table. = *une trace de pied* is a footprint. Whose foot was it? = A hand is *une main*. Look at the word after *de*. = A table is *la table*. Look at the last word.
+@word témoin | un | m | witness | entrer | to enter, to come in | A witness with a hat | The accent on the é is the little hat. Say tay-mwan, with the last sound through the nose. | a witness
+Le témoin est calme et sérieux. = The witness is calm and serious. = No e on *sérieux*, because *témoin* is masculine. *calme* never changes.
+Quel est le nom du témoin ? = What’s the witness’s name? = *quel* matches masculine *nom*. *du témoin* is *de* plus *le*.
+Il n’y a pas de témoin dans la cour. = There’s no witness in the yard. = *pas de témoin*: the article drops out after *pas*. The thief picked a quiet moment.
+Le témoin est plus petit que Sam. = The witness is smaller than Sam. = *petit* has no e, for masculine *témoin*. *que Sam* is than Sam.
+À mon avis, le témoin a raison. = In my opinion, the witness is right. = French says has reason: *avoir raison* is to be right.
+Hier soir, le témoin *est entré* dans la bibliothèque. = Last night, the witness came into the library. = *entrer* takes *être*, and *entré* has no e: *témoin* is masculine.
+Avant, le témoin *entrait* toujours dans la cuisine. = Before, the witness always used to come into the kitchen. = *avant* and *toujours* mean a habit. *entrait* ends in eh, as in bed.
+Quand Roy est arrivé, le témoin *était déjà entré*. = When Roy arrived, the witness had already come in. = *était entré*: *être* in the imperfect plus *entré*. No e, because *témoin* is masculine.
+L’été prochain, le témoin *entrera* dans notre école. = Next summer, the witness will come into our school. = *entrera* is *entrer* plus -a. *l’été prochain* is next summer.
+@clue Le témoin a vu une oie. = The witness saw a goose. = The witness saw a cat. = The witness did not see a goose. = *a vu une oie*: a goose, again! = A cat is *un chat*. Look at the last word. = Not seeing would need *ne … pas*. Look for the sandwich around *a*.
+@word preuve | une | f | proof, evidence | trouver | to find | Proof, with a twist | Proof and preuve are cousins. Say pruhv, with the r from your throat. | a proof
+La preuve est petite mais importante. = The proof is small but important. = *petite* and *importante* both take an e, for feminine *preuve*.
+Où est la preuve, Roy ? = Where is the proof, Roy? = *où est* is where is. The name at the end says who you’re talking to.
+Il n’y a pas de preuve dans la lettre. = There’s no proof in the letter. = No proof at all: *pas de preuve*, with no *une*. *dans la lettre* is in the letter.
+La preuve est moins grande que la page. = The proof is smaller than the page. = *moins grande que* is less big than. *grande* has an e for *preuve*.
+Je pense que la preuve est dans la bibliothèque. = I think the proof is in the library. = *je pense que* gives an opinion. *dans la bibliothèque* is in the library.
+Hier, Léa *a trouvé* la preuve dans l’escalier. = Yesterday, Léa found the proof on the stairs. = Helper *a* plus *trouvé*. French says *dans l’escalier*: in the staircase.
+Avant, Roy *trouvait* toujours la preuve très vite. = Before, Roy always used to find the proof very fast. = *avant* and *toujours* make it a habit. *trouvait* ends in eh.
+Quand Sam est entré, Léa *avait déjà trouvé* la preuve. = When Sam came in, Léa had already found the proof. = *avait trouvé* came first. *est entré* is Sam’s later moment.
+Dans deux jours, Roy *trouvera* la preuve. = In two days, Roy will find the proof. = *trouvera* is *trouver* plus -a. *dans deux jours* looks ahead.
+@clue La preuve est une vieille plume. = The proof is an old feather. = The proof is a new feather. = The proof is an old letter. = *vieille* is feminine, for *plume*. An old feather: very old news. = New is *nouvelle*. Look at the word before *plume*. = A letter is *une lettre*. Look at the last word.
+@word escalier | un | m | staircase, stairs | tomber | to fall | A stair is an escalator | Think escalator, but this one needs legs. Say es-ka-lyay, and leave the final r silent. | a staircase
+L’escalier est vieux et gris. = The staircase is old and gray. = No e on *vieux* or *gris*: *escalier* is masculine. French says one staircase, not stairs.
+Où est l’escalier de la bibliothèque ? = Where is the library’s staircase? = *de la bibliothèque* is of the library. *l’escalier* needs *l’*, since the next letter is a vowel.
+Il n’y a pas d’escalier dans la cuisine. = There’s no staircase in the kitchen. = *pas d’escalier*: *de* shrinks to *d’* in front of the vowel.
+L’escalier est plus haut que la porte. = The staircase is higher than the door. = *haut* has no e for masculine *escalier*. The h of *haut* is silent.
+À mon avis, l’escalier est trop long. = In my opinion, the staircase is too long. = *trop* comes right before *long*, which has no e.
+Hier, Zoé *est tombée* dans l’escalier. = Yesterday, Zoé fell on the stairs. = *tomber* takes *être*. *tombée* has an e: Zoé is a girl.
+Avant, Zoé *tombait* souvent dans l’escalier. = Before, Zoé often used to fall on the stairs. = *souvent* shows it happened again and again. *tombait* ends in eh, as in bed.
+Quand Léa est arrivée, Zoé *était déjà tombée*. = When Léa arrived, Zoé had already fallen. = *était tombée* has an e for Zoé. *est arrivée* has an e for Léa.
+L’hiver prochain, la neige *tombera* sur l’escalier. = Next winter, the snow will fall on the staircase. = *tombera* is *tomber* plus -a. A forecast far ahead takes the simple future.
+@clue La plume est sous l’escalier. = The feather is under the staircase. = The feather is on the staircase. = The feather is under the table. = *sous* is under. *sous l’escalier*: the feather is hidden from view. = On is *sur*. Look at the little word before *l’escalier*. = A table is *la table*. Look at the last word.
+@talk
+Est-ce que le témoin est entré dans la bibliothèque ? = Did the witness come into the library? = *est entré*: *entrer* takes *être*. *est-ce que* makes the question. = Oui, le témoin est entré hier soir. = Yes, the witness came in last night. = *hier soir* is last night. *entré* has no e: *témoin* is masculine. = oui, le témoin est entré …
+Qu’est-ce que le voleur a laissé ? = What did the thief leave? = *qu’est-ce que* asks what. *a laissé* is helper plus done form. = Il a laissé une trace de pied sur la page. = He left a footprint on the page. = *une trace de pied* is a footprint. = le voleur a laissé …
+Où est-ce que tu as trouvé la preuve ? = Where did you find the proof? = *où est-ce que* asks where. *as trouvé* is *tu* plus the done form. = J’ai trouvé la preuve sous l’escalier. = I found the proof under the staircase. = *j’ai trouvé*: *je* shrinks before *ai*. *sous* is under. = j’ai trouvé … sous …
+Quand Léa est arrivée, qui était déjà parti ? = When Léa arrived, who had already left? = *était parti* is the earlier past. *est arrivée* is Léa’s moment. = Quand Léa est arrivée, le voleur était déjà parti. = When Léa arrived, the thief had already left. = *était parti* has no e: *voleur* is masculine. = quand … est arrivé(e), … était déjà parti(e)
+@model
+Solid = Hier, Zoé est tombée dans l’escalier. Quand Léa est arrivée, le voleur était déjà parti. L’été prochain, le témoin entrera dans notre école. = Yesterday, Zoé fell on the stairs. When Léa arrived, the thief had already left. Next summer, the witness will come into our school.
+@gap
+Quand Roy est arrivé, le voleur ___ déjà parti. = était / avait / sera = *partir* takes *être*, so *était parti* is the earlier past. = *avait parti* is wrong: *partir* never takes *avoir*. = *sera* looks ahead, but both moments are over.
+Léa était déjà ___ quand Sam est entré. = partie / parti / parties = *Léa* is a girl, so the done form takes an e: *partie*. = *parti* has no e, which fits a boy. *Léa* needs one. = *parties* is plural. *Léa* is one person.
+Les filles étaient déjà ___ quand Sam est arrivé. = parties / partie / parti = *les filles* is feminine and plural, so *parties*. = *partie* is feminine but singular. *les filles* is more than one. = *parti* is masculine singular. *les filles* is feminine plural.
+L’été prochain, le témoin ___ dans notre école. = entrera / est entré / entrait = *l’été prochain* looks ahead, so the simple future: *entrera*. = *est entré* is a finished past. Next summer hasn’t come yet. = *entrait* is a past habit. *l’été prochain* points forward.
+@lie
+Léa était déjà parti quand Sam est arrivé. = Léa était déjà partie quand Sam est arrivé. = Sam était déjà parti quand Léa est arrivée. = *Léa* is a girl, so the done form needs an e: *partie*. = This one is true French: *partie* has an e for Léa. = This one is true French: *parti* has no e, for Sam.
+Le voleur a parti avant midi. = Le voleur est parti avant midi. = Le voleur a laissé une trace. = *partir* takes *être*: *est parti*, not *a parti*. = This one is true French: *est parti* is right. = This one is true French: *laisser* takes *avoir*, so *a laissé*.
+La preuve est petit. = La preuve est petite. = Le témoin est petit. = *preuve* is feminine, so *petite* needs its e. = This one is true French: *petite* matches *preuve*. = This one is true French: *petit* matches *témoin*.
+@lex
+laisser | verb | to leave (behind), to let | Laisser is to leave something behind. Don’t mix it up with partir, which is to go away. | laisse:leave, leaves laissé:left laissait:used_to_leave laissera:will_leave laisser:to_leave | Je laisse mon sac ici. = I’m leaving my bag here. ; Il a laissé une lettre. = He left a letter.
+depuis | preposition | for, since | Use it with a time: depuis longtemps is for a long time. | depuis:for | Il est ici depuis lundi. = He has been here since Monday. ; Je suis ici depuis une heure. = I’ve been here for an hour.
+longtemps | adverb | a long time | One word in French, meaning a long time. | longtemps:a_long_time | Il a attendu longtemps. = He waited a long time. ; Je dors longtemps. = I sleep a long time.
+pied | noun, m | foot | Say pyay, and leave the d silent. | pied pieds | Le pied de Sam est grand. = Sam’s foot is big. ; une trace de pied = a footprint
+prochain | adjective | next | It can follow the noun, like l’hiver prochain, or come before it. | prochain prochaine | L’hiver prochain, il neige. = Next winter, it snows. ; Le prochain match est lundi. = The next match is Monday.
+été | noun, m | summer | Don’t mix it up with the done form of être. L’été prochain is next summer. | été | J’aime l’été. = I like summer. ; Chaque été, nous nageons. = Every summer, we swim.
+@add
+arriver | arrivé:arrived arrivée:arrived
+partir | parti:left partie:left partis:left parties:left partait:used_to_leave partira:will_leave
+entrer | entré:entered entrait:used_to_enter entrera:will_enter
+tomber | tombé:fallen tombée:fallen tombait:used_to_fall tombera:will_fall
+trouver | trouvait:used_to_find trouvera:will_find

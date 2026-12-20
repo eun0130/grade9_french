@@ -1,0 +1,100 @@
+@title Whistles at the station
+@intro No goose on the plane. Then Roy hears a whistle: could Gaston take the train? The friends hurry to the station to look at trains, platforms, travellers and stops.
+@prompt Write about a train trip you will take with your friends: what you will do at the station, where you will stay, who you will greet and where you will get off.
+@end Un voyageur a vu une oie sur le quai ! = A traveller saw a goose on the platform! = *a vu* is helper *a* plus *vu*, the done form of *voir*. *sur le quai* is on the platform.
+@after Roy runs to the platform and finds a suitcase, a bench and a very surprised pigeon.
+@next where will a goose sleep tonight? Roy phones every hotel in town.
+@pins 290,122 66,70 80,272 166,150 150,355
+@tool The simple future, part two = The other people work the same way: take the whole verb and add *-ons* for *nous*, *-ez* for *vous*, and *-ont* for *ils* and *elles*. So *chanter* gives *nous chanterons*, *vous chanterez*, *ils chanteront*. Verbs ending in *-re* lose that e first: *prendre* gives *prendront*. The -ons and -ont sound identical.
+Dans dix ans, nous jouerons au hockey ensemble. = In ten years, we will play hockey together. = *jouerons* is *jouer* plus -ons, for *nous*. The ending sounds like ohn, through your nose.
+Dans un an, vous parlerez très bien français. = In a year, you will speak French very well. = *parlerez* is *parler* plus -ez. It ends in ay, just like the -ai of *je*.
+Un jour, Léa et Sam prendront le train. = One day, Léa and Sam will take the train. = *prendre* drops its final e: *prendront*. The -ont sounds exactly like -ons.
+@word train | un | m | train | rater | to miss | Train, with a nasal vowel | Same spelling as English, but a different sound. The r comes from your throat, and the vowel goes through your nose: say tran, without the n. | a train
+Le train est long et rapide. = The train is long and fast. = *long* has no e, because *train* is masculine. *rapide* ends in e already.
+Est-ce que le train est à l’heure ? = Is the train on time? = *à l’heure* is on time, literally at the hour. *est-ce que* makes the question.
+Il n’y a pas de train ce matin. = There’s no train this morning. = Not *un train* but *de train* after *pas*. A sad start to the day.
+Le train est plus lent que l’avion. = The train is slower than the plane. = *lent* has no e, for masculine *train*. *plus … que* compares them.
+Je trouve que le train est très agréable. = I think the train is very pleasant. = *agréable* ends in e and never changes. *très* makes it stronger.
+Zoé *rate* souvent le train du matin. = Zoé often misses the morning train. = *rater* is to miss a train. The -e of *rate* is silent. *souvent* sits after the verb.
+Hier, Sam *a raté* le train de midi. = Yesterday, Sam missed the noon train. = *raté* ends in é, which sounds like ay. *de midi* is of noon, so the noon train.
+Avant, mon frère *ratait* toujours le train du matin. = Before, my brother always used to miss the morning train. = *toujours* and *avant* show a habit, so *ratait*. It sounds like rah-teh.
+Un jour, nous *raterons* le train de huit heures. = One day, we will miss the eight o’clock train. = *rater* plus -ons, for *nous*. The ending sounds like ohn, through your nose.
+@clue Le train part demain matin. = The train leaves tomorrow morning. = The train leaves this morning. = The train leaves tomorrow evening. = *demain matin*: it leaves tomorrow morning, so there’s still time. = This morning is *ce matin*. Look at the first time word. = Evening is *soir*. Look at the last word.
+@word gare | une | f | train station | quitter | to leave | Gare, like garage | Think garage: a place where trains park. Say gar, with the r from your throat. | a station
+La gare est grande et vieille. = The station is big and old. = *grande* and *vieille* both change for feminine *gare*. *vieille* is the feminine of *vieux*.
+Est-ce que la gare est près de l’école ? = Is the station near the school? = *près de l’école* is near the school. *la* shrinks to *l’* before the vowel of *école*.
+Il n’y a pas de gare dans notre ville. = There’s no station in our town. = *une gare* becomes *de gare* after *pas*. *notre ville* is our town.
+La gare est plus petite que l’aéroport. = The station is smaller than the airport. = *petite* has an e for feminine *gare*.
+Je pense que la gare est jolie. = I think the station is pretty. = *jolie* has an e for *gare*. French always keeps *que* after *je pense*, where English can drop that.
+Le train *quitte* la gare à midi. = The train leaves the station at noon. = *quitter* needs something to leave, here *la gare*. The final -e is silent.
+Hier, Léa *a quitté* la gare avec Zoé. = Yesterday, Léa left the station with Zoé. = Unlike *partir*, *quitter* takes *a*: helper *a* plus *quitté*.
+Avant, nous *quittions* toujours la gare à pied. = Before, we always used to leave the station on foot. = *quittions* has the -ions of *nous*. *à pied* is on foot, literally at foot.
+L’été prochain, les élèves *quitteront* la gare à midi. = Next summer, the students will leave the station at noon. = *les élèves* is more than one, so -ont. It sounds just like -ons.
+@clue Roy est à la gare avec Léa. = Roy is at the station with Léa. = Roy is at the station with Sam. = Roy is at the airport with Léa. = *à la gare*: at the station. The detectives have left the planes behind. = The name is at the end. Look at it again. = The airport is *aéroport*. Look at the place after *à*.
+@word quai | un | m | platform, quay | rester | to stay | Quai says kay | The letters qu sound like a k, and ai sounds like ay. So say kay, like the letter k in English. | a platform
+Le quai est petit et froid. = The platform is small and cold. = No e on *petit* or *froid*, because *quai* is masculine. The d of *froid* is silent.
+Est-ce que le quai est vide ? = Is the platform empty? = *vide* ends in e already, so it doesn’t change. *est-ce que* turns it into a question.
+Il n’y a pas de neige sur le quai. = There’s no snow on the platform. = After *pas*, *de neige*, with no *de la*. *sur le quai* is on the platform.
+Le quai est plus long que le train. = The platform is longer than the train. = *plus long que* is longer than. *long* stays the same for masculine *quai*.
+Je trouve que le quai est très calme. = I think the platform is very calm. = *calme* ends in e already. *très* sits right before the adjective.
+Léa *reste* sur le quai avec Roy. = Léa stays on the platform with Roy. = *rester* is to stay. French says *sur le quai*, on the platform, and the -e is silent.
+Hier, Roy *est resté* sur le quai pendant une heure. = Yesterday, Roy stayed on the platform for an hour. = *rester* takes *est*. *resté* agrees with Roy, so no extra e. *pendant une heure* is for an hour.
+Avant, mon père *restait* toujours sur le quai avec nous. = Before, my father always used to stay on the platform with us. = The imperfect is one word, so no helper: *restait*. *toujours* hints at a habit.
+Un jour, vous *resterez* sur le quai pendant une heure. = One day, you will stay on the platform for an hour. = *rester* plus -ez, for *vous*. The ending sounds like ay.
+@clue La valise de Gaston est sur le quai. = Gaston’s suitcase is on the platform. = Gaston’s suitcase isn’t on the platform. = Gaston’s bag is on the platform. = *sur le quai*: the suitcase is there, but where is the goose? = Not on would need a sandwich *ne … pas* around *est*. = A bag is *sac*, a suitcase is *valise*. Look at the noun.
+@word voyageur | un | m | traveller | saluer | to greet, to wave to | A voyager | Think voyager, someone on a voyage. Say vwah-yah-zhur. The woman’s version is voyageuse. | a traveller
+Le voyageur est fatigué mais gentil. = The traveller is tired but nice. = No e on *fatigué* or *gentil*: this traveller is a man. A woman would be *fatiguée* and *gentille*.
+Est-ce que le voyageur est seul ? = Is the traveller alone? = *seul* is for a man and *seule* for a woman, but they sound alike. The l is heard both times.
+Il n’y a pas de voyageur dans le train. = There’s no traveller on the train. = *un voyageur* turns into *de voyageur* after *pas*. *dans le train* is literally in the train.
+Le voyageur est plus drôle que le chauffeur. = The traveller is funnier than the driver. = *drôle* ends in e already, so it stays. *que le chauffeur* is than the driver.
+Je trouve que le voyageur est très sympa. = I think the traveller is very nice. = *sympa* is short for a longer word and never changes, for a man or a woman.
+Le voyageur *salue* Léa. = The traveller greets Léa. = *saluer* is to greet or to say hello to, with no little word after it. The -e is silent.
+Hier, Roy *a salué* un voyageur sur le quai. = Yesterday, Roy greeted a traveller on the platform. = Helper *a* plus *salué*. The -ué at the end sounds like lew-ay.
+Avant, mon père *saluait* toujours les voyageurs. = Before, my father always used to greet the travellers. = *les voyageurs*: the s is silent, so you only hear it from *les*. *saluait* is a habit.
+L’hiver prochain, Léa et Zoé *salueront* les voyageurs. = Next winter, Léa and Zoé will greet the travellers. = *Léa et Zoé* is two people, so -ont. *salueront* keeps the e of *saluer*.
+@clue Un voyageur a vu une oie. = A traveller saw a goose. = A traveller sees a goose. = A traveller saw a dog. = *a vu*: the done form of *voir*. Somebody saw a goose, and it wasn’t on a plane. = Sees would be *voit*. Look at the two little words before *une oie*. = A dog is *chien*. Which animal do you see?
+@word arrêt | un | m | stop | descendre | to get off, to go down | Arrêt on a red sign | You know it from the red stop signs in Québec: ARRÊT. Say ah-reh, and leave the t silent. | a stop
+L’arrêt est petit mais utile. = The stop is small but useful. = No e on *petit*, because *arrêt* is masculine. *utile* never changes.
+Où est l’arrêt d’autobus ? = Where is the bus stop? = French says stop of bus: *d’autobus* is *de* shrunk before a vowel.
+Il n’y a pas d’arrêt près de l’école. = There’s no stop near the school. = *d’arrêt*: *de* shrinks before the vowel. *près de* is near.
+L’arrêt est plus loin que la gare. = The stop is farther than the station. = *plus loin que* is farther than. *loin* never changes.
+À mon avis, cet arrêt est parfait. = In my opinion, this stop is perfect. = *cet* appears instead of *ce* before a masculine word starting with a vowel. The t of *parfait* is silent.
+Zoé *descend* à l’arrêt d’autobus. = Zoé gets off at the bus stop. = *descendre* is to go down, and for buses and trains, to get off. The d of *descend* is silent.
+Hier, Léa *est descendue* à l’arrêt d’autobus. = Yesterday, Léa got off at the bus stop. = Here *descendre* takes *est*, and *descendue* agrees with *Léa*, so it adds an e.
+Avant, je *descendais* toujours à cet arrêt. = Before, I always used to get off at this stop. = *avant* and *toujours* say habit. *descendais* has -ais for *je*, sounding like eh.
+Dans un an, nous *descendrons* à cet arrêt. = In a year, we will get off at this stop. = *descendre* loses its final e: *descendrons*. Then comes -ons, as for every *nous*.
+@clue Le dernier arrêt est dans la montagne. = The last stop is in the mountains. = The last stop is in the city. = The first stop is in the mountains. = *dans la montagne*: the last stop is up in the mountains. Far from any airport! = City is *ville*. Look at the last word. = First would be *premier*. Look at the describing word after *arrêt*.
+@talk
+Est-ce que tu rates souvent le train ? = Do you often miss the train? = *rates* has a silent s with *tu*. *souvent* goes after the verb. = Non, je ne rate pas le train parce que j’arrive tôt à la gare. = No, I don’t miss the train because I arrive early at the station. = *ne … pas* wraps around *rate*. *parce que* gives the reason. = non, je ne rate pas … parce que …
+Qui reste sur le quai ? = Who stays on the platform? = *qui* asks who and takes the *il* form: *reste*. = Léa et Roy restent sur le quai parce que le train est en retard. = Léa and Roy are staying on the platform because the train is late. = *restent* ends in a silent -ent, because *Léa et Roy* is more than one. = … restent sur le quai
+À quel arrêt est-ce que tu descends ? = At which stop do you get off? = *quel* matches masculine *arrêt*. Put *à* in front of it. = Je descends à l’arrêt près de l’école. = I get off at the stop near the school. = *descends* with *je*: the d and the s are silent. = je descends à …
+Quand est-ce que vous quitterez la gare ? = When will you leave the station? = *quitterez*: the whole verb plus -ez, for *vous*. = Nous quitterons la gare à midi, alors nous mangerons un sandwich avant. = We’ll leave the station at noon, so we’ll eat a sandwich first. = *quitterons* and *mangerons* both end in -ons, for *nous*. = nous quitterons … à …
+@model
+Solid = Hier, j’ai raté le train, alors je suis resté sur le quai. L’été prochain, nous quitterons la gare à huit heures, et nous descendrons à cet arrêt. = Yesterday, I missed the train, so I stayed on the platform. Next summer, we will leave the station at eight o’clock, and we will get off at this stop.
+@gap
+Un jour, vous ___ le train, mais pas aujourd’hui. = raterez / ratez / raterons = *un jour* points ahead and *vous* takes -ez: *raterez*. = *ratez* is now. *Un jour* looks ahead. = *raterons* is for *nous*. *vous* needs -ez.
+L’été prochain, les élèves ___ la gare à midi. = quitteront / quittent / quitterons = *les élèves* is more than one, so *quitteront*. = *quittent* is now. *L’été prochain* looks ahead. = *quitterons* is for *nous*. *les élèves* takes -ont.
+Hier, Léa ___ à l’arrêt d’autobus. = est descendue / a descendu / descendra = *descendre* takes *est* here, and *descendue* agrees with *Léa*. = *a descendu* doesn’t work here, because this *descendre* takes *est*. = *descendra* looks ahead. *Hier* looks back.
+Avant, mon frère ___ toujours le train du matin. = ratait / rate / ratera = *avant* and *toujours* make a habit in the past: *ratait*. = *rate* is now. *Avant* looks back. = *ratera* looks ahead. *Avant* looks back.
+@lie
+Nous quitterez la gare à midi. = Nous quitterons la gare à midi. = Vous quitterez la gare à midi. = *nous* takes -ons: *quitterons*. = This one is true French: *nous quitterons*. = This one is true French: *vous quitterez*.
+Léa et Sam restera sur le quai. = Léa et Sam resteront sur le quai. = Léa restera sur le quai. = *Léa et Sam* is more than one, so it takes -ont: *resteront*. = This one is true French: *resteront* goes with more than one person. = This one is true French: *restera* goes with *Léa* alone.
+La gare est grand. = La gare est grande. = Le quai est grand. = *gare* is feminine, so *grande* needs its e. = This one is true French: *grande* matches *gare*. = This one is true French: *grand* matches *quai*.
+@lex
+rater | verb | to miss | You miss a train with it. It’s regular, like all the -er verbs. | rate:miss,_misses rates:miss raté:missed ratait:used_to_miss raterons:will_miss raterez:will_miss rater:to_miss | Je rate le train. = I’m missing the train. ; Il a raté l’autobus. = He missed the bus.
+quitter | verb | to leave | Always followed by what you leave, like a place or a person. Think quit: you quit a place. | quitte:leave,_leaves quitté:left quittions:used_to_leave quitteront:will_leave quitterez:will_leave quitterons:will_leave quitter:to_leave | Je quitte la gare. = I’m leaving the station. ; Elle a quitté l’école. = She left the school.
+rester | verb | to stay | Think rest: you stay where you are. It takes être in the past: il est resté. | reste:stay,_stays restent:stay resté:stayed restait:used_to_stay resteront:will_stay resterez:will_stay rester:to_stay | Je reste ici. = I stay here. ; Il est resté dans la classe. = He stayed in the classroom.
+saluer | verb | to greet, to say hello to | Think salute. You greet someone, with no little word after it. | salue:greet,_greets salué:greeted saluait:used_to_greet salueront:will_greet saluer:to_greet | Je salue Léa. = I greet Léa. ; Il a salué le directeur. = He greeted the principal.
+descendre | verb | to get off, to go down | The opposite of monter. It takes être in the past, and the final d is silent. | descend:get_off,_gets_off descends:get_off descendue:got_off descendais:used_to_get_off descendrons:will_get_off descendre:to_get_off | Je descends à l’arrêt. = I get off at the stop. ; Elle est descendue. = She got off.
+voyageuse | noun, f | traveller (woman) | The woman’s version of voyageur. | voyageuse | La voyageuse est seule. = The traveller is alone. ; une voyageuse sympa = a nice traveller
+montagne | noun, f | mountain | Think mountain. Say mohn-tah-nyuh, with gn like ny in canyon. In French, one mountain or a whole area: dans la montagne. | montagne | La montagne est haute. = The mountain is high. ; dans la montagne = in the mountains
+à l’heure | phrase | on time | Literally at the hour. The opposite is en retard, late. | à_l’heure:on_time | Le train est à l’heure. = The train is on time. ; Léa est à l’heure. = Léa is on time.
+@add
+vieux | vieille:old
+jouer | jouerons:will_play
+parler | parlerez:will_speak
+prendre | prendront:will_take
+chanter | chanterons:will_sing chanterez:will_sing chanteront:will_sing
+manger | mangerons:will_eat
+voir | a_vu:saw
+rester | restera:will_stay

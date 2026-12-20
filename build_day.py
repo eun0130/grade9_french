@@ -4,6 +4,7 @@ from build_lex import ipa, P, NAMES, L, G, B, errs, FIX
 P.update({'zoé': ['zo.e', ''], 'max': ['maks', ''], 'sur': ['syʁ', ''], 'quelqu’un': ['kɛl.kœ̃', ''], 'gentil': ['ʒɑ̃.ti', '']})
 P.update({'oie': ['wa', ''], 'oies': ['wa', ''], 'd’oie': ['dwa', '']})
 FIX.append((r'\bsis (?=[pm])', 'si '))
+FIX += [(r'(?<!\S)ɛ([lnmst])(?=[aeiouyɔɑœøɛ])', r'\1'), (r'(?<!\S)de(?=[aeiouyɔɑœøɛ])', 'd'), (r'kɛl\.kœ̃\.n‿', 'kɛl.kœ̃ '), (r'\bdis (?=[bdfɡklmnpʁstʃvʒ])', 'di ')]  # l’/n’ read as letter names; no link after quelqu’un
 P.update({'aile': ['ɛl', ''], 'ailes': ['ɛl', ''], 'bec': ['bɛk', ''], 'pie': ['pi', ''], 'résolvait': ['ʁe.zɔl.vɛ', ''], 'résolvaient': ['ʁe.zɔl.vɛ', '']})
 def er_sounds(v, inf, short=None):
     """forms of a regular -er verb that the pronunciation dictionary lacks; inf = sound of the whole verb, short = sound of je/tu/il"""
@@ -13,9 +14,13 @@ def er_sounds(v, inf, short=None):
     for e, x in dict(ais='ɛ', ait='ɛ', aient='ɛ', ons='ɔ̃').items(): P.setdefault(c + e, [s + x, ''])
     for e in ('e', 'es', 'ent'): P.setdefault(r + e, [short, ''])
 for v in '''pêcher pɛ.ʃe|attraper a.tʁa.pe|voler vɔ.le|toucher tu.ʃe|marquer maʁ.ke|coller kɔ.le|former fɔʁ.me|participer paʁ.ti.si.pe|fabriquer fa.bʁi.ke|creuser kʁø.ze
-briller bʁi.je|déranger de.ʁɑ̃.ʒe|organiser ɔʁ.ɡa.ni.ze|signer si.ɲe|publier py.bli.je py.bli|voter vɔ.te'''.replace('\n', '|').split('|'): er_sounds(*v.split())
+briller bʁi.je|déranger de.ʁɑ̃.ʒe|organiser ɔʁ.ɡa.ni.ze|signer si.ɲe|publier py.bli.je py.bli|voter vɔ.te|ronfler ʁɔ̃.fle'''.replace('\n', '|').split('|'): er_sounds(*v.split())
 for a, b in {'nettoie': 'ne.twa', 'nettoies': 'ne.twa', 'nettoyais': 'ne.twa.jɛ', 'nettoyait': 'ne.twa.jɛ', 'nettoyaient': 'ne.twa.jɛ'}.items(): P.setdefault(a, [b, ''])
 NAMES |= {'zoé', 'max', 'georgette'}; P['georgette'] = ['ʒɔʁ.ʒɛt', '']
+P['aurai'] = ['o.ʁe', '']
+for a, b in dict(castor='kas.tɔʁ', castors='kas.tɔʁ', dragon='dʁa.ɡɔ̃', dragons='dʁa.ɡɔ̃', escalader='ɛs.ka.la.de').items(): P.setdefault(a, [b, ''])
+for a, b in dict(auras='o.ʁa', aurez='o.ʁe', aurons='o.ʁɔ̃', auront='o.ʁɔ̃', seras='sə.ʁa', serez='sə.ʁe', serons='sə.ʁɔ̃', seront='sə.ʁɔ̃', iras='i.ʁa', ira='i.ʁa', irez='i.ʁe', irons='i.ʁɔ̃', iront='i.ʁɔ̃',
+                 fera='fə.ʁa', feras='fə.ʁa', ferez='fə.ʁe', ferons='fə.ʁɔ̃').items(): P.setdefault(a, [b, ''])
 O = ['pqp', 'pa', 'ps', 'imp', 'pc', 'pres', 'fa', 'fut', 'fp']
 PR, AL = ['je', 'tu', 'il', 'nous', 'vous', 'ils'], ['vais', 'vas', 'va', 'allons', 'allez', 'vont']
 def load(f): return json.loads(open(f, encoding='utf-8').read().removeprefix('const D=').rstrip().rstrip(';'))
@@ -33,12 +38,40 @@ def conj(v):
     d = json.load(open(f'D:/0.study/tcf-french/site/forms/{unicodedata.normalize("NFD", v)[0]}.json', encoding='utf-8')).get(v)
     if not d: assert v.endswith('er'), v; return regular(v)
     return {k: [f'{p} {a} {v}' for p, a in zip(PR, AL)] if k == 'fp' else [x[0] for x in d['T'][k]] for k in O}
+def verb_sounds(v):
+    """simple future, imperfect and feminine/plural participles the pronunciation dictionary lacks, from the forms it has"""
+    try: t = conj(v)
+    except (AssertionError, KeyError): return
+    snd = lambda f: (P.get(f) or [''])[0]; word = lambda f: re.split(r'[ ’]', f)[-1]; inf = snd(v)
+    if not inf: return
+    if v.endswith('er'):
+        for x in ('é', 'ée', 'és', 'ées'): P.setdefault(v[:-2] + x, [inf, ''])
+    fut, imp, pres = ([word(f) for f in t[k]] for k in ('fut', 'imp', 'pres'))
+    E = ['e', 'a', 'a', 'ɔ̃', 'e', 'ɔ̃']
+    base = next((snd(f)[:-len(e)] for f, e in zip(fut, E) if snd(f).endswith(e)), '')
+    if not base and v.endswith('er'):
+        s, sh = inf[:-1], snd(pres[0])
+        base = sh + '.ʁ' if s[-1] in 'jɥ.' or not sh else s + 'ə.ʁ'
+    if not base and inf[-1] == 'ʁ' and inf[-2] in 'iaɛ': base = inf[:-1] + '.ʁ'
+    if base:
+        for f, e in zip(fut, E): P.setdefault(f, [base + e, ''])
+    I = ['ɛ', 'ɛ', 'ɛ', 'jɔ̃', 'je', 'ɛ']
+    base = next((snd(f)[:-1] for f, e in zip(imp, I) if e == 'ɛ' and snd(f).endswith('ɛ')), '') or (snd(pres[3])[:-2] if snd(pres[3]).endswith('ɔ̃') else '') or (inf[:-1] if v.endswith('er') else '')
+    if base:
+        for f, e in zip(imp, I): P.setdefault(f, [base + (('i.' + e) if e[0] == 'j' and re.search('[pbtdkɡfv][ʁl]$', base) else e), ''])
+    m = re.search(r'(\w+[éiu])\(e\)', t['pc'][0])
+    if m and snd(m[1]):
+        for x in ('e', 's', 'es'): P.setdefault(m[1] + x, [snd(m[1]), ''])
 def say(t):
     r = ipa(t.replace('*', ''))
     return r.replace('tus ', 'tu ') if re.search(r'\btous (mes|tes|ses|les|nos)\b', t) else r  # before a noun the s is silent
 LINES = [[0, 'ex', 0], [1, 'ex', 2], [0, 'ex', 1], [4, 'ex', 4], [3, 't', 'pc'], [2, 't', 'pres'], [0, 't', 'fp'], [3, 't', 'fp'], [1, 't', 'pc'], [4, 'ex', 3]]
-CORE = ['pres', 'pc', 'imp', 'fp']  # from Day 21 on: the imperfect joins
-core = lambda n: CORE if n > 20 else ['pres', 'pc', 'fp']
+# the four verb lines of a day: from Day 21 the imperfect joins, from 36 the simple future, from 46 the pluperfect
+core = lambda n: ['pc', 'imp', 'pqp', 'fut'] if n > 45 else ['pres', 'pc', 'imp', 'fut'] if n > 35 else ['pres', 'pc', 'imp', 'fp'] if n > 20 else ['pres', 'pc', 'fp']
+def swap(a, n):
+    """practice lines ask only for tenses the day has"""
+    m = {'fp': 'fut', **({'pres': 'pqp'} if n > 45 else {})} if n > 35 else {}
+    return [x[:2] + [m.get(x[2], x[2])] for x in a]
 SAY = [[0, 'ex', 2], [1, 'ex', 1], [2, 'ex', 0], [3, 'ex', 2], [4, 't', 'pres'], [0, 't', 'pc'], [3, 't', 'fp'], [4, 't', 'pc']]
 d1 = load('data.js')
 days = {1: d1}
@@ -54,12 +87,13 @@ def words_as_entries(D, n):
 LAST = max(int(re.search(r'\d+', f)[0]) for f in glob.glob('day*.txt'))
 DAYS = [1] + [n for n in range(2, LAST + 1) if os.path.exists(f'day{n}.txt')]
 for n in DAYS[1:]:
+    for a, b in re.findall(r'(?m)^@word .*?\| [mfb] \| .*? \| (\S+) \||^(\S+) \| verb', open(f'day{n}.txt', encoding='utf-8').read()): verb_sounds(a or b)
     prev = DAYS[DAYS.index(n) - 1]
     if not days[prev].get('test'): words_as_entries(days[prev], prev)
     D = dict(day=n, W=[], C={}, TALK=[], MODEL=[], GAP=[], LIE=[], CLW=[], ART={}, TIPM={}, B=B, LINES=LINES, SAY=SAY)
     if n > 20:
         sw = lambda a, at: [x if i != at else [x[0], 't', 'imp'] for i, x in enumerate(a)]
-        D.update(core=CORE, LINES=sw(LINES, 8), SAY=sw(SAY, 5))
+        D.update(core=core(n), LINES=swap(sw(LINES, 8), n), SAY=swap(sw(SAY, 5), n))
     sec = None; w = None; gl = {}; talks = []
     for raw in open(f'day{n}.txt', encoding='utf-8'):
         s = raw.strip()
@@ -128,6 +162,7 @@ for n in DAYS[1:]:
         D['LINES'] = [[0, 'ex', 0], [5, 'ex', 0], [6, 't', 'pc'], [8, 't', 'fp'], [10, 't', 'pres'], [11, 'ex', 2], [13, 't', 'pc'], [15, 'ex', 0], [17, 't', 'pres'], [19, 'ex', 4]]
         D['SAY'] = [[2, 'ex', 4], [4, 't', 'pc'], [5, 'ex', 1], [7, 't', 'fp'], [11, 't', 'pres'], [14, 'ex', 1], [16, 'ex', 1], [18, 'ex', 1]]
         if n > 20: D['LINES'][6] = [13, 't', 'imp']; D['LINES'][4] = [10, 't', 'imp']; D['SAY'][4] = [11, 't', 'imp']
+        D['LINES'], D['SAY'] = swap(D['LINES'], n), swap(D['SAY'], n)
         D['prompt'] = D.get('prompt') or 'Write about your week: your family, your home and your food. Use yesterday, today and tomorrow.'
     if n == 2:  # day 1 notes by sentence, for later reuse
         T1 = d1['TIP']; TIP1 = {}

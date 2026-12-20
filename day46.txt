@@ -1,0 +1,93 @@
+@title The missing page
+@intro The oldest storybook in the library is missing its last page. Someone tore it out. Who did it, and why? Learn five words and follow the clues.
+@prompt Write about a storybook you know: its title, its author, a character, what you read yesterday, and something that had already happened before you opened it.
+@end Quelqu’un avait déjà déchiré la dernière page ! = Someone had already torn out the last page! = *avait déchiré* is the earlier past: it happened before Léa opened the book. *déjà* slips in between.
+@after Gaston studies the torn edge and tries to whistle. Geese can’t whistle.
+@next who was in the library, and what did that person leave behind?
+@pins 200,160 76,262 321,36 318,192 84,36
+@tool Had done = To say something had already happened before another past moment, put *avoir* in the imperfect, *avait* or *avaient*, then the done form: *avait fini*. English says had finished. Add *déjà* in between for already. Always name the later moment too, for example with *quand*.
+Quand j’ai fini, Léa avait déjà lu le livre. = When I finished, Léa had already read the book. = *avait lu* happened first. *j’ai fini* is the later moment.
+Sam n’avait pas fini quand la classe a commencé. = Sam hadn’t finished when the class began. = *ne … pas* wraps around *avait*, the helper. The done form *fini* comes after.
+Léa et Sam avaient déjà fini quand je suis arrivé. = Léa and Sam had already finished when I arrived. = *avaient* matches *Léa et Sam*. It sounds exactly like *avait*: both end in eh.
+@word page | une | f | page | déchirer | to tear, to rip | Page, same as English | Same word, same thing: one side of a sheet in a book. Say pahzh, with zh like the s in measure. | a page
+La page est vieille et jaune. = The page is old and yellow. = *vieille* is the feminine of *vieux*. *jaune* already ends in e, so nothing is added.
+Où est la dernière page ? = Where is the last page? = *dernière* is the feminine of *dernier*, to match *page*. *où est* is where is.
+Il n’y a pas de page dans la boîte. = There’s no page in the box. = *une page* turns into *de page* after *pas*. *dans la boîte* is in the box.
+La page est moins lourde que le livre. = The page is lighter than the book. = *moins lourde que* is less heavy than. *lourde* gets an e for feminine *page*.
+Je pense que la dernière page est la plus importante. = I think the last page is the most important. = *la plus importante* is the most important, with an e for *page*.
+Hier, Zoé *a déchiré* une page de son cahier. = Yesterday, Zoé tore a page out of her notebook. = Helper *a* plus *déchiré*. *son* can mean his or her: here it follows Zoé.
+Avant, Max *déchirait* toujours les pages du journal. = Before, Max always used to tear the pages of the newspaper. = *avant* and *toujours* make it a habit. *déchirait* ends in eh, as in bed.
+Quand Léa est arrivée, Zoé *avait déjà déchiré* la page. = When Léa arrived, Zoé had already torn out the page. = *avait déchiré* came first. *est arrivée* is the later moment, with an e for Léa.
+Un jour, Max *déchirera* tous mes livres. = One day, Max will tear all my books. = The r before the ending marks the future: *déchirera*. The final -a sounds like ah.
+@clue Le livre n’a pas de dernière page. = The book has no last page. = The book has a last page. = The newspaper has no last page. = *n’a pas de*: *une dernière page* turns into *de dernière page* after *pas*. Something is missing. = Having one would have no *ne … pas*. Look for the sandwich around *a*. = The newspaper is *le journal*. Look at the noun after *Le*.
+@word titre | un | m | title | choisir | to choose | Title with its letters swapped | The English ends in -le, the French in -re. Say teetr, with the r from your throat and the e nearly silent. | a title
+Le titre est court et drôle. = The title is short and funny. = No e on *court*, because *titre* is masculine, whatever its ending looks like. *drôle* never changes.
+Quel est le titre du livre ? = What’s the title of the book? = *quel* matches masculine *titre*. *du livre* is *de* plus *le*: of the book.
+Il n’y a pas de titre sur la page. = There’s no title on the page. = *pas de* means none at all, so no *un* here. *sur la page* is on the page.
+Le titre est plus long que le conte. = The title is longer than the tale. = *long* has no e for masculine *titre*. *que le conte* is than the tale.
+À mon avis, le titre est très joli. = In my opinion, the title is very pretty. = *à mon avis* opens the opinion. *joli* has no e, because *titre* is masculine.
+Hier, Léa *a choisi* le titre du conte. = Yesterday, Léa chose the title of the tale. = Helper *a* plus *choisi*. The done form just drops the r of *choisir*.
+Avant, Sam *choisissait* toujours un livre trop long. = Before, Sam always used to choose a book that was too long. = *choisir* adds -iss- before the imperfect ending: *choisissait*.
+Sam *avait déjà choisi* son livre quand Léa a parlé. = Sam had already chosen his book when Léa spoke. = *avait choisi* happened before *a parlé*. *son livre* is his book.
+Dans deux ans, Zoé *choisira* le titre de son conte. = In two years, Zoé will choose the title of her tale. = *choisira* is the whole verb *choisir* plus -a. *dans deux ans* looks ahead.
+@clue Le titre parle d’une oie. = The title is about a goose. = The title is about a cat. = The title is not about a goose. = *parler de* is to talk about, so *d’une oie* is about a goose. Interesting. = A cat is *un chat*. Look at the last word. = Saying not would need *ne … pas*. Look for the sandwich around *parle*.
+@word personnage | un | m | character | créer | to create | A person with age | Think person plus age: someone who lives inside a story. Say pehr-so-nahzh, with zh like the s in measure. | a character
+Le personnage est petit et sympa. = The character is small and nice. = *petit* has no e, because *personnage* is masculine even though it ends in e. *sympa* never changes.
+Qui est ce personnage ? = Who is this character? = *ce* goes with masculine words. *qui* asks about a person, even a story one.
+Il n’y a pas de personnage dans cette histoire. = There’s no character in this story. = *pas de personnage*: the article vanishes after *pas*. *cette* matches feminine *histoire*.
+Le personnage est plus grand que l’auteur. = The character is taller than the author. = *plus grand que*: no e on *grand*, because *personnage* is masculine. *que l’auteur* is than the author.
+Je trouve que le personnage est parfait. = I think the character is perfect. = *parfait* has no e for masculine *personnage*. The final t is silent.
+Hier, Léa *a créé* un personnage pour son conte. = Yesterday, Léa created a character for her tale. = *créé* has two é in a row, and you say them both: kray-ay.
+Avant, Léa *créait* un personnage chaque lundi. = Before, Léa used to create a character every Monday. = *chaque lundi* shows a habit, so *créait*. Say it kray-eh.
+Léa *avait déjà créé* le personnage quand Sam a parlé. = Léa had already created the character when Sam spoke. = *avait créé* came first. *a parlé* is the later moment, the snapshot.
+Plus tard, Zoé *créera* un personnage très drôle. = Later, Zoé will create a very funny character. = *créera* is *créer* plus -a, said kray-rah. *plus tard* is later.
+@clue Le personnage a perdu son ami. = The character lost his friend. = The character found his friend. = The character lost his bag. = *a perdu* is a snapshot of one sad event. A sad story is coming. = Found is *trouvé*. Look at the verb after *a*. = A bag is *un sac*, not *un ami*. Look at the last word.
+@word auteur | un | m | author | écrire | to write | Author with an eur | Think author, but the French ends in -eur. Say oh-tur: the au sounds like oh, and the r comes from your throat. | an author
+L’auteur est vieux et sérieux. = The author is old and serious. = No e on *vieux* or *sérieux*: *auteur* is masculine. *au* sounds like oh.
+Qui est l’auteur de ce livre ? = Who is the author of this book? = *de ce livre* is of this book. *le* shrinks to *l’* before *auteur*.
+Il n’y a pas d’auteur sur la page. = There’s no author on the page. = *pas d’auteur*: *de* loses its e before a vowel, and *un* disappears.
+L’auteur est plus calme que Gaston. = The author is calmer than Gaston. = *calme* never changes, for a man or a woman. Not hard to beat Gaston.
+Je pense que l’auteur est très gentil. = I think the author is very nice. = *gentil* has no e for a man. *je pense que* gives an opinion.
+Hier, l’auteur *a écrit* une lettre à Léa. = Yesterday, the author wrote a letter to Léa. = *écrire* has an irregular done form: *écrit*. The t is silent.
+Avant, l’auteur *écrivait* chaque matin. = Before, the author used to write every morning. = The imperfect adds a v that the whole verb lacks: *écrivait*, said ay-kree-veh.
+Quand Zoé est arrivée, l’auteur *avait déjà écrit* le conte. = When Zoé arrived, the author had already written the tale. = *avait écrit* came before *est arrivée*. No agreement is needed with *avoir*.
+Dans dix ans, l’auteur *écrira* un nouveau livre. = In ten years, the author will write a new book. = *écrira* drops the e of *écrire* before adding -a. *dans dix ans* looks far ahead.
+@clue L’auteur a écrit ce conte à l’école. = The author wrote this tale at school. = The author wrote this tale at home. = The author read this tale at school. = *a écrit … à l’école*: it was written right here, in this school. = Home is *la maison*. Look at the last words. = Read is *lire*. Look at the verb after *a*.
+@word conte | un | m | tale, short story | inventer | to invent, to make up | A tale, not a count | It looks a little like the English count, but it means a tale. Say kohnt, through the nose, and do say the t. | a tale
+Le conte est vieux mais génial. = The tale is old but great. = No e on *vieux* or *génial*: *conte* is masculine. *mais* is but.
+Où est le conte de Zoé ? = Where is Zoé’s tale? = French says the tale of Zoé. The t of *conte* is heard.
+Il n’y a pas de conte sur la table. = There’s no tale on the table. = After *pas*, *un* gives way to *de*: *pas de conte*. *sur la table* is on the table.
+Ce conte est plus drôle que le journal. = This tale is funnier than the newspaper. = *ce* is this, for masculine *conte*. *drôle* never changes.
+Je pense que ce conte est très bon. = I think this tale is very good. = *bon* has no e: *conte* is masculine. *je pense que* gives an opinion.
+Hier, Sam *a inventé* un conte pour Zoé. = Yesterday, Sam made up a tale for Zoé. = *inventé* has two nasal sounds: an-vahn-tay, both through the nose.
+Avant, mon père *inventait* un conte chaque soir. = Before, my father used to make up a tale every evening. = *chaque soir* shows a habit. *inventait* ends in eh, as in bed.
+Sam *avait déjà inventé* un conte quand Zoé a demandé. = Sam had already made up a tale when Zoé asked. = *avait inventé* came first. Sam was ready before Zoé asked.
+Un jour, Zoé *inventera* un conte pour Gaston. = One day, Zoé will make up a tale for Gaston. = *inventera* is *inventer* plus -a. The -a sounds like ah.
+@clue Ce conte a cinquante ans. = This tale is fifty years old. = This tale is four years old. = This tale is five years old. = French says has fifty years: *avoir* plus the number. Fifty is old for a book. = Four is *quatre*. Look at the number. = Five is *cinq*, a short word. Look at the length of the number.
+@talk
+Qui est l’auteur du livre ? = Who is the author of the book? = *qui est* asks who it is. *du livre* is *de* plus *le*, of the book. = L’auteur du livre est un professeur de l’école. = The author of the book is a teacher at the school. = *de l’école* is literally of the school. *un professeur* has no e. = l’auteur est …
+Quel est le titre de ton conte ? = What’s the title of your tale? = *quel* matches masculine *titre*. *ton* is your, for one masculine thing. = Mon conte s’appelle Gaston et la plume. = My tale is called Gaston and the Feather. = *s’appelle* is called: literally, it calls itself. = mon conte s’appelle …
+Avant la classe, tu avais déjà lu ce conte ? = Before class, had you already read this tale? = A rising voice makes the question. *avais lu*: *avais* is the *tu* form of the helper. = Oui, j’avais déjà lu ce conte avant la classe. = Yes, I had already read this tale before class. = *j’avais*: *je* shrinks before a vowel. *avais* sounds like *avait*. = oui, j’avais déjà lu … · non, je n’avais pas lu …
+Qu’est-ce que tu inventeras un jour ? = What will you make up one day? = *inventeras* is *inventer* plus -as, for *tu*. The s is silent. = Un jour, j’inventerai un conte pour Gaston. = One day, I will make up a tale for Gaston. = *j’inventerai* ends like the é in café: ay. = un jour, j’inventerai …
+@model
+Solid = Hier, Léa a choisi le titre du conte. Quand Sam a ouvert le livre, quelqu’un avait déjà déchiré la dernière page. Un jour, Zoé inventera un conte pour Gaston. = Yesterday, Léa chose the title of the tale. When Sam opened the book, someone had already torn out the last page. One day, Zoé will make up a tale for Gaston.
+@gap
+Quand Léa est arrivée, Zoé ___ déjà déchiré la page. = avait / aura / avaient = *avait déchiré* is the earlier past: it came before *est arrivée*. = *aura* looks ahead, but both moments are over. = *avaient* is for several people. *Zoé* is one person, so *avait*.
+Léa avait déjà ___ le livre quand j’ai fini. = lu / lire / lis = After *avait*, the done form: *lu*. = *lire* is the whole verb. After *avait*, it needs its done form. = *lis* is a present form, for *je* or *tu*. *avait* wants the done form.
+Avant, Max ___ toujours les pages du journal. = déchirait / déchirera / déchire = *avant* and *toujours* point to a habit in the past: *déchirait*. = *déchirera* will tear: it looks ahead, but *avant* looks back. = *déchire* tears, right now. *avant* puts it in the past.
+Dans dix ans, l’auteur ___ un nouveau livre. = écrira / a écrit / écrivait = *dans dix ans* looks ahead, so the simple future: *écrira*. = *a écrit* is a finished past. Ten years from now hasn’t happened yet. = *écrivait* is a past habit. *dans dix ans* points forward.
+@lie
+Léa avait déjà lire le livre quand j’ai fini. = Léa avait déjà lu le livre quand j’ai fini. = Zoé lisait le livre chaque soir. = After *avait*, the verb needs its done form: *lu*, not the whole *lire*. = This one is true French: *avait lu* is the earlier past. = This one is true French: *lisait* is a past habit.
+Léa et Sam avait déjà fini quand Zoé a parlé. = Léa et Sam avaient déjà fini quand Zoé a parlé. = Léa avait déjà fini quand Zoé a parlé. = *Léa et Sam* are two people, so the helper is *avaient*. = This one is true French: *avaient* goes with two people. = This one is true French: *avait* goes with *Léa* alone.
+Le titre est longue. = Le titre est long. = La page est longue. = *titre* is masculine, so *longue* with an e doesn’t fit. = This one is true French: *long* matches *titre*. = This one is true French: *longue* matches *page*.
+@lex
+déchirer | verb | to tear, to rip | Sounds like day-shee-ray. Use it for paper and cloth. | déchire:tear, tears déchiré:torn déchirait:used_to_tear déchirera:will_tear déchirer:to_tear | Je déchire la lettre. = I’m tearing the letter. ; Il a déchiré la page. = He tore the page.
+créer | verb | to create | In the done form créé, both é are said: kray-ay. | crée:create, creates créé:created créait:used_to_create créera:will_create créer:to_create | Je crée un jeu. = I’m creating a game. ; Elle a créé un personnage. = She created a character.
+inventer | verb | to invent, to make up | Think invent. You can invent a tale or a game. | invente:invent, invents inventé:invented inventait:used_to_invent inventera:will_invent inventeras:will_invent inventerai:will_invent inventer:to_invent | J’invente un jeu. = I’m making up a game. ; Il a inventé un conte. = He made up a tale.
+cinquante | number | fifty | Fifty. Do not mix it up with cinq, which is five. | cinquante:fifty | cinquante élèves = fifty students ; Il a cinquante ans. = He is fifty years old.
+@add
+dernier | dernière:last
+important | importante:important
+arriver | arrivé:arrived arrivée:arrived
+choisir | choisi:chosen choisissait:used_to_choose choisira:will_choose
+écrire | écrivait:used_to_write écrira:will_write
