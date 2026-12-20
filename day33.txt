@@ -1,0 +1,95 @@
+@title Posters on every door
+@intro Overnight, posters went up on every door, and now the principal wants a meeting. Somebody signed them all. Find out who sticks, who signs and who publishes.
+@prompt Write to the principal: what you have to do at your school, what you can do there, and what you would like to read in the school newspaper.
+@end Toutes les affiches ont la même signature : une plume ! = All the posters have the same signature: a feather! = *toutes* matches *affiches*: more than one, and feminine. *la même signature* is the very same one.
+@after Gaston studies the feather with great interest and says nothing.
+@next the vote is tomorrow. Who is filling the box?
+@pins 76,36 200,92 200,284 62,334 330,36
+@tool Must and can = To say what is necessary, put *il faut* before a whole verb: *il faut écouter*. To say we must, use *on doit* plus a whole verb. To say we can, use *on peut* plus a whole verb. *on* means we, or people in general, and it takes the same verb ending as *il*. The second verb never changes.
+Il faut écouter les élèves. = You have to listen to the students. = *il faut* plus a whole verb says it is necessary. It never changes, whoever is talking.
+On doit respecter la règle. = We must follow the rule. = *on* is we, but the verb takes the *il* ending: *doit*.
+On peut discuter après la classe. = We can talk after class. = *on peut* is we can. *discuter* stays whole after it.
+@word affiche | une | f | poster, notice | coller | to stick, to glue | A fish on a poster | Picture a poster with a big fish on it. Say ah-feesh, with the ch like sh. | a poster
+L’affiche est grande et rouge. = The poster is big and red. = *grande* has an e for feminine *affiche*. *rouge* ends in e already, so it stays.
+Est-ce que l’affiche est sur la porte ? = Is the poster on the door? = *est-ce que* turns a statement into a question. *sur la porte* is on the door.
+Il n’y a pas d’affiche dans la classe. = There’s no poster in the classroom. = *une affiche* becomes *d’affiche* after *pas*: *de* shrinks before the vowel.
+L’affiche est plus grande que la carte. = The poster is bigger than the map. = *plus grande que*: the e on *grande* matches feminine *affiche*.
+À mon avis, il faut changer l’affiche. = In my opinion, the poster has to be changed. = *il faut* plus the whole verb *changer*. *à mon avis* opens the opinion.
+Je *colle* l’affiche sur la porte. = I stick the poster on the door. = *coller* is to stick or glue. The double l sounds like one l.
+Hier, Léa *a collé* une affiche sur la porte. = Yesterday, Léa stuck a poster on the door. = Helper *a* plus *collé*. *une affiche* is one poster, any poster.
+Avant, nous *collions* toujours les affiches ensemble. = Before, we always used to stick the posters up together. = *avant* and *toujours* say habit. *collions* has the -ions of *nous*.
+Demain, Sam *va coller* les affiches dans la cour. = Tomorrow, Sam is going to stick the posters in the yard. = *va* plus the whole *coller*. The s of *affiches* is silent.
+@clue Il y a des affiches sur toutes les portes. = There are posters on all the doors. = There are no posters on the doors. = There are posters on all the windows. = *toutes les portes*: *toutes* matches *portes*. Posters everywhere. = No posters would be *pas d’affiches*. This sentence has *des*. = Windows are *fenêtres*. Look at the last word.
+@word directeur | un | m | principal, director | écouter | to listen, to listen to | A director in charge | Think director: the boss of the school. Say dee-rek-tur, with the r from your throat. | a principal
+Le directeur est grand et sérieux. = The principal is tall and serious. = No e on *grand* or *sérieux*: it’s a man. For a woman, it’s *la directrice*, with *grande* and *sérieuse*.
+Où est le directeur ce matin ? = Where is the principal this morning? = *où est* is where is. *ce matin* is this morning.
+Il n’y a pas de directeur dans la cour. = There’s no principal in the yard. = *un directeur* becomes *de directeur* after *pas*. Time to run.
+Le directeur est plus calme que les élèves. = The principal is calmer than the students. = *plus calme que*: *calme* never changes, for a man or a woman.
+Je pense qu’il faut écouter le directeur. = I think we have to listen to the principal. = *qu’il faut*: *que* shrinks before *il*. *écouter* stays whole.
+Le directeur *écoute* les élèves. = The principal listens to the students. = *écouter* needs no little word for to: *écouter les élèves*.
+Hier, Zoé *a écouté* le directeur dans la cour. = Yesterday, Zoé listened to the principal in the yard. = Helper *a* plus *écouté*. Say *a écouté* smoothly, with no pause.
+Avant, nous *écoutions* toujours le directeur. = Before, we always used to listen to the principal. = *toujours* plus the imperfect is how things used to be. *écoutions* has the -ions of *nous*.
+Demain, le directeur *va écouter* Gaston. = Tomorrow, the principal is going to listen to Gaston. = *va* plus the whole *écouter*. Gaston will have to honk quietly.
+@clue Le directeur écoute les élèves dans la cour. = The principal listens to the students in the yard. = The principal listens to the students in the classroom. = The principal listens to the teacher in the yard. = *écoute les élèves*: nothing sits between the verb and the students. = Classroom is *classe*. Look at the end of the sentence. = The teacher is *le professeur*. Who is the principal listening to?
+@word réunion | une | f | meeting | organiser | to organize, to hold | A reunion of friends | Think reunion: people coming together. Say ray-oo-nyohn, with the n through your nose. | a meeting
+La réunion est longue mais utile. = The meeting is long but useful. = *longue* has an e for *réunion*. *utile* never changes.
+À quelle heure est la réunion ? = What time is the meeting? = *à quelle heure* is at what time. *quelle* is feminine, because *heure* is.
+Il n’y a pas de réunion demain. = There’s no meeting tomorrow. = *une réunion* becomes *de réunion* after *pas*. *demain* ends the sentence.
+La réunion est moins drôle que le débat. = The meeting is less funny than the debate. = *moins drôle que* is the opposite of *plus drôle que*. *drôle* never changes.
+Je trouve qu’on doit organiser une réunion. = I think we have to hold a meeting. = *qu’on*: *que* shrinks before *on*. *on doit* plus a whole verb.
+Le directeur *organise* la réunion du lundi. = The principal organizes the Monday meeting. = *organiser* is to organize, and also to hold a meeting. *du lundi* is the Monday one.
+Hier, Léa *a organisé* une réunion avec la classe. = Yesterday, Léa organized a meeting with the class. = Helper *a* plus *organisé*. *avec la classe* is with the class.
+Avant, le directeur *organisait* une réunion chaque lundi. = Before, the principal used to hold a meeting every Monday. = *avant* and *chaque lundi* say habit, so *organisait*.
+Demain, nous *allons organiser* la réunion dans la cour. = Tomorrow, we’re going to hold the meeting in the yard. = *allons* plus the whole verb *organiser*.
+@clue La réunion est à huit heures demain. = The meeting is at eight o’clock tomorrow. = The meeting is at ten o’clock tomorrow. = The meeting is at eight o’clock today. = *à huit heures*: you hear the t of *huit* link to *heures*. = Ten is *dix*. Which number do you see? = Today is *aujourd’hui*. Look at the last word.
+@word signature | une | f | signature | signer | to sign | Signature with ny | Think signature: your name written by hand. Say see-nya-tewr, with gn like ny in canyon. | a signature
+La signature est petite et noire. = The signature is small and black. = *petite* and *noire* both get an e, because *signature* is feminine.
+De qui est la signature ? = Whose signature is it? = *de qui* is of whom, so whose. The verb comes before the signature.
+Il n’y a pas de signature sur l’affiche. = There’s no signature on the poster. = *une signature* becomes *de signature* after *pas*. A mystery poster.
+La signature de Sam est plus petite que ma signature. = Sam’s signature is smaller than my signature. = *plus petite que*: *petite* has an e for feminine *signature*. *ma signature* is mine.
+Je pense qu’on peut lire la signature. = I think we can read the signature. = *on peut* is we can. *lire* stays whole.
+Le directeur *signe* la lettre. = The principal signs the letter. = *signer* has gn like ny in canyon. The final -e is silent.
+Hier, Sam *a signé* la lettre avec Léa. = Yesterday, Sam signed the letter with Léa. = Helper *a* plus *signé*. *avec Léa* needs nothing more.
+Avant, mon père *signait* toutes les lettres. = Before, my father used to sign all the letters. = *toutes les lettres*: *toutes* matches *lettres*. *signait* sounds like see-nyeh.
+Demain, Léa *va signer* la lettre. = Tomorrow, Léa is going to sign the letter. = *va* plus the whole verb *signer*.
+@clue Il y a une signature sur chaque affiche. = There’s a signature on every poster. = There’s a signature on only one poster. = There’s no signature on the posters. = *chaque affiche*: every poster, one by one. *chaque* never changes. = *chaque* is every, not just one. Count the signatures. = No signature would be *pas de signature*. This sentence has no *ne … pas*.
+@word journal | un | m | newspaper | publier | to publish | A journal of news | In French, un journal is a newspaper, and also a diary. Say zhoor-nal. The plural is journaux. | a newspaper
+Le journal est vieux mais utile. = The newspaper is old but useful. = *vieux* has no e: *journal* is masculine. *utile* never changes.
+Est-ce que le journal est sur la table ? = Is the newspaper on the table? = *est-ce que* plus a normal sentence. *sur la table* is on the table.
+Il n’y a pas de journal à l’école. = There’s no newspaper at school. = *un journal* becomes *de journal* after *pas*. *à l’école* is at school.
+Le journal est plus long que la lettre. = The newspaper is longer than the letter. = *long* has no e, for masculine *journal*. *que la lettre* is than the letter.
+À mon avis, il faut lire le journal du matin. = In my opinion, you have to read the morning paper. = *il faut* plus the whole *lire*. *du matin* is *de* plus *le*.
+L’école *publie* un journal chaque lundi. = The school publishes a newspaper every Monday. = *publier* is to publish. *chaque lundi* is every Monday.
+Hier, Léa *a publié* le journal avec Sam. = Yesterday, Léa published the newspaper with Sam. = Helper *a* plus *publié*. *publié* ends in é, like *signé*.
+Avant, mon frère *publiait* le journal de l’école. = Before, my brother used to publish the school newspaper. = *avant* says it was a habit, so *publiait*. The ending sounds like eh, as in bed.
+Demain, Léa *va publier* le journal de la classe. = Tomorrow, Léa is going to publish the class newspaper. = *va* plus the whole verb *publier*.
+@clue Le journal parle de Gaston. = The newspaper talks about Gaston. = The newspaper talks to Gaston. = The newspaper is going to talk about Gaston. = *parler de* is to talk about. The goose is front-page news. = To would be *à*. Look at the little word before *Gaston*. = Going to would need *va*. The verb here is just *parle*.
+@talk
+Qu’est-ce qu’il faut faire à l’école ? = What do you have to do at school? = *il faut* is it is necessary. It never changes. = Il faut écouter le professeur. = You have to listen to the teacher. = *il faut* plus the whole verb *écouter*. = il faut … · on doit …
+Qu’est-ce qu’on peut faire après l’école ? = What can we do after school? = *on peut* is we can. *faire* stays whole. = Après l’école, on peut jouer dans le parc. = After school, we can play in the park. = *on peut* plus the whole *jouer*. = on peut … · on peut aller …
+Est-ce que tu écoutes le directeur ? = Do you listen to the principal? = *écoutes* has an s, but you don’t hear it. = Oui, j’écoute le directeur quand il parle. = Yes, I listen to the principal when he talks. = *quand il parle* is when he talks. *quand* joins two sentences. = oui, j’écoute … · non, je n’écoute pas …
+Est-ce qu’on doit signer l’affiche ? = Do we have to sign the poster? = *est-ce qu’on*: *que* shrinks before *on*. = Oui, on doit signer l’affiche. = Yes, we have to sign the poster. = *on doit* plus the whole *signer*. *ne doit pas* would mean must not. = oui, on doit … · non, on ne doit pas …
+@model
+Solid = À mon avis, on doit écouter le directeur. On peut organiser une réunion demain. Hier, Léa a collé une affiche sur la porte, et Sam a signé la lettre. = In my opinion, we must listen to the principal. We can hold a meeting tomorrow. Yesterday, Léa stuck a poster on the door, and Sam signed the letter.
+@gap
+Il faut ___ le directeur. = écouter / écoute / écouté = After *il faut*, the verb stays whole: *écouter*. = *écoute* has an ending. After *il faut*, the verb has none. = *écouté* is a done form. *il faut* needs the whole verb.
+On ___ organiser une réunion. = peut / peuvent / pouvoir = *on* takes the same ending as *il*: *peut*. = *peuvent* is for *ils* and *elles*. *on* follows *il*: *il peut*, *on peut*. = *pouvoir* is the whole verb. Here it needs an ending.
+Hier, Léa ___ une affiche sur la porte. = a collé / colle / coller = *Hier* is over, so helper *a* plus the done form. = *colle* is now. *Hier* needs the past. = *coller* is the whole verb. After *Léa*, it needs a helper.
+Avant, le directeur ___ une réunion chaque lundi. = organisait / organise / organiser = *avant* and *chaque lundi*: a habit in the past, so *organisait*. = *organise* is now. *Avant* looks back. = *organiser* is the whole verb. After *le directeur*, it needs an ending.
+@lie
+Il faut écoutons le directeur. = Il faut écouter le directeur. = Nous écoutons le directeur. = After *il faut*, the verb stays whole: *écouter*. = This one is true French: *il faut écouter*. = This one is true French: *écoutons* goes with *nous*.
+On doivent signer ici. = On doit signer ici. = Les élèves doivent signer ici. = *on* takes the *il* ending: *doit*, not *doivent*. = This one is true French: *on doit*. = This one is true French: *doivent* goes with *les élèves*.
+La signature est petit. = La signature est petite. = Le journal est petit. = *signature* is feminine, so *petite* needs its e. = This one is true French: *petite* matches *signature*. = This one is true French: *petit* matches *journal*.
+@lex
+coller | verb | to stick, to glue | Think collage: sticking things together. The double l sounds like one l. | colle:stick, sticks collé:stuck collions:used_to_stick coller:to_stick | Je colle l’affiche. = I’m sticking up the poster. ; Il a collé la lettre. = He stuck the letter.
+organiser | verb | to organize, to hold | Think organize. It also means to hold an event, like a meeting. | organise:organize, organizes organisé:organized organisait:used_to_organize organiser:to_organize | J’organise une fête. = I’m organizing a party. ; Léa a organisé la réunion. = Léa organized the meeting.
+signer | verb | to sign | The gn sounds like ny in canyon. The final e is silent. | signe:sign, signs signé:signed signait:used_to_sign signer:to_sign | Je signe la lettre. = I’m signing the letter. ; Il a signé la carte. = He signed the card.
+publier | verb | to publish | Think publish. The ending sounds like the é in café. | publie:publish, publishes publié:published publiait:used_to_publish publier:to_publish | Je publie un message. = I’m publishing a message. ; Il a publié le journal. = He published the newspaper.
+il faut | phrase | it is necessary, you have to | Always il faut, whoever is talking. Put a whole verb after it. | il_faut:it_is_necessary | Il faut lire. = You have to read. ; Il faut écouter. = You have to listen.
+on | pronoun | we, people, one | Means we in everyday talk, or people in general. It takes the same verb ending as il. | on | On joue ici. = We play here. ; On peut lire. = You can read.
+devoir | verb | to have to, must | Irregular. On doit is we must, and ils doivent is they must. Put a whole verb after it. | doit:must doivent:must devoir:to_have_to | On doit signer. = We must sign. ; Ils doivent écouter. = They have to listen.
+pouvoir | verb | can, to be able to | Irregular. On peut is we can, and ils peuvent is they can. Put a whole verb after it. | peut:can peuvent:can pouvoir:to_be_able_to | On peut jouer. = We can play. ; Ils peuvent lire. = They can read.
+directrice | noun, f | principal (woman) | The woman’s version of directeur. | directrice | La directrice est ici. = The principal is here. ; une directrice sympa = a nice principal
+journaux | noun, m, plural | newspapers | The plural of journal: al turns into aux. | journaux | Les journaux sont sur la table. = The newspapers are on the table. ; deux journaux = two newspapers
+@add
+écouter | écoutions:used_to_listen

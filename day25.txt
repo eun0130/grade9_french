@@ -1,0 +1,8 @@
+@title Who is the old goose?
+@intro Twenty rounds on everything from Days 21 to 24. Get 16 right and you know who the goose in the old photo is.
+@prompt Write about your childhood: what you used to do, what there was where you lived, and what you did yesterday.
+@end C’était Georgette, la grand-mère de Gaston ! = It was Georgette, Gaston’s grandmother! = *c’était* tells you who it was. *la grand-mère de Gaston* is Gaston’s grandmother: *de* shows whose.
+@after Georgette was the school goose fifty years ago, and she played hockey with the students. Gaston is wearing her old skates.
+@next a gold medal has vanished before the prize-giving. Who took it?
+@lex
+@add

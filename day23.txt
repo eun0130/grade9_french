@@ -1,0 +1,98 @@
+@title Grandma’s village
+@intro Léa shows the old photo to her grandmother. Grandma grew up in the village near the school, and she remembers what it was like.
+@prompt Describe the place where you lived when you were little: what it was like, what there was, and what you used to do there.
+@end Avant, il y avait une oie au village ! = Before, there was a goose in the village! = *il y avait* sets the scene. *avant* says it was long ago, and *au* is *à* plus *le*.
+@after Grandma smiles and says the goose liked bread. Gaston looks at the ceiling.
+@next what happened at the school concert? Turn the page of the album.
+@pins 70,236 100,62 320,80 336,240 205,345
+@tool Setting the scene: était, avait, il y avait, faisait = Four imperfect forms describe how things were. *c’était* is it was, *avait* is had, *il y avait* is there was or there were, and *faisait* is was doing. With the weather, *il faisait* is it was: *il faisait froid* is it was cold. They are the imperfect of *être*, *avoir* and *faire*.
+C’était un grand village. = It was a big village. = *c’était* is *ce* plus *était*. It is the usual way to say what something was like.
+Il y avait un lac près du village. = There was a lake near the village. = *il y avait* is the past of *il y a*, and it never changes, whether there is one lake or ten.
+Il faisait froid et il neigeait. = It was cold and it was snowing. = *il faisait* talks about the weather, like *il fait froid* now. *neigeait* is *neiger* with -ait.
+@word grand-mère | une | f | grandmother | préparer | to prepare, to make | Grand and mother | It is simply grand plus mother. Say grahn-mair, with the first part through your nose. | a grandmother
+Ma grand-mère est gentille et drôle. = My grandmother is kind and funny. = *gentille* has an e, because *grand-mère* is feminine. *drôle* already ends in e.
+Où habite ta grand-mère ? = Where does your grandmother live? = *ta*, because *grand-mère* is feminine. *habite* goes with one person.
+Ma grand-mère n’est pas à la maison. = My grandmother isn’t at home. = *n’est pas* is the sandwich around *est*. *à la maison* is at home.
+Ma grand-mère est plus calme que mon père. = My grandmother is calmer than my father. = *plus … que* compares two people. *calme* never changes.
+Je trouve que ma grand-mère est sympa. = I think my grandmother is great. = *je trouve que* gives your opinion. *sympa* never changes.
+Ma grand-mère *prépare* le souper pour nous. = My grandmother makes supper for us. = *préparer* is to prepare. *pour nous* is for us.
+Hier, ma grand-mère *a préparé* un gâteau. = Yesterday, my grandmother made a cake. = Helper *a* plus *préparé*. *un gâteau* is one whole cake.
+Le dimanche, ma grand-mère *préparait* le souper. = On Sundays, my grandmother used to make supper. = *préparait* has -ait for one person. *le dimanche* means every Sunday, so it is a habit.
+Demain, ma grand-mère *va préparer* du pain. = Tomorrow, my grandmother is going to make bread. = *va* for one person, then the whole *préparer*. *du pain* is some bread.
+@clue La grand-mère de Léa faisait du pain pour l’oie. = Léa’s grandmother used to make bread for the goose. = Léa’s grandmother is going to make bread for the goose. = Léa’s grandmother used to make bread for the dog. = *faisait* is the habit: she did it again and again. And the bread was for a goose! = Going to would need *va*. This verb has no *va*. = A dog is *un chien*. Who is the bread for in the French?
+@word village | un | m | village | habiter | to live | Same word, French sound | Village is the same word as English. Say vee-lahzh, with the stress at the end. | a village
+Le village est petit et calme. = The village is small and quiet. = *petit* and *calme* match *village*. *petit* has no e, because *village* is masculine.
+Est-ce que le village est loin d’ici ? = Is the village far from here? = *loin d’ici* is far from here. *d’* is *de* before a vowel.
+Il n’y a pas de magasin dans le village. = There’s no shop in the village. = *pas de magasin*: *un magasin* loses its *un* after *pas*.
+Le village est moins grand que la ville. = The village is smaller than the city. = *moins grand que* is less big than. *grand* has no e for *village*.
+Je trouve que le village est très joli. = I think the village is very pretty. = *joli* has no e, because *village* is masculine. *très* makes it stronger.
+Ma grand-mère *habite* dans un petit village. = My grandmother lives in a small village. = *habite* has a silent h and a silent e. *dans un village* is in a village.
+Mon père *a habité* dans ce village pendant dix ans. = My father lived in this village for ten years. = *a habité* is a finished period. *pendant dix ans* is for ten years.
+Avant, mes amis *habitaient* dans le village. = Before, my friends used to live in the village. = *habitaient* goes with *mes amis*, and its last letters -ent are silent. It sounds just like *habitait*.
+Léa *va habiter* au village avec sa famille. = Léa is going to live in the village with her family. = *va* for Léa, then the whole *habiter*. *au village* is *à* plus *le*.
+@clue Il y avait une oie dans le village. = There was a goose in the village. = There is a goose in the village. = There was a dog in the village. = *il y avait* looks back: the goose was there, long ago. = *il y a* is now. Look at the middle word: *avait*. = A dog is *un chien*. Which animal does the French name?
+@word champ | un | m | field | traverser | to cross | Champ sounds like shahn | The letters ch sound like sh, and amp is just a nasal ahn. Say shahn, and the p stays silent. | a field
+Le champ est grand et vert. = The field is big and green. = No e on *grand* or *vert*, because *champ* is masculine.
+Est-ce que le champ est près du village ? = Is the field near the village? = *près du village* is near the village. *du* is *de* plus *le*.
+Il n’y a pas de maison dans le champ. = There’s no house in the field. = *pas de maison*: *une maison* loses its *une* after *pas*.
+Le champ est plus grand que le parc. = The field is bigger than the park. = *plus grand que* is bigger than. No e on *grand*, for two masculine words.
+Je pense que le champ est beau en hiver. = I think the field is beautiful in winter. = *beau* is the masculine form. *en hiver* is in winter.
+Max *traverse* le champ avec Zoé. = Max crosses the field with Zoé. = *traverser* already means to cross, so the field comes straight after it.
+Hier, nous *avons traversé* le champ à pied. = Yesterday, we crossed the field on foot. = *avons* goes with *nous*. *à pied* is on foot.
+Chaque matin, ils *traversaient* le champ. = Every morning, they used to cross the field. = *traversaient* goes with *ils*, and its last letters -ent are silent. *chaque matin* makes it a habit.
+Demain, Léa *va traverser* le champ avec Gaston. = Tomorrow, Léa is going to cross the field with Gaston. = *va* for Léa, then the whole *traverser*.
+@clue Il faisait froid dans le champ. = It was cold in the field. = It is cold in the field. = It was hot in the field. = *faisait froid* describes the weather back then. Brr. = *il fait* is now. Look at the ending of the verb. = Hot is *chaud*. Which word do you see?
+@word cheval | un | m | horse | promener | to walk, to take for a walk | A chevalier’s horse | A chevalier is a knight, and he rides a cheval. Say shuh-val: the first e is very short. | a horse
+Le cheval est grand et noir. = The horse is big and black. = *grand* and *noir* have no e, because *cheval* is masculine.
+Comment s’appelle le cheval ? = What is the horse called? = *comment s’appelle* is what is it called. *le cheval* comes at the end.
+Le cheval n’est pas dans le champ. = The horse isn’t in the field. = *n’est pas* wraps around *est*. Nothing turns into *de* here, because *le cheval* is the subject.
+Le cheval est plus rapide que le chien. = The horse is faster than the dog. = *plus rapide que* is faster than. *rapide* already ends in e.
+Je pense que le cheval est très gentil. = I think the horse is very kind. = *gentil* has no e, because *cheval* is masculine.
+Zoé *promène* le cheval avec Léa. = Zoé walks the horse with Léa. = *promener* is to take for a walk. It gets an accent in *promène*, but not in *promenons*.
+Hier, mon père *a promené* le cheval. = Yesterday, my father walked the horse. = *a promené*: here the é sounds like ay. The thing walked comes straight after.
+Chaque matin, ma grand-mère *promenait* le cheval. = Every morning, my grandmother used to walk the horse. = *promenait* has -ait for one person, with no accent. *chaque matin* repeats, so it is a habit.
+Demain, nous *allons promener* le cheval. = Tomorrow, we’re going to walk the horse. = *allons* goes with *nous*, then the whole *promener*.
+@clue Le cheval était près de l’oie. = The horse was near the goose. = The horse is near the goose. = The horse was far from the goose. = *était* looks back, and *près de* is near. The goose had a horse for a neighbour. = *est* would be now. Look at the ending of the verb. = Far is *loin*. Which word do you see?
+@word lac | un | m | lake | pêcher | to fish | A lake like a lagoon | Think of a lagoon: calm water. Say lak, like English lack. | a lake
+Le lac est grand et bleu. = The lake is big and blue. = No e on *grand* or *bleu*, because *lac* is masculine.
+Est-ce que le lac est loin du village ? = Is the lake far from the village? = *loin du village* is far from the village. *du* is *de* plus *le*.
+Il n’y a pas de bateau sur le lac. = There’s no boat on the lake. = *pas de bateau*: *un bateau* loses its *un* after *pas*.
+Le lac est plus long que le pont. = The lake is longer than the bridge. = *plus long que* is longer than. *long* has no e for *lac*.
+Je trouve que le lac est parfait pour glisser. = I think the lake is perfect for gliding. = *pour glisser* is for gliding. *parfait* has no e, because *lac* is masculine.
+Mon père *pêche* au bord du lac. = My father fishes at the edge of the lake. = *pêche* sounds like pesh, with an open e. *au bord du lac* is at the lakeside.
+Hier, Sam *a pêché* un poisson dans le lac. = Yesterday, Sam caught a fish in the lake. = *pêcher un poisson* is to catch a fish. In *a pêché* the é sounds like ay.
+Chaque samedi, mon père *pêchait* sur le lac. = Every Saturday, my father used to fish on the lake. = *pêchait* has -ait for one person. *chaque samedi* makes it a habit.
+Demain, nous *allons pêcher* sur le lac. = Tomorrow, we’re going to fish on the lake. = *allons* goes with *nous*, then the whole *pêcher*.
+@clue Il y avait de la glace sur le lac. = There was ice on the lake. = There is ice on the lake. = There was no ice on the lake. = *il y avait de la glace*: some ice, back then. *sur le lac* is on the lake. = *il y a* is now. Look at the middle word: *avait*. = No ice would be *pas de glace*. This sentence has no *ne … pas*.
+@talk
+Comment était ton village ? = What was your village like? = *était* asks how things were. The answer takes *était* too. = Mon village était petit et calme. = My village was small and quiet. = *village* is masculine, so *petit* has no e. = mon village était …
+Qu’est-ce qu’il y avait dans le champ ? = What was in the field? = *il y avait* is the past of *il y a*. = Il y avait un cheval et des vaches. = There was a horse and some cows. = *il y avait* stays the same for one thing and for many. = il y avait … et …
+Quel temps faisait-il hier ? = What was the weather like yesterday? = *faisait-il* is *il faisait* turned around. = Il faisait froid et il neigeait. = It was cold and it was snowing. = *il faisait* for the weather, *il neigeait* for the snow. = il faisait … · il neigeait
+Qu’est-ce que ta grand-mère préparait le dimanche ? = What did your grandmother use to make on Sundays? = *préparait* has -ait for one person. = Elle préparait du pain et un gâteau. = She used to make bread and a cake. = *elle préparait*: the ending is -ait, like *il*. *du pain* is some bread. = elle préparait …
+@model
+Solid = Quand j’étais petit, il y avait un grand champ près de ma maison. Il faisait froid en hiver et le lac était blanc. Hier, nous avons promené le cheval. Demain, mon père va pêcher sur le lac. = When I was little, there was a big field near my house. It was cold in winter and the lake was white. Yesterday, we walked the horse. Tomorrow, my father is going to fish on the lake.
+@gap
+Avant, il ___ un lac près du village. = y avait / y a / y avaient = *avant* looks back, so it is *il y avait*. = *il y a* is now. *avant* needs the past. = *il y avait* never changes, even for many things.
+Avant, il ___ très froid en hiver. = faisait / fait / faisais = *il faisait* describes the weather back then. = *fait* is now. *avant* looks back. = *faisais* goes with *je* or *tu*, not with *il*.
+Avant, c’___ un village calme. = était / est / étaient = *c’était* says what it was like. = *c’est* is now. *avant* looks back. = *étaient* is for more than one. *un village* is one.
+Quand j’étais petit, ma grand-mère ___ le souper. = préparait / prépare / préparaient = *quand j’étais petit* looks back, and *ma grand-mère* is one person. = *prépare* is now, but the sentence is about long ago. = *préparaient* is for more than one person. Here it is one grandmother.
+@lie
+Il y avaient un champ près du lac. = Il y avait un champ près du lac. = Il y avait des plumes dans le champ. = *il y avait* never changes. It is not *avaient*. = This one is true French: *il y avait* with one field. = This one is true French: *il y avait* even with many feathers.
+Ma grand-mère était gentil. = Ma grand-mère était gentille. = Mon père était gentil. = *grand-mère* is feminine, so it is *gentille*. = This one is true French: *gentille* matches *grand-mère*. = This one is true French: *gentil* matches *mon père*.
+Les élèves traversait le champ. = Les élèves traversaient le champ. = Gaston traversait le champ. = *les élèves* is more than one, so the ending is *-aient*. = This one is true French: *traversaient* goes with *les élèves*. = This one is true French: *traversait* goes with *Gaston*.
+@lex
+pêcher | verb | to fish | The ê sounds like the e in bed: pesh. You fish a fish: pêcher un poisson. | pêche:fish, fishes pêché:fished pêchait:used_to_fish pêcher:to_fish | Je pêche sur le lac. = I fish on the lake. ; Il a pêché hier. = He fished yesterday.
+poisson | noun, m | fish | The word for the animal and for the food. Say pwah-sohn, through your nose at the end. | poisson | un poisson rouge = a goldfish ; Il y a un poisson ici. = There’s a fish here.
+bateau | noun, m | boat | The eau is the same as in cadeau: the sound oh. | bateau | un bateau blanc = a white boat ; Le bateau est sur le lac. = The boat is on the lake.
+temps | noun, m | weather, time | The s is silent: say tahn. Quel temps fait-il? is what is the weather like? | temps | Quel temps fait-il ? = What’s the weather like? ; Il a du temps. = He has time.
+dimanche | noun, m | Sunday | Like lundi and samedi, a day of the week with no capital letter. Le dimanche is on Sundays. | dimanche | le dimanche = on Sundays ; Dimanche, je dors. = On Sunday, I sleep.
+bord | noun, m | edge, side | Au bord du lac is at the edge of the lake. The d is silent. | bord | au bord du lac = at the edge of the lake ; le bord de la table = the edge of the table
+vache | noun, f | cow | Say vash. It is a feminine word: une vache. | vache vaches | une vache blanche = a white cow ; Il y a des vaches dans le champ. = There are cows in the field.
+gâteau | noun, m | cake | The circumflex hides a lost s. Say gah-toh. | gâteau | un grand gâteau = a big cake ; Le gâteau est délicieux. = The cake is delicious.
+promener | verb | to walk, to take for a walk | You take a horse or a dog out for a walk. In il promène the e gets an accent; in nous promenons it does not. | promène:walk promené:walked promenait:used_to_walk promenons:walk promener:to_walk | Je promène le chien. = I walk the dog. ; Elle a promené son cheval. = She walked her horse.
+@add
+faire | faisait:was_doing
+neiger | neigeait:was_snowing
+habiter | habitait:used_to_live habitaient:used_to_live
+préparer | préparait:used_to_make
+traverser | traversait:used_to_cross traversaient:used_to_cross

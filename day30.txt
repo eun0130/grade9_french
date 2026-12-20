@@ -1,0 +1,7 @@
+@title Who took the gold medal?
+@intro Twenty rounds on everything from Days 26 to 29. Get 16 right and the thief is caught.
+@prompt Write about two animals you know: how they look, which one is better at something, which one has more of something, and what you are going to do tomorrow.
+@end La pie a pris la médaille d’or pour son nid ! = The magpie took the gold medal for her nest! = *a pris* is the snapshot of *prendre*. You can’t eat this *pie*: in French, it’s a bird, a magpie.
+@lex
+pie | noun, f | magpie | A black and white bird. In stories it loves shiny things. In English you eat a pie, but in French une pie is a bird. | pie pies | Une pie est noire et blanche. = A magpie is black and white. ; La pie a un nid dans l’arbre. = The magpie has a nest in the tree.
+@add

@@ -1,0 +1,95 @@
+@title The old school album
+@intro Léa finds an old album in the school library. One photo shows a goose that looks just like Gaston. Open the album with her and look closely.
+@prompt Tell the inspector about your childhood: what you used to do, what you did yesterday, and what you are going to do tomorrow.
+@end Il y a une oie comme Gaston dans l’album ! = There’s a goose like Gaston in the album! = *il y a* says it is there, and *comme* means like. *dans l’album* is inside it.
+@after Gaston looks at the photo for a long time, then looks away very fast.
+@next what did the old goose play with? Look in the toy cupboard.
+@pins 70,310 322,205 74,70 330,76 202,214
+@tool The imperfect: how things used to be = French has a past tense for habits and for how things were. It is called the imperfect. Start with *nous jouons*, drop -ons, and add -ais for *je* and *tu*, or -ait for *il* and *elle*. So *je jouais* means I used to play. Use it for what happened again and again, not for one single event.
+Avant, je jouais au hockey. = Before, I used to play hockey. = *jouais* is *jouer* with the ending -ais. *avant* tells you it was a habit.
+Tu jouais souvent avec Zoé. = You used to play with Zoé often. = With *tu* the ending is -ais again, and it sounds just like *je jouais*. *souvent* fits a habit.
+Léa jouait toujours dans la cour. = Léa always used to play in the yard. = For Léa the ending is -ait, but you hear no difference. *toujours* is a habit word.
+@word album | un | m | album | ouvrir | to open | Same word, new sound | Album looks like English, but say al-bom, with a short o at the end. | an album
+L’album est vieux et lourd. = The album is old and heavy. = *vieux* and *lourd* have no e, because *album* is masculine. The *l’* hides that, so remember it.
+Est-ce que l’album est dans la bibliothèque ? = Is the album in the library? = *est-ce que* turns a statement into a question without changing the word order.
+Il n’y a pas d’album sur la table. = There’s no album on the table. = After *pas*, *un album* loses its *un*, and *de* shrinks to *d’* before the vowel.
+L’album est plus lourd que le livre. = The album is heavier than the book. = *plus … que* compares two things. Neither masculine word needs an e.
+Je trouve que l’album est génial. = I think the album is great. = *génial* has no e here, because *album* is masculine. *je trouve que* gives your opinion.
+Léa *ouvre* l’album avec Zoé. = Léa opens the album with Zoé. = *ouvrir* ends in -ir, but *ouvre* is built like an -er verb: just an e for Léa.
+Hier, Zoé *a ouvert* l’album à la bibliothèque. = Yesterday, Zoé opened the album at the library. = Helper *a* plus *ouvert*. This done form is irregular, so learn it as one piece.
+Avant, mon père *ouvrait* l’album chaque soir. = Before, my father used to open the album every evening. = *ouvrait* has the ending -ait for *mon père*. *avant* and *chaque soir* both say habit.
+Demain, nous *allons ouvrir* l’album ensemble. = Tomorrow, we’re going to open the album together. = *allons* goes with *nous*, then the whole verb. *ensemble* sits at the end.
+@clue Il y a une oie dans l’album. = There’s a goose in the album. = There’s no goose in the album. = A goose is opening the album. = *il y a une oie* means a goose is there, and *dans l’album* means inside it. = No goose would be *pas d’oie*. This sentence has no *ne … pas*. = Opening is *ouvre*. The only verb here is *il y a*.
+@word dessin | un | m | drawing | dessiner | to draw | Cousin of design | Think of design: a dessin is a drawing. Say day-san, with the last part through your nose. | a drawing
+Le dessin est joli et grand. = The drawing is pretty and big. = *joli* and *grand* have no e, because *dessin* is masculine.
+Où est le dessin de Zoé ? = Where is Zoé’s drawing? = *où* comes first, then *est*. *de Zoé* shows who it belongs to.
+Zoé n’a pas de dessin aujourd’hui. = Zoé has no drawing today. = *n’a pas* is around *a*. After it, *un dessin* becomes *de dessin*.
+Le dessin est plus drôle que la photo. = The drawing is funnier than the photo. = *drôle* already ends in e, so it fits both *dessin* and *photo*.
+Je pense que le dessin est très beau. = I think the drawing is very beautiful. = *très* makes *beau* stronger. *beau* is the form for a masculine word.
+Zoé *dessine* un chien dans l’album. = Zoé draws a dog in the album. = You can see *dessin* inside *dessine*: the verb is the drawing turned into action.
+Hier, j’*ai dessiné* une oie avec Léa. = Yesterday, I drew a goose with Léa. = *j’ai* plus *dessiné*, which sounds like *dessiner*. *avec Léa* needs nothing more.
+Avant, Zoé *dessinait* tous les jours. = Before, Zoé used to draw every day. = *dessinait* has -ait for Zoé. *tous les jours* means every day, so it is a habit.
+Demain, Zoé *va dessiner* Gaston. = Tomorrow, Zoé is going to draw Gaston. = *va* for Zoé, then the whole *dessiner*. Gaston will have to pose.
+@clue Zoé a dessiné une oie. = Zoé drew a goose. = Zoé is going to draw a goose. = Zoé drew a dog. = *a dessiné* is over: the drawing exists already. = Going to would need *va*. Look at the helper before *dessiné*. = A dog is *un chien*. Which animal does the French name?
+@word danse | une | f | dance, dancing | danser | to dance | Dance with an s | Dance turns into danse, with an s. The an is through your nose: dahnss. | a dance
+La danse est facile et drôle. = The dance is easy and funny. = Both describing words already end in e, so a feminine word like *danse* changes nothing.
+Est-ce que tu aimes la danse ? = Do you like dancing? = French uses *la* before something you like in general: *j’aime la danse*.
+Il n’y a pas de danse à l’école. = There’s no dancing at school. = *une danse* loses its *une* after *pas*. *à l’école* is at school.
+La danse est moins difficile que le hockey. = Dancing is less difficult than hockey. = *moins* turns *plus* around. The hockey players might disagree.
+Je trouve que la danse est sympa le samedi. = I think dancing is fun on Saturdays. = *le samedi* means every Saturday. *sympa* never changes.
+Nous *dansons* dans la cour. = We dance in the yard. = *nous* ends in -ons. Both the an and the on are through your nose: dahn-sohn.
+Hier, Léa *a dansé* avec Sam à la fête. = Yesterday, Léa danced with Sam at the party. = *a dansé*, and the é sounds like ay. *à la fête* is at the party.
+Avant, Léa *dansait* chaque samedi. = Before, Léa used to dance every Saturday. = *dansait* has -ait for Léa. *chaque samedi* repeats, so it is a habit.
+Demain, je *vais danser* avec ma sœur. = Tomorrow, I’m going to dance with my sister. = *vais* goes with *je*, then the whole *danser*.
+@clue Sur la photo, l’oie dansait. = In the photo, the goose was dancing. = In the photo, the goose is dancing. = In the photo, the goose is going to dance. = *dansait* sets a scene from the past. The photo is old, so the dance is old too. = Dancing right now would use a different ending. Compare the end of *dansait*. = Going to would need *va*. This sentence has no *va*.
+@word chanson | une | f | song | chanter | to sing | Starts with a hush | Chanson starts with the sound sh, like a quiet shh. Say shahn-sohn, with both ends through your nose. | a song
+La chanson est belle et longue. = The song is beautiful and long. = *belle* and *longue* both take the feminine form, because *chanson* is feminine.
+Comment s’appelle la chanson ? = What is the song called? = *comment s’appelle* is what is it called. *la chanson* comes at the end.
+Je n’aime pas la chanson du chauffeur. = I don’t like the driver’s song. = *n’aime pas* is the sandwich around *aime*. *du chauffeur* is *de* plus *le*: of the driver.
+La chanson est plus courte que l’histoire. = The song is shorter than the story. = *courte* has an e for *chanson*. *l’histoire* comes after *que*.
+Je pense que la chanson est très jolie. = I think the song is very pretty. = *jolie* has an e, because *chanson* is feminine. It sounds the same as *joli*.
+Zoé *chante* dans la cuisine. = Zoé sings in the kitchen. = *chante* starts with the same sound as *chanson*: shahn.
+Hier soir, Zoé *a chanté* avec Max. = Last night, Zoé sang with Max. = *a chanté*, and the é sounds like ay. Max joined in, whether he can sing or not.
+Avant, mon père *chantait* dans la voiture. = Before, my father used to sing in the car. = *chantait* has -ait for *mon père*. *dans la voiture* is where it always happened.
+Demain, nous *allons chanter* à l’école. = Tomorrow, we’re going to sing at school. = *allons* for *nous*, then the whole *chanter*.
+@clue La chanson parle d’une oie. = The song is about a goose. = The song is about a dog. = The goose sings the song. = *parle de* means is about, and *d’une oie* is *de* shrinking before *une*. = A dog is *un chien*. Which animal do you hear in the French? = Singing is *chante*. The verb here is *parle*.
+@word enfance | une | f | childhood | grandir | to grow up | Cousin of infancy | English infancy is a close cousin. Say ahn-fahnss, with both parts through your nose. | a childhood
+L’enfance est belle et calme. = Childhood is beautiful and calm. = *belle* has ll and an e, because *enfance* is feminine. *calme* never changes.
+Comment était ton enfance ? = What was your childhood like? = *était* looks back at how things were. It is *ton*, not *ta*, because *enfance* starts with a vowel sound.
+Je n’ai pas de photo de mon enfance. = I don’t have a photo of my childhood. = *pas de photo*: *une photo* loses its *une*. *de mon enfance* is of my childhood.
+Pour moi, l’enfance est moins difficile que l’école. = For me, childhood is less difficult than school. = *pour moi* means for me, a good way to start an opinion.
+Je trouve que l’enfance est trop courte. = I think childhood is too short. = *trop* is too. *courte* has an e for *enfance*.
+Zoé *grandit* chaque jour. = Zoé grows up every day. = *grandir* works like *finir*: the present ends in -it, and the t is silent.
+Mon père *a grandi* dans une petite maison. = My father grew up in a small house. = *a grandi*: helper *a* plus *grandi*. *petite* has an e for *maison*.
+Quand j’étais petit, je *grandissais* très vite. = When I was little, I grew very fast. = *grandissais* adds -iss- before the ending. *quand j’étais petit* sets the scene.
+Zoé *va grandir* avec Gaston. = Zoé is going to grow up with Gaston. = *va* for Zoé, then the whole *grandir*.
+@clue L’oie a grandi à l’école. = The goose grew up at the school. = The goose is going to grow up at the school. = The goose grew up in the garden. = *a grandi* is done: the goose grew up there. *à l’école* is at school. = Going to would need *va*. Look at the helper before *grandi*. = A garden is *un jardin*. Which place does the French name?
+@talk
+Comment était ton enfance ? = What was your childhood like? = *était* asks how things were. Answer in the same tense. = Mon enfance était calme et drôle. = My childhood was calm and funny. = *calme* and *drôle* already end in e, so they fit a feminine word. = mon enfance était …
+Qu’est-ce que tu dessinais avant ? = What did you use to draw before? = *tu dessinais* sounds exactly like *je dessinais*. = Avant, je dessinais des chiens. = Before, I used to draw dogs. = *je dessinais* with the ending -ais. *des chiens* is more than one dog. = avant, je dessinais …
+Est-ce que tu chantes à l’école ? = Do you sing at school? = *chantes* with *tu* sounds just like *chante*. = Oui, je chante avec mes amis. = Yes, I sing with my friends. = *mes amis*: *mes*, because it is more than one friend. = oui, je chante … · non, je ne chante pas
+Aimes-tu danser ? = Do you like to dance? = *aimer* plus a whole verb: the second verb stays as it is. = Oui, j’aime danser avec ma sœur. = Yes, I like dancing with my sister. = *j’aime danser*: two verbs in a row, and the second one never changes. = oui, j’aime … · non, je n’aime pas …
+@model
+Solid = Quand j’étais enfant, je dessinais chaque jour. Avant, ma sœur chantait dans la cuisine. Hier, nous avons ouvert l’album. Demain, je vais danser à la fête. = When I was a child, I drew every day. Before, my sister used to sing in the kitchen. Yesterday, we opened the album. Tomorrow, I’m going to dance at the party.
+@gap
+Avant, Zoé ___ chaque jour. = dessinait / dessine / a dessiné = *avant* and *chaque jour* say it happened again and again, so use -ait. = *dessine* is for now. *avant* points to the past. = *a dessiné* is for one finished event. *chaque jour* repeats.
+Hier, j’___ l’album. = ai ouvert / ouvrais / ouvre = *hier* is one day that is over, so *ai* plus the done form *ouvert*. = *ouvrais* is for habits. One *hier* is a single event. = *ouvre* is now. *hier* needs the past.
+Quand j’___ petit, je chantais. = étais / était / suis = *je* takes -ais: *j’étais*. This is the same ending as in *je jouais*. = *était* goes with il or elle. With *je*, it is *j’étais*. = *suis* is now, but *quand j’étais petit* looks back.
+Léa ___ avec Gaston aujourd’hui. = danse / dansait / dansais = *aujourd’hui* is now, and *Léa* is one person: *danse*. = *dansait* looks back at a habit. *aujourd’hui* is today. = *dansais* goes with *je* or *tu*, not with Léa.
+@lie
+Avant, je chantait dans la voiture. = Avant, je chantais dans la voiture. = Mon père chantait dans la voiture. = With *je* the ending is -ais, not -ait. = This one is true French: *je chantais* has -ais. = This one is true French: *chantait* goes with *mon père*.
+Zoé dessinais tous les jours. = Zoé dessinait tous les jours. = Tu dessinais tous les jours. = With Zoé the ending is -ait: *dessinait*. = This one is true French: *Zoé* plus *dessinait*. = This one is true French: *tu* takes -ais.
+La album est lourd. = L’album est lourd. = Le dessin est joli. = *album* is masculine, so it is *l’album*, never *la album*. = This one is true French: *l’album* and *lourd* match. = This one is true French: *le dessin* and *joli* match.
+@lex
+dessiner | verb | to draw | Think design. The drawing is the dessin, and dessiner is the action. | dessine:draw, draws dessiné:drew dessinais:used_to_draw dessinait:used_to_draw dessiner:to_draw | Je dessine un chien. = I’m drawing a dog. ; Il a dessiné une oie. = He drew a goose.
+danser | verb | to dance | Same shape as English dance. The noun la danse and the verb il danse look the same. The an is through your nose. | dansons:dance dansé:danced dansait:used_to_dance danser:to_dance | Je danse avec Léa. = I dance with Léa. ; Elle a dansé à la fête. = She danced at the party.
+chanter | verb | to sing | Starts like chanson. The ch sounds like sh. | chante:sing, sings chantes:sing chanté:sang chantais:used_to_sing chantait:used_to_sing chanter:to_sing | Je chante à l’école. = I sing at school. ; Il a chanté hier soir. = He sang last night.
+grandir | verb | to grow up, to grow | Works like finir. In the present the t is silent: il grandit. | grandit:grows grandi:grew_up grandissais:was_growing grandir:to_grow | Zoé grandit vite. = Zoé is growing fast. ; Il a grandi ici. = He grew up here.
+comme | preposition | like, as | It means like in a comparison: une oie comme Gaston. | comme | un chien comme Max = a dog like Max ; Il est grand comme son père. = He’s tall like his father.
+vite | adverb | fast, quickly | It never changes. Say veet. | vite | Je mange vite. = I eat fast. ; Elle grandit vite. = She grows fast.
+enfant | noun, m or f | child | The same word for a boy or a girl. Say ahn-fahn, with both parts through your nose. | enfant enfants | un enfant sympa = a nice child ; Zoé est une enfant drôle. = Zoé is a funny child.
+facile | adjective | easy | The opposite of difficile. It already ends in e, so it never changes. | facile | Le cours est facile. = The class is easy. ; une danse facile = an easy dance
+@add
+ouvrir | ouvrait:used_to_open
+être | étais:was
+jouer | jouais:used_to_play

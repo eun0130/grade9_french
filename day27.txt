@@ -1,0 +1,94 @@
+@title The big day of the contest
+@intro The contest has started in the yard. There is a judge with a whistle, a noisy crowd, a race and the shiny gold medal. Then something goes wrong.
+@prompt Describe a contest or a race you know: who is the best, how loud the crowd is, and who is going to win next time.
+@end La médaille d’or a disparu pendant la course ! = The gold medal disappeared during the race! = *a disparu* is the snapshot: poof, gone. *pendant la course* is during the race.
+@after The judge checks his pockets twice, then a third time, just to be sure.
+@next the detectives check hands, wings and noses.
+@pins 70,34 184,204 226,144 334,396 66,278
+@tool The most: le plus, la plus, les plus = To say the biggest or the fastest, put *le plus*, *la plus* or *les plus* in front of the describing word: *le plus rapide* is the fastest. Pick *le*, *la* or *les* to match the thing you talk about, and the describing word matches too. After that, *de* tells you where: *de la classe* means in the class.
+Léa est la plus rapide de la classe. = Léa is the fastest in the class. = *la plus* for a girl, and *de la classe* means in the class: French says *de*, not *dans*.
+Sam est le plus grand de l’école. = Sam is the tallest in the school. = *le plus* for a boy. *grand* has no e. *de l’école* is *de* plus *l’école*.
+Les oies sont les plus drôles de la ville. = Geese are the funniest in town. = *les plus* for more than one, and *drôles* takes an s.
+@word concours | un | m | contest, competition | participer | to take part | A concourse for a contest | Picture a huge concourse full of runners. Say kohn-koor, with the first part through your nose and the s silent. | a contest
+Le concours est long et difficile. = The contest is long and difficult. = *long* has no e, because *concours* is masculine. *difficile* never changes.
+À quelle heure est le concours ? = What time is the contest? = *à quelle heure* is at what time. *quelle* has an e because *heure* is feminine.
+Il n’y a pas de concours le lundi. = There is no contest on Mondays. = *il y a* sits inside *ne … pas*: *il n’y a pas de*. *le lundi* means every Monday.
+Le concours est moins long que le cours de maths. = The contest is shorter than the maths class. = *moins long que*: less long than. *cours* and *concours* end the same, and the s is silent in both.
+Je pense que ce concours est le plus drôle de l’école. = I think this contest is the funniest in the school. = *le plus* for a masculine thing. *ce* goes with *concours*.
+Zoé *participe* au concours. = Zoé takes part in the contest. = French says *participer à*, where English says in. *à* plus *le* melts into *au*.
+Hier, Sam *a participé* au concours avec Max. = Yesterday, Sam took part in the contest with Max. = Helper *a* plus *participé*. *avec Max* needs nothing else.
+Avant, nous *participions* toujours au concours. = Before, we always took part in the contest. = *participions* is the *nous* form of the imperfect. *toujours* shows a habit.
+Demain, mon frère *va participer* au concours. = Tomorrow, my brother is going to take part in the contest. = *va* changes, *participer* stays whole.
+@clue Le concours est dans la cour. = The contest is in the yard. = The contest is in the classroom. = The contest is in the park. = *dans la cour*: the contest is outside, in the school yard. Remember: *cour* is not *cours*. = The classroom is *la classe*. Look at the last word of the French. = The park is *le parc*. This sentence says *cour*, the yard.
+@word médaille | une | f | medal | gagner | to win | Medal’s French twin | Medal and médaille are twins. Say may-dye: the letters ill sound like a y, and the é sounds like ay. | a medal
+La médaille d’or est ronde et lourde. = The gold medal is round and heavy. = *ronde* and *lourde* take an e, because *médaille* is feminine. *d’or* means of gold.
+Où est la médaille d’or ? = Where is the gold medal? = *où* comes first. *la médaille d’or* is the medal of gold.
+La médaille n’est pas dans mon sac. = The medal isn’t in my bag. = *n’est pas* wraps *est*. *mon sac*, because *sac* is masculine.
+La médaille d’or est plus lourde que la médaille d’argent. = The gold medal is heavier than the silver medal. = *argent* is silver here, as well as money. *plus lourde* has an e for *médaille*.
+Je pense que la médaille d’or est la plus belle. = I think the gold medal is the most beautiful. = *la plus belle*: *la* and *belle* both match *médaille*. Today’s tool again.
+Léa *gagne* la médaille d’or. = Léa wins the gold medal. = *gagner* is a regular -er verb. The e at the end of *gagne* is silent.
+Hier, mon équipe *a gagné* la médaille d’argent. = Yesterday, my team won the silver medal. = Helper *a* plus *gagné*. *d’argent* is of silver.
+Avant, mon père *gagnait* toujours le concours. = Before, my father always won the contest. = *toujours* shows a habit, so *gagnait*. *le concours* needs no little word.
+Demain, Léa *va gagner* la médaille. = Tomorrow, Léa is going to win the medal. = *va gagner*: only *va* changes. Léa is very sure.
+@clue La médaille d’or est sur la table. = The gold medal is on the table. = The gold medal is under the table. = The gold medal is in the bag. = *sur la table*: it was out in the open, where everybody could see it. = Under is *sous*. This sentence has *sur*, on. = In is *dans*. Look at the little word before *la table*.
+@word juge | un | m | judge | décider | to decide | The judge says zhewzh | Judge and juge are twins. Say zhewzh: the zh is like the s in measure, and the u needs round lips. | a judge
+Le juge est grand et il a un sifflet. = The judge is tall and has a whistle. = *grand* has no e, because *juge* is masculine. *il a* is he has.
+Qui est le juge du concours ? = Who is the judge of the contest? = *du concours* is *de* plus *le*: of the contest.
+Le juge n’a pas la médaille d’or. = The judge doesn’t have the gold medal. = After *pas*, *un* and *une* become *de*, but *la* stays *la*. *n’a*: *ne* shrinks.
+Le juge est moins rapide que les élèves. = The judge is slower than the students. = *moins rapide que*: the judge comes first, so he is the slow one.
+Je pense que le juge est le plus sympa de l’école. = I think the judge is the nicest in the school. = *le plus sympa*: *le* for a man, and *sympa* never changes.
+Le juge *décide* vite. = The judge decides quickly. = *décider* is a regular -er verb. *vite* means quickly, and it comes after the verb.
+Hier, le juge *a décidé* de fermer la porte. = Yesterday, the judge decided to close the door. = *décider de* plus a whole verb means decide to. Helper *a* plus *décidé*.
+Avant, le juge *décidait* toujours seul. = Before, the judge always decided alone. = *seul* has no e for a man. *décidait* is a habit from before.
+Demain, le juge *va décider* qui gagne. = Tomorrow, the judge is going to decide who wins. = *qui* is who. After *va*, the verb stays whole: *décider*.
+@clue Le juge était dans la cour. = The judge was in the yard. = The judge is going to be in the yard. = The judge was in the classroom. = *était* sets the scene: the judge was outside, with the crowd. = Going to would be *va être*. *était* looks back. = The classroom is *la classe*. This sentence says *la cour*.
+@word foule | une | f | crowd | crier | to shout | A crowd of fools | Picture a crowd of happy fools. Say fool, with the oo of food. | a crowd
+La foule est grande et fatiguée. = The crowd is big and tired. = *foule* is one crowd, so it is singular and feminine: *grande* and *fatiguée* take an e.
+Est-ce que la foule est dehors ? = Is the crowd outside? = *dehors* is outside, the opposite of *dans*. The question starts with *est-ce que*.
+Il n’y a pas de foule ce matin. = There’s no crowd this morning. = *une foule* shrinks to *de foule* after *pas*. *ce matin* is this morning.
+La foule est plus grande que la classe. = The crowd is bigger than the class. = *plus grande* has an e because it matches *foule*.
+Je pense que la foule est la plus sympa du concours. = I think the crowd is the nicest at the contest. = *la plus*, because *foule* is feminine. *du concours* is *de* plus *le*.
+La foule *crie* très fort. = The crowd shouts very loudly. = *crier* is to shout. *fort* means loudly here, and *crie* ends in a silent e.
+Hier, la foule *a crié* dans la cour. = Yesterday, the crowd shouted in the yard. = Helper *a* plus *crié*. It sounds like cree-ay.
+Chaque samedi, la foule *criait* pour l’équipe. = Every Saturday, the crowd used to shout for the team. = *chaque samedi* is a repeated habit. *pour l’équipe* is for the team.
+Demain, la foule *va crier* pour Léa. = Tomorrow, the crowd is going to shout for Léa. = *va crier*: *crier* never changes after *va*.
+@clue La foule criait pendant la course. = The crowd was shouting during the race. = The crowd is going to shout during the race. = The crowd was shouting before the race. = *criait* sets the scene: with all that noise, nobody noticed anything. = Going to would need *va*. *criait* looks back. = Before is *avant*. This sentence has *pendant*, during.
+@word course | une | f | race | commencer | to start, to begin | A running course | Picture a running course on a track. Say koorss, with the r at the back of your throat. | a race
+La course est courte et rapide. = The race is short and fast. = *courte* has an e, and then you hear the t. *rapide* never changes.
+Est-ce que la course est difficile ? = Is the race difficult? = *difficile* never changes, for a race or a test.
+La course n’est pas longue. = The race isn’t long. = *n’est pas* wraps *est*. *longue* has an e because *course* is feminine.
+La course est moins longue que le concours. = The race is shorter than the contest. = *moins longue que*. *longue* matches *course*, not *concours*.
+Je trouve que la course est la plus difficile. = I think the race is the hardest. = *la plus difficile*: *la* because *course* is feminine, and *difficile* stays the same.
+La course *commence* à midi. = The race starts at noon. = *commencer* is to start. *commence* ends in a silent e. *à midi* is at noon.
+Hier, la course *a commencé* tard. = Yesterday, the race started late. = Helper *a* plus *commencé*. *tard* is late in time; behind schedule is *en retard*.
+Avant, la course *commençait* toujours à midi. = Before, the race always started at noon. = *commençait* keeps the soft c with a cedilla, like *avançait*. *toujours* shows a habit.
+Demain, la course *va commencer* à deux heures. = Tomorrow, the race is going to start at two o’clock. = *va commencer*. *à deux heures* is at two o’clock.
+@clue La course a commencé à midi. = The race started at noon. = The race is going to start at noon. = The race started at eight o’clock. = *a commencé* is over: the race started at noon, and the medal soon disappeared. = Going to would need *va*. Look at *a commencé*. = Eight is *huit*. This sentence says *midi*, noon.
+@talk
+Qui est le plus rapide de ta classe ? = Who is the fastest in your class? = *le plus rapide* is today’s tool. *de ta classe* is in your class. = Sam est le plus rapide de la classe. = Sam is the fastest in the class. = *le plus* for a boy, and *de*, not *dans*. = … est le plus … · … est la plus …
+À quelle heure commence la course ? = What time does the race start? = *commence* comes before *la course*. French has no word for does. = La course commence à midi. = The race starts at noon. = *à midi* is at noon. *course* is feminine. = la course commence à … · le concours commence à …
+Qui crie le plus fort ? = Who shouts the loudest? = *le plus fort* is the loudest. Here *qui* is the one who shouts. = Zoé crie le plus fort. = Zoé shouts the loudest. = After a verb, *le plus fort* never changes, even for Zoé. = … crie le plus fort · je crie le plus fort
+Avant, tu gagnais souvent des médailles ? = Did you often win medals before? = *gagnais* looks back at a habit. *souvent* fits it. = Non, je ne gagnais pas souvent. = No, I didn’t win often. = *ne … pas* wraps *gagnais* like any other verb. = oui, je gagnais souvent · non, je ne gagnais pas …
+@model
+Solid = Sam est le plus rapide de la classe. Hier, la foule a crié dans la cour pendant la course. Le juge est moins rapide que les élèves. Demain, mon équipe va participer au concours. = Sam is the fastest in the class. Yesterday, the crowd shouted in the yard during the race. The judge is slower than the students. Tomorrow, my team is going to take part in the contest.
+@gap
+Léa est ___ rapide de la classe. = la plus / le plus / les plus = Léa is a girl, so *la plus*. = *le plus* is for a boy or a masculine thing. = *les plus* is for more than one.
+Le concours est ___ long de l’école. = le plus / la plus / les plus = *concours* is masculine and one: *le plus*. = *la plus* goes with a feminine word like *course*. = *les plus* needs more than one thing.
+Hier, Sam ___ la médaille d’or. = a gagné / gagne / gagner = *Hier* is over: helper *a* plus *gagné*. = *gagne* is now. *Hier* needs the past. = *gagner* is the whole verb. It needs a helper first.
+Avant, la course ___ toujours à midi. = commençait / commence / va commencer = *avant* and *toujours* look back at a habit: *commençait*. = *commence* is now, but *avant* talks about before. = *va commencer* is the future. *avant* points backwards.
+@lie
+Léa est le plus rapide de la classe. = Léa est la plus rapide de la classe. = Sam est le plus rapide de la classe. = Léa is a girl, so it must be *la plus rapide*. = This one is true French: *la plus* matches Léa. = This one is true French: *le plus* matches Sam.
+La foule crient dans la cour. = La foule crie dans la cour. = Les élèves crient dans la cour. = *foule* is one crowd, so the verb is *crie*, with a silent e. = This one is true French: *crie* goes with *la foule*. = This one is true French: *crient* goes with *les élèves*.
+Le juge a décider de fermer la porte. = Le juge a décidé de fermer la porte. = Le juge va décider de fermer la porte. = After *a*, the verb needs the done form: *décidé*. = This one is true French: *a décidé*. = This one is true French: *va* plus the whole verb.
+@lex
+participer | verb | to take part | Think participate. Say participer à a contest: French needs à where English says in. | participe:take_part,_takes_part participé:took_part participions:took_part participer:to_take_part | Je participe au concours. = I take part in the contest. ; Il a participé à la course. = He took part in the race.
+décider | verb | to decide | Think decide. Décider de plus a verb means to decide to do something. | décide:decide,_decides décidé:decided décidait:used_to_decide décider:to_decide | Je décide vite. = I decide quickly. ; Il a décidé de partir. = He decided to leave.
+crier | verb | to shout | Not to cry: for crying French says pleurer. Crier is to shout loudly. | crie:shout,_shouts crient:shout crié:shouted criait:used_to_shout crier:to_shout | Zoé crie fort. = Zoé shouts loudly. ; Il a crié dans la cour. = He shouted in the yard.
+fort | adjective | strong, loud, loudly | Used for strong things and for loud sounds. After a verb it means loudly and never changes. | fort | Il est fort. = He is strong. ; Zoé crie très fort. = Zoé shouts very loudly.
+vite | adverb | quickly, fast | Comes after the verb, like lentement. Say veet. | vite | Je mange vite. = I eat fast. ; Je décide vite. = I decide quickly.
+seul | adjective | alone | The feminine is seule. Say suhl, with the lips a little round. | seul seule:alone | Il est seul. = He is alone. ; Une tortue seule = a turtle on her own
+sifflet | noun, m | whistle | The t is silent: say see-fleh. | sifflet | Le juge a un sifflet. = The judge has a whistle. ; un sifflet noir = a black whistle
+rond | adjective | round | The feminine is ronde, and then you hear the d. | rond ronde:round | une médaille ronde = a round medal ; un sifflet rond = a round whistle
+@add
+lourd | lourde:heavy
+gagner | gagne:win,_wins gagnais:used_to_win gagnait:used_to_win

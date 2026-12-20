@@ -11,7 +11,7 @@ NAMES = {'léa', 'gaston', 'sam', 'rivière', 'montréal', 'snow'}
 L = []; forms = {}; errs = []
 ONE = {'de': 'də', 'que': 'kə', 'ne … pas': 'nə … pa', '-t-': 't', 'dix': 'dis', 'six': 'sis', 'tout': 'tu', 'il y a': 'i.lja', 'qu’est-ce que': 'kɛs kə', 'huit': 'ɥit', 'aller': 'a.le'}
 FIX = [('klɑs', 'klas'), (r'ʒu\.e\b', 'ʒwe'), (r'ʒu\.ɔ̃', 'ʒwɔ̃'), (r'ɥit (?=[œɑe])', 'ɥi.t‿'), (r'sɛt (?=œ)', 'sɛ.t‿'), (r'kɛl œʁ', 'kɛ.l‿œʁ'), (r'kɛ sə kə', 'kɛs kə'), (r'bɔ̃ a\.mi', 'bɔ.n‿a.mi'),
-       (r' t (?=[iɛ]l)', '.t‿'), ('ne.ʒe', 'nɛ.ʒe'), ('s‿a.pə', 'sa.pə'), (r'\btus le', 'tu le'), (r'\bil i a\b', 'i.lja'), (r'\bdis ʒuʁ', 'di ʒuʁ'), (r'\bdi[sz]\.?z?‿', 'di.z‿'), (r'\bsi[sz]\.?z?‿', 'si.z‿'), (r'\bsis matʃ', 'si matʃ')]
+       (r' t (?=[iɛ]l)', '.t‿'), (r'\bʒi(?=[aɛeoɔ])', 'ʒ'), (r'\bɛlwa\b', 'lwa'), ('ne.ʒe', 'nɛ.ʒe'), ('s‿a.pə', 'sa.pə'), (r'\btus le', 'tu le'), (r'\bil i a\b', 'i.lja'), (r'\bdis ʒuʁ', 'di ʒuʁ'), (r'\bdi[sz]\.?z?‿', 'di.z‿'), (r'\bsi[sz]\.?z?‿', 'si.z‿'), (r'\bsis matʃ', 'si matʃ')]
 def ipa(t):
     t2 = re.sub(r'[-]', ' ', t)
     x, miss = sent_ipa(t2, P)

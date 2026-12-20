@@ -36,6 +36,7 @@ for n in range(2, 66):
         add(w['w'])
         for s in w['ex'] + list(w['t'].values()) + [w['clue']]: add(s[0])
     for q in E['TALK']: add(q[0], M); add(q[3])
+    for s in E.get('TOOL', {}).get('ex', []): add(s[0])
     for m in E['MODEL']:
         add(m[1])
         for x in re.findall(r'[^.!?]+[.!?]', m[1]): add(x.strip())

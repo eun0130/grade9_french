@@ -1,0 +1,7 @@
+@title Who votes against Gaston?
+@intro Twenty rounds on everything from Days 31 to 34. Get 16 right and the mystery vote is solved.
+@prompt Write about a debate at your school: your opinion and your reasons, what you have to do and what you can do, what you vote for, and what you are going to announce.
+@end Gaston a voté contre Gaston : il veut des vacances ! = Gaston voted against Gaston: he wants a holiday! = *a voté contre* is voted against. *vacances* is always plural in French, so it’s *des vacances*.
+@lex
+vacances | noun, f, plural | holiday, vacation | Always plural in French: des vacances. It means time off from school or work. | vacances | Je veux des vacances. = I want a holiday. ; les vacances de Gaston = Gaston’s holiday
+@add

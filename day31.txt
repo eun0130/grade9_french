@@ -1,0 +1,97 @@
+@title No more goose at school
+@intro Posters have appeared all over school: no more goose! The students will hold a debate. Listen to the opinions and the reasons.
+@prompt Tell the inspector about a rule at your school: what you think of it, why, and what you are going to say at the debate.
+@end Gaston n’est pas invité au débat ! = Gaston isn’t invited to the debate! = *n’est pas invité*: the sandwich around *est*. *au débat* is *à* plus *le* melted together.
+@after Gaston reads the poster upside down and nods politely.
+@next what exactly is wrong with Gaston? The students are ready to complain.
+@pins 200,320 80,38 320,38 200,38 200,365
+@tool Because = To give a reason, put *parce que* in front of it. It joins two sentences into one, and it shrinks to *parce qu’* before a vowel. In writing you will also meet *car*, a short, formal because. It only sits between two sentences, never at the start.
+Je ne joue pas au hockey parce que je suis fatigué. = I don’t play hockey because I’m tired. = *parce que* joins the reason to the main sentence. *fatigué* has no e: a boy is talking.
+Léa porte un manteau parce qu’il fait froid. = Léa wears a coat because it’s cold. = *parce que* shrinks to *parce qu’* before *il*. *il fait froid* is how French talks about the weather.
+Gaston est fatigué, car il est tard. = Gaston is tired, because it’s late. = *car* is the written because. When you talk, say *parce que*.
+@word débat | un | m | debate | discuter | to discuss, to talk over | Debate in French dress | Same word as English, with an accent on the e. Say day-bah, and leave the t silent. | a debate
+Le débat est long et sérieux. = The debate is long and serious. = No e on *long* or *sérieux*, because *débat* is masculine. The feminine of *sérieux* is *sérieuse*.
+Est-ce que le débat est demain ? = Is the debate tomorrow? = *est-ce que* plus a normal sentence makes a question. *demain* waits at the end.
+Il n’y a pas de débat aujourd’hui. = There’s no debate today. = *un débat* becomes *de débat* after *pas*. A quiet day for Gaston.
+Le débat est plus drôle que le cours. = The debate is funnier than the class. = *drôle* already ends in e, so it never changes. *que* is than.
+Je pense que le débat est très important. = I think the debate is very important. = After *je pense que*, a normal sentence follows. *important* has no e: it matches *débat*.
+Nous *discutons* pendant le débat. = We talk during the debate. = *discuter* is to talk something over. With *nous*, the verb ends in -ons.
+Hier, Léa *a discuté* avec Sam avant le débat. = Yesterday, Léa talked with Sam before the debate. = Helper *a* plus *discuté*. *avant* is before, the opposite of *après*.
+Avant, nous *discutions* toujours pendant le débat. = Before, we always used to talk during the debate. = *avant* and *toujours* point to a habit, so *discutions*. The -ions ending goes with *nous*.
+Après le débat, Léa *va discuter* avec Roy. = After the debate, Léa is going to talk with Roy. = *va* plus the whole verb. *après le débat* sets the time.
+@clue Le débat est demain après l’école. = The debate is tomorrow after school. = The debate is today after school. = The debate is tomorrow before school. = *demain après l’école*: a day away, once classes are over. = Today would be *aujourd’hui*. Look at the time word after *est*. = Before would be *avant*. Look at the word in front of *l’école*.
+@word avis | un | m | opinion | partager | to share | A big V for views | Picture a big V for vote or view. Say ah-vee, and leave the s silent. | an opinion
+Mon avis est simple et court. = My opinion is simple and short. = *mon avis*, because *avis* is masculine, so *court* has no e. The s of *avis* stays silent.
+Quel est ton avis sur Gaston ? = What’s your opinion about Gaston? = *quel est* asks what, for a masculine thing. *sur* means about here.
+Je n’ai pas d’avis aujourd’hui. = I don’t have an opinion today. = *un avis* becomes *d’avis* after *pas*: *de* shrinks before a vowel.
+L’avis de Zoé est plus drôle que mon avis. = Zoé’s opinion is funnier than mine. = *l’avis de Zoé* is Zoé’s opinion. *plus … que* compares the two opinions.
+Je pense que ton avis est utile parce qu’il est simple. = I think your opinion is useful because it’s simple. = *parce qu’* before *il*. *utile* ends in e already, so it never changes.
+Je *partage* mon avis avec la classe. = I share my opinion with the class. = *partager* is to share. The ending -e is silent, so *partage* ends with a soft zh sound.
+Hier, Zoé *a partagé* son avis avec Gaston. = Yesterday, Zoé shared her opinion with Gaston. = Helper *a* plus *partagé*. *son avis*: *son*, not *sa*, because *avis* is masculine.
+Avant, Zoé *partageait* toujours son avis. = Before, Zoé always used to share her opinion. = *avant* and *toujours* say habit, so *partageait*. The e stays, so the g keeps its soft sound.
+Demain, Léa *va partager* son avis au débat. = Tomorrow, Léa is going to share her opinion at the debate. = *va* plus the whole *partager*. *au* is *à* plus *le*.
+@clue Chaque élève a un avis sur Gaston. = Every student has an opinion about Gaston. = Every student has no opinion about Gaston. = Every student is going to have an opinion about Gaston. = *chaque élève* is one student at a time, so *a*. They all have an opinion, loud and clear. = No opinion would need *ne … pas*. This sentence has no sandwich around *a*. = Going to would need *va*. Look at the verb: it is just *a*.
+@word raison | une | f | reason | expliquer | to explain | Reason’s cousin | Reason and raison are cousins. Say ray-zohn, with the n through your nose. | a reason
+La raison est bonne et simple. = The reason is good and simple. = *bonne* takes the feminine ending because *raison* is feminine. *simple* never changes.
+Quelle est ta raison ? = What’s your reason? = *quelle* and *ta* are both feminine, because *raison* is feminine.
+Il n’y a pas de bonne raison. = There’s no good reason. = *une bonne raison* becomes *de bonne raison* after *pas*. *bonne* keeps its e.
+Ma raison est moins longue que ta raison. = My reason is shorter than your reason. = *moins … que* is the opposite of *plus … que*. *longue* has an e for *raison*.
+Je trouve que Léa a raison parce que Gaston est gentil. = I think Léa is right because Gaston is nice. = *avoir raison* is to be right: French says has reason. *parce que* then gives the why.
+Léa *explique* sa raison à la classe. = Léa explains her reason to the class. = *expliquer* is a friendly -er verb. *à la classe* tells you who gets the explanation.
+Hier, Sam *a expliqué* sa raison à l’inspecteur. = Yesterday, Sam explained his reason to the inspector. = Helper *a* plus *expliqué*. *sa raison*, because *raison* is feminine, even for a boy.
+Avant, mon frère *expliquait* toujours sa raison à ma mère. = Before, my brother always used to explain his reason to my mother. = *avant* and *toujours* make a habit, so *expliquait*. *sa raison*, because *raison* is feminine.
+Demain, nous *allons expliquer* notre raison au débat. = Tomorrow, we’re going to explain our reason at the debate. = *allons* plus the whole verb. *notre* goes with one thing, *raison*.
+@clue Quelqu’un a une raison contre Gaston. = Someone has a reason against Gaston. = Someone has a reason for Gaston. = Nobody has a reason against Gaston. = *contre* is against. And *quelqu’un* is somebody: the mystery begins. = For is *pour*, not *contre*. Look at the last two words. = Nobody would be *personne* with *ne*. This sentence says *quelqu’un*.
+@word problème | un | m | problem | résoudre | to solve | Problem in disguise | The e at the end looks feminine, but it’s un problème. Say proh-blem. | a problem
+Le problème est grand mais simple. = The problem is big but simple. = *grand* has no e, because *problème* is masculine, even with that e at the end.
+Quel est le problème avec Gaston ? = What’s the problem with Gaston? = *quel* matches the masculine *problème*. *avec* is with.
+Il n’y a pas de problème. = There’s no problem. = *un problème* becomes *de problème* after *pas*. It’s also what French says for no worries.
+Ce problème est moins difficile que le problème de maths. = This problem is less difficult than the maths problem. = *ce* goes before a masculine word. *difficile* ends in e and never changes.
+Je pense que le problème est très simple. = I think the problem is very simple. = *je pense que* plus a whole sentence. *très* makes *simple* stronger.
+Léa *résout* le problème de maths. = Léa solves the maths problem. = *résoudre* is irregular, so learn *résout* as it is. The t is silent: ray-zoo.
+Hier, Sam *a résolu* le problème avec Léa. = Yesterday, Sam solved the problem with Léa. = *résolu* is the done form of *résoudre*, with helper *a* in front.
+Avant, mon père *résolvait* tous les problèmes. = Before, my father used to solve all the problems. = *avant* hints at a habit, so *résolvait*. *tous les problèmes* is all of them.
+Demain, nous *allons résoudre* le problème avec Gaston. = Tomorrow, we’re going to solve the problem with Gaston. = *allons* plus the whole *résoudre*. The goose joins the team.
+@clue Pour les élèves, Gaston est un problème. = For the students, Gaston is a problem. = For the students, Gaston isn’t a problem. = For the students, Gaston has a problem. = *est un problème*: after *est*, the *un* stays. The students say it, not Gaston. = *n’est pas* would turn it around. Does the clue have a sandwich? = *a un problème* is has a problem. The verb here is *est*.
+@word règle | une | f | rule, ruler | respecter | to respect, to follow | Rule and ruler | One word for the rule and for the ruler on your desk. Say reh-gluh quickly, with the r from your throat. | a rule
+La règle est courte et simple. = The rule is short and simple. = *courte* has an e, because *règle* is feminine. *simple* never changes.
+Quelle est la règle de l’école ? = What’s the school rule? = *quelle* for feminine *règle*. *de l’école* is of the school.
+Il n’y a pas de règle pour les oies. = There’s no rule for geese. = *une règle* becomes *de règle* after *pas*. *oies* has an s: more than one goose.
+La règle est plus importante que le jeu. = The rule is more important than the game. = *importante* has an e for *règle*. *le jeu* needs nothing more.
+Je pense que la règle est bonne parce qu’elle est simple. = I think the rule is good because it’s simple. = *parce qu’elle*: *que* shrinks before a vowel. *bonne* is for feminine *règle*.
+Les élèves *respectent* la règle de l’école. = The students respect the school rule. = *respectent* ends in a silent -ent, so it sounds just like *respecte*.
+Hier, Léa *a respecté* la règle de la classe. = Yesterday, Léa followed the class rule. = Helper *a* plus *respecté*. To respect a rule is to follow it.
+Avant, nous *respections* toujours la règle. = Before, we always followed the rule. = *avant* and *toujours* say it was a habit. *respections* has the -ions of *nous*.
+Demain, Gaston *va respecter* la règle. = Tomorrow, Gaston is going to follow the rule. = *va* plus the whole verb. Will he? We’ll see.
+@clue La règle est : pas d’oie à l’école. = The rule is: no goose at school. = The rule is: no dog at school. = The rule is: no goose at home. = *pas d’oie*: no goose at all. That’s what the poster says. = Dog is *chien*. Which animal is in the sentence? = At home is *à la maison*. Look at the last words.
+@talk
+Quel est ton avis sur le débat ? = What’s your opinion about the debate? = *quel est* asks what, for masculine *avis*. = Je pense que le débat est utile parce que j’aime parler. = I think the debate is useful because I like to talk. = *parce que* gives the reason. *j’aime parler*: two verbs in a row, the second one whole. = je pense que … parce que …
+Est-ce que tu as un avis sur Gaston ? = Do you have an opinion about Gaston? = *as* goes with *tu*. *sur Gaston* is about Gaston. = Oui, j’ai un avis : Gaston est gentil parce qu’il est drôle. = Yes, I have an opinion: Gaston is nice because he’s funny. = After the colon comes the opinion. *parce qu’il* shrinks before *il*. = oui, j’ai un avis … · non, je n’ai pas d’avis
+Pourquoi est-ce que tu aimes l’école ? = Why do you like school? = *pourquoi* asks why. The answer usually starts with *parce que*. = J’aime l’école parce que mes amis sont là. = I like school because my friends are there. = *mes amis* is more than one friend. *là* means there. = j’aime … parce que …
+Quelle est la règle de ta classe ? = What’s the rule in your class? = *quelle* because *règle* is feminine. = Dans ma classe, la règle est : pas de soccer. = In my class, the rule is: no soccer. = *pas de soccer*: no soccer at all, with *de*. = la règle est : pas de …
+@model
+Solid = Mon avis est simple : Gaston n’est pas un problème, parce qu’il est gentil. Hier, Léa a expliqué sa raison à Roy. Demain, nous allons discuter de la règle. = My opinion is simple: Gaston isn’t a problem, because he’s nice. Yesterday, Léa explained her reason to Roy. Tomorrow, we’re going to talk about the rule.
+@gap
+Gaston ne joue pas ___ il est fatigué. = parce qu’ / parce que / pourquoi = *parce que* shrinks to *parce qu’* before *il*. = *parce que* is almost right, but it has to shrink before a vowel. = *pourquoi* asks a question. A reason needs *parce qu’*.
+Hier, Léa ___ sa raison à Roy. = a expliqué / explique / expliquer = *Hier* is over, so helper *a* plus the done form. = *explique* is now. *Hier* needs the past. = *expliquer* is the whole verb. After *Léa*, it needs a helper.
+Avant, Zoé ___ toujours son avis. = partageait / partage / va partager = *avant* and *toujours* make a habit in the past: *partageait*. = *partage* is now. *Avant* looks back. = *va partager* looks forward. *Avant* looks back.
+Je n’ai pas ___ avis. = d’ / de / des = After *pas*, *de* shrinks to *d’* before a vowel: *d’avis*. = *de* is nearly right, but it has to shrink before *avis*. = *des* doesn’t stay after *pas*, and *avis* is one opinion.
+@lie
+Le problème est grande. = Le problème est grand. = La règle est grande. = *problème* is masculine, so it’s *grand*, with no e. = This one is true French: *grand* matches *le problème*. = This one is true French: *grande* matches *la règle*.
+Gaston est fatigué parce que il est tard. = Gaston est fatigué parce qu’il est tard. = Gaston est fatigué, car il est tard. = *parce que* shrinks to *parce qu’* before *il*. = This one is true French: *parce qu’il*. = This one is true French: *car* is the written because.
+Les élèves discute dans la classe. = Les élèves discutent dans la classe. = Zoé discute avec Gaston. = With *les élèves*, the verb needs -ent: *discutent*. = This one is true French: *discutent* goes with *les élèves*. = This one is true French: *discute* goes with Zoé.
+@lex
+discuter | verb | to discuss, to talk over | Think discuss. It means to talk something over, often when people see it differently. | discute:discuss, discusses discutent:discuss discutons:discuss discuté:discussed discutions:used_to_discuss discuter:to_discuss | Je discute avec Léa. = I’m talking it over with Léa. ; Ils ont discuté du problème. = They discussed the problem.
+expliquer | verb | to explain | Think explain. The qu sounds like a k. | explique:explain, explains expliqué:explained expliquait:used_to_explain expliquer:to_explain | J’explique la règle. = I’m explaining the rule. ; Il a expliqué sa raison. = He explained his reason.
+résoudre | verb | to solve | An irregular verb, so learn its forms one by one. You solve problems with it. | résout:solve, solves résolu:solved résolvait:used_to_solve résoudre:to_solve | Léa résout le problème. = Léa solves the problem. ; Sam a résolu la question. = Sam solved the question.
+respecter | verb | to respect, to follow | Think respect. With a rule, it means to follow it. | respectent:respect respecte:respect respectons:respect respecté:respected respections:used_to_respect respecter:to_respect | Je respecte la règle. = I follow the rule. ; Nous respectons Gaston. = We respect Gaston.
+contre | preposition | against | The opposite of pour. Say kohntr, with the on through your nose. | contre | contre Gaston = against Gaston ; contre le débat = against the debate
+car | conjunction | because | A short because for writing. It goes between two sentences, never at the start. | car | Gaston est fatigué, car il est tard. = Gaston is tired, because it’s late. ; Il ne joue pas, car il est tard. = He isn’t playing, because it’s late.
+pourquoi | adverb | why | The question word for a reason. The answer often starts with parce que. | pourquoi | Pourquoi est-ce que tu aimes l’école ? = Why do you like school? ; Pourquoi pas ? = Why not?
+sérieux | adjective | serious | Feminine: sérieuse. The x is silent. | sérieux sérieuse:serious | un débat sérieux = a serious debate ; une question sérieuse = a serious question
+avoir raison | phrase | to be right | French says has reason where English says is right. | avoir_raison:to_be_right a_raison:is_right | Léa a raison. = Léa is right. ; une bonne raison = a good reason
+pas de problème | phrase | no problem | Used a lot: it means no problem, no worries, sure. | pas_de_problème | Pas de problème ! = No problem! ; Il n’y a pas de problème. = There’s no problem.
+@add
+partager | partageait:used_to_share
+parce que | parce:because
+important | importante:important

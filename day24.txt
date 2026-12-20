@@ -1,0 +1,97 @@
+@title The school concert
+@intro The next page of the album shows a concert on a stage, with a band, a piano and a very familiar goose. Léa is sure she has seen this goose before.
+@prompt Write about a show or party you remember: what the place was like, what was going on, and what happened suddenly.
+@end Au concert, l’oie portait des patins ! = At the concert, the goose was wearing skates! = *portait* describes what she was wearing, with -ait. *au concert* is *à* plus *le*: at the concert.
+@after Gaston looks at the skates in the photo, then at his own feet, and sighs.
+@next who is the goose in the old photo? The weekly test gives you the answer.
+@pins 230,95 320,185 205,345 160,135 55,180
+@tool Habit or snapshot? Imperfect or passé composé = Both tenses talk about the past, but they do different jobs. The imperfect describes a habit or the background: how things were. The passé composé reports one event that happened and finished. They often meet in one sentence: the background is the imperfect, and the event that breaks in is the passé composé.
+Il neigeait quand nous sommes arrivés. = It was snowing when we arrived. = *neigeait* is the background, still going on. *sommes arrivés* is the one event that happened in it.
+Zoé dessinait quand Max a ouvert la porte. = Zoé was drawing when Max opened the door. = *dessinait* was in progress. *a ouvert* is one quick event: the door opened.
+Avant, je jouais souvent, mais hier j’ai gagné le match. = Before, I often played, but yesterday I won the match. = *jouais souvent* is a habit. *j’ai gagné le match* is one win, and it is over.
+@word concert | un | m | concert | applaudir | to clap, to applaud | Same word, silent t | Concert is the same word as English. Say kohn-sair, with the first part through your nose and the t silent. | a concert
+Le concert est long et très bon. = The concert is long and very good. = *long* and *bon* have no e, because *concert* is masculine.
+À quelle heure est le concert ? = What time is the concert? = *à quelle heure* is at what time. *est* comes before the concert.
+Il n’y a pas de concert ce soir. = There’s no concert tonight. = *pas de concert*: *un concert* loses its *un* after *pas*. *ce soir* is tonight.
+Le concert est plus long que le match. = The concert is longer than the game. = *plus long que* is longer than. *long* has no e for two masculine words.
+Je pense que le concert est très bon. = I think the concert is very good. = *très bon* is very good. *bon* has no e for a masculine word.
+Zoé *applaudit* très fort. = Zoé claps very loudly. = *applaudir* works like *finir*: the present ends in -it, and the t is silent.
+Hier soir, nous *avons applaudi* le groupe. = Last night, we applauded the band. = *avons applaudi*: the done form ends in i, like *fini*.
+Après chaque chanson, le public *applaudissait*. = After every song, the audience used to clap. = *applaudissait* has -iss- and -ait for one group. *chaque chanson* repeats, so it is a habit.
+Demain, tout le monde *va applaudir* le groupe. = Tomorrow, everybody is going to applaud the band. = *tout le monde* is everybody, and it takes *va*, like one person.
+@clue Le concert a commencé à huit heures. = The concert started at eight o’clock. = The concert is going to start at eight o’clock. = The concert used to start at eight o’clock. = *a commencé* is one event: it started, and it is over. = Going to would need *va*. Look at the helper before *commencé*. = Used to would end in -ait. This verb has the helper *a*.
+@word piano | un | m | piano | apprendre | to learn | A piano is a piano | Piano is the same word as English. Say pyah-no, and don’t say pee-an-o. | a piano
+Le piano est grand et noir. = The piano is big and black. = No e on *grand* or *noir*, because *piano* is masculine.
+Est-ce que tu aimes le piano ? = Do you like the piano? = *aimer le piano* is to like piano in general. *est-ce que* makes the question.
+Il n’y a pas de piano dans la classe. = There’s no piano in the classroom. = *pas de piano*: *un piano* loses its *un* after *pas*.
+Le piano est plus lourd que la guitare. = The piano is heavier than the guitar. = *plus lourd que* is heavier than. *lourd* has no e for *piano*.
+Je trouve que le piano est difficile. = I think the piano is difficult. = *difficile* already ends in e, so it fits any word.
+Zoé *apprend* le piano à l’école. = Zoé is learning the piano at school. = *apprendre* is irregular. In *apprend* the d is silent.
+Hier, Sam *a appris* une chanson au piano. = Yesterday, Sam learned a song on the piano. = *a appris*: the done form is irregular, so learn *appris* as one piece. *au piano* is on the piano.
+Avant, Léa *apprenait* le piano le samedi. = Before, Léa used to learn the piano on Saturdays. = *apprenait* has -ait for Léa. *le samedi* is every Saturday, so it is a habit.
+Demain, nous *allons apprendre* une chanson. = Tomorrow, we’re going to learn a song. = *allons* goes with *nous*, then the whole *apprendre*.
+@clue Zoé apprenait le piano quand elle avait six ans. = Zoé was learning the piano when she was six. = Zoé is going to learn the piano when she is six. = Zoé was learning the guitar when she was six. = *apprenait* and *avait six ans* both set the scene. French says has six years. = Going to would need *va*. This sentence has no *va*. = A guitar is *une guitare*. Which instrument do you see?
+@word scène | une | f | stage, scene | monter | to go up, to climb | Scene with an accent | Same word as English scene, with an accent. Say sen, like the start of the English word sent. | a stage
+La scène est grande et blanche. = The stage is big and white. = *grande* and *blanche* take the feminine form, because *scène* is feminine.
+Qui est sur la scène ? = Who is on the stage? = *qui* is who. *sur la scène* is on the stage.
+Il n’y a pas de piano sur la scène. = There’s no piano on the stage. = *pas de piano*: *un piano* loses its *un*. *sur la scène* is on the stage.
+La scène est plus grande que la classe. = The stage is bigger than the classroom. = *grande* has an e, because *scène* is feminine.
+Je pense que la scène est trop petite. = I think the stage is too small. = *trop* is too. *petite* has an e for *scène*.
+Léa *monte* sur la scène. = Léa goes up on the stage. = *monter sur* is to go up on. *monte* has a silent e.
+Hier soir, Léa *est montée* sur la scène. = Last night, Léa went up on the stage. = *monter* takes *est*. Léa is a girl, so *montée* has an e.
+Chaque soir, Léa *montait* sur la scène. = Every evening, Léa used to go up on the stage. = *montait* has -ait for Léa. *chaque soir* repeats, so it is a habit.
+Demain, le groupe *va monter* sur la scène. = Tomorrow, the band is going to go up on the stage. = *va* goes with *le groupe*, which is one thing. Then the whole *monter*.
+@clue L’oie est montée sur la scène. = The goose went up on the stage. = The goose is going to go up on the stage. = The goose used to go up on the stage. = *est montée*: one event, and the e says the goose is a she. = Going to would need *va*. Look at the helper before *montée*: *est*. = Used to would end in -ait. This verb is the done form.
+@word groupe | un | m | group, band | former | to form | A group and a band | Groupe is group with a silent e. It also means a music band. Say groop. | a band
+Le groupe est petit et sympa. = The band is small and friendly. = No e on *petit*, because *groupe* is masculine. *sympa* never changes.
+Quel groupe joue ce soir ? = Which band is playing tonight? = *quel* goes with *groupe*. *joue* is for one thing, the band.
+Le groupe n’est pas encore ici. = The band isn’t here yet. = *n’est pas encore* is not yet. *encore* goes after *pas*.
+Le groupe est plus drôle que le professeur. = The band is funnier than the teacher. = *plus drôle que* is funnier than. *drôle* never changes.
+Je trouve que le groupe est sympa. = I think the band is great. = *je trouve que* gives your opinion. *sympa* never changes.
+Léa et Sam *forment* un groupe. = Léa and Sam are forming a band. = *Léa et Sam* is two people, so the ending is -ent. It is silent.
+Hier, les élèves *ont formé* un groupe. = Yesterday, the students formed a band. = *ont* goes with *les élèves*, then *formé*.
+Avant, ils *formaient* un petit groupe. = Before, they used to form a small band. = *formaient* goes with *ils*, and its last letters -ent are silent. *avant* tells you it was long ago.
+Demain, nous *allons former* un groupe. = Tomorrow, we’re going to form a band. = *allons* goes with *nous*, then the whole *former*.
+@clue Le groupe chantait quand l’oie est entrée. = The band was singing when the goose came in. = The band is singing when the goose comes in. = The band sang after the goose came in. = *chantait* is the background. *est entrée* is the event that breaks in, with an e for the goose. = *chante* would be now. Look at the ending of the first verb. = After is *après*. This sentence has *quand*.
+@word costume | un | m | costume, suit | essayer | to try, to try on | A costume, not a custom | Costume is almost the same as English, but it also means a suit. Say kos-tewm, with the lips round. | a costume
+Le costume est bleu et blanc. = The costume is blue and white. = *bleu* and *blanc* have no e, because *costume* is masculine.
+Où est le costume de Léa ? = Where is Léa’s costume? = *de Léa* shows who owns it. *où* comes first.
+Zoé n’a pas de costume pour le concert. = Zoé doesn’t have a costume for the concert. = *n’a pas*, then *de costume*. *pour le concert* is for the concert.
+Le costume est moins lourd que le manteau. = The costume is lighter than the coat. = *moins lourd* is less heavy. The coat is the winner at being warm.
+Je pense que le costume est parfait pour la scène. = I think the costume is perfect for the stage. = *parfait* has no e, because *costume* is masculine. *pour la scène* is for the stage.
+Léa *essaie* un costume bleu. = Léa tries on a blue costume. = *essayer* is to try or try on. The y turns into i in *essaie*.
+Hier, Zoé *a essayé* le costume de Léa. = Yesterday, Zoé tried on Léa’s costume. = *a essayé* keeps its y. The é sounds like ay.
+Avant, chaque soir, Zoé *essayait* son costume. = Before, every evening, Zoé used to try on her costume. = *essayait* has -ait for Zoé. *son*, because *costume* is masculine.
+Demain, nous *allons essayer* nos costumes. = Tomorrow, we’re going to try on our costumes. = *nos costumes* is our costumes, more than one.
+@clue Le costume de l’oie était bleu et blanc. = The goose’s costume was blue and white. = The goose’s costume is blue and white. = The goose’s costume was blue and yellow. = *était* looks back at the old photo: blue and white, like a hockey shirt. = *est* would be now. Look at the verb: it ends in -ait. = Yellow is *jaune*. Which colours do you see?
+@talk
+Qu’est-ce que tu as fait hier soir ? = What did you do last night? = *as fait* is the done form of *faire*. = Hier soir, j’ai regardé un concert à la télé. = Last night, I watched a concert on TV. = *j’ai regardé* is one finished event. *à la télé* is on TV. = hier soir, j’ai …
+Est-ce que tu chantais quand tu étais petit ? = Did you sing when you were little? = *tu chantais* is the imperfect: a habit from long ago. = Oui, je chantais avec mon père dans la voiture. = Yes, I used to sing with my father in the car. = *je chantais* is a habit, so it takes the imperfect. = oui, je chantais … · non, je ne chantais pas
+Quel temps faisait-il quand tu es arrivé à l’école ? = What was the weather like when you got to school? = *faisait-il* is *il faisait* turned around: the background. *tu es arrivé* is the event. = Il neigeait quand je suis arrivé à l’école. = It was snowing when I got to school. = *neigeait* is the background. *je suis arrivé* is the event. A girl says *arrivée*. = il neigeait … · il faisait froid …
+Est-ce que tu aimes les concerts ? = Do you like concerts? = *les concerts* in general takes *les*. = Oui, j’aime applaudir les groupes. = Yes, I like applauding the bands. = *j’aime applaudir*: the second verb stays whole. = oui, j’aime … · non, je n’aime pas …
+@model
+Solid = Quand j’étais petit, je chantais dans la voiture. Hier soir, j’ai regardé un concert. Il y avait un groupe sur la scène, et il faisait chaud. Demain, nous allons applaudir le groupe. = When I was little, I used to sing in the car. Last night, I watched a concert. There was a band on the stage, and it was hot. Tomorrow, we’re going to applaud the band.
+@gap
+Soudain, Gaston ___ sur la scène. = est monté / montait / monte = *soudain* points to one sudden event, so *est monté*. = *montait* is for a habit. *soudain* is a single moment. = *monte* is now. The story is in the past.
+Avant, chaque soir, Zoé ___ son costume. = essayait / a essayé / essaie = *avant* and *chaque soir* describe a habit: *essayait*. = *a essayé* is one finished event. *chaque soir* repeats. = *essaie* is now, but *avant* looks back.
+Quand j’étais petit, je ___ du piano. = jouais / ai joué / joue = *quand j’étais petit* covers many days: a habit, so *jouais*. = *ai joué* is one finished event. This is a long period. = *joue* is now. *quand j’étais petit* looks back.
+Hier soir, le groupe ___ dix chansons. = a chanté / chantait / chante = Ten songs, counted and finished: *a chanté*. = *chantait* paints a habit or the background. Ten songs in one evening is a finished list. = *chante* is now. *hier soir* needs the past.
+@lie
+Hier, nous avons arrivés à l’école. = Hier, nous sommes arrivés à l’école. = Hier, j’ai applaudi le groupe. = *arriver* takes *être*: *nous sommes arrivés*. = This one is true French: *sommes arrivés*. = This one is true French: *applaudir* takes *avoir*: *j’ai applaudi*.
+Léa est monté sur la scène. = Léa est montée sur la scène. = Sam est monté sur la scène. = *Léa* is a girl, so *montée* needs an e. = This one is true French: *montée* matches Léa. = This one is true French: *monté* matches Sam.
+Avant, Zoé apprenaient le piano. = Avant, Zoé apprenait le piano. = Avant, ils apprenaient le piano. = *Zoé* is one person, so it is -ait, not -aient. = This one is true French: *apprenait* goes with Zoé. = This one is true French: *apprenaient* goes with *ils*.
+@lex
+applaudir | verb | to clap, to applaud | Works like finir: il applaudit, and the t is silent. Say a-plo-dee. | applaudit:claps applaudi:applauded applaudissait:used_to_clap applaudir:to_clap | Il applaudit le groupe. = He claps for the band. ; Nous avons applaudi. = We applauded.
+former | verb | to form | The same as English form. A band forms when people come together. | forment:form formé:formed formaient:used_to_form former:to_form | Ils forment un groupe. = They form a band. ; Il a formé une équipe. = He formed a team.
+essayer | verb | to try, to try on | You try a costume on, and you also try to do something. In essaie the y turns into i. | essaie:try essayé:tried essayait:used_to_try essayer:to_try | J’essaie un costume. = I’m trying on a costume. ; Elle a essayé le piano. = She tried the piano.
+soudain | adverb | suddenly | Great for stories: soudain plus a done form is one sudden event. Say soo-dan. | soudain | Soudain, Gaston est ici. = Suddenly, Gaston is here. ; Soudain, il neige. = Suddenly, it’s snowing.
+encore | adverb | yet, again, still | After pas it means not yet: pas encore. | encore | Il n’est pas encore ici. = He isn’t here yet. ; Il neige encore. = It’s snowing again.
+fort | adverb, adjective | loudly, hard, strong | It never changes when it means loud or hard. Très fort is very loudly. | fort | Il chante très fort. = He sings very loudly. ; Elle est forte. = She is strong.
+public | noun, m | audience, public | The word for the people watching a show. It takes a singular verb: le public applaudit. | public | Le public est ici. = The audience is here. ; Le public chante. = The audience sings.
+monde | noun, m | world, people | Tout le monde is everybody, and it takes a singular verb. | monde | tout le monde = everybody ; Tout le monde est ici. = Everybody is here.
+@add
+apprendre | apprenait:was_learning appris:learned apprenaient:were_learning
+porter | portait:was_wearing
+arriver | arrivés:arrived arrivé:arrived
+monter | montait:used_to_go_up
+fort | forte:strong

@@ -4,7 +4,18 @@ from build_lex import ipa, P, NAMES, L, G, B, errs, FIX
 P.update({'zoé': ['zo.e', ''], 'max': ['maks', ''], 'sur': ['syʁ', ''], 'quelqu’un': ['kɛl.kœ̃', ''], 'gentil': ['ʒɑ̃.ti', '']})
 P.update({'oie': ['wa', ''], 'oies': ['wa', ''], 'd’oie': ['dwa', '']})
 FIX.append((r'\bsis (?=[pm])', 'si '))
-NAMES |= {'zoé', 'max'}
+P.update({'aile': ['ɛl', ''], 'ailes': ['ɛl', ''], 'bec': ['bɛk', ''], 'pie': ['pi', ''], 'résolvait': ['ʁe.zɔl.vɛ', ''], 'résolvaient': ['ʁe.zɔl.vɛ', '']})
+def er_sounds(v, inf, short=None):
+    """forms of a regular -er verb that the pronunciation dictionary lacks; inf = sound of the whole verb, short = sound of je/tu/il"""
+    r, s = v[:-2], inf[:-1]; i = s.rindex('.'); short = short or s[:i] + s[i + 1:]
+    g = 'e' if r[-1] == 'g' else ''; c = r[:-1] + 'ç' if r[-1] == 'c' else r + g
+    for e, x in dict(er='e', ez='e', é='e', ée='e', és='e', iez='je', ions='jɔ̃').items(): P.setdefault(r + e, [s + x, ''])
+    for e, x in dict(ais='ɛ', ait='ɛ', aient='ɛ', ons='ɔ̃').items(): P.setdefault(c + e, [s + x, ''])
+    for e in ('e', 'es', 'ent'): P.setdefault(r + e, [short, ''])
+for v in '''pêcher pɛ.ʃe|attraper a.tʁa.pe|voler vɔ.le|toucher tu.ʃe|marquer maʁ.ke|coller kɔ.le|former fɔʁ.me|participer paʁ.ti.si.pe|fabriquer fa.bʁi.ke|creuser kʁø.ze
+briller bʁi.je|déranger de.ʁɑ̃.ʒe|organiser ɔʁ.ɡa.ni.ze|signer si.ɲe|publier py.bli.je py.bli|voter vɔ.te'''.replace('\n', '|').split('|'): er_sounds(*v.split())
+for a, b in {'nettoie': 'ne.twa', 'nettoies': 'ne.twa', 'nettoyais': 'ne.twa.jɛ', 'nettoyait': 'ne.twa.jɛ', 'nettoyaient': 'ne.twa.jɛ'}.items(): P.setdefault(a, [b, ''])
+NAMES |= {'zoé', 'max', 'georgette'}; P['georgette'] = ['ʒɔʁ.ʒɛt', '']
 O = ['pqp', 'pa', 'ps', 'imp', 'pc', 'pres', 'fa', 'fut', 'fp']
 PR, AL = ['je', 'tu', 'il', 'nous', 'vous', 'ils'], ['vais', 'vas', 'va', 'allons', 'allez', 'vont']
 def load(f): return json.loads(open(f, encoding='utf-8').read().removeprefix('const D=').rstrip().rstrip(';'))
@@ -26,6 +37,8 @@ def say(t):
     r = ipa(t.replace('*', ''))
     return r.replace('tus ', 'tu ') if re.search(r'\btous (mes|tes|ses|les|nos)\b', t) else r  # before a noun the s is silent
 LINES = [[0, 'ex', 0], [1, 'ex', 2], [0, 'ex', 1], [4, 'ex', 4], [3, 't', 'pc'], [2, 't', 'pres'], [0, 't', 'fp'], [3, 't', 'fp'], [1, 't', 'pc'], [4, 'ex', 3]]
+CORE = ['pres', 'pc', 'imp', 'fp']  # from Day 21 on: the imperfect joins
+core = lambda n: CORE if n > 20 else ['pres', 'pc', 'fp']
 SAY = [[0, 'ex', 2], [1, 'ex', 1], [2, 'ex', 0], [3, 'ex', 2], [4, 't', 'pres'], [0, 't', 'pc'], [3, 't', 'fp'], [4, 't', 'pc']]
 d1 = load('data.js')
 days = {1: d1}
@@ -44,6 +57,9 @@ for n in DAYS[1:]:
     prev = DAYS[DAYS.index(n) - 1]
     if not days[prev].get('test'): words_as_entries(days[prev], prev)
     D = dict(day=n, W=[], C={}, TALK=[], MODEL=[], GAP=[], LIE=[], CLW=[], ART={}, TIPM={}, B=B, LINES=LINES, SAY=SAY)
+    if n > 20:
+        sw = lambda a, at: [x if i != at else [x[0], 't', 'imp'] for i, x in enumerate(a)]
+        D.update(core=CORE, LINES=sw(LINES, 8), SAY=sw(SAY, 5))
     sec = None; w = None; gl = {}; talks = []
     for raw in open(f'day{n}.txt', encoding='utf-8'):
         s = raw.strip()
@@ -61,6 +77,7 @@ for n in DAYS[1:]:
                 if one != '-': D['ART'][len(D['W']) - 1] = one  # '-': no a/an question (uncountable)
             elif tag == 'clue':
                 a, r, x1, x2, tip, n1, n2 = rest.split(' = '); w['clue'] = [a, say(a), r, x1, x2]; D['TIPM'][a] = tip; D['CLW'].append([n1, n2])
+            elif tag == 'tool': t, x = rest.split(' = '); D['TOOL'] = dict(t=t, x=x, ex=[]); sec = 'tool'
             else: sec = tag
             continue
         c = s.split(' = ')
@@ -68,7 +85,8 @@ for n in DAYS[1:]:
             assert len(c) == 3, s
             row = [c[0], say(c[0]), c[1], 0]; D['TIPM'][c[0].replace('*', '')] = c[2]
             if len(w['ex']) < 5: w['ex'].append(row)
-            else: w['t'][['pres', 'pc', 'fp'][len(w['t'])]] = row
+            else: w['t'][core(n)[len(w['t'])]] = row
+        elif sec == 'tool': assert len(c) == 3, s; D['TOOL']['ex'].append([c[0], say(c[0]), c[1], 0]); D['TIPM'][c[0].replace('*', '')] = c[2]
         elif sec == 'talk':
             assert len(c) == 7, s
             D['TALK'].append([c[0], say(c[0]), c[1], c[3], say(c[3]), c[4], c[6]]); D['TIPM'][c[0]] = c[2]; D['TIPM'][c[3]] = c[5]
@@ -77,7 +95,7 @@ for n in DAYS[1:]:
         elif sec == 'lie': assert len(c) == 6, s; D['LIE'].append(c[:3] + [c[3:]])
         elif sec in ('lex', 'add'):
             p = s.split(' | ')
-            fs = [(x.split(':') + [''])[:2] for x in (p[4] if sec == 'lex' else p[1]).replace('est_ce', 'est-ce').split()]
+            fs = [(x.split(':') + [''])[:2] for x in (p[4] if sec == 'lex' else p[1]).replace('est_ce', 'est-ce').replace(', ', ',_').split()]
             fs = [(a.replace('_', ' '), b.replace('_', ' ')) for a, b in fs]
             if sec == 'lex':
                 h, k, en, note = p[:4]
@@ -95,7 +113,7 @@ for n in DAYS[1:]:
                 if b: GL[a] = b
                 elif a not in GL: GL[a] = GL.get(p[0], p[0])
     for w in D['W']:
-        assert len(w['ex']) == 5 and len(w['t']) == 3 and w['clue'], w['w']
+        assert len(w['ex']) == 5 and len(w['t']) == len(core(n)) and w['clue'], w['w']
         GL[w['w']] = w['en'].split(',')[0]; GL[w['w'] + 's'] = GL[w['w']] if w['g'] == 'b' else GL[w['w']] + ('es' if GL[w['w']].endswith(('ch', 's')) else 's')
     if not D['W']:  # weekly test: everything from the four days
         D['test'] = 1; off = 0; D['days'] = [k for k in DAYS if n - 5 < k < n]; D['ART'] = {} if n > 5 else {0: 'a school', 1: 'a class', 3: 'homework, the whole pile', 4: 'a bus'}; keep = {}
@@ -109,6 +127,7 @@ for n in DAYS[1:]:
             off += 5
         D['LINES'] = [[0, 'ex', 0], [5, 'ex', 0], [6, 't', 'pc'], [8, 't', 'fp'], [10, 't', 'pres'], [11, 'ex', 2], [13, 't', 'pc'], [15, 'ex', 0], [17, 't', 'pres'], [19, 'ex', 4]]
         D['SAY'] = [[2, 'ex', 4], [4, 't', 'pc'], [5, 'ex', 1], [7, 't', 'fp'], [11, 't', 'pres'], [14, 'ex', 1], [16, 'ex', 1], [18, 'ex', 1]]
+        if n > 20: D['LINES'][6] = [13, 't', 'imp']; D['LINES'][4] = [10, 't', 'imp']; D['SAY'][4] = [11, 't', 'imp']
         D['prompt'] = D.get('prompt') or 'Write about your week: your family, your home and your food. Use yesterday, today and tomorrow.'
     if n == 2:  # day 1 notes by sentence, for later reuse
         T1 = d1['TIP']; TIP1 = {}
@@ -129,7 +148,7 @@ for n in DAYS[1:]:
     # every word of every sentence must be explained somewhere
     forms = {f.lower() for e in LEX for f in e['f']} | {x for w in D['W'] for x in (w['w'], w['w'] + 's')}
     dup = [f for e in LEX for f in e['f']]; dup = {f for f in dup if dup.count(f) > 1}
-    phr = sorted((f for f in forms if ' ' in f or '’' in f[:-1]), key=len, reverse=True)
+    phr = sorted((f for f in forms if ' ' in f or '-' in f or '’' in f[:-1]), key=len, reverse=True)
     rx = re.compile('|'.join(re.escape(p) + r'(?!\w)' for p in phr) + r'|[^\W\d_]+’|[^\W\d_]+', re.I)
     tok = lambda t: {x.lower() for x in rx.findall(t.replace('*', ''))}
     sents = list(D['TIPM']) + [m[1] for m in D['MODEL']] + [x[0] for e in LEX for x in e['x']] + [g[0].replace('___', o) for g in D['GAP'] for o in g[1][:1]] + [x for l in D['LIE'] for x in l[1:3]]

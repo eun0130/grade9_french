@@ -1,0 +1,96 @@
+@title The toy cupboard
+@intro Léa and Zoé open the old toy cupboard at school. Skates, a ball, a rope and a little hut: the goose in the photo had a lot of fun.
+@prompt Write about the games you and your friends used to play, what you played yesterday, and what you are going to play tomorrow.
+@end L’oie glissait sur la glace avec les élèves ! = The goose used to glide on the ice with the students! = *glissait* tells you it was a habit from long ago. *sur la glace* is on the ice.
+@after Gaston tries on one skate, looks at it, and slowly puts it back.
+@next where did the old goose live? Take a walk through her village.
+@pins 206,215 318,350 80,310 86,112 322,142
+@tool The imperfect with nous, vous, ils and elles = Same recipe as before: start with *nous jouons* and drop -ons. Then add -ions for *nous*, -iez for *vous*, and -aient for *ils* and *elles*. So: *nous jouions*, *vous jouiez*, *ils jouaient*. You can hear -ions and -iez. In -aient the last letters -ent are silent, so *ils jouaient* sounds just like *il jouait*.
+Avant, nous jouions dans la neige. = Before, we used to play in the snow. = *jouions* ends in -ions, and the i sounds like a y: zhoo-yohn.
+Vous chantiez souvent ensemble. = You used to sing together often. = *vous* takes -iez, said ee-ay. *ensemble* means together.
+Les élèves jouaient dans la cour. = The students used to play in the yard. = With *ils*, *elles* or a plural noun, write -aient. It sounds just like *il jouait*.
+@word jouet | un | m | toy | cacher | to hide | A jay and a toy | Picture a blue jay holding a toy. Say zhweh: the t at the end stays silent. | a toy
+Le jouet est petit et rouge. = The toy is small and red. = *petit* and *rouge* need no change for *jouet*, which is masculine. *rouge* has no e to add.
+Où est le jouet de Max ? = Where is Max’s toy? = *de Max* shows who owns it. *où* comes first, then *est*.
+Il n’y a pas de jouet sous le lit. = There’s no toy under the bed. = After *pas*, *un jouet* becomes *de jouet*. *sous* is under.
+Le jouet est plus lourd que le ballon. = The toy is heavier than the ball. = *plus … que* compares. *lourd* has no e, because *jouet* is masculine.
+Je trouve que ce jouet est drôle. = I think this toy is funny. = *ce* goes with a masculine word like *jouet*. *drôle* never changes.
+Max *cache* son jouet sous le lit. = Max hides his toy under the bed. = *cache* sounds like cash. *son jouet*: *son*, because *jouet* is masculine.
+Hier, Zoé *a caché* un jouet dans la cuisine. = Yesterday, Zoé hid a toy in the kitchen. = *a caché*, and the é sounds like ay. *un jouet* is just one toy.
+Avant, nous *cachions* nos jouets sous le lit. = Before, we used to hide our toys under the bed. = *cachions* goes with *nous*. *nos jouets* is our toys, more than one.
+Demain, les élèves *vont cacher* le jouet. = Tomorrow, the students are going to hide the toy. = *vont* goes with *les élèves*, then the whole *cacher*.
+@clue Les élèves cachaient le jouet de l’oie. = The students used to hide the goose’s toy. = The students are going to hide the goose’s toy. = The students are looking for the goose’s toy. = *cachaient* says they did it again and again. And the goose had a toy! = Going to would need *vont*. This verb has no *vont*. = Looking for is a different verb: *chercher*. The verb here is *cachaient*.
+@word ballon | un | m | ball | attraper | to catch | A balloon, but a ball | Think of a balloon: round and bouncy. In French it’s a big ball. Say bah-lohn, through your nose at the end. | a ball
+Le ballon est grand et rouge. = The ball is big and red. = Neither *grand* nor *rouge* changes for a masculine word like *ballon*.
+Est-ce que le ballon est dans la cour ? = Is the ball in the yard? = *est-ce que* plus a normal sentence makes a question. *la cour* is the yard.
+Sam n’a pas de ballon dans la cour. = Sam doesn’t have a ball in the yard. = *n’a pas*, then *de ballon*. *un ballon* loses its *un* after *pas*.
+Le ballon est moins lourd que le livre. = The ball is lighter than the book. = *moins lourd* is less heavy. The ball wins this one.
+Je pense que le ballon est parfait pour jouer. = I think the ball is perfect for playing. = *pour* plus a whole verb gives the purpose: *pour jouer*.
+Sam *attrape* le ballon dans la cour. = Sam catches the ball in the yard. = *attraper* is to catch. The final e of *attrape* is silent, so it sounds like ah-trap.
+Hier, Léa *a attrapé* le ballon dans le jardin. = Yesterday, Léa caught the ball in the garden. = Helper *a* plus *attrapé*. Two a sounds meet, so say both clearly.
+Avant, vous *attrapiez* le ballon chaque samedi. = Before, you used to catch the ball every Saturday. = *attrapiez* goes with *vous*, with the ending -iez. *chaque samedi* makes it a habit.
+Demain, Gaston *va attraper* le ballon. = Tomorrow, Gaston is going to catch the ball. = *va* for Gaston, then the whole *attraper*. Let’s hope he’s quick.
+@clue Les élèves attrapaient le ballon de l’oie. = The students used to catch the goose’s ball. = The students are going to catch the goose’s ball. = The students used to catch the dog’s ball. = *attrapaient* is the habit: again and again. *de l’oie* shows the ball is the goose’s. = Going to would need *vont*. This verb has no *vont*. = A dog is *un chien*. Whose ball is it in the French?
+@word patin | un | m | skate, ice skate | glisser | to glide, to slide | A pattern on ice | Skates draw a pattern on the ice. Say pah-tan, with the last part through your nose. | a skate
+Le patin est noir et blanc. = The skate is black and white. = *noir* and *blanc* have no e, because *patin* is masculine.
+Quel patin est trop petit ? = Which skate is too small? = *quel* goes with a masculine word like *patin*. *trop petit* is too small.
+Il n’y a pas de patin dans mon sac. = There’s no skate in my bag. = *pas de patin*: *un patin* loses its *un*. *mon sac*, because *sac* is masculine.
+Le patin est plus lourd que la chaussure. = The skate is heavier than the shoe. = *plus lourd que* is heavier than. A skate has a metal blade, so it makes sense.
+Je trouve que le patin est utile en hiver. = I think the skate is useful in winter. = *en hiver* is in winter. *utile* already ends in e.
+Gaston *glisse* sur la neige. = Gaston glides over the snow. = *glisser* is to slide or glide. *sur la neige* is on the snow.
+Hier, mon frère *a glissé* devant l’école. = Yesterday, my brother slipped in front of the school. = *a glissé* can also mean slipped. *devant l’école* is in front of the school.
+En hiver, les élèves *glissaient* dans la cour. = In winter, the students used to glide in the yard. = *glissaient* goes with *les élèves*, and its last letters -ent are silent. *en hiver* makes it a habit.
+Demain, nous *allons glisser* sur la neige. = Tomorrow, we’re going to glide over the snow. = *allons* for *nous*, then the whole *glisser*.
+@clue Une oie glissait avec des patins. = A goose used to glide with skates. = A goose is going to glide with skates. = A goose bought some skates. = *glissait* is a picture of long ago: a goose on skates, again and again. = Going to would need *va*. This sentence has no *va*. = Bought would be *a acheté*. The verb here is *glissait*.
+@word corde | une | f | rope, jump rope | sauter | to jump, to skip | A cord | Think of a cord: a thick string. In French it’s a rope. Say kord, with the r from your throat. | a rope
+La corde est longue et jaune. = The rope is long and yellow. = *longue* and *jaune* take the feminine form. *jaune* already ends in e.
+Qui a la corde de Zoé ? = Who has Zoé’s rope? = *qui* is who, and the verb *a* comes right after it. No extra word is needed.
+La corde n’est pas dans la cuisine. = The rope isn’t in the kitchen. = *n’est pas* is the sandwich around *est*. Nothing shrinks to *de* here, because *la corde* is the subject.
+La corde est plus longue que la table. = The rope is longer than the table. = *longue* has the feminine e. *que la table* closes the comparison.
+Je pense que la corde est parfaite pour Zoé. = I think the rope is perfect for Zoé. = *parfaite* has an e, because *corde* is feminine. *pour Zoé* means for her.
+Zoé *saute* à la corde dans la cour. = Zoé skips rope in the yard. = *sauter à la corde* is to skip rope. French keeps *à*, where English says jump rope.
+Hier, Léa *a sauté* à la corde avec Zoé. = Yesterday, Léa skipped rope with Zoé. = *a sauté*, and the é sounds like ay. *avec Zoé* needs nothing more.
+Avant, nous *sautions* à la corde chaque jour. = Before, we used to skip rope every day. = *sautions* goes with *nous*. *chaque jour* repeats, so it is a habit.
+Demain, vous *allez sauter* à la corde. = Tomorrow, you’re going to skip rope. = *allez* goes with *vous*, then the whole *sauter*.
+@clue Elles sautaient à la corde avec l’oie. = They used to skip rope with the goose. = They are going to skip rope with the goose. = They skip rope without the goose. = *elles sautaient*: the girls did it again and again, and the goose joined them. = Going to would need *vont*. This verb has no *vont*. = Look at the little word before *l’oie*: it means with.
+@word cabane | une | f | hut, cabin | construire | to build | A cabin in the woods | Cabane and cabin are cousins: a small wooden house. Say kah-bann: you hear the n, and the e is silent. | a hut
+La cabane est petite et vieille. = The hut is small and old. = *petite* and *vieille* both take the feminine form, because *cabane* is feminine.
+Est-ce que la cabane est dans le jardin ? = Is the hut in the garden? = *est-ce que* turns it into a question. *le jardin* stays masculine.
+Il n’y a pas de cabane dans la cour. = There’s no hut in the yard. = *pas de cabane*: *une cabane* loses its *une* after *pas*.
+La cabane est plus petite que la maison. = The hut is smaller than the house. = *petite* has an e for *cabane*. *que la maison* closes the comparison.
+Je trouve que la cabane est très sympa. = I think the hut is very cool. = *sympa* never changes, even for a feminine word. *très* makes it stronger.
+Sam *construit* une cabane avec son père. = Sam builds a hut with his father. = *construire* is irregular. In *construit* the t is silent.
+Hier, nous *avons construit* une cabane. = Yesterday, we built a hut. = *avons* plus *construit*. The done form is spelled just like the present for *il*.
+Chaque samedi, ils *construisaient* une cabane dans la cour. = Every Saturday, they used to build a hut in the yard. = *construisaient* goes with *ils*. The s sounds like z, and its last letters -ent are silent.
+Demain, Zoé *va construire* une cabane pour Gaston. = Tomorrow, Zoé is going to build a hut for Gaston. = *va* for Zoé, then the whole *construire*. *pour Gaston* is for Gaston.
+@clue Les élèves construisaient une cabane pour l’oie. = The students used to build a hut for the goose. = The students are going to build a hut for the goose. = The students used to build a hut for the dog. = *construisaient* is a habit: they built again and again. *pour l’oie* is for the goose. = Going to would need *vont*. This verb has no *vont*. = A dog is *un chien*. Who is the hut for in the French?
+@talk
+Avec qui jouais-tu quand tu étais petit ? = Who did you play with when you were little? = *jouais-tu* is *tu jouais* turned around. *tu étais* is the imperfect too. = Je jouais avec mon frère et mes amis. = I used to play with my brother and my friends. = *je jouais* takes -ais. *mes amis* is more than one friend. = je jouais avec …
+Où cachais-tu tes jouets ? = Where did you use to hide your toys? = *cachais-tu* is *tu cachais* turned around. *tes jouets* is your toys. = Je cachais mes jouets sous mon lit. = I used to hide my toys under my bed. = *mes jouets*: *mes*, because it is more than one toy. = je cachais mes jouets sous …
+Est-ce que tu aimes sauter à la corde ? = Do you like skipping rope? = *aimer* plus a whole verb: *sauter* stays as it is. = Non, je préfère jouer au ballon. = No, I prefer to play ball. = *je préfère* plus a whole verb. *au ballon* is *à* plus *le*. = oui, j’aime … · non, je préfère …
+Est-ce que tu aimes glisser sur la neige ? = Do you like gliding over the snow? = *aimes* with *tu*, then the whole verb *glisser*. = Oui, j’aime glisser sur la neige avec mes amis. = Yes, I like gliding over the snow with my friends. = *j’aime glisser*: the second verb stays whole. *avec mes amis* is with my friends. = oui, j’aime … · non, je n’aime pas …
+@model
+Solid = Quand j’étais petit, nous sautions à la corde chaque jour. Mon frère attrapait le ballon et je cachais mes jouets. Hier, nous avons construit une cabane. Demain, nous allons glisser sur la neige. = When I was little, we used to skip rope every day. My brother used to catch the ball and I used to hide my toys. Yesterday, we built a hut. Tomorrow, we’re going to glide over the snow.
+@gap
+Avant, nous ___ à la corde. = sautions / sautons / sautaient = *avant* looks back, and *nous* takes -ions. = *sautons* is now. *avant* needs the imperfect. = *sautaient* goes with *ils* or *elles*, not with *nous*.
+Avant, vous ___ le ballon. = attrapiez / attrapez / attraper = *vous* takes -iez in the imperfect, and *avant* looks back. = *attrapez* is now. *avant* needs the imperfect. = *attraper* is the whole verb. After *vous* it needs an ending.
+En hiver, les élèves ___ dans la cour. = glissaient / glissait / glissions = *les élèves* is more than one, so the ending is -aient. = *glissait* is for one person. *les élèves* is more than one. = *glissions* goes with *nous*, not with *les élèves*.
+Hier, ils ___ une cabane. = ont construit / construisaient / construit = *hier* is one finished day: *ont* plus *construit*. = *construisaient* is for habits. *hier* names one single day. = *construit* alone has no helper. After *ils* it needs *ont*.
+@lie
+Nous jouait dans la cour. = Nous jouions dans la cour. = Mon frère jouait dans la cour. = With *nous* the ending is -ions: *jouions*. = This one is true French: *nous jouions*. = This one is true French: *jouait* goes with *mon frère*.
+Vous sautions à la corde. = Vous sautiez à la corde. = Nous sautions à la corde. = *sautions* is for *nous*. With *vous* it is -iez. = This one is true French: *vous sautiez*. = This one is true French: *nous sautions*.
+La cabane est petit. = La cabane est petite. = Le ballon est petit. = *cabane* is feminine, so *petite* needs its e. = This one is true French: *petite* matches *cabane*. = This one is true French: *petit* matches *ballon*.
+@lex
+cacher | verb | to hide | The ch sounds like sh: cache sounds like cash. | cache:hide, hides caché:hid cachais:used_to_hide cachait:used_to_hide cachaient:used_to_hide cachions:used_to_hide cacher:to_hide | Je cache le jouet. = I hide the toy. ; Il a caché son sac. = He hid his bag.
+attraper | verb | to catch | You catch a ball, a bus or a cold. Two a sounds start it: ah-trah-pay. | attrape:catch, catches attrapé:caught attrapais:used_to_catch attrapait:used_to_catch attrapaient:used_to_catch attrapiez:used_to_catch attraper:to_catch | J’attrape le ballon. = I catch the ball. ; Il a attrapé l’autobus. = He caught the bus.
+glisser | verb | to glide, to slide, to slip | Think glide. On snow or ice you glide, and on a wet floor you slip. | glisse:glide, glides glisses:glide glissé:glided glissait:used_to_glide glissaient:used_to_glide glisser:to_glide | Je glisse sur la neige. = I glide on the snow. ; Il a glissé hier. = He slipped yesterday.
+sauter | verb | to jump, to skip | Sauter à la corde is to skip rope. It also means to jump: sauter dans la neige. | saute:jump, jumps sauté:jumped sautais:used_to_jump sautions:used_to_jump sautiez:used_to_jump sautaient:used_to_jump sauter:to_jump | Je saute dans la neige. = I jump in the snow. ; Elle a sauté à la corde. = She skipped rope.
+construire | verb | to build | Irregular. The t in il construit is silent, but you hear the s as z in construisaient. | construit:build, builds, built construis:build construisaient:used_to_build construire:to_build | Je construis une maison. = I build a house. ; Ils ont construit un pont. = They built a bridge.
+vous | pronoun | you (more than one person) | Also used for one grown-up you don’t know well. It always takes the verb ending for more than one. | vous | Vous allez à l’école. = You go to school. ; Vous chantiez ensemble. = You used to sing together.
+nos | determiner | our (more than one) | Notre is our for one thing, and nos is our for more than one: nos jouets. | nos | nos jouets = our toys ; nos amis = our friends
+glace | noun, f | ice | It also means ice cream. Say glass. | glace | La glace est blanche et froide. = The ice is white and cold. ; Je glisse sur la glace. = I glide on the ice.
+@add
+elle | elles:they_(girls)
+aller | allez:go
+jouer | jouions:used_to_play
+chanter | chantiez:used_to_sing

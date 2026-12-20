@@ -1,0 +1,97 @@
+@title Animals on the starting line
+@intro The school holds a contest for animals tomorrow, and the gold medal waits on a table in the classroom. Meet the animals, then find out what happened last night.
+@prompt Describe an animal you know: how it looks, what it does, and how it compares with another animal.
+@end Un oiseau était dans la classe pendant la nuit ! = A bird was in the classroom during the night! = *était* describes how things were that night. *pendant la nuit* is during the night.
+@after The cat says he was dreaming of fish and saw nothing, as usual.
+@next the contest begins, and a judge arrives with a whistle.
+@pins 90,222 190,64 322,190 160,392 296,346
+@tool A third friend: aussi … que = You know *plus … que* (more) and *moins … que* (less). Meet their friend *aussi … que*, as … as. Put the describing word in the middle: *aussi rapide que* is as fast as. Use it when two things are equal. After *que*, people say *moi* or *toi*, not *je* or *tu*.
+Léa est aussi rapide que Sam. = Léa is as fast as Sam. = *rapide* stays between *aussi* and *que*. It has no e, for a girl or a boy.
+Le parc est aussi grand que l’école. = The park is as big as the school. = Things can be equal too. *grand* has no e, because *parc* is masculine.
+Zoé n’est pas aussi grande que moi. = Zoé is not as tall as me. = *n’est pas* wraps *est*, and *grande* has an e for Zoé. After *que*, use *moi*.
+@word chat | un | m | cat | dormir | to sleep | Chat, the chatty cat | Picture a cat that loves to chat. Say sha, like the sh in shop, and leave the t silent. | a cat
+Le chat est gris et blanc. = The cat is grey and white. = *gris* and *blanc* take no e, because *chat* is masculine. The s and the c at the end are silent.
+Est-ce que le chat est dans le jardin ? = Is the cat in the garden? = *est-ce que* turns a statement into a question without changing the word order. *dans* means inside.
+Le chat n’est pas aussi rapide que le lapin. = The cat is not as fast as the rabbit. = *n’est pas* wraps *est*, and *aussi … que* wraps *rapide*. Two sandwiches in one sentence.
+Le chat est plus calme que le chien. = The cat is calmer than the dog. = *plus … que* again. *calme* never changes, for a he-cat or a she-cat.
+Je pense que mon chat est très sympa. = I think my cat is very nice. = *mon chat*: *mon* goes with a masculine word. *sympa* never takes an e.
+Mon chat *dort* sur le lit. = My cat sleeps on the bed. = *dormir* is irregular: *dort* for *mon chat*. The t is silent.
+Hier, mon chat *a dormi* dans le jardin. = Yesterday, my cat slept in the garden. = Helper *a* plus *dormi*, with i instead of é. *hier* points to one finished time.
+Avant, mon chat *dormait* dans ma chambre. = Before, my cat used to sleep in my room. = *dormait* says what he used to do. *avant* fits a habit. The ending is the same for every he or she.
+Demain, le chat *va dormir* sur mon lit. = Tomorrow, the cat is going to sleep on my bed. = *va* changes, *dormir* stays whole. The cat approves.
+@clue Le chat dormait près de la table. = The cat was sleeping near the table. = The cat is going to sleep near the table. = The cat was sleeping under the table. = *dormait* sets the scene: the cat was asleep when it happened, so he saw nothing. = Going to would need *va*. The ending of *dormait* looks back. = Under is *sous*. This sentence has *près de*, near.
+@word oiseau | un | m | bird | voler | to fly | Wah-zoh, a bird | Say wah-zoh: the letters oi sound like wah. Picture a bird that says wah, then flies away. | a bird
+L’oiseau est petit et rapide. = The bird is small and fast. = *petit* has no e, because *oiseau* is masculine. *rapide* never changes.
+Où est l’oiseau de Léa ? = Where is Léa’s bird? = French has no ’s: *l’oiseau de Léa* is the bird of Léa. *où* comes first.
+L’oiseau n’est pas aussi lent que la tortue. = The bird is not as slow as the turtle. = Today’s tool in a negative: not as slow as. *lent* has no e for *oiseau*.
+L’oiseau est plus léger que le chat. = The bird is lighter than the cat. = *léger* is the opposite of *lourd*. For a feminine word it is *légère*.
+Je trouve que l’oiseau est très joli. = I think the bird is very pretty. = *joli* has no e, because *oiseau* is masculine. *très* makes it stronger.
+L’oiseau *vole* devant la fenêtre. = The bird flies in front of the window. = *voler* ends in a silent e for one bird. *devant* is in front of.
+Hier, un oiseau *a volé* dans la classe. = Yesterday, a bird flew in the classroom. = *a volé* could also mean stole, but *dans la classe* tells you it flew.
+Chaque matin, un oiseau *volait* dans mon jardin. = Every morning, a bird used to fly in my garden. = *chaque matin* is a repeated habit, so *volait*. The ending is the same for every he, she or it.
+Demain, l’oiseau *va voler* avec Gaston. = Tomorrow, the bird is going to fly with Gaston. = *va voler*: two verbs in a row, and only the first one changes.
+@clue Un oiseau a volé dans la classe. = A bird flew in the classroom. = A bird is going to fly in the classroom. = A bird slept in the classroom. = *a volé* is over. And remember: *voler* can also mean steal. = Going to would need *va*. Look at *a volé*. = Slept would be *a dormi*. This sentence has *volé*.
+@word lapin | un | m | rabbit | attraper | to catch | A rabbit in your lap | Picture a rabbit sitting in your lap. Say lah-pan, with the last sound through your nose. | a rabbit
+Le lapin est petit et blanc. = The rabbit is small and white. = *petit* and *blanc* stay plain, because *lapin* is masculine. The t and the c at the end are silent.
+Quand est-ce que le lapin arrive ? = When does the rabbit arrive? = *quand est-ce que* plus a normal sentence. English needs does, French doesn’t.
+Le lapin ne mange pas de frites. = The rabbit doesn’t eat fries. = *des frites* becomes *de frites* after *pas*. Rabbits prefer carrots.
+Le lapin est moins lourd que le chien. = The rabbit is lighter than the dog. = *moins lourd que* is less heavy than. This one is about weight, not speed.
+Je pense que le lapin est très drôle. = I think the rabbit is very funny. = *drôle* keeps its little hat and never changes.
+Le lapin *attrape* une carotte. = The rabbit grabs a carrot. = *attraper* is a regular -er verb. *attrape* ends in a silent e.
+Hier, Léa *a attrapé* le lapin de Zoé. = Yesterday, Léa caught Zoé’s rabbit. = Helper *a* plus *attrapé*. *le lapin de Zoé* is the rabbit of Zoé.
+Avant, mon chat *attrapait* souvent des souris. = Before, my cat often caught mice. = *souvent* points to a habit, so *attrapait*. *des souris* looks the same for one or many.
+Demain, Zoé *va attraper* le lapin. = Tomorrow, Zoé is going to catch the rabbit. = *va* plus the whole *attraper*. Good luck, Zoé.
+@clue Le lapin a attrapé une plume noire. = The rabbit caught a black feather. = The rabbit is going to catch a black feather. = The rabbit caught a red feather. = *a attrapé* is over, and *noire* has an e for *plume*. A first clue! = Going to would need *va*. Look at *a attrapé*. = Red is *rouge*. Check the colour after *plume*.
+@word souris | une | f | mouse | entendre | to hear | A smiling mouse | Picture a mouse with a big smile. Say soo-ree. The s at the end is silent, for one mouse or many. | a mouse
+La souris est petite et grise. = The mouse is small and grey. = *petite* and *grise* take an e, because *souris* is feminine. The s of *grise* sounds like z.
+Est-ce que la souris est sous la table ? = Is the mouse under the table? = *sous* is the opposite of *sur*. The question is a plain sentence with *est-ce que* in front.
+La souris n’a pas de fromage aujourd’hui. = The mouse has no cheese today. = *ne* shrinks to *n’* before *a*. *pas de fromage* means no cheese at all.
+La souris est plus petite que le lapin. = The mouse is smaller than the rabbit. = *petite* has an e because it matches *souris*, not *lapin*.
+Je trouve que la souris est très gentille. = I think the mouse is very nice. = *gentille* has an e for *souris*. The ll sounds like a little y.
+La souris *entend* un oiseau. = The mouse hears a bird. = *entendre* means to hear. The d in *entend* is silent: say ahn-tahn.
+Hier soir, la souris *a entendu* le chat. = Last night, the mouse heard the cat. = *entendre* becomes *entendu*: the -re turns into u. No little word before *le chat*.
+Le soir, la souris *entendait* toujours le chat dans la cuisine. = In the evening, the mouse always heard the cat in the kitchen. = *le soir* and *toujours* both say habit, so *entendait*.
+Demain, la souris *va entendre* la musique. = Tomorrow, the mouse is going to hear the music. = *entendre* is to hear what reaches your ears. *écouter* is to listen on purpose.
+@clue La souris a entendu un oiseau. = The mouse heard a bird. = The mouse is going to hear a bird. = The mouse saw a bird. = *a entendu* is over. She heard it in the dark. = Going to would need *va*. Look at *a entendu*. = Saw would be *a vu*. This sentence has *entendu*.
+@word tortue | une | f | turtle | avancer | to move forward | A turtle with a torch | Picture a turtle carrying a tiny torch. Say tor-tew, with round lips on the last sound. | a turtle
+La tortue est lente et calme. = The turtle is slow and calm. = *lente* gets an e, and then you hear the t. *calme* never changes.
+Où va la tortue ? = Where is the turtle going? = After *où*, the verb can come before the subject. *va* is for one turtle.
+La tortue n’avance pas aujourd’hui. = The turtle isn’t moving forward today. = *ne* shrinks to *n’* before *avance*. She is taking a day off.
+La tortue est moins rapide que le lapin. = The turtle is slower than the rabbit. = *moins rapide que*: she comes first in the sentence, so she is the slow one.
+Je trouve que la tortue est géniale. = I think the turtle is great. = *géniale* has an e for *tortue*. Say zhay-nyahl.
+La tortue *avance* lentement dans le jardin. = The turtle moves forward slowly in the garden. = *lentement* means slowly, and it comes after the verb.
+Hier, la tortue *a avancé* dans la cour. = Yesterday, the turtle moved forward in the yard. = Helper *a* plus *avancé*. Both start with a, but nothing shrinks.
+Chaque jour, la tortue *avançait* dans le parc. = Every day, the turtle used to move along in the park. = *avançait* gets a cedilla (ç), so the c stays soft before the a.
+Demain, la tortue *va avancer* avec Max. = Tomorrow, the turtle is going to move forward with Max. = *va* plus the whole *avancer*. Max the dog will have to wait for her.
+@clue La tortue avançait devant la porte. = The turtle was moving forward in front of the door. = The turtle is moving forward in front of the door. = The turtle was moving forward in front of the window. = *avançait* sets the scene: she was crawling past the door that night. = *avance* is now. The ending looks back at the past. = Window is *fenêtre*. This sentence says *porte*, door.
+@talk
+As-tu un animal à la maison ? = Do you have an animal at home? = *à la maison* is at home. *as-tu* is *tu as* turned around. = Oui, j’ai un chat gris. = Yes, I have a grey cat. = *un chat* is masculine, so *gris* has no e. = oui, j’ai un … · non, je n’ai pas de …
+Qui est plus rapide que toi ? = Who is faster than you? = *plus rapide que* ends with *toi* here. = Mon frère est plus rapide que moi. = My brother is faster than me. = After *que*, French says *moi*, not *je*. = mon frère est plus … · je suis aussi … que …
+Où dort ton chat ? = Where does your cat sleep? = *où* comes first, and *dort* is for one cat. = Mon chat dort sur mon lit. = My cat sleeps on my bed. = *mon lit*: *mon*, because *lit* is masculine. = mon chat dort sur … · mon chien dort dans …
+Quand tu étais petit, tu avais un animal ? = When you were little, did you have a pet? = *étais* and *avais* look back at how things were. = Oui, quand j’étais petit, j’avais un lapin. = Yes, when I was little, I had a rabbit. = *j’avais* is what I used to have. = j’avais un … · je n’avais pas d’animal
+@model
+Solid = Mon chat est gris et il dort sur mon lit. Le lapin est plus petit que le chien, mais il est aussi rapide que moi. Hier, un oiseau a volé dans ma classe. Demain, la tortue va avancer dans le jardin. = My cat is grey and he sleeps on my bed. The rabbit is smaller than the dog, but he is as fast as me. Yesterday, a bird flew in my classroom. Tomorrow, the turtle is going to move forward in the garden.
+@gap
+Le chat ___ sur mon lit. = dort / dors / dormir = *dort* is the form for *le chat*. The t stays silent. = *dors* goes with je or tu, not with a cat. = *dormir* is the whole verb. After *le chat* it needs an ending.
+Léa est aussi rapide ___ Sam. = que / de / avec = *aussi … que* wraps the describing word. *que* closes it. = *de* is of or from. It can’t close *aussi*. = *avec* means with. The comparison needs *que*.
+Hier, la souris ___ un oiseau. = a entendu / entend / entendre = *Hier* is over: helper *a* plus *entendu*. = *entend* is now. *Hier* needs the past. = *entendre* is the whole verb. Here it needs a helper first.
+Avant, mon chat ___ dans ma chambre. = dormait / dort / va dormir = *avant* looks back at a habit, so *dormait*. = *dort* is now, but *avant* talks about before. = *va dormir* is the future. *avant* points backwards.
+@lie
+La tortue est lent. = La tortue est lente. = Le chat est lent. = *tortue* is feminine, so *lent* needs an e: *lente*. = This one is true French: *lente* matches *tortue*. = This one is true French: *lent* has no e for *chat*.
+Hier, le chat a dormir sur mon lit. = Hier, le chat a dormi sur mon lit. = Demain, le chat va dormir sur mon lit. = After *a*, the verb must be the done form: *dormi*, not *dormir*. = This one is true French: *a dormi*. = This one is true French: *va* plus the whole verb.
+Léa est aussi rapide plus que moi. = Léa est aussi rapide que moi. = Zoé n’est pas aussi grande que Léa. = *aussi … que* needs no *plus*. = This one is true French: *aussi rapide que moi*. = This one is true French: *n’est pas aussi grande que Léa*.
+@lex
+aussi | adverb | as, also, too | Two jobs: aussi … que means as … as, and on its own it means also: moi aussi is me too. | aussi | Léa est aussi grande que moi. = Léa is as tall as me. ; Moi aussi ! = Me too!
+voler | verb | to fly, to steal | A bird flies, but voler also means to steal. The rest of the sentence tells you which one. | vole:fly,_flies volé:flew volait:used_to_fly voler:to_fly | L’oiseau vole ici. = The bird flies here. ; Un oiseau a volé dans le jardin. = A bird flew in the garden.
+attraper | verb | to catch | A regular -er verb. Use it for something you chase or grab: attraper un lapin. | attrape:catch,_catches attrapé:caught attrapait:used_to_catch attraper:to_catch | Zoé attrape le lapin. = Zoé catches the rabbit. ; Il a attrapé la souris. = He caught the mouse.
+avancer | verb | to move forward | Think advance. Before an a, the c gets a cedilla (ç) so it stays soft: avançait. | avance:move_forward,_moves_forward avancé:moved_forward avançait:used_to_move_forward avancer:to_move_forward | La tortue avance. = The turtle moves forward. ; Il a avancé dans la classe. = He moved forward in the classroom.
+animal | noun, m | animal | Same as English. The plural is animaux, with -aux. | animal animaux:animals | un animal sympa = a nice animal ; J’aime les animaux. = I like animals.
+carotte | noun, f | carrot | Only one r, but two t’s. Say kah-rot. | carotte carottes | une carotte dans le jardin = a carrot in the garden ; Le lapin aime les carottes. = The rabbit likes carrots.
+léger | adjective | light | The opposite of lourd. The feminine is légère, with a different accent. | léger légère:light | un oiseau léger = a light bird ; La plume est légère. = The feather is light.
+lentement | adverb | slowly | Built from lent (slow). Many French adverbs end in -ment, like English -ly. | lentement | Zoé marche lentement. = Zoé walks slowly. ; Le chat avance lentement. = The cat moves forward slowly.
+gris | adjective | grey | The s is silent. The feminine is grise, and then the s sounds like z. | gris grise:grey | un chat gris = a grey cat ; une souris grise = a grey mouse
+@add
+dormir | dormait:used_to_sleep
+entendre | entend:hears entendait:used_to_hear
+génial | géniale:great
+être | étais:were

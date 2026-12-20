@@ -1,0 +1,96 @@
+@title The vote
+@intro The big day has come. The students vote, the box fills up and the result is announced. But something about that result is very strange.
+@prompt Write about a vote at your school: what you vote for, what you read on the list, and what you are going to announce.
+@end Gaston a déjà fermé sa valise ! = Gaston has already closed his suitcase! = *a déjà fermé*: *déjà* sits between the helper and the verb. *sa valise*, because *valise* is feminine.
+@after The inspector counts the votes twice, then a third time, just in case.
+@next who voted against Gaston? Time for the final test.
+@pins 76,36 200,206 324,36 200,36 330,300
+@tool Linking ideas = Three little words join two ideas. *donc* gives a result: it’s so. *alors* also means so or then, and you hear it all the time in speech. *par contre* shows a contrast: on the other hand. Put a comma before *donc* and *alors*, and a comma or a full stop before *par contre*.
+Il est tard, donc je rentre. = It’s late, so I’m going home. = *donc* gives the result of the first part. *rentrer* here means to go home.
+Gaston est drôle, alors Zoé rit. = Gaston is funny, so Zoé laughs. = *alors* also means so. It’s the easiest linking word to use when you talk.
+Léa aime Gaston. Par contre, Sam n’aime pas Gaston. = Léa likes Gaston. On the other hand, Sam doesn’t like Gaston. = *par contre* shows the opposite. *n’aime pas*: the sandwich around *aime*.
+@word vote | un | m | vote | voter | to vote | A short, quick vote | Same word as English, but shorter: say voht, quick and clipped, and don’t stretch the o. | a vote
+Le vote est court et important. = The vote is short and important. = No e on *court* or *important*: *vote* is masculine, even with that e at the end.
+Est-ce que le vote est secret ? = Is the vote secret? = *est-ce que* plus a normal sentence makes a question. *secret* has no e.
+Il n’y a pas de vote dans la cour. = There’s no vote in the yard. = *un vote* becomes *de vote* after *pas*. *dans la cour* is in the yard.
+Le vote est plus rapide que le débat. = The vote is faster than the debate. = *rapide* ends in e already, so it stays the same. *plus … que* compares them.
+Je pense que le vote est utile, donc je vote. = I think the vote is useful, so I vote. = *donc* gives the result. *vote* as a noun and *vote* as a verb look and sound the same.
+Je *vote* pour Gaston. = I vote for Gaston. = *voter pour* is to vote for. The ending -e is silent, so the verb sounds just like the noun.
+Hier, Zoé *a voté* pour Gaston. = Yesterday, Zoé voted for Gaston. = Helper *a* plus *voté*. *pour* is for, the opposite of *contre*.
+Avant, ma classe *votait* chaque lundi. = Before, my class used to vote every Monday. = *ma classe* is one group, so *votait*. *avant* and *chaque lundi* say habit.
+Demain, tous les élèves *vont voter*. = Tomorrow, all the students are going to vote. = *vont* goes with *les élèves*, and the whole verb *voter* follows. *tous* is all.
+@clue Il y a un vote contre Gaston. = There’s a vote against Gaston. = There’s a vote for Gaston. = There’s no vote against Gaston. = *contre* is against. One vote is already in. = For is *pour*. Look at the little word before *Gaston*. = No vote would be *pas de vote*. This sentence has no *ne … pas*.
+@word boîte | une | f | box | remplir | to fill | A box with a hat | Picture a box wearing a tiny hat on the i. Say bwat. The hat is a leftover s from an old spelling. | a box
+La boîte est grande et vide. = The box is big and empty. = *grande* has an e for *boîte*. *vide* ends in e already, so it stays.
+Où est la boîte du vote ? = Where is the voting box? = French says the box of the vote: *du vote* is *de* plus *le*.
+Il n’y a pas de plume dans la boîte. = There’s no feather in the box. = *une plume* becomes *de plume* after *pas*. *dans la boîte* is in the box.
+La boîte est plus lourde que le sac. = The box is heavier than the bag. = *lourde* has an e for *boîte*. *que le sac* is than the bag.
+Je pense que la boîte est trop petite. = I think the box is too small. = *trop* comes right before the adjective. *petite* has an e for *boîte*.
+Léa *remplit* la boîte de plumes. = Léa fills the box with feathers. = *remplir de* is to fill with. *remplit* sounds like *rempli*: the t is silent.
+Hier, Sam *a rempli* la boîte de pommes. = Yesterday, Sam filled the box with apples. = Helper *a* plus *rempli*. The done form just drops the r.
+Avant, ma mère *remplissait* la boîte de pommes. = Before, my mother used to fill the box with apples. = *avant* says it was a habit. *remplir* adds -iss- before the ending: *remplissait*.
+Demain, les élèves *vont remplir* la boîte. = Tomorrow, the students are going to fill the box. = *vont* plus the whole verb *remplir*. *les élèves* is more than one.
+@clue Il y a vingt votes dans la boîte. = There are twenty votes in the box. = There are six votes in the box. = There are twenty votes on the box. = *vingt votes*: twenty exactly. The box is well filled. = Six is *six*. Which number do you see? = On is *sur*. Look at the little word before *la boîte*.
+@word liste | une | f | list | lire | to read | List with an e | It’s the English list with an e added. Say leest, with the s clearly heard. | a list
+La liste est longue mais simple. = The list is long but simple. = *longue* has an e for *liste*. *simple* never changes.
+Est-ce que Léa est sur la liste ? = Is Léa on the list? = *est-ce que* turns a statement into a question. *sur la liste* is on the list.
+Il n’y a pas de nom sur la liste. = There’s no name on the list. = *un nom* becomes *de nom* after *pas*. A very short list.
+La liste est plus courte que la liste d’hier. = The list is shorter than yesterday’s list. = *courte* has an e for *liste*. *d’hier* is of yesterday.
+Je pense que la liste est parfaite, donc on peut voter. = I think the list is perfect, so we can vote. = *donc* gives the result. *on peut* plus the whole verb *voter*.
+Je *lis* la liste devant la classe. = I read the list in front of the class. = *lire* is irregular. *lis* has a silent s, so it sounds like lee.
+Hier, Léa *a lu* la liste à Sam. = Yesterday, Léa read the list to Sam. = *lu* is the done form of *lire*, and it’s very short. Helper *a* in front.
+Avant, Zoé *lisait* toujours la liste avec moi. = Before, Zoé always used to read the list with me. = *toujours* plus the imperfect: how things used to be. *avec moi* is with me.
+Demain, Roy *va lire* la liste devant l’école. = Tomorrow, Roy is going to read the list in front of the school. = *va* plus the whole verb *lire*.
+@clue Le nom de Gaston est sur la liste. = Gaston’s name is on the list. = Gaston’s name isn’t on the list. = Gaston’s name is on the poster. = *le nom de Gaston* is Gaston’s name. And it is on the list: not good news. = Not on the list would need *ne … pas*. Look for a sandwich around *est*. = Poster is *affiche*. Look at the last word.
+@word résultat | un | m | result | annoncer | to announce | Result with an accent | Think result, with an é at the front. Say ray-zool-tah, and leave the last t silent. | a result
+Le résultat est court et simple. = The result is short and simple. = No e on *court*: *résultat* is masculine. *simple* never changes.
+Quel est le résultat du vote ? = What’s the result of the vote? = *quel* matches masculine *résultat*. *du vote* is *de* plus *le*.
+Il n’y a pas de résultat aujourd’hui. = There’s no result today. = *un résultat* becomes *de résultat* after *pas*. The suspense continues.
+Le résultat est moins bon que le résultat d’hier. = The result is worse than yesterday’s result. = *moins bon que* is less good than. *bon* has no e: *résultat* is masculine.
+Je pense que le résultat est bizarre, alors je compte. = I think the result is strange, so I’m counting. = *alors* here means so. *bizarre* ends in e already, so it never changes.
+Le directeur *annonce* le résultat du vote. = The principal announces the result of the vote. = *annoncer* is to announce. The ending -e is silent.
+Hier, Léa *a annoncé* le résultat à la classe. = Yesterday, Léa announced the result to the class. = Helper *a* plus *annoncé*. *à la classe* is to the class.
+Avant, le directeur *annonçait* le résultat à midi. = Before, the principal used to announce the result at noon. = The ç keeps the c soft before a: *annonçait*. *à midi* is at noon.
+Demain, nous *allons annoncer* le résultat. = Tomorrow, we’re going to announce the result. = *allons* plus the whole *annoncer*. Everybody waits.
+@clue Il y a un vote de plus contre Gaston. = There’s one more vote against Gaston. = There’s one fewer vote against Gaston. = There’s one more vote for Gaston. = *un vote de plus*: one extra vote. That doesn’t add up. = Fewer would be *de moins*. Look at the word after *vote de*. = For is *pour*. Look at the word before *Gaston*.
+@word valise | une | f | suitcase | fermer | to close | A vase in a suitcase | Picture a vase packed in a suitcase. Say vah-leez, and hear the z at the end. | a suitcase
+La valise est grande et lourde. = The suitcase is big and heavy. = Both describing words get an e, because *valise* is feminine.
+Où est la valise de Gaston ? = Where is Gaston’s suitcase? = French says the suitcase of Gaston: *la valise de Gaston*.
+Il n’y a pas de valise sous le lit. = There’s no suitcase under the bed. = *une valise* becomes *de valise* after *pas*. *sous le lit* is under the bed.
+La valise de Léa est moins lourde que mon sac. = Léa’s suitcase is lighter than my bag. = *moins lourde que* is less heavy than. *lourde* has an e for *valise*.
+Je trouve que la valise est très jolie. = I think the suitcase is very pretty. = *jolie* has an e for feminine *valise*. *très* makes it stronger.
+Je *ferme* la valise avec Léa. = I close the suitcase with Léa. = *fermer* is to close. With *je*, the ending -e is silent.
+Hier, Sam *a fermé* la valise de Léa. = Yesterday, Sam closed Léa’s suitcase. = Helper *a* plus *fermé*. *la valise de Léa* is Léa’s suitcase.
+Avant, mon père *fermait* toujours la valise avec moi. = Before, my father always used to close the suitcase with me. = *avant* and *toujours* say habit, so *fermait*. *avec moi* is with me.
+Demain, nous *allons fermer* la valise. = Tomorrow, we’re going to close the suitcase. = *allons* plus the whole *fermer*.
+@clue La valise de Gaston est déjà fermée. = Gaston’s suitcase is already closed. = Gaston’s suitcase is still open. = Gaston is going to close his suitcase. = *fermée* has an e for *valise*. *déjà* is already: all packed. = Open is *ouverte*. Look at the describing word at the end. = Going to would need *va*. Here *est* plus a describing word: it’s already done.
+@talk
+Pour qui est-ce que tu votes ? = Who do you vote for? = *pour qui* is for whom. = Je vote pour Zoé parce qu’elle est drôle. = I vote for Zoé because she’s funny. = *voter pour* is to vote for. *parce qu’elle* shrinks before *elle*. = je vote pour … parce que …
+Qu’est-ce que tu mets dans la valise ? = What do you put in the suitcase? = *mets* is the *tu* form of *mettre*. = Je mets un manteau dans la valise parce qu’il fait froid. = I put a coat in the suitcase because it’s cold. = *mets* with *je* looks the same as with *tu*. = je mets … dans la valise
+Qu’est-ce qu’il y a sur ta liste ? = What’s on your list? = *qu’est-ce qu’il y a* is what is there. = Sur ma liste, il y a du pain, donc je vais à la boulangerie. = On my list, there’s bread, so I’m going to the bakery. = *donc* gives the result. *du pain* is some bread. = sur ma liste, il y a … donc …
+Est-ce que tu aimes voter ? = Do you like voting? = *aimer* plus a whole verb: *aimes voter*. = Oui, j’aime voter ; par contre, je n’aime pas attendre. = Yes, I like voting; on the other hand, I don’t like waiting. = *par contre* shows the opposite. *attendre* stays whole after *aime*. = j’aime …, par contre je n’aime pas …
+@model
+Solid = Hier, j’ai voté pour Gaston. À mon avis, le résultat est bizarre, alors je compte les votes. Demain, nous allons lire la liste. = Yesterday, I voted for Gaston. In my opinion, the result is strange, so I’m counting the votes. Tomorrow, we’re going to read the list.
+@gap
+Il est tard, ___ je rentre. = donc / par contre / car = *donc* gives the result: it’s late, so I go home. = *par contre* shows a contrast. Here the second part follows from the first. = *car* gives a reason, and it’s written French. Here the second part is a result, not a reason.
+Léa aime le soccer ; ___, Sam aime le hockey. = par contre / donc / alors = *par contre* shows the contrast between Léa and Sam. = *donc* says one thing follows from the other. Here they just differ. = *alors* says so. Here the two ideas are opposite.
+Hier, Zoé ___ pour Gaston. = a voté / vote / voter = *Hier* is over, so helper *a* plus the done form. = *vote* is now. *Hier* needs the past. = *voter* is the whole verb. After *Zoé* it needs a helper.
+Avant, Zoé ___ toujours la liste avec moi. = lisait / lis / lu = *avant* and *toujours*: a habit in the past, so *lisait*. = *lis* goes with *je* or *tu*, not with *Zoé*. = *lu* alone has no helper. It needs *a* in front.
+@lie
+La liste est long. = La liste est longue. = Le vote est long. = *liste* is feminine, so *longue* needs its e. = This one is true French: *longue* matches *liste*. = This one is true French: *long* matches *vote*.
+Hier, nous avons votons pour Gaston. = Hier, nous avons voté pour Gaston. = Nous votons pour Gaston. = After *avons*, the verb needs its done form: *voté*. = This one is true French: *avons voté*. = This one is true French: *nous votons*.
+Il n’y a pas des votes dans la boîte. = Il n’y a pas de votes dans la boîte. = Il y a des votes dans la boîte. = After *pas*, *des* becomes *de*. = This one is true French: *pas de votes*. = This one is true French: *des votes* with no *pas*.
+@lex
+voter | verb | to vote | Think vote. The verb and the noun sound the same: je vote, le vote. | vote:vote votons:vote voté:voted votait:used_to_vote voter:to_vote | Je vote pour Zoé. = I vote for Zoé. ; Nous avons voté. = We voted.
+remplir | verb | to fill | Think fill up. Remplir de is to fill with. The done form just drops the r. | remplit:fill, fills rempli:filled remplissait:used_to_fill remplis:fill remplir:to_fill | Je remplis la boîte. = I’m filling the box. ; Il a rempli la valise. = He filled the suitcase.
+annoncer | verb | to announce | Think announce. The c turns into ç before a, to keep the soft s sound. | annonce:announce, announces annoncé:announced annonçait:used_to_announce annoncer:to_announce | J’annonce le résultat. = I’m announcing the result. ; Il a annoncé la réunion. = He announced the meeting.
+donc | conjunction | so, therefore | Gives the result of what came before. Put a comma before it. | donc | Il est tard, donc je rentre. = It’s late, so I’m going home. ; Je pense, donc je vote. = I think, so I vote.
+alors | adverb | so, then | Very common in speech. It can mean so, or then. | alors | Il est tard, alors je rentre. = It’s late, so I’m going home. ; Alors, qui vote ? = So, who’s voting?
+par contre | phrase | on the other hand | Shows a contrast, like but. Often it starts a new sentence. | par_contre:on_the_other_hand | Léa rit. Par contre, Sam est fatigué. = Léa laughs. On the other hand, Sam is tired. ; J’aime voter, par contre je n’aime pas attendre. = I like voting, but I don’t like waiting.
+de plus | phrase | more, extra | After a noun, it means one more: un vote de plus is one extra vote. | de_plus:more | un vote de plus = one more vote ; un élève de plus = one more student
+nom | noun, m | name | The m is silent: say noh, through your nose. | nom noms | Quel est ton nom ? = What’s your name? ; un nom drôle = a funny name
+bizarre | adjective | strange, odd | Ends in e already, so it never changes. Same word as in English. | bizarre | un résultat bizarre = a strange result ; une odeur bizarre = a strange smell
+@add
+fermer | fermait:used_to_close
+lourd | lourde:heavy
+lire | lisait:used_to_read

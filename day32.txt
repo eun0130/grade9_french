@@ -1,0 +1,94 @@
+@title Gaston on the complaints list
+@intro Now the complaints begin. Some students say Gaston is too loud, some say he smells, some say he makes a mess. Others disagree. Who is for him, and who is against?
+@prompt Write what you agree with and what you don’t at your school or at home: a noise, a smell, a meal. Say what you think and why.
+@end Quelqu’un trouve que Gaston fait trop de bruit ! = Someone thinks Gaston makes too much noise! = *trouve que* gives an opinion, like *je pense que*. After *trop*, French needs *de*: *trop de bruit*.
+@after Gaston honks politely to say he has no idea who it could be.
+@next the posters are going up. Who is sticking them on the walls?
+@pins 80,40 320,40 90,292 240,208 200,36
+@tool Agreeing and disagreeing = To give your opinion, start with *à mon avis*, then say a normal sentence. To agree, say *je suis d’accord*, which is literally I am in agreement. To disagree, wrap *ne … pas* around *suis*: *je ne suis pas d’accord*. Add *avec* and a person to say who you agree with.
+À mon avis, Gaston est très drôle. = In my opinion, Gaston is very funny. = *à mon avis* opens the opinion, then a comma, then a normal sentence.
+Je suis d’accord avec Léa. = I agree with Léa. = French says I am in agreement. *avec Léa* tells you who with.
+Je ne suis pas d’accord avec Sam. = I don’t agree with Sam. = *ne … pas* wraps around *suis*. *d’accord* never changes.
+@word bruit | un | m | noise | déranger | to bother, to disturb | Brew-ee noise | It sounds like brwee: think of a noisy brew bubbling. Say it fast, with the r from your throat. | a noise
+Le bruit est fort et long. = The noise is loud and long. = No e on *fort* or *long*, because *bruit* is masculine. *fort* also means strong.
+Quel est ce bruit ? = What’s that noise? = *quel* matches the masculine *bruit*. *ce bruit* is this noise, or that one.
+Il n’y a pas de bruit dans la bibliothèque. = There’s no noise in the library. = *un bruit* becomes *de bruit* after *pas*. Libraries like it that way.
+Le bruit est plus fort que la musique. = The noise is louder than the music. = *plus fort que*: no e on *fort*, because *bruit* is masculine.
+À mon avis, ce bruit est trop fort. = In my opinion, this noise is too loud. = *à mon avis* starts the opinion. *trop* comes right before the adjective.
+Le bruit *dérange* les élèves. = The noise bothers the students. = *déranger* is to bother or to disturb. The e after the g keeps the g soft.
+Hier, le bruit *a dérangé* Léa pendant la classe. = Yesterday, the noise bothered Léa during class. = Helper *a* plus *dérangé*. *pendant* is during.
+Chaque matin, le bruit *dérangeait* le chien. = Every morning, the noise used to bother the dog. = *chaque matin* shows a habit, so *dérangeait*. The e stays to keep the g soft before a.
+Demain, le bruit *va déranger* la classe de Sam. = Tomorrow, the noise is going to bother Sam’s class. = *va* plus the whole verb *déranger*. *de Sam* shows whose class.
+@clue Il y a du bruit dans la cour. = There’s noise in the yard. = There’s no noise in the yard. = There’s a goose in the yard. = *du bruit* is some noise, the kind you can’t count. *du* is *de* plus *le*. = No noise would be *pas de bruit*. Look for the little word *du*. = A goose would be *une oie*. What is in the yard instead?
+@word odeur | une | f | smell | sentir | to smell | Odor in French | Odor and odeur are twins. Say oh-dur, with the r from your throat. | a smell
+L’odeur est forte mais agréable. = The smell is strong but pleasant. = *forte* has an e for *odeur*, which is feminine. *agréable* ends in e already, so it stays.
+Quelle est cette odeur dans la cuisine ? = What’s that smell in the kitchen? = *quelle* and *cette*, because *odeur* is feminine. *cette* is the feminine partner of *ce*.
+Il n’y a pas d’odeur dans la classe. = There’s no smell in the classroom. = *une odeur* becomes *d’odeur*: *de* shrinks before the vowel.
+L’odeur du fromage est plus forte que l’odeur du pain. = The smell of cheese is stronger than the smell of bread. = *du fromage* is *de* plus *le*. *forte* has an e for *odeur*.
+À mon avis, l’odeur du pain est délicieuse. = In my opinion, the smell of bread is delicious. = *délicieuse* matches feminine *odeur*, not *pain*. You hear the z sound at the end.
+Je *sens* une bonne odeur. = I smell a good smell. = *sentir* loses its t with *je*: *sens*. *bonne* has an e for *odeur*.
+Hier, Zoé *a senti* une odeur dans la cuisine. = Yesterday, Zoé noticed a smell in the kitchen. = Helper *a* plus *senti*. *sentir* can mean to smell or to notice a smell.
+Chaque matin, nous *sentions* l’odeur du pain. = Every morning, we used to smell the bread. = *chaque matin* makes it a habit, so *sentions*, with the -ions of *nous*.
+Demain, Léa *va sentir* l’odeur du fromage. = Tomorrow, Léa is going to smell the cheese. = *va* plus the whole *sentir*. Brave Léa.
+@clue Il y a une odeur dans la cuisine. = There’s a smell in the kitchen. = There’s a smell in the classroom. = There’s no smell in the kitchen. = *dans la cuisine*: the kitchen is where the smell is. = Classroom is *classe*. Look at the place at the end. = No smell would be *pas d’odeur*. This sentence has no *ne … pas*.
+@word tache | une | f | stain, spot | nettoyer | to clean | Tash, not tack | Say tash, like stash without the s. The ch sounds like sh. | a stain
+La tache est grande et noire. = The stain is big and black. = *grande* and *noire* both get an e, because *tache* is feminine.
+Est-ce que la tache est sur la table ? = Is the stain on the table? = *est-ce que* turns a statement into a question. *sur la table* is on the table.
+Il n’y a pas de tache sur la porte. = There’s no stain on the door. = *une tache* becomes *de tache* after *pas*. A clean door at last.
+La tache d’aujourd’hui est plus grande que la tache d’hier. = Today’s stain is bigger than yesterday’s stain. = *d’aujourd’hui* and *d’hier* show when. *grande* has an e for *tache*.
+À mon avis, la tache est difficile à nettoyer. = In my opinion, the stain is hard to clean. = *difficile à nettoyer*: *à* links the adjective to the verb.
+Je *nettoie* la table avec une serviette. = I clean the table with a towel. = *nettoyer* changes y to i before a silent e: *nettoie*. *avec* is with.
+Hier, Sam *a nettoyé* la tache avec Léa. = Yesterday, Sam cleaned the stain with Léa. = Helper *a* plus *nettoyé*. The y comes back before é.
+Chaque samedi, mon père *nettoyait* la cuisine. = Every Saturday, my father used to clean the kitchen. = *chaque samedi* shows a habit, so *nettoyait*. The y stays before -ait.
+Demain, nous *allons nettoyer* la tache. = Tomorrow, we’re going to clean the stain. = *allons* plus the whole *nettoyer*. Nobody volunteered.
+@clue Il y a une tache noire sur la table. = There’s a black stain on the table. = There’s a white stain on the table. = There’s a black stain on the door. = *noire* has an e for *tache*. Black like a certain goose. = White is *blanche*. Look at the colour word. = A door is *une porte*. Look at the last word.
+@word repas | un | m | meal | préparer | to prepare, to cook | Re-pass the plate | Pass the plate again for a second meal. Say ruh-pah, and leave the s silent. | a meal
+Le repas est chaud et bon. = The meal is hot and good. = No e on *chaud* or *bon*, because *repas* is masculine. The s of *repas* is silent.
+Quand est le repas ? = When is the meal? = *quand est* is when is. French doesn’t need *est-ce que* here.
+Il n’y a pas de repas ce soir. = There’s no meal tonight. = *un repas* becomes *de repas* after *pas*. *ce soir* is this evening.
+Le repas est plus cher ici que chez moi. = The meal is more expensive here than at my place. = *chez moi* is at my place. After *chez*, say *moi*, never *je*.
+À mon avis, le repas de ma mère est parfait. = In my opinion, my mother’s meal is perfect. = *le repas de ma mère* is my mother’s meal. *parfait* has no e.
+Mon père *prépare* le repas du soir. = My father prepares the evening meal. = *préparer* is to prepare, and also to cook a meal. *du soir* is *de* plus *le*.
+Hier, Léa *a préparé* le repas avec sa mère. = Yesterday, Léa prepared the meal with her mother. = Helper *a* plus *préparé*. *sa mère*, because *mère* is feminine.
+Avant, ma mère *préparait* le repas chaque soir. = Before, my mother used to prepare the meal every evening. = *avant* and *chaque soir* say habit. *préparait* ends with the sound eh.
+Ce soir, nous *allons préparer* le repas. = Tonight, we’re going to prepare the meal. = *allons* plus the whole verb. *ce soir* sets the time.
+@clue Quelqu’un a mangé le repas de Gaston. = Someone ate Gaston’s meal. = Gaston ate someone’s meal. = Someone is going to eat Gaston’s meal. = *quelqu’un a mangé*: the one who eats comes first. Poor Gaston. = The eater comes first. Here it’s *quelqu’un*, not Gaston. = Going to would need *va*. Look at *a mangé*.
+@word sourire | un | m | smile | rire | to laugh | A smile in a sour dress | The word also means the verb to smile, but today it’s the noun. Say soo-reer, with the r from your throat. | a smile
+Le sourire de Zoé est grand et gentil. = Zoé’s smile is big and kind. = No e on *grand* or *gentil*: *sourire* is masculine, even though it ends in e.
+Est-ce que ce sourire est vrai ? = Is that smile real? = *ce* goes with a masculine word. *vrai* has no e.
+Il n’y a pas de sourire sur la photo. = There’s no smile in the photo. = *un sourire* becomes *de sourire* after *pas*. French says on the photo, not in it.
+Le sourire de Roy est plus petit que mon sourire. = Roy’s smile is smaller than my smile. = *plus petit que*: no e, because *sourire* is masculine. *mon sourire* is my smile.
+Je pense que ton sourire est très gentil. = I think your smile is very kind. = *je pense que* plus a normal sentence. *gentil* has no e: *sourire* is masculine.
+Zoé *rit* avec son frère. = Zoé laughs with her brother. = *rire* is irregular: *rit* goes with *Zoé*. The t is silent.
+Hier, nous *avons ri* pendant le débat. = Yesterday, we laughed during the debate. = Helper *avons* plus *ri*. The done form of *rire* is just two letters.
+Avant, Gaston *riait* toujours avec les élèves. = Before, Gaston always used to laugh with the students. = *avant* and *toujours* say habit, so *riait*. The ending sounds like eh, as in bed.
+Demain, Léa *va rire* avec Gaston. = Tomorrow, Léa is going to laugh with Gaston. = *va* plus the whole verb *rire*. A laughing goose is a loud goose.
+@clue L’inspecteur a un petit sourire. = The inspector has a little smile. = The inspector has a big smile. = The inspector has no smile. = *un petit sourire*: *petit* comes before the noun. A smile that hides something. = Big is *grand*. Look at the word before *sourire*. = No smile would be *pas de sourire*. This sentence has no *ne … pas*.
+@talk
+Est-ce que tu es d’accord avec moi ? = Do you agree with me? = *moi* after *avec* is me. The answer turns it into *toi*. = Oui, je suis d’accord avec toi. = Yes, I agree with you. = *avec toi* is with you. *je suis d’accord*: I am in agreement. = oui, je suis d’accord … · non, je ne suis pas d’accord …
+À ton avis, est-ce que Gaston fait trop de bruit ? = In your opinion, does Gaston make too much noise? = *à ton avis* is *à mon avis* turned to you. = À mon avis, il ne fait pas trop de bruit. = In my opinion, he doesn’t make too much noise. = *pas trop de* is not too much. The *de* stays after *trop*. = à mon avis, … · à mon avis, il fait trop de …
+Qu’est-ce que tu prépares pour le souper ? = What are you making for supper? = *tu prépares* has an s, and the s is silent. = Je prépare un sandwich pour le souper. = I’m making a sandwich for supper. = *je prépare* has no s. *pour le souper* is for supper. = je prépare … pour le souper
+Est-ce que tu aimes l’odeur du pain chaud ? = Do you like the smell of warm bread? = *du pain chaud*: the bread is warm, so *chaud* has no e. = Oui, j’aime l’odeur du pain chaud. = Yes, I like the smell of warm bread. = *j’aime* shrinks before the vowel. *chaud* matches *pain*. = oui, j’aime l’odeur de … · non, je n’aime pas …
+@model
+Solid = À mon avis, le bruit est un problème, mais Gaston est gentil. Je ne suis pas d’accord avec Sam : l’odeur est bonne. Hier, nous avons préparé le repas. = In my opinion, the noise is a problem, but Gaston is nice. I don’t agree with Sam: the smell is good. Yesterday, we prepared the meal.
+@gap
+Je ___ d’accord avec Léa. = suis / ai / vais = *être d’accord*: French says I am in agreement, so *suis*. = *ai* is have. French doesn’t say I have agreement. = *vais* is go. You don’t go in agreement.
+À mon avis, l’odeur du pain est ___. = délicieuse / délicieux / délicieuses = *délicieuse* matches feminine, single *odeur*. = *délicieux* is masculine. *odeur* is feminine. = *délicieuses* has an s for more than one, but there’s only one smell.
+Hier, Zoé ___ un repas pour Gaston. = a préparé / prépare / préparer = *Hier* is over, so helper *a* plus the done form. = *prépare* is now. *Hier* needs the past. = *préparer* is the whole verb. After *Zoé*, it needs a helper.
+Avant, mon père ___ la cuisine chaque samedi. = nettoyait / nettoie / nettoyé = *avant* and *chaque samedi*: a habit in the past, so *nettoyait*. = *nettoie* is now. *Avant* looks back. = *nettoyé* alone has no helper. It needs *a* in front.
+@lie
+Je ne suis d’accord pas. = Je ne suis pas d’accord. = Je suis d’accord avec toi. = *ne … pas* wraps around the verb: *ne suis pas*. = This one is true French: *ne suis pas d’accord*. = This one is true French: *suis d’accord avec toi*.
+L’odeur est fort. = L’odeur est forte. = Le bruit est fort. = *odeur* is feminine, so *forte* needs its e. = This one is true French: *forte* matches *odeur*. = This one is true French: *fort* matches *bruit*.
+Hier, nous avons nettoyons la tache. = Hier, nous avons nettoyé la tache. = Nous nettoyons la tache. = After *avons*, the verb needs its done form: *nettoyé*. = This one is true French: *avons nettoyé*. = This one is true French: *nous nettoyons*.
+@lex
+fort | adjective | loud, strong | Feminine: forte, and then you hear the t. It means loud for a noise, and strong for a smell or a person. | fort forte:strong | un bruit fort = a loud noise ; une odeur forte = a strong smell
+agréable | adjective | pleasant, nice | Ends in e already, so it never changes. It’s a polite word for something you enjoy. | agréable | un repas agréable = a pleasant meal ; Il est agréable. = He’s pleasant.
+déranger | verb | to bother, to disturb | Keeps an e after the g before a, o and u so that the g stays soft: dérangeait. | dérange:bother, bothers dérangé:bothered dérangeait:used_to_bother déranger:to_bother | Je dérange Léa. = I’m bothering Léa. ; Il a dérangé la classe. = He disturbed the class.
+sentir | verb | to smell, to feel | Irregular: the t disappears with je, tu and il. You can smell something or sense it. | sens:smell sent:smells senti:smelled sentions:used_to_smell sentir:to_smell | Je sens le pain. = I smell the bread. ; Il a senti une odeur. = He noticed a smell.
+nettoyer | verb | to clean | The y turns into i before a silent e: je nettoie. | nettoie:clean, cleans nettoyons:clean nettoyé:cleaned nettoyait:used_to_clean nettoyer:to_clean | Je nettoie la table. = I’m cleaning the table. ; Il a nettoyé la cuisine. = He cleaned the kitchen.
+rire | verb | to laugh | An irregular verb. The done form is just ri. | rit:laugh, laughs ri:laughed riait:used_to_laugh rire:to_laugh | Zoé rit avec Léa. = Zoé laughs with Léa. ; Nous avons ri. = We laughed.
+d’accord | phrase | OK, agreed | Être d’accord is to agree. Add avec and a person to say who with. | d’accord | Je suis d’accord. = I agree. ; D’accord ! = OK!
+à mon avis | phrase | in my opinion | Opens an opinion. Change mon to ton to ask someone else: à ton avis ? | à_mon_avis:in_my_opinion à_ton_avis:in_your_opinion | À mon avis, il a raison. = In my opinion, he’s right. ; À ton avis ? = What do you think?
+@add
+préparer | préparait:used_to_prepare prépares:prepare
+ce | cette:this

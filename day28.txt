@@ -1,0 +1,94 @@
+@title Arms, wings and noses
+@intro Time to look closely. The judge raises an arm, Léa touches a clue, a bird flaps near the window, and Max puts his nose to work. Who has the best nose for a mystery?
+@prompt Compare two people or animals you know: who does something better, and who has the best nose, the longest arm or the loudest voice?
+@end La plume est noire et blanche ! = The feather is black and white! = *noire* and *blanche* have an e, because *plume* is feminine. Which animal wears those two colours?
+@after Gaston says his feathers are much bigger, so it can’t be him.
+@next a black and white feather leads up a tree.
+@pins 222,240 228,132 338,34 238,170 255,345
+@tool Better: meilleur and mieux = English says better for everything. French has two words. For things, use *meilleur*: it matches the thing, so *meilleure* for a feminine word. For actions, use *mieux*, which never changes. Think of *bon* (good) becoming *meilleur*, and *bien* (well) becoming *mieux*. Add *le*, *la* or *les* for the best.
+Ce pain est meilleur que mon pain. = This bread is better than my bread. = *meilleur* describes a thing and matches *pain*: masculine, so no e.
+La pomme est meilleure que le fromage. = The apple is better than the cheese. = *meilleure* has an e, because *pomme* is feminine. *que* comes after it, as with *plus*.
+Zoé nage mieux que moi. = Zoé swims better than me. = *nager* is an action, so *mieux*, and it never changes, even for Zoé.
+@word bras | un | m | arm | lever | to lift, to raise | Brass on the arm | Picture a shiny brass bracelet on your arm. Say brah, and leave the s silent. | an arm
+Mon bras est petit et fort. = My arm is small and strong. = *petit* and *fort* have no e, because *bras* is masculine. The s of *bras* is silent.
+Est-ce que ton bras est fatigué ? = Is your arm tired? = *ton bras*: *ton*, because *bras* is masculine. *fatigué* has no e.
+Gaston n’a pas de bras. = Gaston has no arms. = *des bras* becomes *de bras* after *pas*. He has wings instead.
+Ton bras est plus long que mon bras. = Your arm is longer than my arm. = *plus long que*, with no e. *ton* and *mon* both go with masculine *bras*.
+Je pense que Léa a le meilleur bras de l’équipe. = I think Léa has the best arm on the team. = *le meilleur bras*: *meilleur* comes before the noun here, with no e for *bras*.
+Zoé *lève* le bras. = Zoé raises her arm. = *lève* has an accent, but *lever* doesn’t. French says *le bras*, not *son bras*, when the owner is obvious.
+Hier, Sam *a levé* le bras dans la classe. = Yesterday, Sam raised his arm in the class. = Helper *a* plus *levé*. The accent is gone again.
+Avant, je *levais* toujours le bras en classe. = Before, I always raised my arm in class. = *toujours* shows a habit. *levais* is the *je* form, with a plain e.
+Demain, Zoé *va lever* le bras pour le juge. = Tomorrow, Zoé is going to raise her arm for the judge. = *va* plus the whole *lever*. *pour le juge* is for the judge.
+@clue Le juge a levé le bras dans la cour. = The judge raised his arm in the yard. = The judge is going to raise his arm in the yard. = The judge raised his arm in the classroom. = *a levé* is over. He raised his arm in the yard to start the race: an alibi! = Going to would need *va*. Look at *a levé*. = The classroom is *la classe*. This sentence says *la cour*.
+@word main | une | f | hand | toucher | to touch | A man’s main | Picture a man holding up his hand. Say man, with the a through your nose and no n at the end. | a hand
+La main est petite et froide. = The hand is small and cold. = *petite* and *froide* take an e, because *main* is feminine.
+Est-ce que ta main est chaude ? = Is your hand warm? = *ta main*: *ta*, because *main* is feminine. *chaude* has an e, and then you hear the d.
+Je n’ai pas de plume dans la main. = I don’t have a feather in my hand. = *une plume* becomes *de plume* after *pas*. *dans la main* is in the hand.
+Ta main est plus petite que ma main. = Your hand is smaller than my hand. = *plus petite* has an e, matching *main*. *ta* and *ma* are both feminine.
+Je trouve que la main de Léa est la plus froide. = I think Léa’s hand is the coldest. = *la plus froide*: *la* and *froide* both match *main*. Brr.
+Zoé *touche* la plume avec sa main. = Zoé touches the feather with her hand. = *sa main*: *sa*, because *main* is feminine. *touche* sounds like toosh.
+Hier, Sam *a touché* le miroir avec la main. = Yesterday, Sam touched the mirror with his hand. = Helper *a* plus *touché*. It sounds like too-shay.
+Quand j’étais petit, je *touchais* tout avec mes mains. = When I was little, I touched everything with my hands. = *quand j’étais petit* sets up a habit. *tout* is everything, and *mes mains* is plural.
+Demain, Zoé *va toucher* la neige avec sa main. = Tomorrow, Zoé is going to touch the snow with her hand. = *va* plus the whole *toucher*. *la neige* is the snow.
+@clue Léa a touché une plume sur la table. = Léa touched a feather on the table. = Léa is going to touch a feather on the table. = Léa touched a feather under the table. = *a touché* is over. A feather on the table: a real clue! = Going to would need *va*. Look at *a touché*. = Under is *sous*. This sentence says *sur*, on.
+@word aile | une | f | wing | battre | to beat, to flap | A wing shaped like an L | Aile sounds exactly like the French letter L. Picture a wing shaped like a big L. | a wing
+L’aile est grande et blanche. = The wing is big and white. = *l’* hides the gender, but *grande* and *blanche* show it: *aile* is feminine.
+Est-ce que l’oiseau a une aile noire ? = Does the bird have a black wing? = *une aile noire*: *noire* has an e, because *aile* is feminine.
+Ce n’est pas une aile, c’est un bras. = It isn’t a wing, it’s an arm. = *ce n’est pas* wraps *c’est*. After *être*, *une aile* stays *une*.
+L’aile est plus longue que le bec. = The wing is longer than the beak. = *plus longue*, with an e for *aile*. *le bec* stays plain.
+Je pense que l’aile de Gaston est la plus belle. = I think Gaston’s wing is the most beautiful. = *la plus belle*: both match *aile*. *de Gaston* shows the owner.
+L’oiseau *bat* des ailes. = The bird flaps its wings. = French says *battre des ailes*, to beat some wings. *bat* has a silent t.
+Hier, l’oiseau *a battu* des ailes près de la fenêtre. = Yesterday, the bird flapped its wings near the window. = *battre* turns into *battu*: the done form ends in u.
+Chaque soir, l’oiseau *battait* des ailes devant ma fenêtre. = Every evening, the bird used to flap its wings in front of my window. = *chaque soir* is a repeated habit, so *battait*.
+Demain, Gaston *va battre* des ailes dans la cour. = Tomorrow, Gaston is going to flap his wings in the yard. = *va battre*: only *va* changes. The yard is ready.
+@clue Un oiseau a battu des ailes près de la fenêtre. = A bird flapped its wings near the window. = A bird is going to flap its wings near the window. = A bird flapped its wings near the door. = *a battu* is over. Wings, a bird and a window: it is getting warmer. = Going to would need *va*. Look at *a battu*. = The door is *la porte*. This sentence says *la fenêtre*.
+@word bec | un | m | beak | ouvrir | to open | A beak says bek | Bec rhymes with check. Say bek, short and sharp, like a beak snapping shut. | a beak
+Le bec est petit et jaune. = The beak is small and yellow. = *petit* has no e, because *bec* is masculine. *jaune* ends in e, but it never changes.
+De quelle couleur est le bec ? = What colour is the beak? = *de quelle couleur* is of what colour. *quelle* has an e, because *couleur* is feminine.
+Le bec de l’oiseau n’est pas rouge. = The bird’s beak isn’t red. = *n’est pas* wraps *est*. *de l’oiseau* shows the owner.
+Le bec de Gaston est plus grand que le bec de l’oiseau. = Gaston’s beak is bigger than the bird’s beak. = *plus grand que*, with no e. French repeats the word *bec* after *que*.
+Je pense que le bec jaune est le plus joli. = I think the yellow beak is the prettiest. = *le plus joli*: *le*, because *bec* is masculine. *jaune* comes after the word.
+L’oiseau *ouvre* le bec. = The bird opens its beak. = *ouvrir* ends in -ir, but *ouvre* has a silent e, like an -er verb.
+Hier, l’oiseau *a ouvert* le bec devant le juge. = Yesterday, the bird opened its beak in front of the judge. = *a ouvert*: the done form is *ouvert*. The same word also means open, as in *la porte est ouverte*.
+Chaque jour, l’oiseau *ouvrait* le bec pour le pain. = Every day, the bird used to open its beak for the bread. = *chaque jour* shows a habit. *pour le pain* is for the bread.
+Demain, Gaston *va ouvrir* le bec devant le juge. = Tomorrow, Gaston is going to open his beak in front of the judge. = *va ouvrir*: *ouvrir* stays whole. A goose speech is coming.
+@clue Quelqu’un a ouvert la fenêtre avec son bec. = Someone opened the window with its beak. = Someone is going to open the window with its beak. = Someone closed the window with its beak. = *a ouvert* is over. A beak that opens a window: the thief had a way out. = Going to would need *va*. Look at *a ouvert*. = Closed is *fermé*. This sentence says *ouvert*.
+@word nez | un | m | nose | sentir | to smell | Nay, says the horse | Nez sounds like nay, the sound a horse makes. The z is silent, and the word never changes in the plural. | a nose
+Le nez de Max est noir et froid. = Max’s nose is black and cold. = *noir* and *froid* have no e, because *nez* is masculine. *de Max* shows the owner.
+Est-ce que ton nez est rouge ? = Is your nose red? = *ton nez*: *ton*, because *nez* is masculine.
+Gaston n’a pas de nez : il a un bec. = Gaston has no nose: he has a beak. = *un nez* becomes *de nez* after *pas*, but *un bec* stays after *il a*.
+Le nez de Max est meilleur que mon nez. = Max’s nose is better than my nose. = *meilleur*, because a nose is a thing, and *nez* is masculine.
+Je pense que Max a le meilleur nez de l’école. = I think Max has the best nose in the school. = *le meilleur nez*: *le* and *meilleur* both match *nez*. *de l’école* is in the school.
+Max *sent* la plume avec son nez. = Max smells the feather with his nose. = *sentir*: *sent* has a silent t. *avec son nez* makes it clear he is sniffing.
+Hier, Max *a senti* un sandwich dans mon sac. = Yesterday, Max smelled a sandwich in my bag. = Helper *a* plus *senti*. A dog’s nose finds food every time.
+Avant, Max *sentait* tout avec son nez. = Before, Max smelled everything with his nose. = *tout* is everything. *sentait* describes what he used to do all the time.
+Demain, Max *va sentir* la plume de l’oiseau. = Tomorrow, Max is going to smell the bird’s feather. = *va* plus the whole *sentir*. *de l’oiseau* shows whose feather.
+@clue Max a senti une plume près de la fenêtre. = Max smelled a feather near the window. = Max is going to smell a feather near the window. = Max smelled an apple near the window. = *a senti* is over. Max’s nose found a feather by the window. = Going to would need *va*. Look at *a senti*. = An apple is *une pomme*. The thing Max smelled is *une plume*.
+@talk
+Qui a le meilleur nez de la famille ? = Who has the best nose in the family? = *le meilleur nez*: the tool of the day, with no e for *nez*. = Mon chien a le meilleur nez. = My dog has the best nose. = *le meilleur* matches *nez*, not the dog. = mon … a le meilleur nez · je n’ai pas le meilleur nez
+Qui nage mieux, toi ou ton frère ? = Who swims better, you or your brother? = *nager* is an action, so *mieux*. *toi ou ton frère* is you or your brother. = Mon frère nage mieux que moi. = My brother swims better than me. = After *que*, use *moi*. *mieux* never changes. = mon frère nage mieux … · je nage mieux que …
+Est-ce que tu lèves la main en classe ? = Do you raise your hand in class? = *lèves* has an accent. French says *la main*, not *ta main*. = Oui, je lève toujours la main. = Yes, I always raise my hand. = *lève* for *je*, with a silent e. = oui, je lève … · non, je ne lève pas …
+Est-ce que ton chien a un bon nez ? = Does your dog have a good nose? = *un bon nez*: *bon* matches *nez*. The better one would be *meilleur*. = Oui, mon chien a un très bon nez. = Yes, my dog has a very good nose. = *très* makes *bon* stronger. = mon chien a un … nez · non, il n’a pas …
+@model
+Solid = Mon chien a le meilleur nez de la famille. Mon frère nage mieux que moi. Hier, un oiseau a ouvert le bec devant la fenêtre. Demain, je vais lever la main dans la classe. = My dog has the best nose in the family. My brother swims better than me. Yesterday, a bird opened its beak in front of the window. Tomorrow, I’m going to raise my hand in the class.
+@gap
+Ce pain est ___ que mon pain. = meilleur / mieux / plus bon = *pain* is a thing and masculine: *meilleur*. = *mieux* is for actions, not for things. = *plus bon* is not what French uses here. Use *meilleur*.
+Zoé nage ___ que moi. = mieux / meilleur / meilleure = *nager* is an action, so *mieux*. = *meilleur* describes a thing. Here we describe how she swims. = *meilleure* describes a feminine thing. Swimming is an action.
+Hier, Max ___ la plume avec son nez. = a senti / sent / sentir = *Hier* is over: helper *a* plus *senti*. = *sent* is now. *Hier* needs the past. = *sentir* is the whole verb. It needs a helper first.
+Avant, l’oiseau ___ des ailes chaque soir. = battait / bat / va battre = *avant* and *chaque soir* look back at a habit: *battait*. = *bat* is now, but *avant* talks about before. = *va battre* is the future. *avant* points backwards.
+@lie
+Max a le meilleure nez. = Max a le meilleur nez. = La pomme est la meilleure. = *nez* is masculine, so *le meilleur*, with no e. = This one is true French: *le meilleur* matches *nez*. = This one is true French: *la meilleure* matches *pomme*.
+Zoé nage meilleur que moi. = Zoé nage mieux que moi. = Le pain de Zoé est meilleur que mon pain. = Swimming is an action, so it must be *mieux*. = This one is true French: *mieux* goes with *nage*. = This one is true French: *meilleur* describes the thing *pain*.
+Hier, l’oiseau a battre des ailes. = Hier, l’oiseau a battu des ailes. = Demain, l’oiseau va battre des ailes. = After *a*, the verb needs the done form: *battu*. = This one is true French: *a battu*. = This one is true French: *va* plus the whole verb.
+@lex
+lever | verb | to lift, to raise | Think elevate. Before a silent ending the e gets an accent: je lève, but nous levons and lever have a plain e. | lève:lift,_lifts lèves:lift levé:lifted levais:used_to_lift lever:to_lift | Zoé lève la main. = Zoé raises her hand. ; Il a levé le bras. = He raised his arm.
+toucher | verb | to touch | The ch sounds like sh: toosh. A regular -er verb. | touche:touch,_touches touché:touched touchais:used_to_touch toucher:to_touch | Je touche la neige. = I touch the snow. ; Elle a touché la porte. = She touched the door.
+battre | verb | to beat, to flap | Irregular. The wings of a bird beat: battre des ailes. The done form is battu. | bat:beat,_flaps battu:beaten battait:used_to_beat battre:to_beat | L’oiseau bat des ailes. = The bird flaps its wings. ; Il a battu l’équipe. = He beat the team.
+sentir | verb | to smell, to feel | Irregular. You can smell something with your nose, and the t is silent in sent. | sent:smell,_smells sens:smell senti:smelled sentait:used_to_smell sentir:to_smell | Je sens la plume. = I smell the feather. ; Max a senti le pain. = Max smelled the bread.
+meilleur | adjective | better, best | The better form of bon. It matches the thing: meilleure for feminine. Say meh-yuhr, with the ei like the e in bed. | meilleur meilleure:better | un meilleur chien = a better dog ; la meilleure équipe = the best team
+mieux | adverb | better | The better form of bien, for actions. It never changes. Say myuh. | mieux | Léa nage mieux. = Léa swims better. ; Je lis mieux que toi. = I read better than you.
+doigt | noun, m | finger | The g and the t are silent: say dwah. | doigt doigts | un petit doigt = a little finger ; Chaque main a cinq doigts. = Each hand has five fingers.
+tête | noun, f | head | The hat on the e (ê) replaces an old s. Say tet. | tête têtes | Léa lève la tête. = Léa lifts her head. ; une tête de chat = a cat’s head
+ou | conjunction | or | No accent: ou is or, and où with an accent is where. | ou | toi ou moi = you or me ; un chat ou un chien = a cat or a dog
+@add
+ouvrir | ouvrait:used_to_open

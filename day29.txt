@@ -1,0 +1,92 @@
+@title Up in the tree
+@intro The black and white feather leads outside, to a big tree by the classroom window. Count the points, check the hole and look up: something is sparkling.
+@prompt Compare two places or two teams you know: which one has more, less or as many things, and which object do you like the best?
+@end Un objet jaune brille dans le nid ! = A yellow object is shining in the nest! = *brille* is happening right now: you can see it shine. What is yellow, round and heavy?
+@after Gaston says nests are not his style, and he has never been shiny in his life.
+@next twenty rounds to find out who took the gold medal.
+@pins 60,100 350,238 300,350 66,268 290,138
+@tool Comparing amounts = To compare amounts, French puts *de* after the little word: *plus de* is more, *moins de* is less or fewer, and *autant de … que* is as much or as many as. *de* shrinks to *d’* before a vowel, and the thing needs no *un* or *des*: *plus d’élèves*. After *que*, a person comes straight away.
+Il y a plus d’élèves que de livres. = There are more students than books. = *plus d’élèves*: *de* shrinks before a vowel. French repeats *de* after *que*: *que de livres*.
+Léa a autant d’amis que Sam. = Léa has as many friends as Sam. = *autant d’amis que*: *de* shrinks again, and *que* brings in Sam.
+Aujourd’hui, il y a moins de neige qu’hier. = Today there is less snow than yesterday. = *moins de neige*: no *de la*. *que* shrinks to *qu’* before *hier*.
+@word arbre | un | m | tree | grimper | to climb | An arbor tree | Picture a shady arbor with a big tree. Say ar-bruh, with the r at the back of your throat. | a tree
+L’arbre est haut et vieux. = The tree is tall and old. = *l’* hides the gender, but *haut* and *vieux* have no e: *arbre* is masculine.
+Est-ce qu’il y a un arbre dans la cour ? = Is there a tree in the yard? = *est-ce que* shrinks to *est-ce qu’* before *il*.
+Il n’y a pas d’arbre dans la rue. = There’s no tree in the street. = *un arbre* becomes *d’arbre* after *pas*: *de* shrinks before a vowel.
+Il y a plus d’arbres dans le parc que dans la cour. = There are more trees in the park than in the yard. = *plus d’arbres*, with *d’*. After *que*, *dans* comes back with the second place.
+Je pense que l’arbre de la cour est le plus beau. = I think the tree in the yard is the most beautiful. = *le plus beau*: *le* and *beau* match *arbre*. *de la cour* tells you which one.
+Zoé *grimpe* à l’arbre. = Zoé climbs the tree. = French says *grimper à*, with a little word that English drops. *grimpe* ends in a silent e.
+Hier, Gaston *a grimpé* dans l’arbre avec Léa. = Yesterday, Gaston climbed in the tree with Léa. = Helper *a* plus *grimpé*. *dans l’arbre* is in the tree.
+Quand j’étais petit, je *grimpais* souvent dans les arbres. = When I was little, I often climbed trees. = *quand j’étais petit* and *souvent* both say habit, so *grimpais*.
+Demain, Léa *va grimper* à l’arbre avec Sam. = Tomorrow, Léa is going to climb the tree with Sam. = *va grimper*: only *va* changes.
+@clue Une plume noire et blanche est dans l’arbre. = A black and white feather is in the tree. = A black and white feather was in the tree. = A black and white feather is under the tree. = *est* is now: the feather is up there at this moment. = *était* would be was. This sentence says *est*, is. = Under is *sous*. This sentence says *dans*, in.
+@word nid | un | m | nest | fabriquer | to make, to build | A bird that needs a nest | Nid sounds like need. Say nee, and leave the d silent. Picture a bird that needs a nest. | a nest
+Le nid est petit et rond. = The nest is small and round. = No e on *petit* or *rond*, because *nid* is masculine. Both final letters are silent.
+Est-ce que le nid est dans l’arbre ? = Is the nest in the tree? = *dans l’arbre*: *dans* is inside, and *le arbre* squeezes into *l’arbre*.
+Il n’y a pas de nid dans le jardin. = There’s no nest in the garden. = *un nid* becomes *de nid* after *pas*. *dans le jardin* is in the garden.
+Il y a plus de plumes que de feuilles dans le nid. = There are more feathers than leaves in the nest. = *plus de plumes que de feuilles*: *de* comes back after *que*.
+Je pense que le nid est parfait pour l’oiseau. = I think the nest is perfect for the bird. = *parfait* has no e, because *nid* is masculine. *pour l’oiseau* is for the bird.
+L’oiseau *fabrique* un nid. = The bird builds a nest. = *fabriquer* is to make or build. The letters qu sound like k, so *fabrique* ends in a silent e.
+Hier, Zoé *a fabriqué* un nid dans la classe. = Yesterday, Zoé made a nest in the classroom. = Helper *a* plus *fabriqué*. Say fah-bree-kay.
+Avant, l’oiseau *fabriquait* son nid dans l’arbre. = Before, the bird used to build its nest in the tree. = *avant* looks back at a habit. *son nid*, because *nid* is masculine.
+Demain, nous *allons fabriquer* un nid pour l’oiseau. = Tomorrow, we’re going to build a nest for the bird. = *allons* plus the whole *fabriquer*.
+@clue Le nid est près de la fenêtre de la classe. = The nest is near the classroom window. = The nest is far from the classroom window. = The nest is near the classroom door. = *près de*: the nest is right next to the window, so a bird could fly in and out. = Far is *loin de*. This sentence says *près de*, near. = The door is *la porte*. This sentence says *la fenêtre*.
+@word trou | un | m | hole | creuser | to dig | True, a hole! | Trou rhymes with you. Say troo, and picture a hole in the ground. It’s true, there’s a hole! | a hole
+Le trou est grand et noir. = The hole is big and black. = No e on *grand* or *noir*, because *trou* is masculine.
+Où est le trou de la souris ? = Where is the mouse’s hole? = *de la souris* shows who lives there: the hole of the mouse.
+Il n’y a pas de trou dans mon sac. = There’s no hole in my bag. = *un trou* becomes *de trou* after *pas*. *mon sac*, because *sac* is masculine.
+Il y a plus de trous dans le fromage que dans le pain. = There are more holes in the cheese than in the bread. = *plus de trous*: the s on *trous* is for more than one.
+Je trouve que le trou est parfait pour la souris. = I think the hole is perfect for the mouse. = *parfait* matches *trou*. *pour la souris* is for the mouse.
+Max *creuse* un trou dans le jardin. = Max digs a hole in the garden. = *creuser* is to dig. In *creuse*, the s sounds like z.
+Hier, Max *a creusé* un trou près de l’arbre. = Yesterday, Max dug a hole near the tree. = Helper *a* plus *creusé*. *près de l’arbre*: *de* shrinks.
+Avant, Max *creusait* toujours des trous dans le jardin. = Before, Max always dug holes in the garden. = *toujours* shows a habit. *des trous*: more than one hole.
+Demain, nous *allons creuser* un trou dans la cour. = Tomorrow, we’re going to dig a hole in the yard. = *allons* plus the whole *creuser*.
+@clue Il y a un trou dans l’arbre. = There is a hole in the tree. = There is no hole in the tree. = There is a hole in the table. = *il y a un trou*: there is one, up in the tree. A good place for a nest. = No hole would be *il n’y a pas de trou*. This sentence has no *ne … pas*. = The table is *la table*. This sentence says *l’arbre*.
+@word point | un | m | point, dot | marquer | to score, to mark | A point, pwan | Say pwan, with the an through your nose and no t at the end. It is a point in a game, and also a dot. | a point
+Le point est important pour l’équipe. = The point is important for the team. = *important* has no e, because *point* is masculine. *pour l’équipe* is for the team.
+Combien de points a l’équipe ? = How many points does the team have? = *combien de* is how many. *points* has an s: more than one.
+L’équipe n’a pas de points. = The team has no points. = *des points* becomes *de points* after *pas*. *n’a*: *ne* shrinks before *a*.
+Léa a plus de points que Sam. = Léa has more points than Sam. = *plus de points que Sam*: *de* after *plus*, and a person after *que*.
+Je trouve que ce point est le plus important du match. = I think this point is the most important of the game. = *le plus important*: *le*, because *point* is masculine. *du match* is *de* plus *le*.
+Zoé *marque* un point. = Zoé scores a point. = *marquer* is to score, and also to mark. *marque* ends in a silent e.
+Hier, Sam *a marqué* deux points. = Yesterday, Sam scored two points. = Helper *a* plus *marqué*. *deux points*: the s is for more than one.
+Avant, mon frère *marquait* toujours plus de points que moi. = Before, my brother always scored more points than me. = *toujours* shows a habit. After *que*, say *moi*.
+Demain, Léa *va marquer* un point pour l’équipe. = Tomorrow, Léa is going to score a point for the team. = *va* plus the whole *marquer*.
+@clue Il y a un point jaune dans l’arbre. = There is a yellow dot in the tree. = There is no yellow dot in the tree. = There is a red dot in the tree. = *point* is also a dot. A small yellow dot, high up in the tree: look closer. = No dot would be *il n’y a pas de point*. This sentence has no *ne … pas*. = Red is *rouge*. This sentence says *jaune*, yellow.
+@word objet | un | m | object | briller | to shine | An object without its c | Object loses its c and its t. Say ob-zheh: the j sounds like the s in measure. | an object
+L’objet est jaune et rond. = The object is yellow and round. = No e on *rond*, because *objet* is masculine. *jaune* never changes.
+Qu’est-ce que c’est, cet objet ? = What is this object? = *qu’est-ce que c’est* is what is it. *cet*, because *objet* starts with a vowel sound.
+Ce n’est pas un objet de la classe. = It isn’t an object from the classroom. = *ce n’est pas* wraps *c’est*. *un objet* stays *un* after *être*.
+Il y a moins d’objets dans le sac que dans la classe. = There are fewer objects in the bag than in the classroom. = *moins d’objets*: *de* shrinks before the vowel.
+Je trouve que cet objet est très beau. = I think this object is very beautiful. = *cet objet* and *beau*: both masculine. *très* makes it stronger.
+L’objet *brille* sur la table. = The object shines on the table. = *briller* is to shine. The letters ll sound like y: *brille* ends in a silent e.
+Hier, un objet *a brillé* dans la cour. = Yesterday, an object shone in the yard. = Helper *a* plus *brillé*. It sounds like bree-yay.
+Chaque matin, l’objet *brillait* sur la table. = Every morning, the object used to shine on the table. = *chaque matin* is a repeated habit, so *brillait*.
+Demain, cet objet *va briller* dans la cour. = Tomorrow, this object is going to shine in the yard. = *va briller*: *briller* stays whole.
+@clue Un objet brillait dans l’arbre. = An object was shining in the tree. = An object is shining in the tree. = An object was shining in the classroom. = *brillait* sets the scene: something was sparkling up there. = *brille* is now. The ending of *brillait* looks back. = The classroom is *la classe*. This sentence says *l’arbre*.
+@talk
+Est-ce qu’il y a un arbre dans ta cour ? = Is there a tree in your yard? = *est-ce qu’il y a* is is there. *ta cour*: *ta*, because *cour* is feminine. = Oui, il y a un grand arbre dans ma cour. = Yes, there is a big tree in my yard. = *un grand arbre*: *grand* comes before the noun here. = oui, il y a … · non, il n’y a pas d’arbre
+Qui marque le plus de points dans ta classe ? = Who scores the most points in your class? = *le plus de* is the most. *points* has an s. = Sam marque le plus de points. = Sam scores the most points. = After a verb, *le plus de* never changes. = … marque le plus de points · je marque autant de points que …
+Est-ce que tu as autant de devoirs que ton frère ? = Do you have as much homework as your brother? = *autant de … que* wraps the thing. *devoirs* is always plural. = Non, j’ai plus de devoirs que mon frère. = No, I have more homework than my brother. = *plus de devoirs que*, then the person. = j’ai plus de … que … · j’ai moins de … que …
+Quand tu étais petit, tu creusais des trous ? = When you were little, did you dig holes? = *creusais* looks back at a habit. *des trous* is more than one hole. = Oui, je creusais des trous dans le jardin. = Yes, I used to dig holes in the garden. = *je creusais* is what I used to do. = oui, je creusais … · non, je ne creusais pas …
+@model
+Solid = Il y a un grand arbre dans la cour de l’école. Léa a plus de points que Sam. Hier, Max a creusé un trou dans le jardin. Demain, nous allons fabriquer un nid pour l’oiseau. = There is a big tree in the school yard. Léa has more points than Sam. Yesterday, Max dug a hole in the garden. Tomorrow, we’re going to build a nest for the bird.
+@gap
+Il y a ___ élèves que de livres. = plus d’ / plus de / plus que = Before a vowel, *de* shrinks: *plus d’élèves*. = *plus de* must shrink before *élèves*. = *plus que* leaves out the *de* that amounts need.
+Léa a autant ___ amis que Sam. = d’ / de / des = *autant de* shrinks before *amis*: *autant d’amis*. = *de* alone doesn’t shrink before a vowel. = *des* isn’t used after *autant*.
+Hier, Max ___ un trou. = a creusé / creuse / creuser = *Hier* is over: helper *a* plus *creusé*. = *creuse* is now. *Hier* needs the past. = *creuser* is the whole verb. It needs a helper first.
+Avant, l’oiseau ___ son nid dans l’arbre. = fabriquait / fabrique / va fabriquer = *avant* looks back at a habit: *fabriquait*. = *fabrique* is now, but *avant* talks about before. = *va fabriquer* is the future. *avant* points backwards.
+@lie
+Il y a plus de arbres dans le parc. = Il y a plus d’arbres dans le parc. = Il y a moins de trous dans le pain. = *de* must shrink to *d’* before *arbres*. = This one is true French: *plus d’arbres*. = This one is true French: *moins de trous*.
+Léa a autant de points comme Sam. = Léa a autant de points que Sam. = Sam a moins de points que Léa. = *autant de … que* closes with *que*, not *comme*. = This one is true French: *autant de points que Sam*. = This one is true French: *moins de points que Léa*.
+L’objet brillent sur la table. = L’objet brille sur la table. = Les objets brillent sur la table. = One object takes *brille*, with a silent e. = This one is true French: *brille* goes with *l’objet*. = This one is true French: *brillent* goes with *les objets*.
+@lex
+grimper | verb | to climb | Say gran-pay, with the first part through your nose. French says grimper à l’arbre, with a little word that English drops. | grimpe:climb,_climbs grimpé:climbed grimpais:used_to_climb grimper:to_climb | Zoé grimpe à l’arbre. = Zoé climbs the tree. ; Il a grimpé dans l’arbre. = He climbed up the tree.
+fabriquer | verb | to make, to build | Think fabricate. The letters qu sound like k, so fabrique ends in a silent e. | fabrique:make,_makes fabriqué:made fabriquait:used_to_make fabriquer:to_make | Je fabrique un nid. = I’m building a nest. ; Zoé a fabriqué un sac. = Zoé made a bag.
+creuser | verb | to dig | The s sounds like z: kruh-zay. | creuse:dig,_digs creusé:dug creusait:used_to_dig creusais:used_to_dig creuser:to_dig | Max creuse un trou. = Max digs a hole. ; Il a creusé près de l’arbre. = He dug near the tree.
+marquer | verb | to score, to mark | The letters qu sound like k. In sports it means to score. | marque:score,_scores marqué:scored marquait:used_to_score marquer:to_score | Léa marque un point. = Léa scores a point. ; Sam a marqué hier. = Sam scored yesterday.
+briller | verb | to shine | The letters ill sound like y. Think brilliant. | brille:shine,_shines brillent:shine brillé:shone brillait:used_to_shine briller:to_shine | La plume brille. = The feather shines. ; Il a brillé hier. = It shone yesterday.
+cet | determiner | this | A different shape of ce, used before a masculine word that starts with a vowel sound: cet arbre, cet objet. | cet | cet arbre = this tree ; cet objet = this object
+haut | adjective | tall, high | The h is silent and the t is silent: say oh. The feminine is haute. | haut haute:tall | un arbre haut = a tall tree ; une haute porte = a tall door
+feuille | noun, f | leaf | The ll sound goes with the ui. Say fuhy, with a y at the end. | feuille feuilles | une feuille verte = a green leaf ; Il y a des feuilles dans le nid. = There are leaves in the nest.
+@add
