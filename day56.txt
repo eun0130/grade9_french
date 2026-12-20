@@ -1,5 +1,5 @@
 @title Whose coat is grey?
-@intro An invitation lands at school: a surprise party on Friday, but there is no name on it. Who is it for? Inspector Roy takes the case, and he starts with the clothes: a shirt, a dress, a sweater, trousers and boots.
+@intro An invitation lands at school: a surprise party on Friday, but there is no name on it. Who is it for? Inspector Roy takes the case, and he starts with the clothes: a shirt, a dress, a sweater, pants and boots.
 @prompt Write about clothes: what you are wearing today, what you will buy, and which clothes you like. Use this and these.
 @end La personne porte un manteau gris : c’est un adulte ! = The person wears a grey coat: it’s an adult! = *porte* is the *il*-type form of *porter*. *c’est* means it is, and it isn’t the *ce* that means this.
 @after Roy writes “grey coat” in his notebook. He looks quite pleased with the clue.
@@ -43,17 +43,17 @@ Hier, ma grand-mère *a tricoté* ce petit chandail. = Yesterday, my grandmother
 Chaque soir d’hiver, ma grand-mère *tricotait* près du feu. = Every winter evening, my grandmother used to knit by the fire. = *chaque soir* is a habit, so *tricotait*. *près du feu* is *près de* plus *le*.
 Cet hiver, ma grand-mère *tricotera* un nouveau chandail. = This winter, my grandmother will knit a new sweater. = *hiver* starts with a vowel sound, so *cet*. *tricotera* is the whole verb plus -a.
 @clue Ce petit chandail est à Zoé : la personne est plus grande. = This little sweater is Zoé’s: the person is taller. = This little sweater is Zoé’s: the person is smaller. = This little sweater is Léa’s: the person is taller. = *plus grande* is bigger or taller. The sweater is too little for the person. = *plus* means more. *grande* is the opposite of small. = Look at the name after *est à*. Is it the same one?
-@word pantalon | un | m | trousers, pants | acheter | to buy | A pantalon has two legs | Pantalon is one thing in French, although English says pants. Say pahn-tah-lohn, with both n sounds through the nose. | a pair of trousers
-Ce pantalon est noir et long. = These trousers are black and long. = French counts *pantalon* as one thing, so *ce* and *est* stay singular. English says these.
-Est-ce que ce pantalon est dans le sac ? = Are the trousers in the bag? = *dans le sac* is in the bag. The verb stays *est*, because *pantalon* is singular.
-Zoé n’achète pas ce pantalon. = Zoé isn’t buying these trousers. = *n’achète pas* wraps around the verb. *achète* has a grave accent and sounds like ah-shet.
-Ce pantalon est moins cher que cette robe. = These trousers are less expensive than this dress. = Each *ce* matches its own noun: *ce* for masculine *pantalon*, *cette* for feminine *robe*.
-Je pense que ce pantalon est trop long pour Sam. = I think these trousers are too long for Sam. = *long* has no e, because *pantalon* is masculine. The g of *long* stays silent.
-Mon frère *achète* ce pantalon noir. = My brother is buying these black trousers. = *acheter* is to buy. In *achète* the accent is a grave: ah-shet, with eh.
-Hier, Sam *a acheté* ce pantalon à la boutique. = Yesterday, Sam bought these trousers at the shop. = *a acheté*: helper plus the done form. Say a and acheté together: ah ash-tay.
-Chaque été, mon père *achetait* un nouveau pantalon pour l’école. = Every summer, my father used to buy new trousers for school. = *chaque été* is a habit, so *achetait*. *nouveau* comes before *pantalon*.
-Samedi, nous *achèterons* ces pantalons noirs. = On Saturday, we will buy these black trousers. = *ces* is plural for every gender. In *achèterons* the grave accent comes back: ah-shet-rohn.
-@clue La personne a ce pantalon noir et ce manteau gris. = The person has these black trousers and this grey coat. = The person has these black trousers and this blue coat. = The person doesn’t have these black trousers and this grey coat. = *a* is has. The person owns both: black trousers and a grey coat. = *gris* and *bleu* are two colours. Check the last word. = Look at the verb. Does *ne … pas* wrap around it?
+@word pantalon | un | m | pants | acheter | to buy | A pantalon has two legs | Pantalon is one thing in French, although English says pants. Say pahn-tah-lohn, with both n sounds through the nose. | a pair of pants
+Ce pantalon est noir et long. = These pants are black and long. = French counts *pantalon* as one thing, so *ce* and *est* stay singular. English says these.
+Est-ce que ce pantalon est dans le sac ? = Are these pants in the bag? = *dans le sac* is in the bag. The verb stays *est*, because *pantalon* is singular.
+Zoé n’achète pas ce pantalon. = Zoé isn’t buying these pants. = *n’achète pas* wraps around the verb. *achète* has a grave accent and sounds like ah-shet.
+Ce pantalon est moins cher que cette robe. = These pants are less expensive than this dress. = Each *ce* matches its own noun: *ce* for masculine *pantalon*, *cette* for feminine *robe*.
+Je pense que ce pantalon est trop long pour Sam. = I think these pants are too long for Sam. = *long* has no e, because *pantalon* is masculine. The g of *long* stays silent.
+Mon frère *achète* ce pantalon noir. = My brother is buying these black pants. = *acheter* is to buy. In *achète* the accent is a grave: ah-shet, with eh.
+Hier, Sam *a acheté* ce pantalon à la boutique. = Yesterday, Sam bought these pants at the shop. = *a acheté*: helper plus the done form. Say a and acheté together: ah ash-tay.
+Chaque été, mon père *achetait* un nouveau pantalon pour l’école. = Every summer, my father used to buy new pants for school. = *chaque été* is a habit, so *achetait*. *nouveau* comes before *pantalon*.
+Samedi, nous *achèterons* ces pantalons noirs. = On Saturday, we will buy these black pants. = *ces* is plural for every gender. In *achèterons* the grave accent comes back: ah-shet-rohn.
+@clue La personne a ce pantalon noir et ce manteau gris. = The person has these black pants and this grey coat. = The person has these black pants and this blue coat. = The person doesn’t have these black pants and this grey coat. = *a* is has. The person owns both: black pants and a grey coat. = *gris* and *bleu* are two colours. Check the last word. = Look at the verb. Does *ne … pas* wrap around it?
 @word botte | une | f | boot | nettoyer | to clean | A boot, with a t | Botte looks like boot with an extra t and e. Say bot, with a short o, and the t at the end pronounced. | a boot
 Cette botte est grande et sale. = This boot is big and dirty. = *grande* adds an e for feminine *botte*, while *sale* already ends in e.
 Où sont ces bottes ? = Where are these boots? = *ces bottes* is plural, so the verb is *sont*, not *est*. The s of *ces* is silent.
@@ -69,9 +69,9 @@ Ce soir, nous *nettoierons* ces bottes. = Tonight, we will clean these boots. = 
 Vous cherchez un chandail, madame ? = Are you looking for a sweater, ma’am? = *vous* is polite for one adult. *cherchez* ends in -ez: shair-shay. = Oui, je cherche un chandail rouge. = Yes, I’m looking for a red sweater. = *cherche* with *je* has a silent -e at the end. = je cherche …
 Est-ce que tu aimes cette robe ? = Do you like this dress? = *tu* for a friend, *cette* because *robe* is feminine. = Non, je préfère cette chemise. = No, I prefer this shirt. = *préfère* has two accents: pray-fair. = je préfère …
 Est-ce que ces bottes sont à vous, monsieur ? = Are these boots yours, sir? = *à vous* is yours, said politely to an adult. *ces* is plural. = Non, elles sont à ma sœur. = No, they’re my sister’s. = *elles* stands for *les bottes*, which is feminine plural. = elles sont à …
-Quel pantalon portes-tu demain ? = Which trousers are you wearing tomorrow? = *quel* is masculine, like *pantalon*. *portes-tu* flips *tu portes* into a question. = Demain, je porterai ce pantalon noir. = Tomorrow, I will wear these black trousers. = *porterai* is the whole verb plus -ai, the ending for *je*. = demain, je porterai …
+Quel pantalon portes-tu demain ? = Which pants are you wearing tomorrow? = *quel* is masculine, like *pantalon*. *portes-tu* flips *tu portes* into a question. = Demain, je porterai ce pantalon noir. = Tomorrow, I will wear these black pants. = *porterai* is the whole verb plus -ai, the ending for *je*. = demain, je porterai …
 @model
-Solid = Aujourd’hui, je porte cette chemise blanche et ce pantalon noir. Hier, j’ai essayé cette robe verte. Samedi, j’achèterai ces bottes. = Today, I’m wearing this white shirt and these black trousers. Yesterday, I tried on this green dress. On Saturday, I will buy these boots.
+Solid = Aujourd’hui, je porte cette chemise blanche et ce pantalon noir. Hier, j’ai essayé cette robe verte. Samedi, j’achèterai ces bottes. = Today, I’m wearing this white shirt and these black pants. Yesterday, I tried on this green dress. On Saturday, I will buy these boots.
 @gap
 ___ chemise est trop grande pour Zoé. = Cette / Ce / Ces = *chemise* is feminine and singular, so *cette*. = *ce* is for a masculine noun, like *pantalon*. = *ces* is for plurals. Here there is one shirt.
 ___ hiver, ma grand-mère tricote un chandail. = Cet / Ce / Cette = *hiver* is masculine and starts with a vowel sound, so *cet*. = *ce* is for masculine nouns that start with a consonant sound. = *cette* is feminine, and *hiver* is masculine.

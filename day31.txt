@@ -46,9 +46,9 @@ Demain, nous *allons expliquer* notre raison au débat. = Tomorrow, we’re goin
 Le problème est grand mais simple. = The problem is big but simple. = *grand* has no e, because *problème* is masculine, even with that e at the end.
 Quel est le problème avec Gaston ? = What’s the problem with Gaston? = *quel* matches the masculine *problème*. *avec* is with.
 Il n’y a pas de problème. = There’s no problem. = *un problème* becomes *de problème* after *pas*. It’s also what French says for no worries.
-Ce problème est moins difficile que le problème de maths. = This problem is less difficult than the maths problem. = *ce* goes before a masculine word. *difficile* ends in e and never changes.
+Ce problème est moins difficile que le problème de maths. = This problem is less difficult than the math problem. = *ce* goes before a masculine word. *difficile* ends in e and never changes.
 Je pense que le problème est très simple. = I think the problem is very simple. = *je pense que* plus a whole sentence. *très* makes *simple* stronger.
-Léa *résout* le problème de maths. = Léa solves the maths problem. = *résoudre* is irregular, so learn *résout* as it is. The t is silent: ray-zoo.
+Léa *résout* le problème de maths. = Léa solves the math problem. = *résoudre* is irregular, so learn *résout* as it is. The t is silent: ray-zoo.
 Hier, Sam *a résolu* le problème avec Léa. = Yesterday, Sam solved the problem with Léa. = *résolu* is the done form of *résoudre*, with helper *a* in front.
 Avant, mon père *résolvait* tous les problèmes. = Before, my father used to solve all the problems. = *avant* hints at a habit, so *résolvait*. *tous les problèmes* is all of them.
 Demain, nous *allons résoudre* le problème avec Gaston. = Tomorrow, we’re going to solve the problem with Gaston. = *allons* plus the whole *résoudre*. The goose joins the team.
@@ -81,7 +81,7 @@ Le problème est grande. = Le problème est grand. = La règle est grande. = *pr
 Gaston est fatigué parce que il est tard. = Gaston est fatigué parce qu’il est tard. = Gaston est fatigué, car il est tard. = *parce que* shrinks to *parce qu’* before *il*. = This one is true French: *parce qu’il*. = This one is true French: *car* is the written because.
 Les élèves discute dans la classe. = Les élèves discutent dans la classe. = Zoé discute avec Gaston. = With *les élèves*, the verb needs -ent: *discutent*. = This one is true French: *discutent* goes with *les élèves*. = This one is true French: *discute* goes with Zoé.
 @lex
-discuter | verb | to discuss, to talk over | Think discuss. It means to talk something over, often when people see it differently. | discute:discuss, discusses discutent:discuss discutons:discuss discuté:discussed discutions:used_to_discuss discuter:to_discuss | Je discute avec Léa. = I’m talking it over with Léa. ; Ils ont discuté du problème. = They discussed the problem.
+discuter | verb | to discuss, to talk over | Think discuss. It means to talk something over, often when people see it differently. | discute:discuss, discusses discutent:discuss discutons:discuss discuté:discussed discutions:used_to_discuss discuter:to_discuss | Je discute avec Léa. = I’m talking with Léa. ; Ils ont discuté du problème. = They discussed the problem.
 expliquer | verb | to explain | Think explain. The qu sounds like a k. | explique:explain, explains expliqué:explained expliquait:used_to_explain expliquer:to_explain | J’explique la règle. = I’m explaining the rule. ; Il a expliqué sa raison. = He explained his reason.
 résoudre | verb | to solve | An irregular verb, so learn its forms one by one. You solve problems with it. | résout:solve, solves résolu:solved résolvait:used_to_solve résoudre:to_solve | Léa résout le problème. = Léa solves the problem. ; Sam a résolu la question. = Sam solved the question.
 respecter | verb | to respect, to follow | Think respect. With a rule, it means to follow it. | respectent:respect respecte:respect respectons:respect respecté:respected respections:used_to_respect respecter:to_respect | Je respecte la règle. = I follow the rule. ; Nous respectons Gaston. = We respect Gaston.

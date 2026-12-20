@@ -13,7 +13,7 @@ Les oies sont les plus drôles de la ville. = Geese are the funniest in town. = 
 Le concours est long et difficile. = The contest is long and difficult. = *long* has no e, because *concours* is masculine. *difficile* never changes.
 À quelle heure est le concours ? = What time is the contest? = *à quelle heure* is at what time. *quelle* has an e because *heure* is feminine.
 Il n’y a pas de concours le lundi. = There is no contest on Mondays. = *il y a* sits inside *ne … pas*: *il n’y a pas de*. *le lundi* means every Monday.
-Le concours est moins long que le cours de maths. = The contest is shorter than the maths class. = *moins long que*: less long than. *cours* and *concours* end the same, and the s is silent in both.
+Le concours est moins long que le cours de maths. = The contest is shorter than the math class. = *moins long que*: less long than. *cours* and *concours* end the same, and the s is silent in both.
 Je pense que ce concours est le plus drôle de l’école. = I think this contest is the funniest in the school. = *le plus* for a masculine thing. *ce* goes with *concours*.
 Zoé *participe* au concours. = Zoé takes part in the contest. = French says *participer à*, where English says in. *à* plus *le* melts into *au*.
 Hier, Sam *a participé* au concours avec Max. = Yesterday, Sam took part in the contest with Max. = Helper *a* plus *participé*. *avec Max* needs nothing else.

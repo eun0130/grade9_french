@@ -48,11 +48,11 @@ Quel souvenir est-ce que tu préfères ? = Which souvenir do you prefer? = *quel
 Il n’y a pas de souvenir pour Roy. = There’s no souvenir for Roy. = After *pas*, *un souvenir* turns into *de souvenir*. Poor Roy.
 Le souvenir de Léa est plus joli que mon souvenir. = Léa’s souvenir is prettier than mine. = *plus joli que*: *joli* has no e, for masculine *souvenir*.
 Je trouve que ce souvenir sera parfait pour Zoé. = I think this souvenir will be perfect for Zoé. = *sera* is the future of *être*. *parfait* has no e, and its t is silent.
-Léa *garde* un souvenir de Montréal. = Léa keeps a souvenir from Montréal. = *garder* is to keep. French says a souvenir *de* Montréal, of Montréal.
+Léa *garde* un souvenir de Montréal dans son sac. = Léa keeps a souvenir from Montréal in her bag. = *garder* is to keep. French says a souvenir *de* Montréal, of Montréal.
 Hier, Zoé *a gardé* son souvenir dans le sac. = Yesterday, Zoé kept her souvenir in the bag. = Helper *a* plus *gardé*. *son souvenir*, because *souvenir* is masculine, even for a girl.
 Avant, mon père *gardait* chaque souvenir de voyage. = Before, my father used to keep every souvenir from a trip. = *chaque* never changes. *gardait* says it was a habit.
 Dans dix ans, tu *garderas* encore ce souvenir. = In ten years, you will still keep this souvenir. = *garder* plus -as, for *tu*. *encore* here means still.
-@clue Gaston garde un souvenir de la montagne. = Gaston keeps a souvenir of the mountains. = Gaston keeps a souvenir of the island. = Gaston lost a souvenir of the mountains. = *de la montagne*: a goose with a mountain souvenir. The plot thickens. = Island is *île*. Look at the last word. = Lost would be *a perdu*. Look at the verb.
+@clue Gaston garde un souvenir de la montagne dans son sac. = Gaston keeps a souvenir of the mountains in his bag. = Gaston keeps a souvenir of the island in his bag. = Gaston lost a souvenir of the mountains in his bag. = *de la montagne*: a goose with a mountain souvenir in his bag. The plot thickens. = Island is *île*. Look at the last word. = Lost would be *a perdu*. Look at the verb.
 @word île | une | f | island | visiter | to visit | An island with a hat | The little hat on the î is a leftover s from the old spelling isle. Say eel. | an island
 L’île est petite mais magnifique. = The island is small but beautiful. = *petite* has an e for feminine *île*. *magnifique* ends in e already, so it stays.
 Est-ce que l’île est loin de la plage ? = Is the island far from the beach? = *loin de la plage* is far from the beach. *de* stays with *la*.

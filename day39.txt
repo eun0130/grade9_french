@@ -88,7 +88,7 @@ revenir | verb | to come back | Irregular. It takes être in the past: il est re
 autre | adjective | other, another | Ends in e already. Un autre pays is another country. | autre | un autre pays = another country ; une autre langue = another language
 en voyage | phrase | on a trip, while travelling | Literally in trip. Use it when you are away from home. | en_voyage:on_a_trip | Je suis en voyage. = I’m on a trip. ; Léa est en voyage. = Léa is on a trip.
 billet de retour | phrase | return ticket | Literally ticket of return. | billet_de_retour:return_ticket | un billet de retour = a return ticket ; Il a un billet de retour. = He has a return ticket.
-le dimanche | phrase | on Sundays | Le plus a day means every week on that day. Without le, dimanche means this coming Sunday. | le_dimanche:on_Sundays | Le dimanche, je dors. = On Sundays, I sleep. ; Le lundi, j’ai maths. = On Mondays, I have maths.
+le dimanche | phrase | on Sundays | Le plus a day means every week on that day. Without le, dimanche means this coming Sunday. | le_dimanche:on_Sundays | Le dimanche, je dors. = On Sundays, I sleep. ; Le lundi, j’ai maths. = On Mondays, I have math.
 @add
 arriver | arriverai:will_arrive arrivera:will_arrive arriveront:will_arrive
 manger | mangerai:will_eat

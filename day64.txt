@@ -34,7 +34,7 @@ Le discours de Roy est plus long que mon discours. = Roy’s speech is longer th
 À mon avis, le discours de Léa est génial. = In my opinion, Léa’s speech is great. = *génial* has no e for masculine *discours*. *à mon avis* opens the opinion.
 Zoé *écoute* le discours de Roy. = Zoé is listening to Roy’s speech. = *écouter* is to listen to. *écoute* has a silent final e.
 Hier, nous *avons écouté* le discours à l’école. = Yesterday, we listened to the speech at school. = *avons* is the *nous* helper. *écouté* never changes.
-Chaque année, tout le monde *écoutait* le discours du directeur. = Every year, everybody used to listen to the director’s speech. = *chaque année* is a habit, so *écoutait*. *tout le monde* takes the one-person form.
+Chaque année, tout le monde *écoutait* le discours du directeur. = Every year, everybody used to listen to the principal’s speech. = *chaque année* is a habit, so *écoutait*. *tout le monde* takes the one-person form.
 Quand Roy est arrivé, Léa *avait* déjà *écouté* le discours. = When Roy arrived, Léa had already listened to the speech. = *avait écouté* came first. *est arrivé* is Roy’s moment, with no e.
 Demain, nous *écouterons* le discours de Roy. = Tomorrow, we will listen to Roy’s speech. = *écouterons* is the whole verb plus -ons, for *nous*.
 @clue Dans son discours, Roy dit que le nouvel inspecteur revient chaque jour. = In his speech, Roy says that the new inspector comes back every day. = In his speech, Roy says that the new inspector comes back every year. = In his speech, Roy says that the new inspector never comes back. = *revient chaque jour*: the fourth clue about the person Roy wants. = *chaque année* is every year. Look at the last word. = *ne … jamais* would be never. Look for the sandwich around *revient*.
@@ -53,7 +53,7 @@ Bientôt, nous *finirons* la dernière étape. = Soon, we will finish the last s
 @word mémoire | une | f | memory | garder | to keep | Memory, with accents | A little like memory, with an accent on each side. Say may-mwahr, with the r from your throat. | a memory
 La mémoire de Roy est très bonne. = Roy’s memory is very good. = *bonne* has an e for feminine *mémoire*. *de Roy* is Roy’s.
 Est-ce que ta mémoire est bonne ? = Is your memory good? = *ta* goes with feminine *mémoire*. *est-ce que* starts the question.
-Je n’ai pas de mémoire pour les noms. = I have no memory for names. = *ne … pas* wraps around *ai*, and *une mémoire* turns into *de mémoire*. *pour les noms* is for names.
+Gaston n’a pas de mémoire : il oublie tout ! = Gaston has no memory: he forgets everything! = *ne … pas* wraps around *a*, and *une mémoire* turns into *de mémoire*. *tout* is everything.
 La mémoire de Max est moins bonne que ma mémoire. = Max’s memory is not as good as my memory. = *moins bonne que* is less good than. *ma* goes with feminine *mémoire*.
 Je trouve que la mémoire est un vrai talent. = I think memory is a real talent. = *vrai* sits before the noun. *talent* is masculine, so *un*, even though *mémoire* is feminine.
 Roy *garde* seulement les bons souvenirs dans sa mémoire. = Roy keeps only the good memories in his memory. = *seulement* is only, and it sits right after the verb. *bons* has an s for plural *souvenirs*.

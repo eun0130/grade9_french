@@ -2,7 +2,7 @@
 @intro The sign leads straight to the bakery, and the bakery smells wonderful. Find out what a goose does when the bread has a price.
 @prompt Tell the inspector about a shop you know: what you buy there, what you bought last time, and what you are going to buy next week.
 @end Gaston a payé son pain avec une plume ! = Gaston paid for his bread with a feather! = French pays the thing directly: *a payé son pain*, with no word for for. *son pain* is his bread.
-@after The seller says it’s a very good feather, but not a golden one.
+@after The salesclerk says it’s a very good feather, but not a golden one.
 @next the feather isn’t here. Check the bikes, the ferry and the sky.
 @pins 96,272 336,96 200,30 205,136 322,236
 @word argent | de l’ | m | money, silver | compter | to count | Silver coins | Argent means money, and also silver. Picture a pile of shiny silver coins. Say ar-zhahn, through your nose at the end. | -
@@ -22,7 +22,7 @@ Le prix n’est pas sur le fromage. = The price isn’t on the cheese. = *n’es
 Le prix est plus bas ici qu’au magasin. = The price is lower here than at the shop. = *bas* is low, just like a low price. *que* shrinks to *qu’* before *au*.
 Je trouve que ce prix est parfait. = I think this price is perfect. = *parfait* has no e, because *prix* is masculine. *ce* goes with it.
 Mon père *paie* le pain. = My father pays for the bread. = French pays the thing directly, with no word for for. *paie* and *paye* are both right.
-Hier, j’*ai payé* le pain à la caisse. = Yesterday, I paid for the bread at the till. = Helper *ai* plus *payé*. *à la caisse* is at the checkout.
+Hier, j’*ai payé* le pain à la caisse. = Yesterday, I paid for the bread at the checkout. = Helper *ai* plus *payé*. *à la caisse* is at the checkout.
 Demain, Sam *va payer* son billet. = Tomorrow, Sam is going to pay for his ticket. = *va* plus *payer*. *son* is his, because *billet* is masculine.
 @clue Le prix du pain est de deux dollars. = The price of the bread is two dollars. = The price of the bread is twenty dollars. = The bread is free. = *de deux dollars*: the amount comes after *de*. The s on *dollars* is for more than one. = Twenty is *vingt*. Which number do you see in the French? = Free is *gratuit*. Here there’s a price, and a number.
 @word boulangerie | une | f | bakery | acheter | to buy | Boo, the baker | A baker jumps out and shouts boo! Then say the rest: lahn-zhuh-ree, with the n through your nose. | a bakery
@@ -35,37 +35,37 @@ Ma mère *achète* du pain à la boulangerie. = My mother buys bread at the bake
 Hier, Sam *a acheté* un pain à la boulangerie. = Yesterday, Sam bought a loaf at the bakery. = *un pain* is one loaf, something you can count. *du pain* would be some bread.
 Demain, Léa *va acheter* du pain pour le souper. = Tomorrow, Léa is going to buy bread for supper. = *pour le souper* is for supper. *pour* works with things too, not only verbs.
 @clue Gaston est dans la boulangerie. = Gaston is in the bakery. = Gaston is in front of the bakery. = Gaston is going to the bakery. = *dans* means inside. So the goose is in there, probably next to the bread. = In front of would be *devant*. This sentence says *dans*. = Going to would need *va*. *est* says he is already there.
-@word vendeur | un | m | seller, shop assistant | aider | to help | A vendor with a French ur | Vendor and vendeur are twins. Say vahn-duhr. For a woman, it’s vendeuse. | a seller
-Le vendeur est grand et sympa. = The seller is tall and nice. = Two describing words with no e: it’s a man. For a woman, it’s *la vendeuse*, and *grande*.
-Est-ce que le vendeur parle français ? = Does the seller speak French? = *parle* for *le vendeur*. After *parler*, a language needs no little word.
-Le vendeur n’est pas là ce matin. = The seller isn’t here this morning. = *là* means there, but with *n’est pas* it says he’s not here.
-Le vendeur est moins rapide que moi. = The seller is slower than me. = After *que*, we use *moi*. *moins rapide* is less fast.
-Je pense que le vendeur est très gentil. = I think the seller is very nice. = *gentil* is for people who are kind. *sympa* is more for cool.
-Le vendeur *aide* Zoé à compter son argent. = The seller helps Zoé count her money. = *aider* plus a person, then *à* plus a verb: help Zoé to count.
-Hier, le vendeur *a aidé* mon père. = Yesterday, the seller helped my father. = *aidé* sounds like ay-day, with the same ending as *mangé*.
-Gaston *va aider* le vendeur. = Gaston is going to help the seller. = *va* plus the whole *aider*. A helpful goose? Unlikely, but who knows.
-@clue Le vendeur a vu une oie devant la caisse. = The seller saw a goose in front of the till. = The seller is going to see a goose in front of the till. = The seller saw a goose behind the till. = *a vu* is over. And *devant la caisse* is right where you pay. = Going to would need *va*. Look at *a vu*: the helper is *a*. = Behind is a different word. *devant* is in front of, like at the *magasin*.
-@word caisse | une | f | cash register, checkout | attendre | to wait, to wait for | A case for cash | Picture a case full of cash. Say kess. The word means the cash register and the checkout counter. | a till
-La caisse est petite et jolie. = The till is small and pretty. = *jolie* with an e, like *petite*, because *caisse* is feminine.
+@word vendeur | un | m | salesclerk, shop assistant | aider | to help | A vendor with a French ur | Vendor and vendeur are twins. Say vahn-duhr. For a woman, it’s vendeuse. | a salesclerk
+Le vendeur est grand et sympa. = The salesclerk is tall and nice. = Two describing words with no e: it’s a man. For a woman, it’s *la vendeuse*, and *grande*.
+Est-ce que le vendeur parle français ? = Does the salesclerk speak French? = *parle* for *le vendeur*. After *parler*, a language needs no little word.
+Le vendeur n’est pas là ce matin. = The salesclerk isn’t here this morning. = *là* means there, but with *n’est pas* it says he’s not here.
+Le vendeur est moins rapide que moi. = The salesclerk is slower than me. = After *que*, we use *moi*. *moins rapide* is less fast.
+Je pense que le vendeur est très gentil. = I think the salesclerk is very nice. = *gentil* is for people who are kind. *sympa* is more for cool.
+Le vendeur *aide* Zoé à compter son argent. = The salesclerk helps Zoé count her money. = *aider* plus a person, then *à* plus a verb: help Zoé to count.
+Hier, le vendeur *a aidé* mon père. = Yesterday, the salesclerk helped my father. = *aidé* sounds like ay-day, with the same ending as *mangé*.
+Gaston *va aider* le vendeur. = Gaston is going to help the salesclerk. = *va* plus the whole *aider*. A helpful goose? Unlikely, but who knows.
+@clue Le vendeur a vu une oie devant la caisse. = The salesclerk saw a goose in front of the checkout. = The salesclerk is going to see a goose in front of the checkout. = The salesclerk saw a goose behind the checkout. = *a vu* is over. And *devant la caisse* is right where you pay. = Going to would need *va*. Look at *a vu*: the helper is *a*. = Behind is a different word. *devant* is in front of, like at the *magasin*.
+@word caisse | une | f | cash register, checkout | attendre | to wait, to wait for | A case for cash | Picture a case full of cash. Say kess. The word means the cash register and the checkout counter. | a checkout
+La caisse est petite et jolie. = The checkout is small and pretty. = *jolie* with an e, like *petite*, because *caisse* is feminine.
 Est-ce que la caisse est fermée ? = Is the checkout closed? = *fermée* has an e for *caisse*. The question uses *est-ce que*, with no change to the word order.
-Il n’y a pas de vendeur à la caisse. = There’s no seller at the till. = *pas de vendeur*. *à la caisse* is at the checkout: *à* plus *la* stays apart.
-Aujourd’hui, la caisse est plus lente qu’hier. = Today, the till is slower than yesterday. = *que* shrinks to *qu’* before *hier*, because the h is silent. *lente* has an e.
-Je trouve que la caisse est loin de la porte. = I think the till is far from the door. = *loin de* is far from, the opposite of *près de*. The *de* stays before *la*.
-Nous *attendons* à la caisse. = We wait at the till. = *attendre* means to wait and to wait for. *nous* ends in -ons, and the d is not silent here.
-Hier, mon frère *a attendu* Léa à la caisse. = Yesterday, my brother waited for Léa at the till. = *attendre* turns into *attendu*: the -re becomes u. Léa needs no word for for.
-Zoé *va attendre* Gaston devant la caisse. = Zoé is going to wait for Gaston in front of the till. = *va* plus the whole *attendre*. Nobody waits well with a goose.
-@clue Gaston attend devant la caisse. = Gaston is waiting in front of the till. = Gaston is paying at the till. = Gaston is going to wait at the till. = *attend*: the d is silent. He’s waiting right now, with his bread. = Paying would be *paie*. The verb here is *attend*. = Going to would need *va*. *attend* is happening now.
+Il n’y a pas de vendeur à la caisse. = There’s no salesclerk at the checkout. = *pas de vendeur*. *à la caisse* is at the checkout: *à* plus *la* stays apart.
+Aujourd’hui, la caisse est plus lente qu’hier. = Today, the checkout is slower than yesterday. = *que* shrinks to *qu’* before *hier*, because the h is silent. *lente* has an e.
+Je trouve que la caisse est loin de la porte. = I think the checkout is far from the door. = *loin de* is far from, the opposite of *près de*. The *de* stays before *la*.
+Nous *attendons* à la caisse. = We wait at the checkout. = *attendre* means to wait and to wait for. *nous* ends in -ons, and the d is not silent here.
+Hier, mon frère *a attendu* Léa à la caisse. = Yesterday, my brother waited for Léa at the checkout. = *attendre* turns into *attendu*: the -re becomes u. Léa needs no word for for.
+Zoé *va attendre* Gaston devant la caisse. = Zoé is going to wait for Gaston in front of the checkout. = *va* plus the whole *attendre*. Nobody waits well with a goose.
+@clue Gaston attend devant la caisse. = Gaston is waiting in front of the checkout. = Gaston is paying at the checkout. = Gaston is going to wait at the checkout. = *attend*: the d is silent. He’s waiting right now, with his bread. = Paying would be *paie*. The verb here is *attend*. = Going to would need *va*. *attend* is happening now.
 @talk
 Quel est le prix du pain ? = What’s the price of bread? = *quel est* is what is. *du pain* is of the bread. = Le pain est à deux dollars. = The bread is two dollars. = French says *à deux dollars*, at two dollars, for a price. = le pain est à … dollars
 As-tu de l’argent aujourd’hui ? = Do you have any money today? = *de l’argent* is some money. *as-tu* is turned around. = Non, je n’ai pas d’argent aujourd’hui. = No, I don’t have any money today. = *n’ai pas*, then *d’argent*. *de* shrinks before the vowel. = oui, j’ai de l’argent · non, je n’ai pas d’argent
 Qu’est-ce que tu as acheté à la boulangerie ? = What did you buy at the bakery? = *qu’est-ce que* plus the normal order. *as acheté* is bought. = Hier, j’ai acheté du pain à la boulangerie. = Yesterday, I bought bread at the bakery. = *du pain* is some bread. You don’t count it. = j’ai acheté du … · j’ai acheté un …
 Est-ce que tu attends l’autobus le matin ? = Do you wait for the bus in the morning? = *attends* is the *tu* form. *l’autobus* comes directly: no word for for. = Oui, j’attends l’autobus avec mon frère. = Yes, I wait for the bus with my brother. = *j’attends*: the d is silent, as in *attend*. = oui, j’attends … · non, je marche …
 @model
-Solid = Hier, mon père a acheté du pain à la boulangerie. Le vendeur est très gentil et il aide les élèves. Je n’ai pas d’argent aujourd’hui. Demain, je vais compter mon argent. = Yesterday, my father bought bread at the bakery. The seller is very nice and he helps the students. I don’t have any money today. Tomorrow, I’m going to count my money.
+Solid = Hier, mon père a acheté du pain à la boulangerie. Le vendeur est très gentil et il aide les élèves. Je n’ai pas d’argent aujourd’hui. Demain, je vais compter mon argent. = Yesterday, my father bought bread at the bakery. The salesclerk is very nice and he helps the students. I don’t have any money today. Tomorrow, I’m going to count my money.
 @gap
 Hier soir, j’___ mon argent. = ai compté / compte / compté = *Hier soir* is over: *ai* plus the done form. *j’ai compté* is the snapshot. = *compte* is now. *Hier soir* tells you it’s finished. = *compté* alone has no helper. After *je*, it needs *ai* in front.
 Zoé ___ à la caisse. = attend / attends / attendre = For *Zoé*, one she, the verb ends in *-d*, silent. = *attends* with an s goes with je or tu, not with Zoé. = *attendre* is the whole verb. After *Zoé* it needs an ending.
-Le vendeur ___ Zoé à compter. = aide / aider / aidé = *aide* is for he or she. Here the seller does it now. = *aider* is the whole verb. Alone it can’t follow *le vendeur*. = *aidé* needs a helper: *a aidé*. Alone it doesn’t work.
+Le vendeur ___ Zoé à compter. = aide / aider / aidé = *aide* is for he or she. Here the salesclerk does it now. = *aider* is the whole verb. Alone it can’t follow *le vendeur*. = *aidé* needs a helper: *a aidé*. Alone it doesn’t work.
 Léa a ___ d’argent que moi. = plus / plus de / plus que = *plus* then *d’argent*, then *que moi*. The *de* is already inside *d’argent*. = *plus de* would give *de d’argent*, with a double *de*. = *plus que* would break the pattern. The *que* comes after the noun.
 @lie
 Je n’ai pas de l’argent. = Je n’ai pas d’argent. = J’ai de l’argent. = After *pas*, *de l’argent* shrinks to *d’argent*. = This one is true French: *pas d’argent*. = This one is true French: *de l’argent* is some money, with no *pas*.
@@ -78,7 +78,7 @@ aider | verb | to help | Aider plus a person, then à plus a verb: aider Zoé à
 attendre | verb | to wait, to wait for | Waiting for someone needs no word for for. The d is silent in il attend, and you hear it in nous attendons. | attend:wait, waits attends:wait attendons:wait attendu:waited attendre:to_wait | J’attends l’autobus. = I’m waiting for the bus. ; Léa a attendu Sam. = Léa waited for Sam.
 dollar | noun, m | dollar | Same word as English. Add s for more than one. | dollar dollars | deux dollars = two dollars ; un dollar = one dollar
 bas | adjective | low | Used for prices and for low things. The feminine is basse. | bas | un prix bas = a low price ; Le prix est bas. = The price is low.
-vendeuse | noun, f | seller (woman) | The woman’s version of vendeur: la vendeuse. | vendeuse | La vendeuse est ici. = The seller is here. ; une vendeuse sympa = a nice seller
+vendeuse | noun, f | salesclerk (woman) | The woman’s version of vendeur: la vendeuse. | vendeuse | La vendeuse est ici. = The salesclerk is here. ; une vendeuse sympa = a nice salesclerk
 joli | adjective | pretty, nice-looking | Feminine: jolie. Both sound the same. | joli jolie:pretty | une jolie maison = a pretty house ; un joli parc = a pretty park
 @add
 gentil | gentille:nice
