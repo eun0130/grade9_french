@@ -1,0 +1,8 @@
+@title Unmask the writer
+@intro Twenty rounds on everything from Days 6 to 9. Get 16 right and you know who writes the secret letters.
+@prompt Write to Inspector Roy about a friend: how they look, what they wear, a letter you wrote and a party you went to. Use yesterday, today and tomorrow.
+@end L’inspecteur Roy a écrit les lettres ! = Inspector Roy wrote the letters! = *a écrit* is the snapshot of *écrire*. And *les lettres* means all of them: he only wanted a friend.
+@lex
+inspecteur | noun, m | inspector | A police detective. Say an-spek-ter, with the first n through your nose. | inspecteur | L’inspecteur cherche Gaston. = The inspector is looking for Gaston. ; L’inspecteur écrit une lettre. = The inspector is writing a letter.
+Roy | name | Roy | The inspector’s family name. Say rwa, like roi, king: a royal detective. | roy:Roy | Roy cherche Gaston. = Roy is looking for Gaston. ; L’inspecteur Roy est ici. = Inspector Roy is here.
+@add

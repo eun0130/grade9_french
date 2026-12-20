@@ -1,0 +1,83 @@
+@title The recess that never ends
+@intro Everything at school follows the schedule, and recess is supposed to end at ten. Check the schedule, the locker and the grades to see what went wrong.
+@prompt Tell Inspector Roy about your school day: your schedule, your recess, what you read yesterday, and what you are going to do tomorrow.
+@pins 88,56 260,28 305,178 96,300 190,190
+@end La récréation n’a pas fini à dix heures ! = Recess didn’t end at ten! = *n’a pas fini*: *ne … pas* wraps the helper *a*, and *fini* waits behind it. Somebody stopped the clock.
+@after Gaston was seen in the yard at twenty past ten, still having a wonderful time.
+@next who in this school knows how clocks work?
+@word horaire | un | m | schedule | vérifier | to check | Hour-aire | horaire has hour inside: it lists the hours of your day. Picture a millionaire who owns every hour. Say oh-rair. | a schedule
+L’horaire est sur la porte de la classe. = The schedule is on the door of the classroom. = *horaire* starts with a silent h, so *le* shrinks to *l’*. Say it as if it started with o.
+Quel est l’horaire du lundi ? = What is Monday’s schedule? = *quel est* asks what something is, and *quel* matches *horaire*, which is masculine. *du lundi* is of Monday.
+Je n’ai pas mon horaire. = I don’t have my schedule. = *ne* shrinks to *n’* before *ai*. And *mon* stays *mon* after *pas*.
+L’horaire de Léa est moins difficile que mon horaire. = Léa’s schedule is easier than my schedule. = *moins difficile que* is less hard than. *difficile* never changes, so it fits *horaire*.
+Je pense que l’horaire du lundi est trop long. = I think the Monday schedule is too long. = *trop long* is too long. *long* has no e, because *horaire* is masculine.
+Léa *vérifie* l’horaire avant le cours. = Léa checks the schedule before class. = Think verify: *vérifier* is the same word. For he or she, drop the r: *vérifie*.
+Hier, j’*ai vérifié* l’horaire de la classe. = Yesterday, I checked the class schedule. = *je* becomes *j’* before *ai*. *vérifié* sounds just like *vérifier*, so look at the ending.
+Ce soir, nous *allons vérifier* l’horaire de demain. = Tonight, we’re going to check tomorrow’s schedule. = *allons* plus the whole verb. *de demain* is of tomorrow: French has no apostrophe-s.
+@clue Selon l’horaire, la récréation finit à dix heures. = According to the schedule, recess ends at ten. = According to the schedule, recess starts at ten. = According to the schedule, recess ends at eight. = *selon* is according to, *finit* is ends, and *dix heures* is ten o’clock. = Starting would be *commence*. Which verb is in the sentence? = *huit* is eight. Look at the number again.
+@word récréation | une | f | recess | attendre | to wait for | Recreation, school style | récréation looks like recreation, and it is the fun break at school. Say ray-kray-ah-syohn. Students often shorten it to la récré. | a recess
+Je joue dehors pendant la récréation. = I play outside during recess. = *pendant la récréation* is during recess. *dehors* is outside, with no word for at.
+Est-ce que la récréation est avant le cours ? = Is recess before class? = *est-ce que* turns a statement into a question. *avant* is before: it talks about time, not place.
+Il n’y a pas de récréation à la maison. = There’s no recess at home. = *pas de* means none at all. And *à la maison* is at home. Nobody rings a bell there.
+La récréation est moins longue que le cours. = Recess is shorter than class. = *moins longue que* is less long than. *longue* has its e for *récréation*, but *le cours* needs nothing.
+Je trouve que la récréation est trop courte. = I think recess is too short. = *trop courte* is too short. *courte* has an e for *récréation*, so you hear the t.
+J’*attends* la récréation. = I’m waiting for recess. = *attendre* already means wait for, so there is no extra word. The d and s at the end of *attends* are silent.
+Hier, Léa *a attendu* la récréation avec Sam. = Yesterday, Léa waited for recess with Sam. = *attendre* becomes *attendu*, ending in u like *vu*. Learn it as a block.
+Demain, nous *allons attendre* la récréation dans la cour. = Tomorrow, we’re going to wait for recess in the yard. = *allons* plus the whole verb *attendre*. Waiting is the hardest part of school.
+@clue Zoé a attendu la récréation devant l’horloge. = Zoé waited for recess in front of the clock. = Zoé is waiting for recess in front of the clock. = Zoé waited for the bus in front of the clock. = *a attendu* is waited, and *devant* is in front of. = *attend* alone is happening now. With a helper in front, it’s over. = Look at the thing she waits for: *la récréation* or *l’autobus*?
+@word casier | un | m | locker | fermer | to close | A case with a yay | casier comes from case, a little compartment. Say kah-zyay. Picture a case in the wall, with a feather inside. | a locker
+Mon casier est petit, mais utile. = My locker is small, but useful. = *petit* has no e because *casier* is masculine. *utile* already ends in e, so it never changes.
+Est-ce que ton casier est près de la classe ? = Is your locker near the classroom? = *près de* is near, and *de* stays: *près de la classe*. And *ton*, because *casier* is masculine.
+Mon casier n’est pas vide : il y a une plume ! = My locker isn’t empty: there’s a feather! = *n’est pas vide* is isn’t empty. In French, a colon has a space before it.
+Mon casier est plus grand que ton casier. = My locker is bigger than your locker. = After *plus … que*, you can compare anything. For a person, say *que toi*.
+Je pense que mon casier est trop petit. = I think my locker is too small. = *trop petit* is too small. *trop* sits right before the describing word, and it never changes.
+Léa *ferme* son casier avant le cours. = Léa closes her locker before class. = *son* matches *casier*, not Léa. And *ferme* has the e, just like *je ferme*.
+Hier, Sam *a fermé* mon casier ! = Yesterday, Sam closed my locker! = *fermé* is also the describing word closed. With a helper in front, it’s a verb.
+Après le cours, Léa *va fermer* son casier. = After class, Léa is going to close her locker. = *va* for Léa, then the whole verb *fermer*. *après le cours* is after class.
+@clue Il y a des plumes dans le casier de Léa. = There are feathers in Léa’s locker. = There are feathers on Léa’s locker. = There are no feathers in Léa’s locker. = *dans* is in, and *des plumes* is some feathers. Who put them there? = *sur* would be on. Which little word do you see before *le casier*? = A no would be *il n’y a pas de plumes*. Look for *pas*.
+@word livre | un | m | book | lire | to read | Book or pound? | Say leevr. Le livre is a book, but une livre is a pound, so the gender changes the meaning. A heavy book might weigh a pound. | a book
+Ce livre est long et difficile. = This book is long and hard. = *ce* is this or that. It only works before a masculine word that starts with a consonant sound, like *livre*.
+Où est mon livre de maths ? = Where is my math book? = French glues two nouns with *de*: *livre de maths*, just like *cours de maths*.
+Je ne lis pas ce livre. = I’m not reading this book. = *lis* has an s for *je*, but you don’t hear it. *ne … pas* wraps the verb as usual.
+Mon livre est moins cher que ton livre. = My book is cheaper than your book. = *moins cher que* is less dear than. *cher* means expensive, so *moins cher* is cheaper.
+Je pense que ce livre est parfait pour toi. = I think this book is perfect for you. = After *pour*, use the strong *toi*, never *tu*.
+Nous *lisons* un livre en classe. = We’re reading a book in class. = With *nous*, you hear the s as a z: lee-zohn. *en classe* is in class, with no *la*.
+Hier, j’*ai lu* un livre sur les oies. = Yesterday, I read a book about geese. = *lire* becomes *lu*, short like *vu*. And *sur* means on, but here it means about.
+Ce soir, je *vais lire* dans mon lit. = Tonight, I’m going to read in my bed. = *vais* plus the whole verb *lire*. *lis* and *lit*, the bed, sound the same: lee.
+@clue Quelqu’un a lu le livre de Léa. = Someone read Léa’s book. = Someone is going to read Léa’s book. = Someone bought Léa’s book. = *a lu* is read, and it’s done. *quelqu’un* is someone. = Going to would be *va lire*. Which helper do you see? = Bought would be *a acheté*. Which verb comes after *a*?
+@word note | une | f | grade, note | recevoir | to get, to receive | A note on the report card | In school French, une note is a grade. It is also a note you write, and a note in music. Say noht. | a grade
+Ma note de maths est bonne. = My math grade is good. = *bonne* has an e for *note*. With the e, the n sounds clearly instead of humming in your nose.
+Quelle est ta note en français ? = What is your grade in French? = *quelle* has two l’s for a feminine word. For a school subject after *note*, French often says *en*.
+Zoé n’a pas de notes : elle a six ans ! = Zoé doesn’t have grades: she’s six! = She has none at all, so *de notes*. Age uses *avoir*: *elle a six ans*, she has six years.
+Ma note est moins bonne que ta note. = My grade is less good than your grade. = *moins bonne que* is less good than. *bonne* matches *note*, so it has the e.
+Je trouve que ta note est très bonne. = I think your grade is very good. = *très* goes right before the describing word, and it never changes. Say it with a smile.
+Léa *reçoit* une bonne note en français. = Léa gets a good grade in French. = The little tail on the c keeps it soft, like an s: reh-swah. And *bonne* comes before *note*.
+Hier, Sam *a reçu* une note de maths. = Yesterday, Sam got a math grade. = *reçu* keeps the little tail on the c and ends in u, like *vu* and *lu*.
+Demain, nous *allons recevoir* les notes. = Tomorrow, we’re going to get the grades. = In the whole verb *recevoir*, the c is before an e, so it needs no tail. Tails only go before a, o or u.
+@clue Gaston a reçu une très bonne note en récréation. = Gaston got a very good grade in recess. = Gaston is going to get a very good grade in recess. = Gaston didn’t get a grade in recess. = *a reçu* is got, and *très bonne note* is a very good grade. Gaston loves recess. = *va recevoir* would be going to get. Which helper do you see? = A no needs *n’* and *pas*, and then *de note*. Not here.
+@talk
+Quand est la récréation ? = When is recess? = *quand* is when. Then *est*, then the thing. = La récréation est à dix heures. = Recess is at ten. = Copy the question and put the time after *à*. Don’t forget *heures*. = la récréation est à …
+Où est ton casier ? = Where is your locker? = *où est* plus the thing: the shortest way to ask where. = Mon casier est près de la classe de maths. = My locker is near the math classroom. = *près de* plus a place. *de la classe* is of the class. = mon casier est près de …
+Quel livre lis-tu ? = Which book are you reading? = *quel* matches *livre*, masculine. *lis-tu* is *tu lis* turned around. = Je lis un livre sur les oies. = I’m reading a book about geese. = *sur* here means about. Change the subject: *sur le hockey*, *sur la neige*. = je lis un livre sur …
+As-tu reçu ta note de maths ? = Did you get your math grade? = *tu as reçu* turned around. The helper moves, and *reçu* stays behind. = Oui, j’ai reçu une bonne note. = Yes, I got a good grade. = Keep *reçu* and change the grade. = oui, j’ai reçu … · non, je n’ai pas reçu …
+@model
+Solid = Je vérifie l’horaire : la récréation est à dix heures. J’attends devant mon casier. Hier, j’ai lu un livre sur les oies. Je trouve que ma note est bonne. Après le cours, je vais fermer mon casier. = I check the schedule: recess is at ten. I wait in front of my locker. Yesterday, I read a book about geese. I think my grade is good. After class, I’m going to close my locker.
+@gap
+Je ___ un livre dans mon lit. = lis / lit / lisons = *je* takes *lis*, with an s. = *lit* is for he or she. It’s also the word for bed! = *lisons* is for *nous*. Here the person is *je*.
+Léa attend ___ récréation. = la / pour la / à la = *attendre* already means wait for, so just *la*. = *pour* is one for too many: *attendre* has for built in. = *à la* doesn’t go with *attendre*. You wait for something, not to it.
+Il n’y a pas ___ livre dans mon casier. = de / un / des = After *pas*, *un* turns into *de*: no book at all. = *un* is a book, but after *pas* it has to shrink to *de*. = *des* is for more than one, and *livre* is single.
+Demain, nous ___ les notes. = allons recevoir / avons reçu / reçu = *Demain* is a plan: *allons* plus the whole verb. = *avons reçu* is got. *Demain* hasn’t happened yet. = *reçu* alone has no helper. It needs *avons* in front.
+@lie
+Je attends la récréation. = J’attends la récréation. = Je vais attendre la récréation. = *je* shrinks to *j’* before a vowel sound: *j’attends*. = This one is true French: *j’* before *attends*. = This one is true French: *vais* plus the whole verb.
+Zoé a recevoir une note. = Zoé a reçu une note. = Zoé va recevoir une note. = After *a*, you need the done form *reçu*, not the whole verb. = This one is true French: *a* plus *reçu*. = This one is true French: *va* plus the whole verb.
+Léa vérifie le horaire. = Léa vérifie l’horaire. = Léa vérifie le livre. = *horaire* starts with a silent h, so *le* must shrink to *l’*. = This one is true French: *l’horaire*. = This one is true French: *livre* starts with a consonant, so *le* stays whole.
+@lex
+vérifier | verb | to check | Think verify: it’s the same word. | vérifie:check vérifié:checked vérifier:to_check | Je vérifie mon cahier. = I check my notebook. ; Il a vérifié l’heure. = He checked the time.
+attendre | verb | to wait for | It already means wait for, so add no extra word. The d is silent in j’attends, but you hear it in attendre. | attends:wait attend:waits attendu:waited attendre:to_wait_for | J’attends l’autobus. = I’m waiting for the bus. ; Il a attendu Léa. = He waited for Léa.
+lire | verb | to read | Irregular: je lis, nous lisons, j’ai lu. | lis:read lisons:read lu:read lire:to_read | Je lis un livre. = I’m reading a book. ; Nous avons lu le cahier. = We read the notebook.
+recevoir | verb | to get, to receive | Irregular. The little tail on the c keeps it soft before o and u: reçois, reçu. | reçois:get reçoit:gets reçu:got recevoir:to_get | Je reçois un billet. = I get a ticket. ; Il a reçu une plume. = He got a feather.
+court | adjective | short | Feminine: courte, and the t wakes up. The opposite is long. | court courte:short | Le match est court. = The game is short. ; une courte plume = a short feather
+vide | adjective | empty | The same for masculine and feminine. | vide | Mon casier est vide. = My locker is empty. ; une classe vide = an empty classroom
+selon | preposition | according to | It says where the information comes from: a person, a book, a schedule. | selon | selon Léa = according to Léa ; selon mon horaire = according to my schedule
+pendant | preposition | during | Use it with a time that is going on: pendant le cours. | pendant | pendant le match = during the game ; pendant la classe = during class
+ensemble | adverb | together | It goes at the end of the sentence. | ensemble | Nous jouons ensemble. = We play together. ; Nous mangeons ensemble. = We eat together.

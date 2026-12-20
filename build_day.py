@@ -1,5 +1,5 @@
 """day2..5.txt -> dayN.js + dayN.html. Dictionary entries pile up day after day: each word is explained on the day it first appears."""
-import json, re, random, sys
+import glob, json, os, re, sys, unicodedata
 from build_lex import ipa, P, NAMES, L, G, B, errs, FIX
 P.update({'zoé': ['zo.e', ''], 'max': ['maks', ''], 'sur': ['syʁ', ''], 'quelqu’un': ['kɛl.kœ̃', ''], 'gentil': ['ʒɑ̃.ti', '']})
 P.update({'oie': ['wa', ''], 'oies': ['wa', ''], 'd’oie': ['dwa', '']})
@@ -8,10 +8,23 @@ NAMES |= {'zoé', 'max'}
 O = ['pqp', 'pa', 'ps', 'imp', 'pc', 'pres', 'fa', 'fut', 'fp']
 PR, AL = ['je', 'tu', 'il', 'nous', 'vous', 'ils'], ['vais', 'vas', 'va', 'allons', 'allez', 'vont']
 def load(f): return json.loads(open(f, encoding='utf-8').read().removeprefix('const D=').rstrip().rstrip(';'))
+def regular(v):
+    """regular -er verb that the TCF tables lack"""
+    r, pp = v[:-2], v[:-2] + 'é'
+    j = lambda i, x: ('j’' if i == 0 and x[0] in 'aeiouyhéê' else PR[i] + ' ') + x
+    end = dict(pres='e es e ons ez ent', imp='ais ais ait ions iez aient', ps='ai as a âmes âtes èrent', fut='erai eras era erons erez eront')
+    t = {k: [j(i, r + e) for i, e in enumerate(x.split())] for k, x in end.items()}
+    aux = dict(pc='ai as a avons avez ont', pqp='avais avais avait avions aviez avaient', pa='eus eus eut eûmes eûtes eurent', fa='aurai auras aura aurons aurez auront')
+    t.update({k: [j(i, h) + ' ' + pp for i, h in enumerate(x.split())] for k, x in aux.items()})
+    t['fp'] = [f'{p} {q} {v}' for p, q in zip(PR, AL)]
+    return t
 def conj(v):
-    d = json.load(open(f'D:/0.study/tcf-french/site/forms/{v[0]}.json', encoding='utf-8'))[v]['T']
-    return {k: [f'{p} {a} {v}' for p, a in zip(PR, AL)] if k == 'fp' else [x[0] for x in d[k]] for k in O}
-def say(t): return ipa(t.replace('*', ''))
+    d = json.load(open(f'D:/0.study/tcf-french/site/forms/{unicodedata.normalize("NFD", v)[0]}.json', encoding='utf-8')).get(v)
+    if not d: assert v.endswith('er'), v; return regular(v)
+    return {k: [f'{p} {a} {v}' for p, a in zip(PR, AL)] if k == 'fp' else [x[0] for x in d['T'][k]] for k in O}
+def say(t):
+    r = ipa(t.replace('*', ''))
+    return r.replace('tus ', 'tu ') if re.search(r'\btous (mes|tes|ses|les|nos)\b', t) else r  # before a noun the s is silent
 LINES = [[0, 'ex', 0], [1, 'ex', 2], [0, 'ex', 1], [4, 'ex', 4], [3, 't', 'pc'], [2, 't', 'pres'], [0, 't', 'fp'], [3, 't', 'fp'], [1, 't', 'pc'], [4, 'ex', 3]]
 SAY = [[0, 'ex', 2], [1, 'ex', 1], [2, 'ex', 0], [3, 'ex', 2], [4, 't', 'pres'], [0, 't', 'pc'], [3, 't', 'fp'], [4, 't', 'pc']]
 d1 = load('data.js')
@@ -25,8 +38,11 @@ def words_as_entries(D, n):
         f = [w['w']] + ([w['w'] + 's'] if w['w'][-1] != 's' and w['a'] != 'des' else [])
         LEX.append(dict(h=w['w'], k=f'Day {n} word', en=w['en'], note=f"{w['trick'][0]}. {w['trick'][1]}", ipa=w['ipa'], f=f, x=[s[:3] for s in w['ex'][:2]], d=n, w=n))
 
-for n in (2, 3, 4, 5):
-    words_as_entries(days[n - 1], n - 1)
+LAST = max(int(re.search(r'\d+', f)[0]) for f in glob.glob('day*.txt'))
+DAYS = [1] + [n for n in range(2, LAST + 1) if os.path.exists(f'day{n}.txt')]
+for n in DAYS[1:]:
+    prev = DAYS[DAYS.index(n) - 1]
+    if not days[prev].get('test'): words_as_entries(days[prev], prev)
     D = dict(day=n, W=[], C={}, TALK=[], MODEL=[], GAP=[], LIE=[], CLW=[], ART={}, TIPM={}, B=B, LINES=LINES, SAY=SAY)
     sec = None; w = None; gl = {}; talks = []
     for raw in open(f'day{n}.txt', encoding='utf-8'):
@@ -35,12 +51,14 @@ for n in (2, 3, 4, 5):
         if s[0] == '@':
             tag, _, rest = s[1:].partition(' ')
             if tag in ('title', 'intro', 'prompt', 'after', 'next'): D[tag] = rest
+            elif tag == 'pins': D['PINS'] = [[int(z) for z in y.split(',')] for y in rest.split()]
             elif tag == 'end':
                 a, b, c = rest.split(' = '); D['END'] = [a, say(a), b]; D['TIPM'][a] = c
             elif tag == 'word':
                 h, art, g, en, v, ven, t1, t2, one = rest.split(' | ')
                 w = dict(w=h, a=art, g=g, ipa=say(h), v=v, en=en, ven=ven, trick=[t1, t2], ex=[], t={}); D['W'].append(w); D['C'][v] = conj(v)
-                D['ART'][len(D['W']) - 1] = one; sec = 'word'
+                sec = 'word'
+                if one != '-': D['ART'][len(D['W']) - 1] = one  # '-': no a/an question (uncountable)
             elif tag == 'clue':
                 a, r, x1, x2, tip, n1, n2 = rest.split(' = '); w['clue'] = [a, say(a), r, x1, x2]; D['TIPM'][a] = tip; D['CLW'].append([n1, n2])
             else: sec = tag
@@ -63,22 +81,27 @@ for n in (2, 3, 4, 5):
             fs = [(a.replace('_', ' '), b.replace('_', ' ')) for a, b in fs]
             if sec == 'lex':
                 h, k, en, note = p[:4]
+                old = next((i for i, e in enumerate(LEX) if e['h'] == h), None)
+                if old is not None or any(w['w'] == h for w in D['W']):  # explained before: only new forms are added
+                    if old is not None: LEX[old] = dict(LEX[old], f=LEX[old]['f'] + [a for a, _ in fs if a not in LEX[old]['f']])
+                    for a, b in fs: GL.setdefault(a, b or en)
+                    continue
                 e = dict(h=h, k=k, en=en, note=note, ipa={'est-ce que': 'ɛs kə', 'cinq': 'sɛ̃k'}.get(h) or say(h), f=[a for a, _ in fs], d=n,
                          x=[[a, say(a), b] for a, b in (y.split(' = ') for y in p[5].split(' ; '))]); LEX.append(e)
                 GL.setdefault(h, en.split(',')[0].split(' (')[0])
             else:
-                i = next(i for i, e in enumerate(LEX) if e['h'] == p[0]); LEX[i] = dict(LEX[i], f=LEX[i]['f'] + [a for a, _ in fs])
+                i = next(i for i, e in enumerate(LEX) if e['h'] == p[0]); LEX[i] = dict(LEX[i], f=LEX[i]['f'] + [a for a, _ in fs if a not in LEX[i]['f']])
             for a, b in fs:
                 if b: GL[a] = b
                 elif a not in GL: GL[a] = GL.get(p[0], p[0])
     for w in D['W']:
         assert len(w['ex']) == 5 and len(w['t']) == 3 and w['clue'], w['w']
         GL[w['w']] = w['en'].split(',')[0]; GL[w['w'] + 's'] = GL[w['w']] if w['g'] == 'b' else GL[w['w']] + ('es' if GL[w['w']].endswith(('ch', 's')) else 's')
-    if n == 5:  # weekly test: everything from the four days
-        D['test'] = 1; off = 0; D['ART'] = {0: 'a school', 1: 'a class', 3: 'homework, the whole pile', 4: 'a bus'}; keep = {}
-        for k in (1, 2, 3, 4):
+    if not D['W']:  # weekly test: everything from the four days
+        D['test'] = 1; off = 0; D['days'] = [k for k in DAYS if n - 5 < k < n]; D['ART'] = {} if n > 5 else {0: 'a school', 1: 'a class', 3: 'homework, the whole pile', 4: 'a bus'}; keep = {}
+        for k in D['days']:
             S = days[k]
-            D['W'] += S['W']; D['C'].update(S['C']); D['TALK'].append(S['TALK'][[1, 2, 0, 0][k - 1]]); D['MODEL'] += S['MODEL'][:1] if k > 1 else []
+            D['W'] += S['W']; D['C'].update(S['C']); D['TALK'].append(S['TALK'][[1, 2, 0, 0][(k - 1) % 5]]); D['MODEL'] += S['MODEL'][:1] if k > 1 and D['MODEL'] is not None else []
             D['GAP'] += S.get('GAP', []); D['LIE'] += S.get('LIE', [])
             for i, x in S.get('ART', {}).items(): D['ART'][off + int(i)] = x
             if k == 1: D['TIPM'].update(TIP1)
@@ -86,15 +109,23 @@ for n in (2, 3, 4, 5):
             off += 5
         D['LINES'] = [[0, 'ex', 0], [5, 'ex', 0], [6, 't', 'pc'], [8, 't', 'fp'], [10, 't', 'pres'], [11, 'ex', 2], [13, 't', 'pc'], [15, 'ex', 0], [17, 't', 'pres'], [19, 'ex', 4]]
         D['SAY'] = [[2, 'ex', 4], [4, 't', 'pc'], [5, 'ex', 1], [7, 't', 'fp'], [11, 't', 'pres'], [14, 'ex', 1], [16, 'ex', 1], [18, 'ex', 1]]
-        D['prompt'] = 'Write about your week: your family, your home and your food. Use yesterday, today and tomorrow.'
+        D['prompt'] = D.get('prompt') or 'Write about your week: your family, your home and your food. Use yesterday, today and tomorrow.'
     if n == 2:  # day 1 notes by sentence, for later reuse
         T1 = d1['TIP']; TIP1 = {}
         for i, x in enumerate(d1['W']):
             for j, r in enumerate(x['ex'] + [x['t'][k] for k in O] + [x['clue']]): TIP1[r[0].replace('*', '')] = T1[i * 15 + j]
         for i, q in enumerate(d1['TALK']): TIP1[q[0]] = T1[75 + 2 * i]; TIP1[q[3]] = T1[76 + 2 * i]
-    D['REV'] = [[w['w'], w['ipa'], w['en'], w['trick'], k] for k in range(1, n) for w in days[k]['W']]
+    D['REV'] = [[w['w'], w['ipa'], w['en'], w['trick'], k] for k in DAYS if k < n and not days[k].get('test') for w in days[k]['W']]
     D['LEX'] = list(LEX); D['G'] = dict(GL)
+    if os.path.exists(f'day{n}.svg'): D['scene'] = open(f'day{n}.svg', encoding='utf-8').read().strip()
+    if D.get('PINS'): D['PIN'] = [[*p, w['w']] for p, w in zip(D['PINS'], D['W'])]
+    D['more'] = n < LAST
     days[n] = D
+    seen = set()
+    for i, e in enumerate(LEX):
+        keep_f = [f for f in e['f'] if f not in seen]; seen |= set(e['f'])
+        if len(keep_f) < len(e['f']): print(f'day {n}: shared form', e['h'], sorted(set(e['f']) - set(keep_f))); LEX[i] = dict(e, f=keep_f)
+    D['LEX'] = list(LEX)
     # every word of every sentence must be explained somewhere
     forms = {f.lower() for e in LEX for f in e['f']} | {x for w in D['W'] for x in (w['w'], w['w'] + 's')}
     dup = [f for e in LEX for f in e['f']]; dup = {f for f in dup if dup.count(f) > 1}

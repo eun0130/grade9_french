@@ -29,7 +29,8 @@ for e in D['LEX']:
     for x in e['x']: add(x[0])
 for b in D['B']:
     for x in b['x']: add(x[0])
-for n in (2, 3, 4, 5):
+for n in range(2, 66):
+    if not os.path.exists(os.path.join(HERE, f'day{n}.js')): continue
     E = json.loads(open(os.path.join(HERE, f'day{n}.js'), encoding='utf-8').read().removeprefix('const D=').rstrip().rstrip(';'))
     for w in E['W']:
         add(w['w'])

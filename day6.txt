@@ -1,0 +1,85 @@
+@title The person in the yard
+@intro New week, new case. Someone is sending Gaston secret letters. Ask the witnesses in the yard.
+@prompt Describe a friend to Inspector Roy: a girl or a boy, their hair, their eyes, and what they wear. Then say what you did yesterday and what you are going to do tomorrow.
+@end La personne mystérieuse porte un uniforme rouge ! = The mysterious person is wearing a red uniform! = *porte* means wears here. *mystérieuse* has an e because *personne* is feminine, even if the person is a man.
+@after Zoé says it was a ghost with glasses. Zoé is six.
+@next what did the mystery person leave behind in the snow?
+@pins 70,120 330,120 200,150 200,312 336,395
+@word fille | une | f | girl | regarder | to look at, to watch | Phil is a girl | Picture a girl called Phil. Say fee, and finish with a soft y, like the end of famille. | a girl
+La fille est grande et sympa. = The girl is tall and nice. = *grande* takes an e for *fille*. *sympa* never changes, for boys or girls.
+Qui est la fille dans la cour ? = Who is the girl in the yard? = *cour* is the yard. It sounds just like *cours*, class, so listen to the little word before it.
+La fille n’est pas dans la classe. = The girl isn’t in the classroom. = *ne* becomes *n’* before *est*. Where is she? Outside, with the goose.
+La fille est plus grande que le garçon. = The girl is taller than the boy. = *grande* matches *fille*, the first thing in the sentence. *le garçon* comes after *que*.
+Je trouve que la fille est très drôle. = I think the girl is very funny. = *drôle* already ends in e, so it’s the same for a boy. *très* goes right before it.
+Léa *regarde* la fille. = Léa looks at the girl. = *regarder* already means look at, so nothing goes between the verb and the girl. To look for, use *chercher*.
+Hier, Sam *a regardé* le match avec la fille. = Yesterday, Sam watched the game with the girl. = English switches to watch; French keeps *regarder*. The helper *a* shows it’s finished.
+Demain, la fille *va regarder* Gaston. = Tomorrow, the girl is going to look at Gaston. = *va* for she, then the whole verb. Gaston will look back.
+@clue Une fille regarde Gaston dans la cour. = A girl is looking at Gaston in the yard. = A girl is looking for Gaston in the yard. = A girl is giving Gaston some bread in the yard. = *regarde* is looks at: she sees him, and he is right there in the yard. = Looking for is a different verb. Would you look for a goose that stands in front of you? = Giving bread needs a different verb, and there is no bread here. Look at the verb after *fille*.
+@word garçon | un | m | boy | porter | to wear, to carry | The tail on the c | The little tail on ç makes a soft s, not a k. Say gar-sohn, and let the n go up your nose. | a boy
+Le garçon est sympa, mais fatigué. = The boy is nice, but tired. = *fatigué* has no e, because *garçon* is masculine. A girl would be *fatiguée*.
+Est-ce qu’il y a un garçon dans la cour ? = Is there a boy in the yard? = *est-ce que* becomes *est-ce qu’* before *il*. *il y a* works for one boy or ten.
+Le garçon ne porte pas d’uniforme. = The boy isn’t wearing a uniform. = After *pas*, *un* shrinks to *d’* before a vowel sound. No uniform, no problem.
+Ce garçon est plus rapide que moi. = This boy is faster than me. = *ce* goes before *garçon*, a masculine word. After *que*, use *moi*, not *je*.
+Je pense que ce garçon est très gentil. = I think this boy is very kind. = *je pense que* needs a whole sentence after it. *gentil* is nice in the sense of kind.
+Sam *porte* un uniforme rouge. = Sam is wearing a red uniform. = *porter* means to wear, and also to carry. *rouge* already ends in e, so it has no extra ending.
+Hier, le garçon *a porté* mon cahier. = Yesterday, the boy carried my notebook. = Same verb, new meaning: carry. *a porté* shows it’s over. Please give it back.
+Demain, nous *allons porter* un uniforme. = Tomorrow, we’re going to wear a uniform. = *allons* plus the whole verb *porter*. *nous* and *allons* always go together.
+@clue Un garçon donne du pain à Gaston. = A boy gives some bread to Gaston. = A boy eats Gaston’s bread. = A boy cuts Gaston’s bread. = *donne … à* is gives … to. Somebody is being very nice to a goose. = Eating needs a different verb. Who eats, and who gets the bread? = Cutting needs a different verb. Look at the verb right after *garçon*.
+@word cheveux | des | b | hair | changer | to change | A crowd of hairs | In English your hair is one thing. In French it’s plural, like a crowd of single hairs: les cheveux. Say shuh-vuh. | some hair
+Mes cheveux sont longs et noirs. = My hair is long and black. = *cheveux* is plural, so *sont*, *longs* and *noirs* all take an s. English says hair is.
+Comment sont tes cheveux ? = What’s your hair like? = *comment sont* asks about many things at once. For one thing, it’s *comment est*.
+Gaston n’a pas de cheveux. = Gaston has no hair. = *des* becomes *de* after *pas*. Gaston has feathers instead.
+Tes cheveux sont plus longs que mes cheveux. = Your hair is longer than my hair. = French repeats the noun after *que*, where English says mine. *tes* and *mes* are both plural.
+Je trouve que tes cheveux sont beaux. = I think your hair is beautiful. = *beau* becomes *beaux* for many things. It still sounds like *beau*: the x is silent.
+Zoé *change* de chambre. = Zoé is changing bedrooms. = *changer de* plus a noun, with no *une* in between. It means switching to another one.
+Hier, nous *avons changé* de classe. = Yesterday, we changed classes. = Helper *avons*, then *changé*. It sounds like *changer*, so check the ending with your eyes.
+Demain, Sam *va changer* d’école. = Tomorrow, Sam is going to change schools. = *de* shrinks to *d’* before *école*. *va* for Sam, then the whole verb.
+@clue La personne mystérieuse a les cheveux noirs. = The mysterious person has black hair. = The mysterious person has red hair. = The mysterious person has no hair. = *avoir les cheveux noirs* is to have black hair. The person is a bit of a shadow. = Look at the last word: which colour is it? = Having no hair needs little words around the verb. Do you see them?
+@word yeux | des | b | eyes | reconnaître | to recognize | Two eyes, one odd word | One eye is un œil, but the plural looks nothing like it: yeux. Learn it as its own word. Say yuh, with rounded lips. | some eyes
+Zoé a les yeux bleus. = Zoé has blue eyes. = French says *les yeux*, not her eyes. *bleus* takes an s, since *yeux* is plural.
+Est-ce que tes yeux sont bleus ? = Are your eyes blue? = *tes yeux* is your eyes, for one friend. *sont* because there are two of them.
+Mon chien n’a pas les yeux noirs. = My dog doesn’t have black eyes. = *les* doesn’t change after *pas*. Only *un*, *une* and *des* turn into *de*.
+Tes yeux sont plus bleus que mes yeux. = Your eyes are bluer than mine. = French says *mes yeux* again, not mine. *bleus* has an s for the plural.
+Je pense que les yeux de Gaston sont drôles. = I think Gaston’s eyes are funny. = *de Gaston* shows who the eyes belong to: no ’s in French. *drôles* takes an s.
+Je *reconnais* tes yeux. = I recognize your eyes. = To recognize is to know somebody again, so the verb starts with re-, like redo. For *je* the verb ends in s.
+Hier, Zoé *a reconnu* Gaston. = Yesterday, Zoé recognized Gaston. = The done form is *reconnu*, with no é. It ends like *vu*, seen.
+Demain, le chien *va reconnaître* Léa. = Tomorrow, the dog is going to recognize Léa. = The little hat in *reconnaître* marks a lost s, like in *fenêtre*. After *va*, the whole verb.
+@clue Zoé a vu les yeux de la personne. = Zoé saw the person’s eyes. = Zoé saw the person’s hair. = Zoé closed her eyes. = *les yeux de la personne* are the person’s eyes. *a vu* is the snapshot of *voir*: saw. = Which body word comes right after *les*? = Closing needs a different verb. You see *a vu*, and that one is about seeing.
+@word lunettes | des | b | glasses | mettre | to put, to put on | Always a pair | In English glasses is plural too: a pair of glasses. French does the same, even for one pair. Say lew-net. | a pair of glasses
+Mes lunettes sont noires. = My glasses are black. = *lunettes* is feminine and plural, so *noires* gets an e and an s.
+Où sont mes lunettes ? = Where are my glasses? = *où sont* for many things. French *lunettes* is plural even for one pair, just like glasses in English.
+Je n’ai pas de lunettes. = I don’t have glasses. = *des* shrinks to *de* after *pas*. And *ne* becomes *n’* before *ai*.
+Tes lunettes sont moins chères que mes lunettes. = Your glasses are cheaper than mine. = *moins* is less, so less expensive. *chères* has an e and an s to match *lunettes*.
+Je trouve que tes lunettes sont belles. = I think your glasses are beautiful. = *belles* is the feminine plural of *beau*. The s is silent: you hear bell.
+Je *mets* mes lunettes. = I put on my glasses. = *mettre* means to put, and also to put on clothes. In *mets* the ts at the end is silent.
+Hier, Léa *a mis* ses lunettes. = Yesterday, Léa put on her glasses. = The done form is *mis*. It’s irregular, so don’t add é.
+Demain, Zoé *va mettre* mes lunettes ! = Tomorrow, Zoé is going to put on my glasses! = *va* plus the whole verb *mettre*. *mes* because the glasses are plural and mine.
+@clue La personne mystérieuse met des lunettes. = The mysterious person puts on glasses. = The mysterious person is losing the glasses. = The mysterious person is buying glasses. = *met* is puts on, the he or she form. Glasses come as a pair: *des lunettes*. = Losing needs a different verb. Which verb comes after *personne mystérieuse*? = Buying needs a different verb. Look at the verb: is it about money?
+@talk
+Comment sont tes cheveux ? = What’s your hair like? = *comment sont* asks about plural things. *cheveux* is always plural in French. = Mes cheveux sont longs et noirs. = My hair is long and black. = Length and colour words get an s here, to match *cheveux*. = mes cheveux sont …
+Est-ce que tu portes des lunettes ? = Do you wear glasses? = *tu portes*, with the s. And *des lunettes*, even for one pair. = Non, je ne porte pas de lunettes. = No, I don’t wear glasses. = After *pas*, *des* shrinks to *de*. *ne* and *pas* wrap *porte*. = oui, je porte des … · non, je ne porte pas de …
+Qui regarde Gaston dans la cour ? = Who is looking at Gaston in the yard? = After *qui*, the verb takes the he or she form: *regarde*. = Zoé regarde Gaston. = Zoé is looking at Gaston. = Replace *qui* with a name and leave the rest. = … regarde Gaston
+Qu’est-ce que tu vas mettre demain ? = What are you going to wear tomorrow? = *mettre* is to put on, for clothes. *vas* plus the whole verb. = Demain, je vais mettre mon uniforme. = Tomorrow, I’m going to wear my uniform. = *mon* for a masculine word like *uniforme*. After *vais*, the whole verb. = demain, je vais mettre …
+@model
+Solid = Ma sœur est petite, mais elle est drôle. Elle a les cheveux noirs et les yeux bleus. Le matin, elle met ses lunettes. Hier, elle a regardé le match avec un garçon. Demain, elle va changer de classe. = My sister is small, but she is funny. She has black hair and blue eyes. In the morning, she puts on her glasses. Yesterday, she watched the game with a boy. Tomorrow, she is going to change classes.
+@gap
+Mes cheveux ___ longs. = sont / est / ont = *cheveux* is plural, so you need *sont*, like English are. = *est* is for one thing. *cheveux* is plural in French. = *ont* is have. You need the verb to be here.
+Léa a ___ yeux bleus. = les / le / la = *yeux* is plural, so *les*. French says *a les yeux bleus*. = *le* is for one masculine thing. *yeux* is plural. = *la* is for one feminine thing. Eyes come in twos.
+Hier, nous ___ de classe. = avons changé / changeons / allons changer = *Hier*: finished. Helper *avons* plus *changé*. = *changeons* is we change, now. *Hier* is yesterday. = *allons changer* is a plan for later. Yesterday is behind us.
+Le garçon ___ des lunettes. = porte / portes / portent = *porte* is the he or she form, for one boy. = *portes* goes with *tu*. Here the boy is he. = *portent* is for many people. There is only one boy.
+@lie
+Mes cheveux est noirs. = Mes cheveux sont noirs. = Mon chien est noir. = *cheveux* is plural, so you need *sont*. *mes* already warned you. = This one is true French: *sont* matches *cheveux*. = This one is true French: *chien* is masculine and single, so *noir* has no ending.
+Je regarde pour la fille. = Je regarde la fille. = Je cherche la fille. = *regarder* already means to look at, so *pour* is extra. To look for, you use *chercher*. = This one is true French: nothing between the verb and the girl. = This one is true French: *chercher* means to look for, with nothing after it.
+Hier, Léa a mettre ses lunettes. = Hier, Léa a mis ses lunettes. = Léa va mettre ses lunettes. = After the helper *a* you need the done form *mis*, not the whole verb. = This one is true French: *a* plus *mis*. = This one is true French: after *va*, the whole verb is right.
+@lex
+regarder | verb | to look at, to watch | Look at is already inside: no little word after it. To look for someone, use chercher. | regarde:look_at/looks_at regardé:looked_at/watched regarder:to_look_at | Je regarde le match. = I’m watching the game. ; Il a regardé la fenêtre. = He looked at the window.
+porter | verb | to wear, to carry | You wear glasses and you carry a notebook: same verb. Careful, la porte is the door. | porte:door/wears portes:wear portent:wear porté:carried porter:to_wear | Je porte un uniforme. = I wear a uniform. ; Il porte mon cahier. = He carries my notebook.
+changer | verb | to change | Like English change. For switching to another one, say changer de plus the noun, with no un or une. With nous it keeps an e: nous changeons. | change:change/changes changé:changed changer:to_change | Je change de classe. = I’m changing classes. ; Il a changé d’école. = He changed schools.
+reconnaître | verb | to recognize | re + connaître: to know again. Irregular: je reconnais, il reconnaît, and the done form reconnu. | reconnais:recognize reconnu:recognized reconnaître:to_recognize | Je reconnais ton chien. = I recognize your dog. ; Il a reconnu Léa. = He recognized Léa.
+mettre | verb | to put, to put on | You put things somewhere, and you put on clothes. Irregular: je mets, il met, and the done form mis. | mets:put_on met:puts_on mis:put_on mettre:to_put_on | Je mets mon uniforme. = I put on my uniform. ; Il met le pain sur la table. = He puts the bread on the table.
+mystérieux | adjective | mysterious | Think mystery. The feminine is mystérieuse, with an e at the end. | mystérieux mystérieuse:mysterious | une oie mystérieuse = a mysterious goose ; un jour mystérieux = a mysterious day
+noir | adjective | black | Four shapes: noir, noire, noirs, noires. Colours go after the noun. | noir noire:black noirs:black noires:black | un chien noir = a black dog ; une porte noire = a black door
+bleu | adjective | blue | Add s for more than one: bleus. For a feminine word it adds e: bleue. | bleu bleus:blue | un autobus bleu = a blue bus ; des yeux bleus = blue eyes
+@add
+long | longs:long
+beau | beaux:beautiful belles:beautiful

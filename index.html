@@ -12,21 +12,23 @@
 <body>
 <section class="poster"><div class="in"><h2>Where is Gaston?</h2><p>A runaway school goose, thirteen weeks of French. Thirty minutes a day, Monday to Thursday, and a test on Friday.</p></div></section>
 <main class="in map" style="padding-bottom:48px">
-<h3>Week 1: school, family, home, food</h3>
-<p class="mut">Now, yesterday and tomorrow: the three tenses you need first.</p>
-<div class="days" id="days"></div>
+<div id="days"></div>
 <h3>Coming next</h3>
 <div id="weeks"></div>
 <p class="mut sm" style="margin-top:24px">Your progress is saved in this browser only. Voices are computer-made.</p>
 </main>
 <script>
 {
-const days=[["Gaston disappears","école, cours, élève, devoirs, autobus"],["Who bought the ticket?","famille, mère, père, sœur, chien"],["A goose in the house","maison, chambre, jardin, fenêtre, lit"],["The great fry robbery","pain, fromage, pomme, frites, cuisine"],["Bring Gaston home","Weekly test: 20 rounds on Days 1 to 4"]];
-const weeks=[["Me and my friends","describing people"],["My day","clock time and routines"],["Around town","places and directions"],["Hobbies","what I used to do"],["Comparing things","more, less, the best"],["Opinions","saying why"],["Travel","what I will do"],["The outdoors","weather and nature"],["Stories","what had happened before"],["Québec and the French-speaking world","music, food, festivals"],["Plans and dreams","what will have changed"],["The last case","everything together"]];
+const month=[
+["Week 1: school, family, home, food","Now, yesterday and tomorrow: the three tenses you need first.",[["Gaston disappears","école, cours, élève, devoirs, autobus"],["Who bought the ticket?","famille, mère, père, sœur, chien"],["A goose in the house","maison, chambre, jardin, fenêtre, lit"],["The great fry robbery","pain, fromage, pomme, frites, cuisine"],["Bring Gaston home"]]],
+["Week 2: me and my friends","Who writes the secret letters? Describe people to find out.",[["The person in the yard", "fille, garçon, cheveux, yeux, lunettes"], ["Left in the snow", "manteau, chapeau, sac, chaussure, couleur"], ["A letter for a goose", "lettre, question, réponse, voix, secret"], ["An invitation for Gaston", "fête, cadeau, musique, jeu, photo"], ["Unmask the writer"]]],
+["Week 3: my day","Who changed the school clock? Follow a whole day, from alarm to bed.",[["The clock that runs late", "réveil, douche, dent, miroir, serviette"], ["The recess that never ends", "horaire, récréation, casier, livre, note"], ["Who is in the library?", "sport, équipe, piscine, guitare, bibliothèque"], ["Gaston’s secret night", "émission, vaisselle, message, histoire, nuit"], ["Who changed the clock?"]]],
+["Week 4: around town","Where is the golden feather? Ask the way and find it.",[["The golden feather is gone", "rue, magasin, parc, pont, place"], ["Follow the feathers", "coin, feu, carte, chemin, panneau"], ["Gaston pays in feathers", "argent, prix, boulangerie, vendeur, caisse"], ["The goose took the ferry", "vélo, traversier, plage, pluie, parapluie"], ["Find the golden feather"]]]];
+const weeks=[["Hobbies","what I used to do"],["Comparing things","more, less, the best"],["Opinions","saying why"],["Travel","what I will do"],["The outdoors","weather and nature"],["Stories","what had happened before"],["Québec and the French-speaking world","music, food, festivals"],["Plans and dreams","what will have changed"],["The last case","everything together"]];
 const done=n=>{try{return(JSON.parse(localStorage.getItem("bcf9-day"+n+"-v2"))||{}).done||{}}catch(e){return{}}};
-const ok=days.map((_,i)=>!!done(i+1).play),now=ok.indexOf(false);
-document.getElementById("days").innerHTML=days.map((d,i)=>`<a href="day${i+1}.html" class="${ok[i]?"done":i===now?"now":""}"><span class="n">${ok[i]?"✓":i+1}</span><span><b>${d[0]}</b><span class="mut sm" ${i<4?'lang="fr"':""}>${d[1]}</span></span></a>`).join("");
-document.getElementById("weeks").innerHTML=weeks.map((w,i)=>`<div class="wk"><b>Week ${i+2}</b><span>${w[0]}<span class="mut sm"> · ${w[1]}</span></span></div>`).join("");
+const all=month.flatMap(w=>w[2]),ok=all.map((_,i)=>!!done(i+1).play),now=ok.indexOf(false),wk=now<0?month.length-1:Math.floor(now/5);let n=0;
+document.getElementById("days").innerHTML=month.map((w,k)=>`<details class="wkd" ${k===wk?"open":""}><summary><span><b>${w[0]}</b><span class="mut sm">${w[1]}</span></span></summary><div class="days">${w[2].map(d=>{const i=n++;return `<a href="day${i+1}.html" class="${ok[i]?"done":i===now?"now":""}"><span class="n">${ok[i]?"✓":i+1}</span><span><b>${d[0]}</b><span class="mut sm" ${d[1]?'lang="fr"':""}>${d[1]||`Weekly test: 20 rounds on Days ${i-3} to ${i}`}</span></span></a>`}).join("")}</div></details>`).join("");
+document.getElementById("weeks").innerHTML=weeks.map((w,i)=>`<div class="wk"><b>Week ${i+5}</b><span>${w[0]}<span class="mut sm"> · ${w[1]}</span></span></div>`).join("");
 }
 </script>
 </body>

@@ -1,0 +1,7 @@
+@title Who changed the clock?
+@intro Twenty rounds on everything from Days 11 to 14. Get 16 right and the clock mystery is solved.
+@prompt Write about your day: your morning, your school, your evening, and what you are going to do tomorrow.
+@end Gaston est monté sur la grande aiguille ! = Gaston climbed onto the big hand! = *est monté*: *monter* takes *être*, like *entrer*. He sat down, the hand slowed, and recess got longer.
+@lex
+aiguille | noun, f | hand (of a clock), needle | La grande aiguille shows the minutes and la petite aiguille the hours. It’s also a sewing needle. | aiguille | la grande aiguille = the big hand ; la petite aiguille = the small hand
+monter | verb | to climb, to go up | Think mount: you go up. In the everyday past it takes être: il est monté. | monté:climbed monter:to_climb | Je vais monter. = I’m going to go up. ; Il est monté sur la table. = He climbed onto the table.

@@ -1,0 +1,85 @@
+@title Follow the feathers
+@intro The trail of feathers leaves the shop and splits at a crossroads. Read the map and the signs before the trail goes cold.
+@prompt Explain to the inspector how you get from your home to school: which way you turn, what you cross, and what you are going to do tomorrow.
+@end Gaston a suivi le panneau ! = Gaston followed the sign! = *a suivi* is the snapshot of *suivre*, with the same i as in *fini*. A goose that can read, or a very lucky one.
+@after The inspector looks at the sign, looks at the goose’s footprints, and sighs.
+@next where does the sign point? Somewhere with food, of course.
+@pins 96,98 232,108 120,322 322,404 340,166
+@word coin | un | m | corner | tourner | to turn | Hide a coin in the corner | The English word coin sounds different: kwan, through your nose. Picture a coin hidden in the corner of a room. | a corner
+Le coin de la rue est calme. = The corner of the street is quiet. = *coin de la rue* is the corner of the street. *calme* doesn’t change.
+Est-ce que le magasin est au coin ? = Is the shop on the corner? = *au coin* is *à* plus *le*. French says at the corner, where English says on.
+Il n’y a pas de plume au coin. = There’s no feather at the corner. = *pas de plume*: no feather at all. *une* turns into *de* after *pas*.
+Le coin est moins grand que la place. = The corner is smaller than the square. = *moins grand que* is less big than. You say it with *grand*, not with a word for small.
+Je trouve que ce coin est sympa. = I think this corner is cool. = *ce coin* with *ce*, because *coin* is masculine.
+Je *tourne* au coin de la rue. = I turn at the corner of the street. = *tourner* sounds like turn, but the r is from your throat. The last e of *tourne* is silent.
+Hier, Gaston *a tourné* au coin de la rue. = Yesterday, Gaston turned at the corner of the street. = Helper *a* plus *tourné*. The new ending sounds just like *tourner*.
+Nous *allons tourner* à gauche au coin. = We’re going to turn left at the corner. = *à gauche* is to the left. French needs *à* where English says nothing.
+@clue Il y a une plume au coin de la rue. = There’s a feather at the corner of the street. = There’s no feather at the corner of the street. = There’s a goose at the corner of the street. = *une plume*: one feather, lying right where the trail turns. = No feather would be *pas de plume*. Look for *ne … pas*. = A goose is *une oie*. What is lying at the corner?
+@word feu | un | m | traffic light, fire | arrêter | to stop | A fire that says stop | Feu means fire, and also a traffic light. Say fuh, with your lips round. | a traffic light
+Le feu rouge est devant l’école. = The red light is in front of the school. = Colours come after the thing: *le feu rouge*. *devant* is in front of.
+Est-ce que le feu est vert ? = Is the light green? = *vert* has no e, because *feu* is masculine. For a feminine word you’d add one.
+Il n’y a pas de feu devant l’école. = There’s no traffic light in front of the school. = After *pas*, *un feu* becomes *de feu*. It works for everything you can count.
+Le feu rouge est plus long que le feu vert. = The red light is longer than the green one. = French repeats *feu*, where English says one. *long* doesn’t take an e.
+Je trouve que le feu rouge est très long. = I think the red light is very long. = *très* goes right before the describing word, just like very in English.
+Le feu rouge *arrête* les voitures. = The red light stops the cars. = *arrêter* is to stop something. The light does the stopping, and the cars are what it stops.
+Hier, le chauffeur *a arrêté* l’autobus au feu rouge. = Yesterday, the driver stopped the bus at the red light. = *a* meets *arrêté*: two a sounds in a row, and you say both.
+Léa *va arrêter* Gaston au feu rouge. = Léa is going to stop Gaston at the red light. = *va* plus the whole *arrêter*. *au feu rouge* is at the red light.
+@clue Une plume est tombée près du feu. = A feather fell near the light. = A feather is going to fall near the light. = A feather landed on the light. = *est tombée*: *tomber* takes *est*, and *tombée* gets an e for *plume*. = Going to would be *va tomber*. The helper here is *est*. = On is *sur*. This sentence says *près du*, which means near.
+@word carte | une | f | map, card | utiliser | to use | A map on a postcard | French uses carte for a map, a card and a menu. Picture a postcard with a map on it. Say kart, with the r in your throat. | a map
+La carte est grande et vieille. = The map is big and old. = *vieille* is the feminine of *vieux*. *carte* is feminine, so both describing words get e.
+Où est la carte de la ville ? = Where is the map of the town? = *la carte de la ville*: *de* links the two things, like of in English.
+Je n’ai pas de carte aujourd’hui. = I don’t have a map today. = *n’ai pas*: *ne* shrinks to *n’* before *ai*. Then *une carte* becomes *de carte*.
+Ma carte est plus petite que ta carte. = My map is smaller than your map. = *petite* has an e, because *carte* is feminine. *ma* and *ta* match too.
+Je pense que la carte est très utile. = I think the map is very useful. = *utile* already ends in e, so it doesn’t change for *carte*.
+Léa *utilise* la carte avec Zoé. = Léa uses the map with Zoé. = *utiliser* starts with the sound ew: ew-tee-leez. Think utility.
+Hier, nous *avons utilisé* la carte de Sam. = Yesterday, we used Sam’s map. = *de Sam* is Sam’s. French has no ’s, so it turns the order around.
+Zoé *va utiliser* ma carte. = Zoé is going to use my map. = *va* plus the whole *utiliser*. *ma carte*, because *carte* is feminine.
+@clue Sur la carte, la rue va au parc. = On the map, the street goes to the park. = On the map, the street is far from the park. = In the park, there is a map. = *sur la carte* is on the map, and *va au parc* says it leads there. = Far would be *loin*. The street here *va*, goes, to the park. = In the park would be *dans le parc*. Look at the first words of the sentence.
+@word chemin | un | m | path, way | demander | to ask for | A shy man on the path | Picture a shy man walking down a path. Say shuh-man, with the n through your nose. | a path
+Le chemin est long, mais très beau. = The path is long, but very beautiful. = *beau* is the masculine form, because *chemin* is masculine.
+Quel chemin va au parc ? = Which path goes to the park? = *quel* matches *chemin*, a masculine single word. With *rue*, it would be *quelle rue*.
+Le chemin ne va pas au pont. = The path doesn’t go to the bridge. = *ne … pas* around *va*. Then *au pont*: *à* plus *le* melts into *au*.
+Ce chemin est moins long que la rue. = This path is shorter than the street. = *moins long que* means less long than. A shortcut for a goose!
+Je pense que c’est le mauvais chemin. = I think it’s the wrong path. = *le mauvais chemin* is the wrong path. *c’est* is it is.
+Je *demande* le chemin à un élève. = I ask a student the way. = *demander* is to ask for, so there’s no word for for. The person comes after *à*.
+Hier, Sam *a demandé* le chemin au chauffeur. = Yesterday, Sam asked the driver the way. = *au chauffeur* is *à* plus *le*. First the thing you ask for, then the person.
+Nous *allons demander* le chemin à l’inspecteur. = We’re going to ask the inspector the way. = *allons* plus the whole *demander*. Before a vowel, *à l’* doesn’t change.
+@clue Il y a des plumes sur le chemin. = There are feathers on the path. = There are no feathers on the path. = There’s a feather on the street. = *des plumes*: several feathers, one after the other. A trail! = No feathers would be *pas de plumes*. Look for *ne … pas*. = A street is *une rue*. This sentence says *chemin*.
+@word panneau | un | m | sign, road sign | suivre | to follow | A panel that points | A panneau looks like a panel: a flat board with a message. Say pa-no. | a sign
+Le panneau est rouge et blanc. = The sign is red and white. = No e on *rouge* or *blanc*: *panneau* is masculine. The feminine of *blanc* is *blanche*.
+As-tu vu le panneau ? = Did you see the sign? = *as-tu vu* is *tu as vu* turned around. *vu* is the done form of *voir*.
+Il n’y a pas de panneau près du pont. = There’s no sign near the bridge. = *pas de panneau*: that’s why everybody gets lost. *près du* is *près de* plus *le*.
+Le panneau est plus grand que la carte. = The sign is bigger than the map. = *plus grand que*, with no e for *panneau*. The sign beats the map.
+Je pense que ce panneau est vieux. = I think this sign is old. = *vieux* is for masculine words like *panneau*. *ce* goes with it.
+Nous *suivons* le panneau rouge. = We follow the red sign. = *suivre* needs no little word after it: you follow the sign directly. *nous* ends in -ons.
+Hier, Léa *a suivi* le panneau. = Yesterday, Léa followed the sign. = *suivre* turns into *suivi*, with the same i as *fini*. Helper *a*.
+Zoé et Gaston *vont suivre* le panneau. = Zoé and Gaston are going to follow the sign. = Two of them, so *vont* instead of *va*. Then the whole verb.
+@clue Il y a une plume sur le panneau. = There’s a feather on the sign. = There’s a sign on the feather. = There’s a feather under the sign. = *une plume sur le panneau*: the feather sits on the sign, so Gaston stopped here. = Watch the order: the thing first, then *sur*, then the place. = Under is *sous*. This sentence has *sur*, with an r.
+@talk
+Comment vas-tu à l’école ? = How do you get to school? = *comment* plus *vas-tu* asks how you travel. = Je vais à l’école en autobus. = I go to school by bus. = *en autobus* is by bus. You say *à pied* for on foot. = je vais à l’école en … · je vais à l’école à pied
+Est-ce que tu utilises une carte ? = Do you use a map? = *utilises* is the *tu* form. It sounds just like *utilise*. = Oui, j’utilise une carte avec mon père. = Yes, I use a map with my father. = *j’utilise*: *je* shrinks before the vowel. *avec mon père* is with my father. = oui, j’utilise … · non, je n’ai pas de carte
+À qui demandes-tu le chemin ? = Who do you ask for the way? = *à qui* is to whom. Word for word: to whom ask you the path. = Je demande le chemin à mon père. = I ask my father the way. = The thing first, then *à* plus the person. = je demande le chemin à …
+Quel chemin prends-tu pour aller au parc ? = Which way do you take to go to the park? = *pour aller* is to go. *prends-tu* is *tu prends* turned around. = Je tourne à gauche au coin de la rue. = I turn left at the corner of the street. = *à gauche* is left. Right is *à droite*. = je tourne à gauche · je tourne à droite
+@model
+Solid = Je tourne à gauche au coin de la rue. Hier, j’ai utilisé la carte avec mon père. Je trouve que le feu rouge est très long. Demain, nous allons suivre le panneau et demander le chemin à un élève. = I turn left at the corner of the street. Yesterday, I used the map with my father. I think the red light is very long. Tomorrow, we’re going to follow the sign and ask a student the way.
+@gap
+Hier, Gaston ___ le panneau. = a suivi / suivi / va suivre = *Hier* is over: helper *a* plus *suivi*. = *suivi* alone has no helper. You need *a* in front of it. = *va suivre* is a plan for later. *Hier* is yesterday.
+Nous allons ___ le chemin à l’inspecteur. = demander / demandé / demande = After *allons*, the whole verb: *demander*. = *demandé* is the done form. It needs *avons* in front, not *allons*. = *demande* is for je, il or elle. After *allons* you need the whole verb.
+Je tourne ___ droite au coin. = à / au / en = *à droite* is to the right. Learn it as one piece, like *à gauche*. = *au* is *à* plus *le*, but nobody says *le droite*. Just *à droite*. = *en* is for vehicles and languages, not for directions.
+Il n’y a pas ___ feu devant l’école. = de / un / du = After *pas*, *un* turns into *de*. = *un* is right when there is a light. After *pas* it must change. = *du* means some or of the. It doesn’t fit with *pas*.
+@lie
+Le carte est grande. = La carte est grande. = Le panneau est grand. = *carte* is feminine, so it’s *la carte*. = This one is true French: *la carte* and *grande* match. = This one is true French: *le panneau* and *grand* match.
+Hier, Léa a tourné à le coin. = Hier, Léa a tourné au coin. = Léa va tourner au coin. = *à le* always melts into *au*. = This one is true French: *au coin*. = This one is true French: *va* plus the whole verb.
+Nous suivre le panneau. = Nous suivons le panneau. = Hier, nous avons suivi le panneau. = *nous* needs an ending: *suivons*. The whole verb alone doesn’t work. = This one is true French: *nous suivons*. = This one is true French: *avons* plus *suivi*.
+@lex
+tourner | verb | to turn | Sounds like turn, with a French r. You turn at the corner: tourner au coin. | tourne:turn, turns tourné:turned tourner:to_turn | Je tourne ici. = I’m turning here. ; Elle a tourné à gauche. = She turned left.
+arrêter | verb | to stop | The accent on the first e gives it a short eh sound: ah-reh-tay. It stops something or someone. | arrête:stop, stops arrêté:stopped arrêter:to_stop | Il arrête la voiture. = He stops the car. ; J’ai arrêté le match. = I stopped the game.
+utiliser | verb | to use | Think utility. You say j’utilise, with j’ shrunk. | utilise:use, uses utilises:use utilisé:used utiliser:to_use | J’utilise une carte. = I use a map. ; Il a utilisé mon cahier. = He used my notebook.
+demander | verb | to ask for, to ask | You ask for something, so there’s no word for for. Ask a person with à. | demande:ask, asks demandes:ask demandé:asked demander:to_ask | Je demande un billet. = I ask for a ticket. ; Il a demandé le chemin. = He asked the way.
+suivre | verb | to follow | Irregular. Its past is suivi, like fini. You follow something with no little word after. | suivons:follow suivi:followed suivre:to_follow | Nous suivons Léa. = We follow Léa. ; Il a suivi Gaston. = He followed Gaston.
+ville | noun, f | town, city | Say veel. The ll after an i gives a y sound in some words, but here it’s just l. | ville | une grande ville = a big city ; La ville est calme. = The town is quiet.
+gauche | noun, f | left | Used with à: à gauche is to the left. | gauche | à gauche = to the left ; tourner à gauche = to turn left
+droite | noun, f | right | Used with à, like à gauche: à droite is to the right. | droite | à droite = to the right ; à gauche et à droite = left and right
+blanc | adjective | white | The feminine is blanche, and the c disappears into sh. | blanc blanche:white | un panneau blanc = a white sign ; une porte blanche = a white door
+@add
+tomber | tombée:fallen

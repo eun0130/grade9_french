@@ -1,0 +1,84 @@
+@title Who is in the library?
+@intro Sports, swimming, guitar: after school, Léa tries everything. But somebody has been leaving traces, and they lead to a very quiet place.
+@prompt Tell Inspector Roy what you do after school: your sports and hobbies, what you did yesterday, and what you are going to do tomorrow.
+@pins 330,245 300,80 92,285 225,215 96,34
+@end Gaston a étudié les horloges à la bibliothèque ! = Gaston studied clocks at the library! = *a étudié* is *étudier* in the past. *les horloges* is plural: so many clocks, for one goose.
+@after The librarian says he borrowed every book that has a clock on the cover.
+@next what does a goose dream about at night?
+@word sport | un | m | sport | pratiquer | to do, to practise | No t at the end | sport is the English word, but the t stays silent: spor, with a French r. Picture a sport so fast that the t falls off. | a sport
+Mon sport est le soccer. = My sport is soccer. = French wants *le* in front of a sport: *le soccer*, *le hockey*. English leaves it out.
+Quel sport aimes-tu ? = Which sport do you like? = *quel* matches *sport*, which is masculine. *aimes-tu* is *tu aimes* turned around.
+Je ne fais pas de sport le lundi. = I don’t do sports on Mondays. = *faire du sport* is to do sports. After *pas*, *du* turns into *de*. And *le lundi* means every Monday.
+Le soccer est moins rapide que le hockey. = Soccer is slower than hockey. = *moins rapide que* is less fast than. Both sports are masculine, and *rapide* never changes.
+Je trouve que le sport est difficile, mais utile. = I think sports are hard, but useful. = *mais* joins two ideas that pull against each other. Both describing words end in e, so they stay plain.
+Je *pratique* le hockey le lundi. = I play hockey on Mondays. = *pratiquer* is for a sport you do regularly. *pratique* is the form for *je*, *il* and *elle*.
+Hier, Léa *a pratiqué* le soccer avec Sam. = Yesterday, Léa played soccer with Sam. = In *pratiqué*, the letters qu sound like k, as in practice: prah-tee-kay.
+Demain, nous *allons pratiquer* un nouveau sport. = Tomorrow, we’re going to try a new sport. = *nouveau* goes before the noun and works like *beau*: *nouvelle* for a feminine word.
+@clue Gaston a regardé le cours de sport. = Gaston watched the sports class. = Gaston is watching the sports class. = Gaston didn’t watch the sports class. = *a regardé* is watched, and it’s over. *cours de sport* is the sports class. = *regarde* alone is happening now. In the past you need a helper. = A no needs *n’* and *pas* around the helper. Are they here?
+@word équipe | une | f | team | gagner | to win | Equip a team | équipe is a cousin of equip: you equip a team with shirts and balls. Say ay-keep. | a team
+Notre équipe est petite, mais rapide. = Our team is small, but fast. = *notre* is the same for masculine and feminine. *petite* has an e, because *équipe* is feminine.
+Qui est dans ton équipe ? = Who is on your team? = Before a vowel sound, even a feminine word takes *ton*: *ton équipe*, not *ta équipe*.
+Je ne suis pas dans l’équipe de Sam. = I’m not on Sam’s team. = *l’équipe*: *la* shrinks to *l’* before a vowel sound. And French says *de Sam*, not Sam’s.
+Notre équipe est plus rapide que l’équipe de Sam. = Our team is faster than Sam’s team. = *plus rapide que*: *rapide* already ends in e, so it doesn’t change for *équipe*.
+Je trouve que notre équipe est sympa. = I think our team is nice. = *sympa* never changes, for boys, girls or teams. It’s short and friendly.
+Notre équipe *gagne* le match. = Our team wins the game. = *gagner* is to win, and also to earn money. Context tells you which one.
+Hier, l’équipe de Léa *a gagné* ! = Yesterday, Léa’s team won! = Helper *a* plus *gagné*. The team is one thing, so it’s *a*, not *ont*.
+Demain, nous *allons gagner* le match ! = Tomorrow, we’re going to win the game! = *allons* plus the whole verb *gagner*. A bold plan.
+@clue L’équipe de Sam a gagné le match de soccer. = Sam’s team won the soccer game. = Sam’s team is going to win the soccer game. = Sam’s team didn’t win the soccer game. = *a gagné* is won, and it’s over. *de Sam* shows whose team. = Going to would be *va gagner*. Which helper do you see? = A no needs *n’* and *pas* around *a*. Are they here?
+@word piscine | une | f | swimming pool | nager | to swim | Fish in the pool | piscine comes from the Latin for fish pond, like Pisces, the fish. Say pee-seen. | a pool
+La piscine est près de l’école. = The pool is near the school. = *près de l’école* is near the school. *de* stays, and *l’école* needs no change.
+Est-ce que la piscine est ouverte le lundi ? = Is the pool open on Mondays? = *ouverte* has an e for *piscine*. *le lundi* means every Monday.
+Il n’y a pas de piscine à notre école. = There’s no pool at our school. = *à notre école*: *notre* replaces *la*. You never use both.
+La piscine est plus grande que la cuisine. = The pool is bigger than the kitchen. = *grande* matches *piscine*. A pool bigger than a kitchen is a good pool.
+Je pense que la piscine est utile en hiver. = I think the pool is useful in winter. = *en hiver* is in winter, with no article. It’s always *en hiver*.
+Ma sœur *nage* à la piscine. = My sister swims at the pool. = *nage* for he or she. The g is soft, like the s in measure: nahzh.
+Hier, nous *avons nagé* à la piscine. = Yesterday, we swam at the pool. = *nager* is not a coming-and-going verb, so the helper is *avoir*: *avons nagé*.
+Demain, Zoé *va nager* avec moi. = Tomorrow, Zoé is going to swim with me. = *va* plus the whole verb. After *avec*, French says *moi*. And take a towel.
+@clue Gaston a nagé dans la piscine de l’école. = Gaston swam in the school pool. = Gaston is going to swim in the school pool. = Gaston didn’t swim in the school pool. = *a nagé* is swam, and *dans la piscine* is where. = Going to would be *va nager*. Which helper is here, *va* or *a*? = A no would be *n’a pas nagé*. Look for *n’* and *pas*.
+@word guitare | une | f | guitar | apprendre | to learn | Gee, a guitar | guitare is guitar with a silent u. The u keeps the g hard, like in go. Say gee-tar. | a guitar
+Ma guitare est grande et belle. = My guitar is big and beautiful. = Both describing words are feminine for *guitare*. And *belle* looks quite different from *beau*.
+Qui joue de la guitare chez toi ? = Who plays guitar at your house? = For an instrument, French says *jouer de la*. For a sport it’s *jouer au*. *chez toi* is at your place.
+Zoé n’a pas de guitare. = Zoé doesn’t have a guitar. = *a* alone is has, so *n’a pas* is has not. And *une guitare* turns into *de guitare*.
+Ma guitare est plus petite que ma sœur. = My guitar is smaller than my sister. = After *que*, you can compare with a person too: *que ma sœur*. With a pronoun, say *que moi*.
+Je trouve que la guitare est difficile. = I think the guitar is hard. = *difficile* never changes. Put the stress at the end: dee-fee-seel.
+J’*apprends* la guitare. = I’m learning the guitar. = *apprendre* works like *prendre*: *j’apprends*, with an s for *je*.
+Hier, j’*ai appris* à jouer de la guitare. = Yesterday, I learned to play the guitar. = *apprendre à* plus a verb is learn to. And *appris* works like *pris*.
+Demain, Sam *va apprendre* la guitare. = Tomorrow, Sam is going to learn the guitar. = *va* plus the whole verb *apprendre*. Only *va* changes from person to person.
+@clue Pendant la récréation, Sam joue de la guitare. = During recess, Sam plays the guitar. = During recess, Sam played the guitar. = During recess, Sam doesn’t play the guitar. = *joue* is happening now, and *de la guitare* is an instrument. = A past tense would need a helper and *joué*. Do you see them? = A no needs *ne* and *pas* around *joue*. Look for them.
+@word bibliothèque | une | f | library | étudier | to study | Not a bookstore | bibliothèque is a library. A bookstore is a librairie, so don’t mix them up. Biblio means book, like in Bible. Say bee-blee-oh-tek. | a library
+La bibliothèque est calme et grande. = The library is quiet and big. = *calme* stays plain. *grande* gets an e because *bibliothèque* is feminine.
+À quelle heure ferme la bibliothèque ? = What time does the library close? = After *à quelle heure*, the verb can come first, then the thing: *ferme la bibliothèque*.
+Je ne parle pas dans la bibliothèque. = I don’t talk in the library. = *ne … pas* wraps *parle*. Shh: it’s the rule in the library, too.
+La bibliothèque est plus calme que la cour. = The library is quieter than the yard. = *plus calme que la cour*: not hard to beat at recess.
+Je trouve que la bibliothèque est parfaite pour étudier. = I think the library is perfect for studying. = *pour étudier*: *pour* plus the whole verb gives the reason. *parfaite* has its e for *bibliothèque*.
+J’*étudie* à la bibliothèque après l’école. = I study at the library after school. = *je* becomes *j’* before *étudie*. And *à la bibliothèque* is at the library.
+Hier, Léa *a étudié* à la bibliothèque. = Yesterday, Léa studied at the library. = *étudié* has two é in a row: ay-tew-dyay. Helper *a* in front.
+Demain, nous *allons étudier* ensemble. = Tomorrow, we’re going to study together. = *allons étudier*: the verb stays whole. *ensemble* goes at the end.
+@clue Il y a des plumes dans la bibliothèque. = There are feathers in the library. = There are books in the library. = There are feathers in the pool. = *des plumes* is some feathers, and *dans la bibliothèque* is where. = Books would be *des livres*. Which noun comes after *des*? = *piscine* is the pool. Which place do you see at the end?
+@talk
+Quel sport pratiques-tu ? = Which sport do you do? = *quel* matches *sport*, which is masculine. *pratiques-tu* is *tu pratiques* turned around. = Je pratique le hockey le samedi. = I play hockey on Saturdays. = Keep *je pratique* and change the sport. *le samedi* is every Saturday. = je pratique le … le …
+Aimes-tu nager ? = Do you like to swim? = *aimer* plus the whole verb: *aimes-tu nager*. Only the first verb changes. = Oui, j’aime nager à la piscine. = Yes, I like to swim at the pool. = Copy *j’aime nager* and add a place. = oui, j’aime nager … · non, je n’aime pas …
+Qui joue de la guitare chez toi ? = Who plays guitar at your house? = *chez toi* is at your place. After *chez*, use the strong *toi*. = Ma sœur joue de la guitare. = My sister plays guitar. = After *qui*, the verb is in the he or she form. Swap *ma sœur* for anyone. = ma sœur joue … · je joue …
+Où étudies-tu le soir ? = Where do you study in the evening? = *où* plus *étudies-tu*: the verb comes before *tu*, with a hyphen. = J’étudie dans ma chambre. = I study in my bedroom. = *dans* is for inside a room. You can also say *à la bibliothèque*. = j’étudie dans … · j’étudie à …
+@model
+Solid = Mon sport est le hockey. Notre équipe a gagné hier. Je nage à la piscine avec ma sœur. J’apprends la guitare. Demain, nous allons étudier à la bibliothèque. = My sport is hockey. Our team won yesterday. I swim at the pool with my sister. I’m learning the guitar. Tomorrow, we’re going to study at the library.
+@gap
+Je joue ___ guitare. = de la / à la / de = *jouer de la* goes with an instrument. = *à la* is for games and sports, like *au soccer*. It doesn’t fit a guitar. = *de* alone is missing its *la*. With an instrument you need the whole *de la*.
+Nous ___ à la piscine. = nageons / nage / nagent = With *nous*, the ending is *-ons*, and the e keeps the g soft. = *nage* is for *je*, *il* or *elle*. Here the person is *nous*. = *nagent* is for *ils* or *elles*. Here the person is *nous*.
+J’___ la guitare. = apprends / apprend / apprendre = *je* takes *apprends*, with an s. = *apprend* has no s: it’s for he or she. = *apprendre* is the whole verb. After *je* you need an ending.
+Je suis ___ l’équipe de Sam. = dans / à / sur = *dans* is in: you’re inside the team. = *à* is at or to. You aren’t at a team, you’re in it. = *sur* is on, for things you can stand on. A team isn’t a table.
+@lie
+Notre équipe est petit. = Notre équipe est petite. = Notre piscine est petite. = *équipe* is feminine, so *petit* needs an e: *petite*. = This one is true French: *petite* matches *équipe*. = This one is true French: *petite* matches *piscine*.
+Léa a gagné le match avec je. = Léa a gagné le match avec moi. = Léa va gagner le match. = After *avec*, use *moi*, never *je*. = This one is true French: *avec moi*. = This one is true French: *va* plus the whole verb.
+Hier, je suis nagé à la piscine. = Hier, j’ai nagé à la piscine. = Je vais nager à la piscine. = *nager* is not a coming-and-going verb, so use *avoir*: *j’ai nagé*. = This one is true French: *j’ai nagé*. = This one is true French: *vais* plus the whole verb.
+@lex
+pratiquer | verb | to do, to practise (a sport) | Use it for a sport you do regularly. The qu sounds like k. | pratique:practise pratiques:practise pratiqué:practised pratiquer:to_practise | Je pratique le hockey. = I play hockey. ; Il a pratiqué le soccer. = He played soccer.
+gagner | verb | to win, to earn | Context tells you if it’s a game or money. | gagne:win gagné:won gagner:to_win | Léa gagne le match. = Léa wins the game. ; J’ai gagné ! = I won!
+nager | verb | to swim | With nous it keeps an e: nous nageons. The g stays soft. | nage:swim nageons:swim nagent:swim nagé:swum nager:to_swim | Je nage ici. = I swim here. ; Nous avons nagé. = We swam.
+apprendre | verb | to learn | Think prendre with ap in front: it follows the same pattern. apprendre à plus a verb is learn to. | apprends:learn apprend:learns appris:learned apprendre:to_learn | J’apprends le français. = I’m learning French. ; Il a appris à nager. = He learned to swim.
+étudier | verb | to study | Think study. Use it for school subjects and for studying at a desk. | étudie:study étudies:study étudié:studied étudier:to_study | J’étudie les maths. = I study math. ; Léa a étudié ici. = Léa studied here.
+chez | preposition | at the home of | It’s followed by a person: chez moi, chez Léa. It means at someone’s place. | chez | chez moi = at my house ; chez Léa = at Léa’s
+nouveau | adjective | new | It goes before the noun. Feminine: nouvelle. | nouveau nouvelle:new | un nouveau sport = a new sport ; une nouvelle classe = a new class
+samedi | noun, m | Saturday | Like lundi: le samedi is every Saturday. | samedi | samedi matin = Saturday morning ; Je joue le samedi. = I play on Saturdays.
+@add
+horloge | horloges:clocks

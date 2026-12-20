@@ -1,0 +1,85 @@
+@title A letter for a goose
+@intro A letter was hiding in the bag. Who is it for, and what is the secret?
+@prompt Tell Inspector Roy about a letter: who writes it, what question it asks, and what answer you wait for. Say what you wrote yesterday and what you are going to write tomorrow.
+@end La personne mystérieuse écrit à Gaston ! = The mysterious person writes to Gaston! = *écrit* is writes. After *écrire*, the person you write to comes after *à*, just like with *donner*.
+@after Gaston is trying to read it upside down.
+@next what does the mystery person want from Gaston?
+@pins 215,288 95,40 300,40 95,232 345,262
+@word lettre | une | f | letter | écrire | to write | Two kinds of letters | It means both a letter of the alphabet and a letter you mail. Say letr, with the French r at the back of your throat. | a letter
+La lettre est blanche et petite. = The letter is white and small. = *blanche* and *petite* both take an e, because *lettre* is feminine.
+Où est la lettre pour Léa ? = Where is the letter for Léa? = *pour Léa* says who it’s for. *où est* works for one letter.
+Je n’écris pas de lettre aujourd’hui. = I’m not writing a letter today. = *une lettre* becomes *de lettre* after *pas*. *ne* shrinks to *n’* before *écris*.
+Ma lettre est moins longue que ta lettre. = My letter is shorter than your letter. = *longue* has an e for *lettre*, and now you hear the g. French repeats *lettre* after *que*.
+Je pense que la lettre est mystérieuse. = I think the letter is mysterious. = *mystérieuse* ends in e for *lettre*. It’s a cousin of the English word.
+Zoé *écrit* une lettre à Léa. = Zoé writes a letter to Léa. = *écrit* for he or she. The t is silent, and so is the s in *écris* for *je*.
+Hier, j’*ai écrit* une lettre à Sam. = Yesterday, I wrote a letter to Sam. = *écrit* is also the done form. The helper *ai* tells you it’s the past.
+Demain, nous *allons écrire* une lettre à Gaston. = Tomorrow, we’re going to write a letter to Gaston. = *allons* plus the whole verb *écrire*. Somebody will have to read it to him.
+@clue Une lettre est dans le sac de Gaston. = A letter is in Gaston’s bag. = A letter is under Gaston’s bag. = A letter is in Gaston’s garden. = *dans le sac de Gaston* is in Gaston’s bag. So that’s where it was hiding. = Under needs a different little word. Which one do you see before *le sac*? = Look at the place word. Is it a bag or a garden?
+@word question | une | f | question | poser | to ask (a question), to put | You put a question | In French you don’t ask a question: you put it, like setting it on a table. Say kes-tyohn. | a question
+La question est difficile, mais utile. = The question is hard, but useful. = *difficile* and *utile* both end in e already, so they don’t change.
+Combien de questions y a-t-il ? = How many questions are there? = *y a-t-il* is *il y a* turned around, with a -t- to keep the vowels apart.
+Zoé ne pose pas de question. = Zoé isn’t asking a question. = *une question* becomes *de question* after *pas*. Zoé is six, so that’s unusual.
+La question de Léa est plus drôle que ma question. = Léa’s question is funnier than my question. = *de Léa* shows whose question it is. *drôle* ends in e already.
+Je trouve que la question est bonne. = I think the question is good. = *bon* turns into *bonne* for a feminine word. A good question is *une bonne question*.
+Le professeur *pose* une question. = The teacher asks a question. = *poser* is to put, but with a question it means to ask. *pose* for he or she.
+Hier, Sam *a posé* une question à Gaston. = Yesterday, Sam asked Gaston a question. = *posé* sounds just like *poser*. You ask a question *à* someone.
+Demain, je *vais poser* une question à Léa. = Tomorrow, I’m going to ask Léa a question. = *vais* plus the whole verb *poser*. *à Léa* comes last.
+@clue La lettre pose une question à Gaston. = The letter asks Gaston a question. = The letter gives Gaston some bread. = The letter asks Léa a question. = *pose une question à Gaston* is asks Gaston a question. A letter that talks! = Giving needs a different verb. What does the letter put to Gaston? = Look at the name at the end. Who gets the question?
+@word réponse | une | f | answer | attendre | to wait for | Respond with a response | Réponse is the noun from the verb to respond. Say ray-pohns, with a hissing s at the end. | an answer
+La réponse est simple. = The answer is simple. = *simple* ends in e already, so it’s the same for any word. The “im” goes through your nose: san-pl.
+Quelle est la réponse ? = What is the answer? = *quelle* because *réponse* is feminine. For a masculine word, it would be *quel*.
+Je n’ai pas la réponse. = I don’t have the answer. = *la* stays *la* after *pas*. Only *un*, *une* and *des* turn into *de*.
+Ta réponse est plus rapide que ma réponse. = Your answer is faster than my answer. = *rapide* ends in e already, so it doesn’t change. French repeats *réponse* after *que*.
+Je pense que ta réponse est parfaite. = I think your answer is perfect. = *parfaite* takes an e for *réponse*, and now you hear the t.
+Léa *attend* une réponse. = Léa is waiting for an answer. = *attendre* already means to wait for, so never add *pour*. The d in *attend* is silent.
+Hier, nous *avons attendu* la réponse. = Yesterday, we waited for the answer. = The -re goes away and a u comes in: *attendu*, like *perdu*. The helper is *avons*.
+Demain, Zoé *va attendre* la réponse de Gaston. = Tomorrow, Zoé is going to wait for Gaston’s answer. = *va* plus the whole verb *attendre*. *de Gaston* shows whose answer.
+@clue La personne mystérieuse veut une réponse. = The mysterious person wants an answer. = The mysterious person gives an answer. = The mysterious person doesn’t want an answer. = *veut* is wants. The letter asked a question, so now somebody is waiting. = Giving needs a different verb. Which verb do you see after *personne mystérieuse*? = A no needs *ne* and *pas* around the verb. Do you see them?
+@word voix | une | f | voice | entendre | to hear | One short sound | Voice and voix are cousins. Say vwah, and keep the x silent. | a voice
+Ta voix est belle et calme. = Your voice is beautiful and calm. = *belle* takes an e for *voix*, which is feminine. *calme* never changes.
+C’est la voix de Zoé ? = Is that Zoé’s voice? = No *est-ce que* needed: just raise your voice at the end. *c’est* is it is.
+Il n’y a pas de voix dans le jardin. = There’s no voice in the garden. = *une voix* becomes *de voix* after *pas*. A quiet garden at night.
+La voix de Léa est plus chaude que ma voix. = Léa’s voice is warmer than my voice. = A *voix chaude* is a warm voice, a real expression. *chaude* has an e for *voix*.
+Je trouve que la voix de Gaston est drôle. = I think Gaston’s voice is funny. = *de Gaston* shows whose voice. A goose’s voice is a honk, after all.
+J’*entends* une voix dans le jardin. = I hear a voice in the garden. = *entendre* is to hear with your ears. *entends* ends in ds, and both letters are silent.
+Hier, Zoé *a entendu* une voix dans la cuisine. = Yesterday, Zoé heard a voice in the kitchen. = Same ending as *attendu* and *perdu*. The helper is *a*.
+Ce soir, nous *allons entendre* la voix de Gaston. = Tonight, we’re going to hear Gaston’s voice. = *allons* plus the whole verb. Cover your ears.
+@clue Zoé a entendu une voix dans le jardin. = Zoé heard a voice in the garden. = Zoé saw a person in the garden. = Zoé heard a dog in the garden. = *a entendu* is heard, and *une voix* is a voice. So the person spoke! = Seeing needs a different verb. Which one do you see after *Zoé a*? = Look at the word after *une*. Is it a voice, or an animal?
+@word secret | un | m | secret | raconter | to tell (a story) | Shh, a silent t | Same word as English, but the final t is silent: say suh-kreh. Shh, it’s a secret. | a secret
+Le secret est utile, mais très lourd. = The secret is useful, but very heavy. = *utile* ends in e already, and *lourd* has no e for a masculine word. The d is silent.
+Est-ce que tu as un secret ? = Do you have a secret? = *est-ce que* plus a normal sentence. *un secret* because *secret* is masculine.
+Je ne raconte pas le secret. = I’m not telling the secret. = *le* stays *le* after *pas*. *ne* and *pas* wrap *raconte*.
+Ton secret est plus drôle que mon secret. = Your secret is funnier than my secret. = *drôle* doesn’t change for masculine or feminine. After *que*, French says the noun again.
+Je pense que ce secret est très important. = I think this secret is very important. = *important* looks like English. *ce* goes before *secret*, a masculine word.
+Léa *raconte* un secret à Zoé. = Léa tells Zoé a secret. = *raconter* is to tell a story or a secret. First the secret, then *à* the person.
+Hier, Zoé *a raconté* un secret à Gaston. = Yesterday, Zoé told Gaston a secret. = *raconté* sounds like *raconter*. A goose is not the best place to keep a secret.
+Ce soir, nous *allons raconter* un secret. = Tonight, we’re going to tell a secret. = *allons* plus the whole verb *raconter*. *ce soir* is tonight.
+@clue Le secret est dans la lettre. = The secret is in the letter. = The secret is under the letter. = The secret is in the garden. = *dans la lettre* is in the letter. The answer was inside all along. = Under needs a different little word. Which one do you see before *la lettre*? = Look at the last word. Is it a letter or a garden?
+@talk
+À qui écris-tu des lettres ? = Who do you write letters to? = *à qui* is to whom. *écris-tu* is *tu écris* turned around. = J’écris des lettres à mon ami. = I write letters to my friend. = *des lettres* because there are many. Then *à* and the person. = j’écris des lettres à …
+Est-ce que tu vas répondre à la lettre ? = Are you going to answer the letter? = *répondre à* is answer: the little *à* stays in French. = Oui, je vais répondre à la lettre. = Yes, I’m going to answer the letter. = *vais* plus the whole verb *répondre*. Keep the *à*. = oui, je vais répondre à … · non, je ne vais pas répondre
+Est-ce que tu entends une voix ? = Do you hear a voice? = *entends* with *tu*: the d and the s are both silent. = Non, je n’entends pas de voix. = No, I don’t hear a voice. = *une voix* becomes *de voix* after *pas*. = oui, j’entends une voix · non, je n’entends pas de …
+Qu’est-ce que tu vas raconter à ton ami ? = What are you going to tell your friend? = *raconter* needs the thing, then *à* the person. = Je vais raconter un secret à mon ami. = I’m going to tell my friend a secret. = After *vais*, the whole verb. *à mon ami* comes last. = je vais raconter … à …
+@model
+Solid = J’écris une lettre à mon ami Sam. Dans la lettre, il y a une question difficile. Hier, j’ai attendu la réponse. Ce matin, j’ai entendu sa voix. Ce soir, je vais raconter un secret à Zoé. = I’m writing a letter to my friend Sam. In the letter, there’s a hard question. Yesterday, I waited for the answer. This morning, I heard his voice. Tonight, I’m going to tell Zoé a secret.
+@gap
+Hier, j’___ une lettre. = ai écrit / écris / vais écrire = *Hier*: finished. Helper *ai* plus *écrit*. = *écris* is I write, now. *Hier* is yesterday. = *vais écrire* is a plan for later. Yesterday is behind us.
+Qui ___ une question ? = pose / poses / posent = After *qui*, the verb takes the he or she form: *pose*. = *poses* goes with *tu*. After *qui*, use the he or she form. = *posent* is for many people. *qui* takes one person.
+Zoé raconte un secret ___ Gaston. = à / au / de = You tell a secret to someone: *à* before the person. = *au* is *à* plus *le*. Names don’t take *le*, so you keep *à*. = *de* means of or from. To say to someone, you need *à*.
+Elle attend ___ réponse. = une / un / des = *réponse* is feminine and single, so *une*. = *un* is for masculine words. *réponse* is feminine. = *des* is for many. She waits for one answer.
+@lie
+Hier, j’ai écris une lettre. = Hier, j’ai écrit une lettre. = Je vais écrire une lettre. = After the helper *ai* you need the done form *écrit*, with no s. = This one is true French: *ai* plus *écrit*. = This one is true French: after *vais*, the whole verb is right.
+Le réponse est simple. = La réponse est simple. = Le secret est simple. = *réponse* is feminine, so it’s *la*. = This one is true French: *la réponse*. = This one is true French: *secret* is masculine, so *le secret*.
+Hier, Zoé a raconter un secret. = Hier, Zoé a raconté un secret. = Zoé va raconter un secret. = After the helper *a* you need the done form *raconté*, not the whole verb. = This one is true French: *a* plus *raconté*. = This one is true French: *va* plus the whole verb.
+@lex
+écrire | verb | to write | Irregular: j’écris, il écrit, and the done form écrit. The s and the t are silent. | écris:write écrit:writes/written écrire:to_write | J’écris à Léa. = I’m writing to Léa. ; Il a écrit une lettre. = He wrote a letter.
+poser | verb | to put, to ask (a question) | You put something down, or you put a question to someone: poser une question à Léa. | pose:put/asks posé:asked poser:to_ask | Je pose le sac sur la table. = I put the bag on the table. ; Il a posé une question. = He asked a question.
+attendre | verb | to wait for | Wait for is already inside: never add pour. The done form is attendu. | attends:wait_for attend:waits_for attendu:waited_for attendre:to_wait_for | J’attends l’autobus. = I’m waiting for the bus. ; Il a attendu Léa. = He waited for Léa.
+entendre | verb | to hear | You hear with your ears. Not to be confused with attendre. The done form is entendu. | entends:hear entendu:heard entendre:to_hear | J’entends Gaston ! = I hear Gaston! ; Il a entendu une voix. = He heard a voice.
+raconter | verb | to tell | For secrets and stories. You tell it first, then à the person. | raconte:tell/tells raconté:told raconter:to_tell | Je raconte un secret à Léa. = I’m telling Léa a secret. ; Il a raconté un secret. = He told a secret.
+répondre | verb | to answer | You answer à someone or something: répondre à Léa. The done form is répondu. | réponds:answer répondre:to_answer | Je réponds à Léa. = I answer Léa. ; Il va répondre à la lettre. = He’s going to answer the letter.
+simple | adjective | simple, easy | Looks like English, and ends in e already, so it’s the same for masculine and feminine. | simple | C’est simple. = It’s simple. ; une question simple = a simple question
+important | adjective | important | Looks like English. Feminine: importante. | important | C’est important. = It’s important. ; un jour important = an important day
+@add
+long | longue:long
+vouloir | veut:wants

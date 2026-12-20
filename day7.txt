@@ -1,0 +1,85 @@
+@title Left in the snow
+@intro The mystery person ran away. Search the snow and see what was left behind.
+@prompt Tell Inspector Roy what you wear in winter: your coat, your hat, your bag and your shoes. Say which colour you prefer, and what you are going to choose tomorrow.
+@end La personne mystérieuse a perdu son chapeau ! = The mysterious person lost the hat! = *a perdu* is the snapshot of *perdre*: lost. *son* matches *chapeau*, which is masculine, even if the owner is a woman.
+@after Gaston is already wearing it. The hat covers his whole head.
+@next what does the first secret letter say?
+@pins 215,408 215,285 340,285 95,300 200,40
+@word manteau | un | m | coat | choisir | to choose | A mantle on your shoulders | A mantle is an old word for a cloak, and manteau comes from the same family. Say mahn-toh, and let the n go up your nose. | a coat
+Mon manteau est chaud et long. = My coat is warm and long. = *chaud* and *long* have no e, because *manteau* is masculine. The d and the g stay silent.
+Où est ton manteau rouge ? = Where is your red coat? = French puts the colour after the noun: coat red. *rouge* has no ending to add.
+Je n’ai pas de manteau aujourd’hui. = I don’t have a coat today. = *un manteau* becomes *de manteau* after *pas*. In Canada, that’s brave.
+Mon manteau est plus chaud que ma maison. = My coat is warmer than my house. = *plus chaud que* compares any two things. Notice *chaud* has no e: it matches *manteau*.
+Je pense que ce manteau est trop petit. = I think this coat is too small. = *trop* is too, placed right before *petit*. *ce* goes with a masculine word like *manteau*.
+Léa *choisit* un manteau. = Léa chooses a coat. = *choisir* works like *finir*: for he or she it ends in -it, with a silent t.
+Hier, nous *avons choisi* un manteau. = Yesterday, we chose a coat. = The done form drops the r: *choisi*, just like *fini*. The helper is *avons*.
+Demain, tu *vas choisir* ton manteau. = Tomorrow, you’re going to choose your coat. = *vas* goes with *tu*, then the whole verb. Take your time: the winter is long.
+@clue Un manteau rouge est dans la neige. = A red coat is in the snow. = A red coat is under the snow. = A red coat is in the kitchen. = *dans la neige* is in the snow. Somebody dropped it in a hurry. = Under needs a different little word. Which one do you see before *la neige*? = Look at the last word. Is it a place inside the house?
+@word chapeau | un | m | hat | perdre | to lose | Chapeau! | French people say chapeau ! to mean well done, hats off to you. Say shah-poh. | a hat
+Mon chapeau est jaune et noir. = My hat is yellow and black. = *jaune* ends in e already, so it’s the same for boys and girls. *noir* has no e for a masculine word.
+Est-ce que c’est ton chapeau ? = Is this your hat? = *c’est* points at something: it is, this is. *ton* goes with *chapeau*, a masculine word.
+Je ne perds pas mon chapeau ! = I’m not losing my hat! = *ne* and *pas* wrap *perds*. The d and the s at the end are silent.
+Mon chapeau est moins grand que ton chapeau. = My hat is smaller than your hat. = *moins grand que* is less big than. *grand* has no e, to match *chapeau*.
+Je trouve que ce chapeau est drôle. = I think this hat is funny. = *drôle* has the same ending for every word. And *ce* goes before *chapeau*, masculine.
+Sam *perd* son chapeau dans la neige. = Sam loses his hat in the snow. = For he or she, *perd* has a silent d. *son* matches *chapeau*.
+Hier, Léa *a perdu* son chapeau. = Yesterday, Léa lost her hat. = *perdre* gives *perdu*, with no é. It ends like *vu* and *reconnu*.
+Gaston *va perdre* son chapeau. = Gaston is going to lose his hat. = *va* plus the whole verb *perdre*. Gaston’s head is small, so the hat will fall.
+@clue Un chapeau rouge est sur le manteau. = A red hat is on the coat. = A red hat is under the coat. = A red hat is in front of the coat. = *sur* is on: the hat is lying right on top. = Under needs a different little word. Which one do you see before *le manteau*? = In front of is a different word, too. Check the little word after *est*.
+@word sac | un | m | bag | trouver | to find | Sack and sac | A sack is a bag too: the two words are twins. Say it with a hard c, like a k: sak. | a bag
+Mon sac est petit, mais très lourd. = My bag is small, but very heavy. = *petit* and *lourd* have no e, since *sac* is masculine. The d in *lourd* is silent.
+Qu’est-ce qu’il y a dans ton sac ? = What’s in your bag? = *qu’est-ce qu’il y a* asks what is there. *dans ton sac* says where.
+Il n’y a pas de sandwich dans mon sac. = There’s no sandwich in my bag. = *un sandwich* becomes *de sandwich* after *pas*. Gaston will be sad.
+Mon sac est plus petit que le sac de Zoé. = My bag is smaller than Zoé’s bag. = *le sac de Zoé* is Zoé’s bag: the owner comes after *de*.
+Je pense que ce sac est très utile. = I think this bag is very useful. = *utile* ends in e already, so it doesn’t change. *très* goes in front of it.
+Je *trouve* un sac dans la neige. = I find a bag in the snow. = Same verb as in *je trouve que*: you find an opinion, or you find a bag.
+Hier, Sam *a trouvé* un sac dans le jardin. = Yesterday, Sam found a bag in the garden. = *trouvé* sounds like *trouver*. The helper *a* tells you it’s finished.
+Ce soir, nous *allons trouver* le sac de Gaston. = Tonight, we’re going to find Gaston’s bag. = *allons* plus the whole verb. The owner comes after *de*: *le sac de Gaston*.
+@clue Léa trouve un sac près du manteau. = Léa finds a bag near the coat. = Léa is looking for a bag near the coat. = Léa is carrying a bag near the coat. = *trouve* is finds, and *près du* is near the. The bag is already found. = Looking for would need a different verb. Has she found it yet? = Carrying needs a different verb. Check the word right after *Léa*.
+@word chaussure | une | f | shoe | laver | to wash | Shoes come in pairs | People almost always say it in the plural: les chaussures. Say show-sewr: the ch sounds like sh. | a shoe
+La chaussure est grande et noire. = The shoe is big and black. = *grande* and *noire* both take an e, since *chaussure* is feminine.
+Où est ma chaussure ? = Where is my shoe? = *ma* goes with *chaussure*, a feminine word. For two shoes, you’d ask *où sont mes chaussures*.
+Je ne trouve pas ma chaussure. = I can’t find my shoe. = English says can’t find, French just says don’t find. *ne* and *pas* wrap *trouve*.
+Ta chaussure est plus grande que ma chaussure. = Your shoe is bigger than my shoe. = *grande* has an e because of *chaussure*. After *que*, French says the noun again.
+Je trouve que ta chaussure est belle. = I think your shoe is beautiful. = *belle* is the feminine of *beau*. You can hear the l at the end.
+Je *lave* mes chaussures. = I wash my shoes. = *mes* tells you there is more than one shoe. For *je*, *laver* ends in e, with no s.
+Hier, mon père *a lavé* mes chaussures. = Yesterday, my father washed my shoes. = *lavé* sounds just like *laver*. The helper *a* shows it’s over. Thanks, Dad.
+Demain, Zoé *va laver* sa chaussure. = Tomorrow, Zoé is going to wash her shoe. = *sa* matches *chaussure*, a feminine word. After *va*, the whole verb.
+@clue Une grande chaussure est devant la porte. = A big shoe is in front of the door. = A big shoe is under the door. = A small shoe is in front of the door. = *grande* is big, and *devant* is in front of. Somebody with big feet came by. = Under is a different word. Which one do you see before *la porte*? = Look at the size word after *une*. Is it big or small?
+@word couleur | une | f | colour | préférer | to prefer | Colour with a u | In Canada we write colour with a u, just like French. Say koo-lur, and let the r come from the back of your throat. | a colour
+La couleur du manteau est belle. = The colour of the coat is beautiful. = *belle* matches *la couleur*, which is feminine. *du manteau* only says whose colour.
+Quelle est ta couleur préférée ? = What is your favourite colour? = *quelle* and *préférée* both take an e, to match *couleur*.
+Il n’y a pas de couleur dans la neige. = There’s no colour in the snow. = *une couleur* becomes *de couleur* after *pas*. Snow is a bit boring that way.
+Ma couleur est plus chaude que ta couleur. = My colour is warmer than your colour. = Red is a warm colour. *chaude* has an e, to match *couleur*.
+Je pense que la couleur de ton sac est parfaite. = I think the colour of your bag is perfect. = *parfaite* has an e for *couleur*. The t is silent in *parfait*, but you hear it here.
+Je *préfère* la couleur rouge. = I prefer the colour red. = Look at the accents: *préférer* has two é, but in *préfère* the second one flips to è.
+Hier, Zoé *a préféré* la couleur noire. = Yesterday, Zoé preferred the colour black. = The done form *préféré* has two é again. The helper *a* shows it’s over.
+Demain, tu *vas préférer* la couleur rouge ! = Tomorrow, you’re going to prefer the colour red! = *vas* for *tu*, then the whole verb *préférer*, with both é.
+@clue Le chapeau et le manteau ont la même couleur. = The hat and the coat have the same colour. = The hat and the coat have different colours. = The hat and the coat have the same size. = *la même couleur* is the same colour. Hat and coat belong together. = Look at the little word before *couleur*. Does it say same or different? = Look at the last word. Is it about size or colour?
+@talk
+Quel manteau portes-tu en hiver ? = Which coat do you wear in winter? = *quel* matches *manteau*. *portes-tu* is *tu portes* turned around. = En hiver, je porte un manteau noir. = In winter, I wear a black coat. = *en hiver* takes no article. *noir* goes after *manteau*. = en hiver, je porte un manteau …
+Quelle est ta couleur préférée ? = What is your favourite colour? = *quelle* and *préférée* both match *couleur*. = Ma couleur préférée est le vert. = My favourite colour is green. = A colour on its own gets *le*, like *le vert*. = ma couleur préférée est le …
+Qu’est-ce qu’il y a dans ton sac ? = What’s in your bag? = Same pattern as *dans ta chambre*: *il y a* plus the place. = Dans mon sac, il y a un cahier et un sandwich. = In my bag, there’s a notebook and a sandwich. = Make a list with *un* each time, and *et* before the last thing. = dans mon sac, il y a …
+As-tu perdu ton chapeau ? = Did you lose your hat? = *as-tu* is *tu as* turned around. *perdu* stays behind. = Non, je n’ai pas perdu mon chapeau. = No, I didn’t lose my hat. = *n’ai pas* wraps the helper only. Then *perdu* follows. = oui, j’ai perdu … · non, je n’ai pas perdu …
+@model
+Solid = Hier, j’ai perdu mon chapeau noir. Ensuite, j’ai trouvé mon sac dans la neige. Le soir, je lave mes chaussures. Ma couleur préférée est le vert. Demain, je vais choisir un manteau chaud. = Yesterday, I lost my black hat. Then I found my bag in the snow. In the evening, I wash my shoes. My favourite colour is green. Tomorrow, I’m going to choose a warm coat.
+@gap
+Hier, Léa ___ son chapeau. = a perdu / perd / va perdre = *Hier*: finished. Helper *a* plus *perdu*. = *perd* is loses, right now. *Hier* is yesterday. = *va perdre* is a plan for later. Yesterday is behind us.
+Quelle est ta couleur ___ ? = préférée / préféré / préférer = *couleur* is feminine, so *préférée* takes an e. = *préféré* is for masculine words. *couleur* is feminine. = *préférer* is the whole verb. After *est* you need a describing word.
+Ton manteau est ___. = noir / noire / noirs = *manteau* is masculine and single, so *noir* has no ending. = *noire* is for feminine words. *manteau* is masculine. = *noirs* is for more than one. There is only one coat.
+Je lave mes ___. = chaussures / chaussure / sac = *mes* means more than one, so *chaussures* takes an s. = *chaussure* is one shoe. After *mes* you need a plural. = *sac* is one masculine thing, and *mes* needs more than one.
+@lie
+Hier, j’ai perdé mon sac. = Hier, j’ai perdu mon sac. = Je perds mon sac. = *perdre* gives *perdu*. Only the -er verbs end in é. = This one is true French: *ai* plus *perdu*. = This one is true French: *perds* for *je*, with a silent d and a silent s.
+Ma chaussure est noir. = Ma chaussure est noire. = Mon sac est noir. = *chaussure* is feminine, so *noire* needs an e. = This one is true French: *noire* matches *chaussure*. = This one is true French: *sac* is masculine, so *noir* has no ending.
+Je trouve pas mon sac. = Je ne trouve pas mon sac. = Je cherche mon sac. = Written French needs both parts of the sandwich: *ne* before the verb, *pas* after. = This one is true French: *ne* and *pas* around *trouve*. = This one is true French: *chercher* already means to look for.
+@lex
+choisir | verb | to choose | A regular -ir verb, like finir: je choisis, il choisit. The done form is choisi. | choisis:choose choisit:chooses choisi:chose choisir:to_choose | Je choisis un sandwich. = I choose a sandwich. ; Il a choisi le manteau. = He chose the coat.
+perdre | verb | to lose | je perds, il perd, and the done form perdu. The d and the s are silent. | perds:lose perd:loses perdu:lost perdre:to_lose | Je perds mon cahier. = I’m losing my notebook. ; Il a perdu son sac. = He lost his bag.
+laver | verb | to wash | Regular, like parler. The done form is lavé. | lave:wash/washes lavé:washed laver:to_wash | Je lave la table. = I wash the table. ; Il a lavé sa chaussure. = He washed his shoe.
+blanc | adjective | white | The feminine is different: blanche. Snow is neige blanche. | blanc blanche:white | un chapeau blanc = a white hat ; la neige blanche = the white snow
+vert | adjective | green | Feminine: verte. A colour on its own gets le: le vert. | vert | un sac vert = a green bag ; Le vert est sympa. = Green is nice.
+jaune | adjective | yellow | Ends in e already, so it’s the same for masculine and feminine. | jaune | un autobus jaune = a yellow bus ; une plume jaune = a yellow feather
+lourd | adjective | heavy | The d is silent: say loor. Feminine: lourde. | lourd | Mon sac est lourd. = My bag is heavy. ; un manteau lourd = a heavy coat
+trop | adverb | too, too much | Goes right before the describing word. The p is silent: say troh. | trop | C’est trop long. = It’s too long. ; Il est trop petit. = He is too small.
+@add
+trouver | trouvé:found
+préférer | préféré:preferred préférée:favourite

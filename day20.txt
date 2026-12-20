@@ -1,0 +1,7 @@
+@title Find the golden feather
+@intro Twenty rounds on everything from Days 16 to 19. Get 16 right and the golden feather is found.
+@prompt Write about your town: your street, a shop you know, how you get around, and what you are going to do tomorrow.
+@end La plume d’or était sur le dos de Gaston ! = The golden feather was on Gaston’s back! = *était* says how things were all along. *le dos de Gaston* is Gaston’s back: *de* shows who it belongs to.
+@lex
+dos | noun, m | back | The s is silent: say doh. Your dos is the side of you that you can’t see. | dos | sur le dos de Gaston = on Gaston’s back ; le dos du chien = the dog’s back
+@add

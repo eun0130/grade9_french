@@ -1,0 +1,89 @@
+@title The clock that runs late
+@intro Léa’s alarm clock rings at seven and her morning begins. But at school, the clock on the wall tells a different story.
+@prompt Tell Inspector Roy about your morning: when you wake up, what you do, what you forgot yesterday, and what you are going to do tomorrow.
+@pins 210,282 86,36 352,70 248,40 330,255
+@end L’horloge de l’école est en retard ! = The school clock is late! = *en retard* is late, and for a clock it means slow. Léa is on time: the clock isn’t.
+@after Somebody turned it back. A goose nearby is whistling and looking at the sky.
+@next what does the school schedule say about recess?
+@word réveil | un | m | alarm clock | sonner | to ring | A ray of sunshine | réveil sounds like ray-vay. Picture a ray of sunshine hitting your face at seven o’clock: that is your réveil. Say ray-vay, with a soft y at the end. | an alarm clock
+Mon réveil est petit et rouge. = My alarm clock is small and red. = *réveil* is masculine, so *petit* has no extra e. *rouge* already ends in e, so it fits both.
+Où est mon réveil ? = Where is my alarm clock? = *où* first, then *est*, then the thing. Useful when the ringing comes from under the bed.
+Il n’y a pas de réveil dans ma chambre. = There’s no alarm clock in my bedroom. = *il y a* becomes *il n’y a pas*: the *n’* squeezes in before *y*. And *un réveil* turns into *de réveil*.
+Mon réveil est moins calme que mon chien. = My alarm clock is less calm than my dog. = *moins … que* is less … than. *calme* already ends in e, so it works for any word.
+Je pense que mon réveil sonne trop tôt. = I think my alarm clock rings too early. = *trop tôt* is too early. The opposite is *trop tard*.
+Mon réveil *sonne* à sept heures. = My alarm clock rings at seven. = *à sept heures* is at seven o’clock. French needs *heures* every time, and the p in *sept* stays silent.
+Hier, mon réveil *a sonné* à six heures. = Yesterday, my alarm clock rang at six. = Helper *a* plus *sonné*. The done form sounds exactly like the whole verb *sonner*.
+Demain, mon réveil *va sonner* à six heures. = Tomorrow, my alarm clock is going to ring at six. = *va* plus the whole verb *sonner*. Only *va* changes. Don’t forget to set it tonight.
+@clue Le réveil de Léa a sonné à sept heures. = Léa’s alarm clock rang at seven. = Léa’s alarm clock is going to ring at seven. = Léa’s alarm clock didn’t ring at seven. = *a sonné* is done: the alarm rang, and Léa got up. = Going to would be *va sonner*. Which helper do you see after *réveil*? = A no needs *n’* and *pas* around the verb. Are they here?
+@word douche | une | f | shower | prendre | to take | A duck in the shower | douche sounds like doosh, with a soft sh at the end. Picture a duck singing in the shower: doo-sh! | a shower
+Notre douche est petite, mais très chaude. = Our shower is small, but very hot. = *douche* is feminine, so *chaude* has its e, and you hear the d. *très* makes it stronger.
+Qui est dans la douche ? = Who is in the shower? = *qui* is who, and the verb follows at once: *est*. You’ll ask it when the bathroom door is locked.
+Je ne prends pas de douche le soir. = I don’t take a shower in the evening. = After *pas*, *une douche* turns into *de douche*. And *le soir* means every evening, with no word for in.
+Ma douche est moins longue que ta douche. = My shower is shorter than your shower. = *long* adds ue for a feminine word, and the g finally sounds: lohng.
+Je pense que la douche du matin est parfaite. = I think the morning shower is perfect. = *du matin* is of the morning: *de* plus *le* makes *du*. French says the shower of the morning.
+Léa *prend* sa douche le matin. = Léa takes her shower in the morning. = *prend* for Léa has no s: the s is only for *je* and *tu*. And *sa* matches *douche*.
+Hier, Zoé *a pris* une longue douche. = Yesterday, Zoé took a long shower. = *prendre* turns into *pris*, an irregular one to learn as a block. Here *longue* comes before *douche*.
+Après le match, nous *allons prendre* une douche. = After the game, we’re going to take a shower. = *allons* plus the whole verb *prendre*. *après le match* sets the scene.
+@clue Léa a pris sa douche avant huit heures. = Léa took her shower before eight. = Léa took her shower after eight. = Léa is going to take a shower at eight. = *avant* is before. *a pris* is already done. = *après* is after. Which little word comes before *huit heures*? = Going to needs *va*. Here *a pris* tells you it already happened.
+@word dent | une | f | tooth | brosser | to brush | A dent in the tooth | dent sounds like dahn, through your nose. Think of dental and dentist. Picture a tooth with a big dent in it. | a tooth
+Mes dents sont petites, mais parfaites. = My teeth are small, but perfect. = *dents* is feminine and plural, so both describing words get e and s. You don’t hear the s.
+Combien de dents as-tu ? = How many teeth do you have? = After *combien de*, the thing comes alone, with no *les* or *des*. *as-tu* is *tu as* turned around.
+Gaston n’a pas de dents. = Gaston has no teeth. = *n’a pas de* is has no: *des dents* shrinks to *de dents*. Good news: no dentist.
+Les dents de Max sont plus grandes que mes dents. = Max’s teeth are bigger than my teeth. = *grandes* gets e and s to match *dents*. *que* then names what you compare with.
+Je pense que la dent de Zoé est drôle. = I think Zoé’s tooth is funny. = *la dent de Zoé* is the tooth of Zoé. *drôle* already ends in e, so it stays the same.
+Léa *brosse* les dents de Max. = Léa is brushing Max’s teeth. = *brosse* means brush and is brushing. A brush is *une brosse*: the same word. For your own teeth, French says it differently.
+Hier soir, Zoé *a brossé* les dents du chien. = Last night, Zoé brushed the dog’s teeth. = *du chien* is of the dog: *de* plus *le* makes *du*. Helper *a* plus *brossé*.
+Ce soir, nous *allons brosser* les dents de Max. = Tonight, we’re going to brush Max’s teeth. = *allons* plus the whole verb *brosser*. A big job: Max has big teeth.
+@clue Zoé n’a pas brossé les dents de Max. = Zoé didn’t brush Max’s teeth. = Zoé brushed Max’s teeth. = Zoé is going to brush Max’s teeth. = *n’a pas brossé*: *ne … pas* wraps the helper, and the verb waits behind it. = Look for *n’* and *pas*. They turn the sentence into a no. = Going to would need *va*. Here the helper is *a*, so it’s about the past.
+@word miroir | un | m | mirror | regarder | to look at | A twist on mirror | miroir is mirror with a twist at the end: oir sounds like wahr. Say meer-wahr, and picture the mirror twisting. | a mirror
+Le miroir est grand et beau. = The mirror is big and beautiful. = Two describing words, both plain for a masculine word. For a feminine word, *beau* turns into *belle*.
+Qui est devant le miroir ? = Who is in front of the mirror? = *devant* is in front of, and no *de* follows it. Look for the guilty one.
+Le miroir n’est pas dans la cuisine. = The mirror isn’t in the kitchen. = *le miroir* keeps its *le*. Only *un*, *une*, *des* and *du* change after *pas*, never *le*.
+Le miroir de Zoé est plus petit que mon miroir. = Zoé’s mirror is smaller than my mirror. = *mon* matches *miroir*, which is masculine. It doesn’t depend on who owns it.
+Je pense que le miroir est trop petit. = I think the mirror is too small. = *trop* goes right in front of the describing word, and *petit* has no e. Too small for a goose.
+Léa *regarde* Gaston dans le miroir. = Léa looks at Gaston in the mirror. = *regarder* already means to look at, so there is no word for at. Just *regarde Gaston*.
+Hier, j’*ai regardé* le miroir de Zoé. = Yesterday, I looked at Zoé’s mirror. = *je* becomes *j’* before *ai*. Then *regardé*: the done form sounds just like the whole verb.
+Demain, Léa *va regarder* le miroir de l’école. = Tomorrow, Léa is going to look at the school mirror. = *va regarder*: *va* plus the whole verb. *de l’école* says whose mirror it is.
+@clue Dans le miroir, Léa a vu l’horloge de l’école. = In the mirror, Léa saw the school clock. = In the mirror, Léa saw Gaston. = In the mirror, Léa is going to see the clock. = *a vu* is saw, and *l’horloge de l’école* is the school clock. Is it on time? = Look at what comes after *a vu*. Is a goose named? = Going to would need *va voir*. Here *a vu* is already done.
+@word serviette | une | f | towel | oublier | to forget | Serve it dry | serviette comes from servir, to serve: picture a waiter serving you a towel. In a restaurant, a serviette is also a napkin. Say sair-vyet. | a towel
+Ma serviette est grande et chaude. = My towel is big and warm. = You hear the d in both *grande* and *chaude*, because the feminine e wakes it up.
+Qui a ma serviette ? = Who has my towel? = *qui* is the one doing the action, so *a* follows at once. And *ma*, because *serviette* is feminine.
+Ce n’est pas ma serviette ! = That’s not my towel! = To say no to *c’est*, French splits it: *ce n’est pas*. And *ma* stays *ma*, as always.
+La serviette de Zoé est moins grande que ma serviette. = Zoé’s towel is smaller than my towel. = *moins grande que* is less big than. It’s the towel that is smaller, so *grande* has an e.
+Je pense que la serviette est utile après la douche. = I think the towel is useful after the shower. = *après* is after, the opposite of *avant*. Without a towel, it’s a cold story.
+Léa *oublie* sa serviette à l’école ! = Léa forgets her towel at school! = *sa* matches *serviette*, not Léa. The final e of *oublie* is silent: oo-blee.
+Hier, j’*ai oublié* ma serviette. = Yesterday, I forgot my towel. = Helper *ai* plus *oublié*. It sounds just like *oublier*, so check the ending with your eyes.
+Demain, Zoé *va oublier* sa serviette. = Tomorrow, Zoé is going to forget her towel. = *va* plus the whole verb. A prediction from a big sister: easy with *aller*.
+@clue Léa a oublié sa serviette dans la classe. = Léa forgot her towel in the classroom. = Léa forgot her towel at home. = Léa is looking for her towel in the classroom. = *a oublié* is forgot, and *dans la classe* tells you where. = *à la maison* would be at home. Check the place in the sentence. = *chercher* isn’t here. And *a oublié* is already over.
+@talk
+À quelle heure sonne ton réveil ? = What time does your alarm clock ring? = *à quelle heure* is at what time. After it come the verb and then the thing. = Mon réveil sonne à sept heures. = My alarm clock rings at seven. = Keep *sonne* and change the hour. Don’t forget *heures*. = mon réveil sonne à …
+Quand prends-tu ta douche ? = When do you take your shower? = *tu prends* turned around: *prends-tu*. No extra word for do. = Je prends toujours ma douche le matin. = I always take my shower in the morning. = *toujours* goes right after the verb, not at the start like always. = je prends toujours ma douche …
+Qu’est-ce que tu oublies souvent ? = What do you often forget? = *qu’est-ce que* plus a normal sentence. *tu oublies* ends in s, which stays silent. = J’oublie souvent mon cahier. = I often forget my notebook. = *souvent* sits after the verb: *j’oublie souvent*. English puts often before. = j’oublie souvent …
+Qui regarde le miroir le matin ? = Who looks at the mirror in the morning? = After *qui*, the verb takes the he or she form: *regarde*. = Ma sœur regarde le miroir le matin. = My sister looks at the mirror in the morning. = Swap *ma sœur* for anyone: *mon père*, *Zoé*, *je*. = ma sœur regarde … · je regarde …
+@model
+Solid = Mon réveil sonne à sept heures. D’abord, je prends ma douche. Puis, je regarde le miroir. Hier, j’ai oublié ma serviette à l’école. Ce soir, nous allons brosser les dents de Max. = My alarm clock rings at seven. First, I take my shower. Then, I look at the mirror. Yesterday, I forgot my towel at school. Tonight, we’re going to brush Max’s teeth.
+@gap
+Hier, Zoé ___ une douche. = a pris / prend / va prendre = *Hier* is finished: helper *a* plus *pris*. = *prend* is takes, now. *Hier* says it’s over. = *va prendre* is a plan for later. Yesterday is behind us.
+Les dents de Max sont ___. = grandes / grand / grande = *dents* is feminine and plural, so *grandes* has an e and an s. = *grand* is masculine and single: it doesn’t match *dents*. = *grande* has the e, but it forgot the s for more than one tooth.
+Où est ___ serviette ? = ma / mon / mes = *serviette* is feminine and single, so it’s *ma*. = *mon* goes with masculine words, like *miroir*. *serviette* is feminine. = *mes* is for more than one. Here it’s one towel.
+Mon réveil sonne ___ sept heures. = à / au / de = *à* goes before a clock time: *à sept heures*. = *au* is *à* plus *le*. There is no *le* before *sept heures*. = *de* means of or from. It doesn’t give a time here.
+@lie
+Ma réveil sonne à sept heures. = Mon réveil sonne à sept heures. = Ma serviette est grande. = *réveil* is masculine, so it takes *mon*, not *ma*. = This one is true French: *mon* matches *réveil*. = This one is true French: *ma* matches *serviette*.
+Je brosse le dents de Max. = Je brosse les dents de Max. = Je brosse la dent de Max. = *dents* is plural, so it needs *les*, not *le*. = This one is true French: *les* goes with *dents*. = This one is true French: one tooth is feminine, so *la dent*.
+Le miroir est belle. = Le miroir est beau. = La douche est belle. = *miroir* is masculine, so you need *beau*. *belle* is for feminine words. = This one is true French: *beau* matches *miroir*. = This one is true French: *belle* matches *douche*.
+@lex
+sonner | verb | to ring | Use it for bells, alarms and phones. The thing that rings is the subject: le réveil sonne. | sonne:rings sonné:rang sonner:to_ring | Mon réveil sonne. = My alarm clock rings. ; Il a sonné à midi. = It rang at noon.
+brosser | verb | to brush | A brush is une brosse. To brush your own teeth, French says je me brosse les dents. Here we brush somebody else’s. | brosse:brush brossé:brushed brosser:to_brush | Je brosse le chien. = I’m brushing the dog. ; Zoé a brossé le chien. = Zoé brushed the dog.
+regarder | verb | to look at, to watch | It already includes at: regarder le miroir. It also means to watch: regarder un match. | regarde:look_at regardes:look_at regardé:looked_at regarder:to_look_at | Je regarde le match. = I’m watching the game. ; Léa a regardé la fenêtre. = Léa looked at the window.
+oublier | verb | to forget | Use it for things you leave behind and for facts you can’t remember. | oublie:forget oublies:forget oublié:forgot oublier:to_forget | J’oublie mon cahier. = I forget my notebook. ; Il a oublié la porte. = He forgot the door.
+horloge | noun, f | clock (on a wall) | A réveil is the alarm clock by your bed. An horloge hangs on a wall or stands in a hall. Say or-lozh. | horloge | L’horloge est ici. = The clock is here. ; une grande horloge = a big clock
+trop | adverb | too, too much | It goes right before the describing word: trop petit. Before a noun, add de: trop de devoirs. | trop | C’est trop long ! = It’s too long! ; trop de neige = too much snow
+tôt | adverb | early | The opposite is tard. Say toh. | tôt | Je suis ici tôt. = I’m here early. ; plus tôt = earlier
+toujours | adverb | always, still | It goes right after the verb: je mange toujours. | toujours | Il est toujours en retard. = He’s always late. ; Je mange toujours ici. = I always eat here.
+puis | adverb | then | A step in a story, like ensuite, but quicker. You hear it a lot in speech. | puis | Je mange, puis je pars. = I eat, then I leave. ; D’abord Léa, puis Sam. = First Léa, then Sam.
+souvent | adverb | often | It goes right after the verb: j’oublie souvent. | souvent | Je joue souvent au hockey. = I often play hockey. ; Il est souvent fatigué. = He’s often tired.
+@add
+petit | petites:small
+long | longue:long
+parfait | parfaites:perfect
+grand | grandes:big

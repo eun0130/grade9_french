@@ -1,0 +1,84 @@
+@title An invitation for Gaston
+@intro The letter had a surprise inside. Open it carefully, and look at everything in it.
+@prompt Tell Inspector Roy about a party: who you invite, what music you listen to and what game you play. Say what you did at the last one and what you are going to do at the next one.
+@end La personne mystérieuse invite Gaston à une fête ! = The mysterious person invites Gaston to a party! = After *inviter*: first the person, then *à* the event.
+@after Gaston has already chosen his dance music. It’s honking.
+@next it’s test day, and the writer is about to be unmasked.
+@pins 200,36 175,283 75,150 320,262 215,150
+@word fête | une | f | party, holiday | inviter | to invite | A feast with a hat | The word used to be feste. The s left and the little hat marks the spot, like in fenêtre. Feast, festival and fiesta are all cousins. Say fet. | a party
+La fête est petite, mais très drôle. = The party is small, but very funny. = *petite* takes an e for *fête*. *drôle* ends in e already.
+Où est la fête ce soir ? = Where is the party tonight? = *ce soir* is tonight. *où est* works for one party.
+Il n’y a pas de fête à l’école. = There’s no party at school. = *une fête* becomes *de fête* after *pas*. *à l’école* is at school.
+La fête de Léa est plus grande que ma fête. = Léa’s party is bigger than my party. = *de Léa* shows whose party. *grande* has an e for *fête*.
+Je trouve que la fête est trop longue. = I think the party is too long. = *trop* is too, right before *longue*. The e wakes up the g.
+Léa *invite* Sam à la fête. = Léa invites Sam to the party. = *inviter* looks like English. After the person comes *à* the party.
+Hier, Zoé *a invité* Gaston à la fête. = Yesterday, Zoé invited Gaston to the party. = *invité* sounds just like *inviter*. The helper *a* shows it’s over.
+Demain, je *vais inviter* tous mes amis. = Tomorrow, I’m going to invite all my friends. = *tous* sounds like the English word too, before a noun. After *vais*, the whole verb.
+@clue La fête est demain soir à l’école. = The party is tomorrow evening at school. = The party is yesterday evening at school. = The party is tomorrow evening at home. = *demain soir* is tomorrow evening: still time to get ready. = Look at the time word. Is it before or after today? = Look at the place at the end. Is it school or home?
+@word cadeau | un | m | gift, present | offrir | to give (as a gift) | Rhymes with chapeau | Say kah-doh. The eau at the end says oh, just like in manteau and chapeau. | a gift
+Le cadeau est petit, mais joli. = The gift is small, but pretty. = *petit* and *joli* have no e, because *cadeau* is masculine.
+Est-ce que c’est un cadeau pour moi ? = Is this a gift for me? = After *pour*, use *moi*, not *je*. *c’est* is this is.
+Je n’ai pas de cadeau pour Léa. = I don’t have a gift for Léa. = *un cadeau* becomes *de cadeau* after *pas*. *pour Léa* is for Léa.
+Mon cadeau est plus petit que ton cadeau. = My gift is smaller than your gift. = *petit* has no e, to match *cadeau*. After *que*, French says the noun again.
+Je pense que ce cadeau est parfait pour Zoé. = I think this gift is perfect for Zoé. = *parfait* for a masculine word, with a silent t. *pour Zoé* says who it’s for.
+J’*offre* un cadeau à Zoé. = I give Zoé a gift. = *offrir* ends in -ir, but in the present it acts like an -er verb: *offre*.
+Hier, Sam *a offert* un cadeau à Léa. = Yesterday, Sam gave Léa a gift. = The done form is *offert*, like *ouvert*. First the gift, then *à* the person.
+Demain, nous *allons offrir* un cadeau à Gaston. = Tomorrow, we’re going to give Gaston a gift. = *allons* plus the whole verb *offrir*. A big bag of bread, maybe.
+@clue Il y a un cadeau pour Gaston. = There’s a gift for Gaston. = There’s a gift for Zoé. = There’s no gift for Gaston. = *pour Gaston* is for Gaston. *il y a* says it’s really there. = Look at the name at the end. Whose gift is it? = A no needs *n’* and *pas* around the verb. Do you see them?
+@word musique | une | f | music | écouter | to listen to | Music with ew | Same word as English. Say mew-zeek, with the u like ew. | some music
+La musique est lente, mais belle. = The music is slow, but beautiful. = *lente* is the feminine of *lent*, and the t wakes up. *belle* is the feminine of *beau*.
+Est-ce que la musique est pour la fête ? = Is the music for the party? = *est-ce que* plus a normal sentence. *la musique* because *musique* is feminine.
+Je n’écoute pas de musique le matin. = I don’t listen to music in the morning. = Some music is *de la musique*. After *pas*, it becomes *de musique*.
+La musique de Léa est plus calme que ma musique. = Léa’s music is calmer than my music. = *calme* has the same ending for every word. *de Léa* shows whose music.
+Je trouve que la musique est bonne pour la fête. = I think the music is good for the party. = *bonne* because *musique* is feminine. *pour la fête* says what it’s for.
+Zoé *écoute* de la musique. = Zoé is listening to music. = *écouter* already means listen to, so there’s no word for to. *de la musique* is some music.
+Hier, nous *avons écouté* de la musique. = Yesterday, we listened to music. = *écouté* sounds just like *écouter*. The helper is *avons*.
+Ce soir, Sam *va écouter* la musique de Léa. = Tonight, Sam is going to listen to Léa’s music. = *va* plus the whole verb. After *de*, the owner: *la musique de Léa*.
+@clue Il y a de la musique dans la cuisine. = There’s music in the kitchen. = There’s some bread in the kitchen. = There’s music in the garden. = *de la musique* is some music. Who turned it on? = Look at *de la*. Is it music or food? = Look at the place at the end. Is it the kitchen or the garden?
+@word jeu | un | m | game | gagner | to win | A game with an x | The plural is jeux, with an x, and it sounds the same: zhuh. A jeu is any game, and a match is a sports game. | a game
+Le jeu est long, mais génial. = The game is long, but great. = *long* and *génial* have no e: *jeu* is masculine. A feminine word would need an e at the end.
+Où est le jeu de Sam ? = Where is Sam’s game? = *le jeu de Sam* is Sam’s game: no ’s in French.
+Il n’y a pas de jeu à la fête. = There’s no game at the party. = *un jeu* becomes *de jeu* after *pas*. A party without games is a sad party.
+Ce jeu est plus difficile que ton jeu. = This game is harder than your game. = *ce* goes before *jeu*, masculine. *difficile* never changes.
+Je pense que ce jeu est très sympa. = I think this game is very nice. = *sympa* is the same for boys and girls. *très* goes right before it.
+Léa *gagne* au jeu. = Léa wins at the game. = *gagner* is to win, and also to earn. *au* is *à* plus *le*, just like *jouer au*.
+Hier, Sam *a gagné* au jeu. = Yesterday, Sam won at the game. = *gagné* sounds like *gagner*. The helper *a* shows it’s finished.
+Ce soir, je *vais gagner* au jeu ! = Tonight, I’m going to win at the game! = *vais* plus the whole verb. *ce soir* looks ahead.
+@clue Sam a un jeu pour la fête. = Sam has a game for the party. = Sam has a gift for the party. = Sam doesn’t have a game for the party. = *un jeu* is a game, and *pour la fête* is for the party. = Look at the noun after *un*. Is it a game or a gift? = A no needs *ne* and *pas* around the verb. Do you see them?
+@word photo | une | f | photo | montrer | to show | Short for photographie | La photo is short for la photographie, and that word is feminine, so photo is too. Say foh-toh. | a photo
+La photo est petite et vieille. = The photo is small and old. = *vieux* turns into *vieille* for a feminine word. It changes shape, like *beau* and *belle*.
+Où est la photo de Gaston ? = Where is the photo of Gaston? = *de Gaston* says who is in the photo.
+Je n’ai pas de photo de Zoé. = I don’t have a photo of Zoé. = *une photo* becomes *de photo*. The second *de* means of, and it stays.
+La photo de Sam est moins grande que ma photo. = Sam’s photo is smaller than my photo. = *moins grande que* is less big than. *grande* has an e for *photo*.
+Je trouve que la photo est très belle. = I think the photo is very beautiful. = *belle* is the feminine of *beau*. You can hear the l.
+Léa *montre* la photo à Sam. = Léa shows the photo to Sam. = *montrer* is show. First the thing, then *à* the person.
+Hier, Zoé *a montré* une photo à Gaston. = Yesterday, Zoé showed Gaston a photo. = *montré* sounds like *montrer*. The helper *a* tells you it’s over.
+Demain, je *vais montrer* la photo à Léa. = Tomorrow, I’m going to show Léa the photo. = *vais* plus the whole verb *montrer*. *à Léa* comes last.
+@clue Une photo de Gaston est dans la lettre. = A photo of Gaston is in the letter. = A photo of Gaston is under the letter. = A photo of Léa is in the letter. = *dans la lettre* is in the letter, and *de Gaston* says who is in the photo. = Under needs a different little word. Which one do you see before *la lettre*? = Look at the name after *de*. Whose photo is it?
+@talk
+Qui invites-tu à la fête ? = Who are you inviting to the party? = *invites-tu* is *tu invites* turned around. *qui* asks about people. = J’invite mes amis à la fête. = I invite my friends to the party. = *mes amis* because there are many. Then *à la fête*. = j’invite … à la fête
+Quel cadeau veux-tu ? = Which gift do you want? = *quel* matches *cadeau*. *veux-tu* is *tu veux* turned around. = Je voudrais un jeu. = I would like a game. = *je voudrais* is the polite way to ask for something. = je voudrais un …
+Quelle musique écoutes-tu ? = What music do you listen to? = *quelle* matches *musique*. *écoutes-tu* is *tu écoutes* turned around. = J’écoute de la musique calme. = I listen to calm music. = *de la musique* is some music. The describing word goes after it. = j’écoute de la musique …
+Est-ce que tu montres tes photos à ton ami ? = Do you show your photos to your friend? = *montrer* needs the thing, then *à* the person. *tes photos*: more than one. = Oui, je montre mes photos à mon ami. = Yes, I show my photos to my friend. = *mes photos* with an s. Then *à mon ami*. = oui, je montre mes photos à … · non, je ne montre pas …
+@model
+Solid = Hier, j’ai montré une photo à Sam. Ce soir, il y a une fête à l’école. J’invite mes amis et je vais offrir un cadeau à Zoé. Nous écoutons de la musique, et nous gagnons au jeu. = Yesterday, I showed Sam a photo. Tonight, there’s a party at school. I invite my friends and I’m going to give Zoé a gift. We listen to music, and we win at the game.
+@gap
+Hier, Zoé ___ Gaston à la fête. = a invité / invite / va inviter = *Hier*: finished. Helper *a* plus *invité*. = *invite* is invites, now. *Hier* is yesterday. = *va inviter* is a plan for later. Yesterday is behind us.
+J’___ un cadeau à Léa. = offre / offres / offrons = *offre* goes with *je*. It looks like an -er verb. = *offres* goes with *tu*. Here the person is I. = *offrons* goes with *nous*. Here the person is I.
+Nous ___ de la musique. = écoutons / écoute / écouter = *nous* takes the ending *ons*: *écoutons*. = *écoute* is for he, she or I. *nous* needs a different ending. = *écouter* is the whole verb. After *nous* you need a verb with an ending.
+Elle montre ___ photo à Sam. = la / le / les = *photo* is feminine and single, so *la*. = *le* is for masculine words. *photo* is feminine. = *les* is for many. She shows one photo.
+@lie
+Je offre un cadeau à Léa. = J’offre un cadeau à Léa. = Je donne un cadeau à Léa. = *je* shrinks to *j’* before a vowel sound like *offre*. = This one is true French: *j’* before *offre*. = This one is true French: *donne* starts with a consonant, so *je* stays.
+Il n’y a pas des photos. = Il n’y a pas de photos. = Il y a des photos. = After *pas*, *des* shrinks to *de*. = This one is true French: *pas de*. = This one is true French: nothing negative, so *des* stays.
+Ma photo est blanc. = Ma photo est blanche. = Mon cadeau est blanc. = *photo* is feminine, so *blanche* needs an e. = This one is true French: *blanche* matches *photo*. = This one is true French: *cadeau* is masculine, so *blanc* has no ending.
+@lex
+inviter | verb | to invite | Looks like English. You invite someone à an event: inviter Léa à la fête. | invite:invite/invites invites:invite invité:invited inviter:to_invite | J’invite Léa. = I invite Léa. ; Il a invité Sam à la fête. = He invited Sam to the party.
+offrir | verb | to give (as a gift), to offer | Ends in -ir, but in the present it acts like an -er verb: j’offre. The done form is offert. | offre:give/gives offres:give offrons:give offert:given offrir:to_give | J’offre un cadeau. = I give a gift. ; Il a offert un jeu. = He gave a game.
+écouter | verb | to listen to | Listen to is already inside: no little word after it. Not the same as entendre, to hear. | écoute:listen_to/listens_to écoutes:listen_to écoutons:listen_to écouté:listened_to écouter:to_listen_to | J’écoute Léa. = I’m listening to Léa. ; Il a écouté la lettre. = He listened to the letter.
+gagner | verb | to win, to earn | Say gah-nyay. The gn sounds like ny in canyon. | gagne:win/wins gagnons:win gagné:won gagner:to_win | Je gagne aujourd’hui ! = I’m winning today! ; Léa a gagné au jeu. = Léa won at the game.
+montrer | verb | to show | Think demonstrate. You show the thing first, then à the person. | montre:show/shows montres:show montré:showed montrer:to_show | Je montre la photo. = I’m showing the photo. ; Il a montré son sac. = He showed his bag.
+génial | adjective | great, brilliant | Said about anything awesome. Feminine: géniale. | génial | C’est génial ! = It’s great! ; un jeu génial = a great game
+joli | adjective | pretty, nice | Feminine: jolie. | joli | un joli chapeau = a pretty hat ; C’est joli ! = It’s pretty!
+vieux | adjective | old | Irregular: vieux for masculine, vieille for feminine. | vieux vieille:old | un vieux manteau = an old coat ; une vieille photo = an old photo
+@add
+lent | lente:slow

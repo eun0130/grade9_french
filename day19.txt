@@ -1,0 +1,82 @@
+@title The goose took the ferry
+@intro The trail now smells of salt and wet feathers. Bikes, a ferry, a beach and a rain cloud: the goose can’t be far.
+@prompt Tell the inspector about a trip you know: how you travel, what you do there, and what you are going to do on your next trip.
+@end Gaston a pris le traversier ! = Gaston took the ferry! = *a pris* is the snapshot of *prendre*. The captain says nobody bought a ticket. The goose just walked on.
+@after The captain says he never saw a ticket. The goose walked on as if he owned the ferry.
+@next time to solve the case. The weekly test is your last clue.
+@pins 110,322 300,132 214,408 110,30 310,280
+@word vélo | un | m | bike | monter | to get on, to go up | Velocity on two wheels | Think of velocity: a vélo is made for speed. Say vay-lo. | a bike
+Mon vélo est rouge et rapide. = My bike is red and fast. = *mon vélo*, because *vélo* is masculine. The describing words need no e.
+Où est ton vélo ce matin ? = Where is your bike this morning? = *ton* goes with a masculine word, so *ton vélo*. *ce matin* is this morning.
+Gaston n’a pas de vélo, mais il est rapide. = Gaston doesn’t have a bike, but he’s fast. = *n’a pas de vélo*: no bike. *mais* turns the sentence around.
+Mon vélo est plus lent que ton vélo. = My bike is slower than your bike. = *plus lent que*: more slow than. The t in *lent* is silent.
+Je pense que le vélo est utile en ville. = I think the bike is useful in town. = *en ville* is in town, with no *la*, like *en classe*.
+Sam *monte* sur son vélo. = Sam gets on his bike. = *monter sur* is to get on. *son vélo* is his bike.
+Hier, Zoé *est montée* sur le vélo de Sam. = Yesterday, Zoé got on Sam’s bike. = *monter sur* takes *est*, and an extra e for Zoé: *montée*. *le vélo de Sam*: Sam’s bike.
+Ce soir, Léa *va monter* sur son vélo. = Tonight, Léa is going to get on her bike. = *va* plus the whole *monter*. *ce soir* tells you it’s still ahead.
+@clue Gaston est monté sur le vélo de Sam. = Gaston got on Sam’s bike. = Gaston is going to get on Sam’s bike. = Gaston is looking for Sam’s bike. = *est monté*: no extra e, because Gaston is a he. And *de Sam* tells you whose bike. = Going to would be *va monter*. Look at the helper: *est*. = Looking for is *cherche*. The verb in this sentence is *monté*.
+@word traversier | un | m | ferry | prendre | to take | The boat that crosses | Traversier is built on traverser, which you know: the boat that crosses the water. In France people say un ferry. Say trah-vehr-syay. | a ferry
+Le traversier est grand et blanc. = The ferry is big and white. = *blanc* is white. The colour comes after the thing, like *feu rouge*.
+À quelle heure part le traversier ? = What time does the ferry leave? = *part* is the *il* form of *partir*. The verb comes before *le traversier*.
+Le traversier ne part pas à midi. = The ferry doesn’t leave at noon. = *ne … pas* around *part*. *à midi* is at noon: the middle of the day.
+Le traversier est moins rapide que le métro. = The ferry is slower than the metro. = *moins … que* works the same way as *plus … que*. Here the metro wins.
+Je trouve que le traversier est très calme. = I think the ferry is very calm. = *calme* never changes. *très* makes it stronger.
+Mon père *prend* le traversier le samedi. = My father takes the ferry on Saturdays. = The d in *prend* is silent. *le samedi* means every Saturday.
+Hier, nous *avons pris* le traversier. = Yesterday, we took the ferry. = *prendre* changes a lot: *pris*. Helper *avons*, because the subject is *nous*.
+Demain, Léa *va prendre* le traversier avec Zoé. = Tomorrow, Léa is going to take the ferry with Zoé. = *prendre* is irregular, but after *va* it stays whole.
+@clue Le traversier part à midi. = The ferry leaves at noon. = The ferry arrived at noon. = The ferry leaves at midnight. = *part*: the t is silent. Noon is *midi*, the middle of the day. = Arrived would be *est arrivé*. The verb here is *part*: leaves. = Midnight is not *midi*. Look at the last word and think of the middle of the day.
+@word plage | une | f | beach | ramasser | to pick up | A place with a g | Plage looks like place with a g in the middle: a place by the water. Say plahzh. | a beach
+La plage est longue et très calme. = The beach is long and very quiet. = Only *longue* changes: *calme* already ends in e.
+Quand est-ce que tu vas à la plage ? = When are you going to the beach? = *quand est-ce que* plus a normal sentence. *à la plage* is at the beach.
+Il n’y a pas de neige sur la plage. = There’s no snow on the beach. = After *pas*, *de la neige* shrinks to *de neige*.
+La plage est plus chaude que la ville. = The beach is warmer than the town. = *chaude* has an e for *plage*, and now you hear the d.
+Je trouve que la plage est belle sous la pluie. = I think the beach is beautiful in the rain. = *sous la pluie* is in the rain, word for word under the rain.
+Zoé *ramasse* une plume sur la plage. = Zoé picks up a feather on the beach. = *ramasser* is to pick something up. *sur la plage* is on the beach.
+Hier, mon frère *a ramassé* mon sac sur la plage. = Yesterday, my brother picked up my bag on the beach. = *ramassé* ends like *mangé*. *mon sac*: *mon*, because *sac* is masculine.
+Léa et Sam *vont ramasser* des plumes. = Léa and Sam are going to pick up feathers. = Two people, so *vont*, then the whole verb *ramasser*.
+@clue Gaston a ramassé une plume sur la plage. = Gaston picked up a feather on the beach. = Gaston is picking up a feather on the beach. = Gaston is going to pick up a feather on the beach. = *a ramassé* is over: he already has the feather. Which feather, though? = That would be *ramasse*, now. The helper *a* puts it in the past. = Going to needs *va*. Look at the helper before *ramassé*.
+@word pluie | une | f | rain | continuer | to keep going, to continue | Plop, plwee | Say plwee. Picture drops going plop on your head. | a rain shower
+La pluie est froide aujourd’hui. = The rain is cold today. = *froide* has an e for *pluie*, and you hear the d.
+Quand est-ce que la pluie va finir ? = When is the rain going to stop? = *quand est-ce que* plus a normal sentence. *va finir* is going to end.
+Je ne veux pas de pluie sur ma carte. = I don’t want any rain on my map. = *ne veux pas*, and then *de pluie*. *veux* is the *je* form of *vouloir*.
+La pluie est moins froide que la neige. = The rain is less cold than the snow. = *moins froide que*, with an e for *pluie*. The snow is colder.
+Je trouve que la pluie est sympa avec un parapluie. = I think the rain is fun with an umbrella. = *sympa* never changes. *un parapluie* is masculine.
+La pluie *continue* et Max attend dehors. = The rain keeps going and Max waits outside. = *continuer* is to keep going. *et* joins two short sentences.
+Hier, la pluie *a continué* après le match. = Yesterday, the rain kept going after the game. = Helper *a* plus *continué*. *après le match* is after the game.
+Demain matin, la pluie *va continuer*. = Tomorrow morning, the rain is going to keep going. = *va* plus the whole *continuer*. *demain matin* is tomorrow morning.
+@clue La pluie continue sur la plage. = The rain is still going on the beach. = The rain is going to continue on the beach. = The rain is over on the beach. = *continue* means it keeps going, right now. Feathers don’t like it. = Going to would need *va*. This sentence has no *va*. = Over would be *finit*, or *a fini*. *continue* is the opposite.
+@word parapluie | un | m | umbrella | oublier | to forget | Para plus pluie | Parapluie is two parts: para, which blocks, and pluie, which you know. Say pah-rah-plwee. | an umbrella
+Le parapluie est grand et rouge. = The umbrella is big and red. = *parapluie* ends in e, but it’s masculine: *le*, *un*, *grand*. *rouge* is the same anyway.
+Est-ce que tu as un parapluie ? = Do you have an umbrella? = *tu as*, then *un*, because *parapluie* is masculine.
+Gaston n’a pas de parapluie. = Gaston doesn’t have an umbrella. = *n’a pas de*: no umbrella. A goose has its feathers instead.
+Mon parapluie est plus grand que ton parapluie. = My umbrella is bigger than your umbrella. = *mon* and *ton*, both for a masculine word. *grand* has no e.
+Je trouve que ce parapluie est parfait pour Zoé. = I think this umbrella is perfect for Zoé. = *ce* goes before masculine *parapluie*. *pour Zoé* is for Zoé.
+J’*oublie* souvent mon parapluie. = I often forget my umbrella. = *je* shrinks to *j’* before *oublie*. *souvent* goes right after the verb.
+Hier, Léa *a oublié* son parapluie dans l’autobus. = Yesterday, Léa forgot her umbrella on the bus. = *oublié* ends in ay. *son parapluie*: *son*, because it’s masculine.
+Zoé *va oublier* son parapluie sur la plage. = Zoé is going to forget her umbrella on the beach. = *va* plus the whole *oublier*. It sounds like a prediction, not a plan.
+@clue Gaston a oublié le parapluie de Zoé. = Gaston forgot Zoé’s umbrella. = Zoé forgot Gaston’s umbrella. = Gaston is going to forget Zoé’s umbrella. = *le parapluie de Zoé* is Zoé’s umbrella. The first name, Gaston, is the one who forgot. = Who forgets? The first name does the action. *de* shows who owns the umbrella. = Going to would need *va*. *a oublié* is already done.
+@talk
+As-tu un vélo ? = Do you have a bike? = *as-tu* is *tu as* turned around. = Oui, j’ai un vélo rouge. = Yes, I have a red bike. = The colour goes after the thing: *un vélo rouge*. = oui, j’ai un vélo · non, je n’ai pas de vélo
+Qu’est-ce que tu prends pour aller à la plage ? = What do you take to go to the beach? = *qu’est-ce que* plus the normal order. *pour aller* is in order to go. = Je prends l’autobus avec mon frère. = I take the bus with my brother. = *prends* works for any transport you take. = je prends l’autobus · je prends le vélo
+Qui a oublié son parapluie ? = Who forgot their umbrella? = *qui* plus *a*: the verb comes right after. = Moi ! J’ai oublié mon parapluie. = Me! I forgot my umbrella. = *moi* is the strong *je*. *j’ai oublié* is the done form. = j’ai oublié mon … · je n’ai pas oublié mon …
+Est-ce que la pluie continue aujourd’hui ? = Is the rain still going today? = *continue* means it keeps going. = Oui, la pluie continue, mais je vais jouer dehors. = Yes, the rain keeps going, but I’m going to play outside. = *mais* turns the sentence around. *vais jouer* is the plan. = oui, la pluie continue … · non, la pluie finit …
+@model
+Solid = Mon vélo est rouge. Hier, mon frère a ramassé des plumes sur la plage. Je trouve que la pluie est sympa avec un parapluie. Demain, nous allons prendre le traversier. = My bike is red. Yesterday, my brother picked up feathers on the beach. I think the rain is fun with an umbrella. Tomorrow, we’re going to take the ferry.
+@gap
+Hier, Zoé ___ sur le vélo de Sam. = est montée / a monté / monte = *monter sur* takes *est*, and Zoé needs the extra e. = *a monté* uses the wrong helper. With *sur*, it’s *est*. = *monte* is now. *Hier* needs the past.
+Nous ___ le traversier à midi. = prenons / prend / prendre = *nous* ends in -ons: *prenons*. = *prend* is for il or elle. *nous* needs *prenons*. = *prendre* is the whole verb. After *nous* it needs an ending.
+J’___ mon parapluie à l’école. = oublie / oublier / oublié = *j’* then *oublie*, for the *je* form. = *oublier* is the whole verb. After *j’* you need an ending. = *oublié* is the done form. It needs *ai* in front.
+Il n’y a pas ___ neige sur la plage. = de / de la / la = After *pas*, it’s just *de*. *neige* needs nothing else. = *de la* is some, but *pas* shrinks it to *de*. = *la neige* is the snow. After *il n’y a pas*, you need *de*.
+@lie
+Le plage est belle. = La plage est belle. = Le parc est beau. = *plage* is feminine, so it’s *la plage*. = This one is true French: *la plage* and *belle* match. = This one is true French: *le parc* and *beau* match.
+Gaston a monté sur le vélo. = Gaston est monté sur le vélo. = Zoé est montée sur le vélo. = With *sur*, *monter* takes *est*, not *a*. = This one is true French: *est monté*, with no e for Gaston. = This one is true French: *est montée*, with an e for Zoé.
+Hier, nous avons prendre le traversier. = Hier, nous avons pris le traversier. = Nous allons prendre le traversier. = After *avons*, you need the done form: *pris*. = This one is true French: *avons* plus *pris*. = This one is true French: after *allons*, the whole verb is right.
+@lex
+monter | verb | to get on, to go up | Monter sur is to get on a bike or a horse. In the past, it takes être: je suis monté. | monte:get_on, gets_on montée:got_on monté:got_on monter:to_get_on | Je monte sur mon vélo. = I get on my bike. ; Il est monté. = He got on.
+ramasser | verb | to pick up | Think of a pile you gather up. Say rah-mah-say. | ramasse:pick_up, picks_up ramassé:picked_up ramasser:to_pick_up | Je ramasse mon cahier. = I pick up my notebook. ; Il a ramassé une plume. = He picked up a feather.
+continuer | verb | to continue, to keep going | Think continue. The rain, a trail, a story: anything that doesn’t stop. | continue:continue, continues continué:continued continuer:to_continue | Le match continue. = The game continues. ; La pluie a continué. = The rain kept going.
+oublier | verb | to forget | You forget something directly, with no word for about. J’oublie, with j’ shrunk. | oublie:forget, forgets oublié:forgot oublier:to_forget | J’oublie mon cahier. = I forget my notebook. ; Elle a oublié son billet. = She forgot her ticket.
+froid | adjective | cold | The feminine is froide, and then you hear the d. | froid froide:cold | un soir froid = a cold evening ; une pomme froide = a cold apple
+samedi | noun, m | Saturday | Like lundi, a day of the week with no capital. Le samedi is every Saturday. | samedi | samedi matin = Saturday morning ; Je joue le samedi. = I play on Saturdays.
+sac | noun, m | bag | Think sack. The c is hard: say sahk. | sac | mon sac = my bag ; un sac rouge = a red bag
+souvent | adverb | often | Say soo-vahn, with the n through your nose. It goes right after the verb. | souvent | Je joue souvent. = I often play. ; Il oublie souvent son sac. = He often forgets his bag.

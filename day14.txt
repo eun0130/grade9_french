@@ -1,0 +1,82 @@
+@title Gaston’s secret night
+@intro Supper is over and the house is quiet. Léa watches a show, the phone buzzes, and a bedtime story gives away more than it should.
+@prompt Tell Inspector Roy about your evening: what you watch, who washes the dishes, what you sent yesterday, and what you are going to do tonight.
+@pins 305,44 84,270 330,260 205,226 86,44
+@end Gaston rêve d’une longue récréation ! = Gaston dreams of a long recess! = *rêver de* is to dream of, and *de* shrinks to *d’* before *une*. Here *longue* comes before *récréation*.
+@after He’s smiling in his sleep, and one wing is twitching. Is he sleepwalking?
+@next can you solve the whole case? The weekly test is your last chance.
+@word émission | une | f | TV show | regarder | to watch | A show, not a smell | émission can mean an emission, like gas, but in daily talk it’s mostly a TV or radio show. Say ay-mee-syohn. | a TV show
+L’émission est courte, mais très bonne. = The show is short, but very good. = *la émission* squeezes into *l’émission*. It’s still feminine, so *courte* and *bonne* have their e.
+Quelle émission regardes-tu ? = Which show are you watching? = *quelle* has two l’s for a feminine word. *regardes-tu* is *tu regardes* turned around.
+Il n’y a pas d’émission ce soir. = There’s no show tonight. = The vowel in *émission* squeezes *de* into *d’*, just like in *pas d’oie*.
+L’émission est plus drôle que le livre. = The show is funnier than the book. = *plus drôle que*: *drôle* ends in e, so it fits *émission* and *livre*.
+Je pense que l’émission est trop longue. = I think the show is too long. = *trop longue* is too long. *longue* has its e for *émission*.
+Je *regarde* l’émission à la télé. = I watch the show on TV. = *regarder* means watch and look at. *à la télé* is on TV: French says at the TV.
+Hier soir, Léa *a regardé* une émission sur les oies. = Last night, Léa watched a show about geese. = *hier soir* is last night. And *sur* means about here, as with *un livre sur les oies*.
+Demain soir, nous *allons regarder* l’émission ensemble. = Tomorrow night, we’re going to watch the show together. = *demain soir* is tomorrow evening. After *allons regarder*, *ensemble* closes the sentence.
+@clue Dans l’émission, il y a une oie sur une horloge. = In the show, there’s a goose on a clock. = In the show, there’s a goose under a clock. = In the show, there’s no goose. = *sur* is on. A goose on a clock: don’t give Gaston ideas! = One letter changes the place: *sous* is under. Which one do you see? = A no would be *il n’y a pas d’oie*. Look for *pas*.
+@word vaisselle | la | f | dishes | laver | to wash | Dishes in the singular | Vaisselle means all the dishes together, and it is singular: you almost always see it as la vaisselle. Say veh-sell. Picture a vase full of plates. | -
+La vaisselle est dans la cuisine. = The dishes are in the kitchen. = *vaisselle* is singular, so French says *est*, not *sont*. English counts many dishes. French sees one pile.
+Qui fait la vaisselle ce soir ? = Who is doing the dishes tonight? = *faire la vaisselle* is to do the dishes. After *qui*, the verb takes the he or she form: *fait*.
+Max ne fait pas la vaisselle. = Max doesn’t do the dishes. = *ne … pas* wraps *fait*, and *la vaisselle* keeps its *la*. Max is a dog, so he is excused.
+La vaisselle est moins difficile que les maths. = The dishes are easier than math. = *moins difficile que*: *difficile* never changes. *les maths* is plural, but nothing else moves.
+Je pense que la vaisselle est difficile le soir. = I think the dishes are hard in the evening. = *le soir* is every evening, with no word for in. *difficile* ends in e, so it fits *vaisselle*.
+Mon père *lave* la vaisselle après le souper. = My father washes the dishes after supper. = *lave* for *mon père*. *après le souper* is after supper: in Canada, the evening meal.
+Hier soir, j’*ai lavé* la vaisselle avec Léa. = Last night, I washed the dishes with Léa. = *je* becomes *j’* before *ai*. *lavé* sounds just like *laver*, so look at the ending.
+Ce soir, Sam *va laver* la vaisselle. = Tonight, Sam is going to wash the dishes. = *va* plus the whole verb. Somebody lost a bet, I think.
+@clue Gaston n’a pas lavé la vaisselle. = Gaston didn’t wash the dishes. = Gaston washed the dishes. = Gaston is going to wash the dishes. = *n’a pas lavé*: *ne … pas* wraps the helper. Gaston is not the kitchen type. = Look for *n’* and *pas*. They turn it into a no. = Going to needs *va laver*. This one has *a* and the done form.
+@word message | un | m | message | envoyer | to send | Mess-ahzh | message looks like English, but the end is a soft zh: mess-ahzh. Picture a message in a messy bottle. | a message
+Le message est court, mais drôle. = The message is short, but funny. = *court* has no e for a masculine word. *drôle* already has one.
+Est-ce que ton message est pour Sam ? = Is your message for Sam? = *pour Sam* is for Sam. After *pour*, a name stays a name.
+Je n’ai pas de message de Léa. = I have no message from Léa. = *de Léa* is from Léa: *de* can mean from. And *un message* turns into *de message* after *pas*.
+Mon message est plus long que ton message. = My message is longer than your message. = *plus long que*: *long* has no e, because *message* is masculine.
+Je pense que ton message est très sympa. = I think your message is very nice. = *très* goes before the describing word. *sympa* never changes.
+Léa *envoie* un message à Zoé. = Léa sends a message to Zoé. = *envoyer* changes its y to i in *envoie*. To someone is *à*: *à Zoé*.
+Hier, Sam *a envoyé* un message à Gaston. = Yesterday, Sam sent a message to Gaston. = The y comes back in *envoyé*, after the helper *a*.
+Ce soir, nous *allons envoyer* un message à Léa. = Tonight, we’re going to send a message to Léa. = *allons* plus the whole verb *envoyer*, with its y.
+@clue Zoé a envoyé un message à Léa. = Zoé sent a message to Léa. = Zoé got a message from Léa. = Zoé is going to send a message to Léa. = *a envoyé* is sent, and *à Léa* is to Léa. Zoé is the sender. = Got would be *a reçu*. Who writes, and who receives? = Going to would be *va envoyer*. Which helper is here?
+@word histoire | une | f | story, history | raconter | to tell (a story) | Story and history | One word for both: histoire is a story, and also the school subject history. The h is silent. Say ees-twahr. | a story
+L’histoire est longue, mais belle. = The story is long, but beautiful. = The silent h makes *la* shrink to *l’*. It’s still feminine, so *longue* and *belle*.
+As-tu une bonne histoire ? = Do you have a good story? = *une histoire* links the n: ew-nees-twahr. And *bonne* sits before the noun.
+L’histoire de Sam n’est pas drôle. = Sam’s story isn’t funny. = *ne* shrinks to *n’* before *est*. And *de Sam* tells whose story it is.
+L’histoire de Léa est plus longue que l’histoire de Sam. = Léa’s story is longer than Sam’s story. = *plus longue que*: the e is for *histoire*. French repeats the noun after *que*.
+Je pense que l’histoire est vraie. = I think the story is true. = *vrai* is true. It takes an e for *histoire*, but you can’t hear it.
+Mon frère *raconte* une histoire à Zoé. = My brother tells a story to Zoé. = *raconter* is to tell a story. The story comes first, then *à* and the person.
+Hier soir, j’*ai raconté* une histoire à Max. = Last night, I told a story to Max. = *je* becomes *j’* before *ai*. The done form *raconté* sounds like the whole verb.
+Ce soir, ma mère *va raconter* une histoire. = Tonight, my mother is going to tell a story. = *va* plus the whole verb. After *raconter*, the story follows directly: no *de*.
+@clue Sam a raconté une histoire sur une oie. = Sam told a story about a goose. = Sam is going to tell a story about a goose. = Sam read a book about a goose. = *a raconté* is told, and *sur une oie* is about a goose. = Going to would be *va raconter*. Which helper do you see? = Read would be *a lu*. Which verb comes after *a*?
+@word nuit | une | f | night | dormir | to sleep | A nwee night | nuit sounds like nwee, with no t at the end. Picture a sleepy owl saying nwee in the dark. | a night
+La nuit est longue en hiver. = The night is long in winter. = *longue* has an e for *nuit*. And *en hiver* is in winter, with no article.
+Où dort Gaston la nuit ? = Where does Gaston sleep at night? = *la nuit* is at night, with no word for at. It works just like *le matin* and *le soir*.
+Je ne dors pas bien la nuit. = I don’t sleep well at night. = *ne … pas* wraps *dors*. *bien* means well, and it comes after the verb.
+La nuit est plus calme que le jour. = The night is quieter than the day. = *plus calme que le jour*: *nuit* and *jour* are opposites. *calme* never changes.
+Je pense que la nuit est trop courte. = I think the night is too short. = *trop courte* is too short. *courte* has an e for *nuit*, so you hear the t.
+Chaque nuit, mon chien *dort* dans ma chambre. = Every night, my dog sleeps in my bedroom. = *dort* is the he or she form. *chaque* is each, and it never changes.
+Hier soir, Zoé *a dormi* chez moi. = Last night, Zoé slept at my house. = *dormir* drops its r to become *dormi*. *chez moi* is at my place.
+Ce soir, je *vais dormir* tôt. = Tonight, I’m going to sleep early. = *vais* plus the whole verb *dormir*. *tôt* is early, the opposite of *tard*.
+@clue La nuit, Gaston dort dans la classe de Léa. = At night, Gaston sleeps in Léa’s classroom. = At night, Gaston sleeps in Léa’s bed. = At night, Gaston doesn’t sleep in Léa’s classroom. = *la nuit* is at night, and *dort dans la classe* is sleeps in the classroom. = *lit* is bed. Which place do you see after *dans*? = A no needs *ne* and *pas* around *dort*. Do you see them?
+@talk
+Qu’est-ce que tu regardes le soir ? = What do you watch in the evening? = *qu’est-ce que* plus a normal sentence. *le soir* means every evening. = Je regarde une émission avec ma famille. = I watch a show with my family. = Copy *je regarde* and say what and with whom. = je regarde … avec …
+Qui lave la vaisselle chez toi ? = Who washes the dishes at your house? = After *qui*, the verb takes the he or she form: *lave*. *chez toi* is at your place. = Ma mère lave la vaisselle. = My mother washes the dishes. = Swap *ma mère* for anyone, or say *je lave*. = ma mère lave … · je lave …
+Envoies-tu des messages à tes amis ? = Do you send messages to your friends? = *tu envoies* turned around. *à tes amis* is to your friends: *tes*, because it’s plural. = Oui, j’envoie un message à Léa. = Yes, I send a message to Léa. = Keep *j’envoie* and name a friend after *à*. = oui, j’envoie … à … · non, je n’envoie pas …
+Rêves-tu de Gaston la nuit ? = Do you dream of Gaston at night? = *rêves-tu* is *tu rêves* turned around. *de* stays *de* before a name. = Oui, je rêve de Gaston la nuit. = Yes, I dream of Gaston at night. = Copy the question and swap *tu* for *je*. = oui, je rêve de … · non, je ne rêve pas …
+@model
+Solid = Le soir, je regarde une émission avec ma famille. Après le souper, mon père lave la vaisselle. Hier, j’ai envoyé un message à Léa. Ce soir, ma mère va raconter une histoire. La nuit, je rêve de Gaston. = In the evening, I watch a show with my family. After supper, my father washes the dishes. Yesterday, I sent a message to Léa. Tonight, my mother is going to tell a story. At night, I dream of Gaston.
+@gap
+Mon père ___ la vaisselle. = lave / laver / lavé = After *mon père*, the verb takes the he or she form: *lave*. = *laver* is the whole verb. It needs an ending after a person. = *lavé* is the done form. It needs a helper like *a* in front.
+Hier soir, Sam ___ un message. = a envoyé / envoie / va envoyer = *Hier soir* is finished: helper *a* plus *envoyé*. = *envoie* is sends, now. *Hier soir* says it’s over. = *va envoyer* is a plan. Last night is behind us.
+Je rêve ___ Gaston. = de / dans / pour = *rêver de* is to dream of. = *dans Gaston* would be inside Gaston! = *pour Gaston* is for Gaston. You dream of someone, not for them.
+L’histoire est ___. = longue / long / longues = *histoire* is feminine and single: *longue*. = *long* is for masculine words, like *livre*. = *longues* is for more than one. Here there’s just one story.
+@lie
+Je regarde la émission. = Je regarde l’émission. = Je regarde la piscine. = *la* shrinks to *l’* before the vowel sound of *émission*. = This one is true French: *l’émission*. = This one is true French: *piscine* starts with a consonant, so *la* stays whole.
+Hier, Léa a envoie un message. = Hier, Léa a envoyé un message. = Léa envoie un message à Zoé. = After the helper *a*, you need the done form *envoyé*. = This one is true French: *a* plus *envoyé*. = This one is true French: *envoie* for *Léa*, in the present.
+Ma nuit est long. = La nuit est longue. = Le message est long. = *nuit* is feminine, so *long* needs its ending: *longue*. = This one is true French: *longue* matches *nuit*. = This one is true French: *message* is masculine, so *long* has no e.
+@lex
+laver | verb | to wash | Think lavatory. Use it for dishes, cars and clothes. | lave:wash lavé:washed laver:to_wash | Je lave mon chien. = I wash my dog. ; Il a lavé la porte. = He washed the door.
+envoyer | verb | to send | The y turns into i before a silent e: j’envoie. It comes back in envoyé. | envoie:send envoies:send envoyé:sent envoyer:to_send | J’envoie un billet. = I send a ticket. ; Il a envoyé une plume. = He sent a feather.
+raconter | verb | to tell (a story) | Use it for a story or for what happened. | raconte:tell raconté:told raconter:to_tell | Je raconte une histoire. = I tell a story. ; Léa a raconté le match. = Léa told us about the game.
+rêver | verb | to dream | Use rêver de to dream of. The hat marks a lost s, like in fenêtre. | rêve:dream rêves:dream rêver:to_dream | Je rêve de Gaston. = I dream of Gaston. ; Zoé rêve d’une plume. = Zoé dreams of a feather.
+bien | adverb | well | It goes after the verb: je dors bien. | bien | Je dors bien. = I sleep well. ; Tu joues bien. = You play well.
+vrai | adjective | true | Feminine: vraie, which sounds the same. | vrai vraie:true | C’est vrai ! = It’s true! ; une vraie plume = a real feather
+télé | noun, f | TV | Short for télévision. Say à la télé for on TV. | télé | Je regarde la télé. = I watch TV. ; une émission à la télé = a show on TV
+chaque | adjective | each, every | It never changes, and it goes with a single noun. | chaque | chaque jour = every day ; chaque soir = every evening

@@ -1,0 +1,87 @@
+@title The golden feather is gone
+@intro A shop window is empty and the golden feather has vanished. Walk through town with Léa and Zoé and look for clues.
+@prompt Describe your street to the inspector: what is on it, where you walked yesterday, and where you are going tomorrow.
+@end La plume d’or a disparu du magasin ! = The golden feather disappeared from the shop! = *du magasin* is *de* plus *le* melted together. *a disparu* is the snapshot of *disparaître*, Gaston’s favourite verb.
+@after The inspector writes “goose” in his notebook and underlines it three times.
+@next which way did the feather go? Léa needs a map.
+@pins 66,322 92,100 322,76 207,206 326,280
+@word rue | une | f | street | traverser | to cross | A roo on the street | Picture a kangaroo hopping down the street. Say rew, with round lips like a kiss, not roo. | a street
+La rue est longue et calme. = The street is long and quiet. = *longue* gets an e and the g wakes up, because *rue* is feminine. *calme* stays the same.
+Est-ce que la rue est fermée ? = Is the street closed? = *est-ce que* plus a normal sentence makes a question. *fermée* has an e for *rue*.
+Il n’y a pas de voiture dans la rue. = There’s no car in the street. = *une voiture* becomes *de voiture* after *pas*. A very quiet street.
+La rue est moins calme que le jardin. = The street is less quiet than the garden. = *moins … que* is the opposite of *plus … que*. The garden wins.
+Je trouve que la rue est belle sous la neige. = I think the street is beautiful under the snow. = *belle* with ll, because *rue* is feminine, like *une belle maison*.
+Je *traverse* la rue avec mon frère. = I cross the street with my brother. = *traverser* already means to cross, so there’s no little word for over or across.
+Hier, Gaston *a traversé* la rue à midi. = Yesterday, Gaston crossed the street at noon. = Helper *a* plus *traversé*. *traversé* and *traverser* sound the same: both end in ay.
+Zoé *va traverser* la rue avec Gaston. = Zoé is going to cross the street with Gaston. = *va* for Zoé, then the whole *traverser*. Hold on to that goose!
+@clue Une oie a traversé la rue. = A goose crossed the street. = A goose is going to cross the street. = A goose is looking for the street. = *a traversé* is over: the goose is already on the other side. And *une oie* is just any goose, for now. = Going to would need *va*. Look at the little word before *traversé*. = Looking for is *cherche*. The verb in this sentence is *traversé*.
+@word magasin | un | m | shop, store | entrer | to go in, to enter | Magazines for sale | Picture a shop full of magazines. Say mah-gah-zan, through your nose at the end. | a shop
+Le magasin est ouvert le lundi. = The shop is open on Mondays. = *ouvert* has no e: *magasin* is masculine. *le lundi* means every Monday.
+À quelle heure ouvre le magasin ? = What time does the shop open? = *à quelle heure* is at what time. The verb comes before the shop, and there’s no word for does.
+Il n’y a pas de plume d’or dans le magasin. = There’s no golden feather in the shop. = *une plume* becomes *de plume*. The *d’or* is a different *de*: of gold.
+Le magasin est plus grand que la maison. = The shop is bigger than the house. = *grand* has no e for *magasin*. The little word *plus* and *que* wrap around it.
+Je trouve que ce magasin est très cher. = I think this shop is very expensive. = *ce* before a masculine word like *magasin*. *très* makes *cher* stronger.
+Léa *entre* dans le magasin. = Léa goes into the shop. = *entrer dans* a place. English can say enter the shop, but French keeps *dans*.
+Hier, Sam *est entré* dans le magasin. = Yesterday, Sam went into the shop. = Sam is a boy, so no extra e: *est entré*. For Léa, it would be *est entrée*.
+Nous *allons entrer* dans le magasin. = We’re going to go into the shop. = *allons* plus the whole verb. Only the helper changes with *nous*.
+@clue La porte du magasin est ouverte. = The shop door is open. = The shop door is closed. = The shop has no door. = *ouverte* has an e because *porte* is feminine. An open door: somebody got in. = Closed would be *fermée*. Look at the describing word after *est*. = No door would be *pas de porte*. There’s no *ne … pas* here.
+@word parc | un | m | park | marcher | to walk | Park with a c | It’s park with a c instead of a k. Picture a big letter c on the gate. The r comes from your throat. | a park
+Le parc est grand et vert. = The park is big and green. = No extra e on *grand* or *vert*: *parc* is masculine.
+Quand vas-tu au parc ? = When are you going to the park? = *vas-tu* is *tu vas* turned around. *au* is *à* plus *le*.
+Gaston n’est pas dans le parc. = Gaston isn’t in the park. = *n’est pas*: the sandwich around *est*. So where is he?
+Le parc est plus grand que la place. = The park is bigger than the square. = Same pattern as before: *plus grand que*. No e, because *parc* is masculine.
+Je pense que le parc est parfait pour jouer. = I think the park is perfect for playing. = *pour* plus a whole verb gives the reason: *pour jouer*. *parfait* has no e.
+Nous *marchons* dans le parc. = We walk in the park. = *nous* ends in -ons, and the letters ch sound like sh: mar-shohn.
+Hier, Léa *a marché* avec Zoé dans le parc. = Yesterday, Léa walked with Zoé in the park. = Helper *a* plus *marché*. There’s no need for *à pied*: *marcher* already means on foot.
+Après l’école, je *vais marcher* dans le parc. = After school, I’m going to walk in the park. = *vais* plus the whole *marcher*. *après l’école* sets the time.
+@clue Il y a des plumes dans le parc. = There are feathers in the park. = There are no feathers in the park. = There’s a goose in the park. = *des plumes*: more than one. So Gaston walked, or flew, through here. = No feathers would be *pas de plumes*. This sentence has no *ne … pas*. = A goose is *une oie*. What is lying on the ground here?
+@word pont | un | m | bridge | passer | to pass, to go by | A pony on the bridge | Picture a pony trotting over a bridge. Say pohn, through your nose, and leave out the t. | a bridge
+Le pont est vieux et long. = The bridge is old and long. = *vieux* is the masculine form, for *pont*. The feminine is *vieille*.
+Est-ce que le pont est loin d’ici ? = Is the bridge far from here? = *loin d’ici* is far from here. *de* shrinks to *d’* before *ici*.
+L’autobus ne passe pas sur le pont. = The bus doesn’t go over the bridge. = *ne … pas* around *passe*. Here *ne* stays whole, because *passe* starts with p.
+Le pont est plus long que la rue. = The bridge is longer than the street. = *long* has no e for *pont*. The g stays silent.
+Je trouve que le pont est beau le soir. = I think the bridge is beautiful in the evening. = *le soir* means in the evening, like *le matin*. *beau* is for masculine words.
+Le chien *passe* sous le pont. = The dog goes under the bridge. = *passer* is to go by, and *sous* is under. One dog, so the verb ends in a silent e.
+Hier, Zoé *est passée* sur le pont avec Gaston. = Yesterday, Zoé went over the bridge with Gaston. = Here *passer* is a coming-and-going verb, so the helper is *est*. Zoé is a girl: *passée*.
+Nous *allons passer* sur le pont à pied. = We’re going to go over the bridge on foot. = *allons* plus the whole *passer*. *à pied* is still one foot, even for two legs.
+@clue Gaston est passé sur le pont. = Gaston went over the bridge. = Gaston is going to go over the bridge. = Gaston went under the bridge. = *est passé*: the helper is *est*, and Gaston is a he, so no extra e. = Going to would be *va passer*. Look at the helper: *est*, not *va*. = Under is *sous*. This sentence says *sur*, with an r.
+@word place | une | f | square, town square | visiter | to visit | A place with a fountain | French uses place for a town square, and also for a seat on a bus. Say plahss. | a square
+La place est grande et belle. = The square is big and beautiful. = Two describing words, and both take the feminine form because *place* is feminine.
+Est-ce que la place est près de l’école ? = Is the square near the school? = *près de* is near. *l’école* is *la école* squeezed together before a vowel.
+Il n’y a pas d’élève sur la place. = There’s no student in the square. = *un élève* loses its *un*, and *de* shrinks to *d’* before the vowel.
+La place est moins calme que le parc. = The square is less quiet than the park. = *moins* instead of *plus* turns it around. People are busier there than in the park.
+Je pense que la place est sympa avec des amis. = I think the square is fun with friends. = *avec des amis* is with some friends. *sympa* never changes.
+Nous *visitons* la place avec l’inspecteur. = We’re visiting the square with the inspector. = *visiter* is for places, not people. *nous* ends in -ons.
+Hier, Léa *a visité* la place avec son amie. = Yesterday, Léa visited the square with her friend. = *son amie*: *son*, not *sa*, because *amie* starts with a vowel sound.
+Demain, ma famille *va visiter* la place. = Tomorrow, my family is going to visit the square. = *ma famille* is one group, so *va*, not *vont*.
+@clue La place est devant le magasin. = The square is in front of the shop. = The square is next to the park. = The square is inside the shop. = *devant* is in front of. The feather vanished where everybody could see. = Next to the park would need the word *parc*. Look at the last word of the sentence. = Inside is *dans*. *devant* is another place: outside, in front.
+@talk
+Comment est ta rue ? = What’s your street like? = *comment est* asks for a description. = Ma rue est petite et calme. = My street is small and quiet. = *petite* has an e for *rue*, and *calme* never changes. = ma rue est …
+Qu’est-ce que tu as vu dans le parc ? = What did you see in the park? = After *qu’est-ce que*, the order is normal: *tu as vu*. = Hier, j’ai vu un chien dans le parc. = Yesterday, I saw a dog in the park. = Say it with *j’ai vu* and a thing with *un* or *une*. = j’ai vu … · je n’ai pas vu …
+Est-ce que tu marches à l’école ? = Do you walk to school? = *marches* with *tu* sounds just like *marche*. = Oui, je marche à l’école avec mon frère. = Yes, I walk to school with my brother. = *avec* plus a person, and no word for to after *marche*. = oui, je marche … · non, je prends …
+Où vas-tu après l’école ? = Where are you going after school? = *vas-tu* turned around, and *où* in front. = Après l’école, je vais au parc. = After school, I go to the park. = *je vais au parc*: *à* plus *le* melts into *au*. = je vais au … · je vais à la …
+@model
+Solid = Ma rue est calme, mais le parc est plus grand. Hier, j’ai marché dans le parc avec mon chien. Je trouve que la place est sympa le soir. Demain, nous allons visiter le magasin de ma mère. = My street is quiet, but the park is bigger. Yesterday, I walked in the park with my dog. I think the square is fun in the evening. Tomorrow, we’re going to visit my mother’s shop.
+@gap
+Hier, Zoé ___ sur le pont. = est passée / a passé / passe = *passer* here is a coming-and-going verb: helper *est*, and an extra e for Zoé. = *a passé* uses the wrong helper. For going over a bridge it needs *est*. = *passe* is now. *Hier* needs the past.
+Il n’y a pas ___ autobus dans la rue. = d’ / de / des = After *pas*, *un* goes away and *de* shrinks to *d’* before a vowel. = *de* is almost there, but it has to shrink before a vowel sound. = *des* doesn’t stay after *pas*. It becomes *de*, or *d’*.
+Nous ___ dans le parc. = marchons / marche / marcher = *nous* takes the ending -ons: *marchons*. = *marche* is for je, il or elle. *nous* needs more. = *marcher* is the whole verb. After *nous* it needs an ending.
+Léa entre ___ le magasin. = dans / sur / à = *entrer dans* a place. = *sur* is on. You can’t go on a shop. = *à le* never stays like that. It would become *au*, and *entrer* prefers *dans*.
+@lie
+Nous marche dans le parc. = Nous marchons dans le parc. = Mon père marche dans la rue. = With *nous*, the verb needs -ons: *marchons*. = This one is true French: *nous* plus *marchons*. = This one is true French: *marche* goes with *mon père*.
+Hier, Léa a entrée dans le magasin. = Hier, Léa est entrée dans le magasin. = Léa va entrer dans le magasin. = *entrer* takes *est*, not *a*, and Léa needs the extra e. = This one is true French: *est entrée* matches Léa. = This one is true French: *va* plus the whole verb.
+La parc est grand. = Le parc est grand. = La place est grande. = *parc* is masculine, so it’s *le parc*. = This one is true French: *le parc* and *grand* match. = This one is true French: *la place* and *grande* match.
+@lex
+traverser | verb | to cross | Think traverse: to go across. French has no extra word for across: je traverse la rue. | traverse:cross, crosses traversé:crossed traverser:to_cross | Je traverse la rue. = I’m crossing the street. ; Il a traversé le pont. = He crossed the bridge.
+marcher | verb | to walk | Think march: feet moving one after the other. The ch sounds like sh. | marche:walk, walks marches:walk marchons:walk marché:walked marcher:to_walk | Je marche avec Léa. = I’m walking with Léa. ; Il a marché dans la neige. = He walked in the snow.
+passer | verb | to pass, to go by | Buses, people and days all pass by. When it means to go by or over, the past uses être: je suis passé. | passe:pass, passes passé:gone_by passée:gone_by passer:to_pass | L’autobus passe ici. = The bus goes by here. ; Elle est passée devant l’école. = She went past the school.
+visiter | verb | to visit | Only for places, not for people: visiter la place. | visite:visit, visits visitons:visit visité:visited visiter:to_visit | Je visite le magasin. = I’m visiting the shop. ; Nous avons visité le parc. = We visited the park.
+or | noun, m | gold | une plume d’or is a feather of gold, so a golden feather. | or d’or:of_gold | une plume d’or = a golden feather ; une porte d’or = a golden door
+inspecteur | noun, m | inspector | Same as English, with ur at the end. Say ahn-spek-tur, with the first part through your nose. | inspecteur | L’inspecteur est ici. = The inspector is here. ; un inspecteur sympa = a nice inspector
+voiture | noun, f | car | Also a train car. Say vwah-tewr. | voiture voitures | une voiture rouge = a red car ; Il y a une voiture ici. = There’s a car here.
+loin | adverb | far | Say lwan through your nose. The opposite of près. Use loin de: loin d’ici is far from here. | loin | Le parc est loin. = The park is far. ; loin de l’école = far from school
+vieux | adjective | old | The x is silent. The feminine is vieille. | vieux vieille:old | un vieux pont = an old bridge ; une vieille maison = an old house
+vert | adjective | green | Feminine is verte, and then you hear the t. | vert verte:green | un parc vert = a green park ; une porte verte = a green door
+@add
+long | longue:long
+entrer | entré:gone_in
