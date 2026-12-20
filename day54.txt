@@ -1,0 +1,100 @@
+@title Who is the customer?
+@intro It is the last evening in Québec City, and the café is full. The customer’s order gets stranger: a hundred glasses, a hundred plates, and a very odd way to pay. Learn to order politely, and unmask the customer.
+@prompt Write a dialogue at a café: order something politely with je voudrais and s’il vous plaît, ask for the bill, and say if you leave a tip.
+@end Le client paie avec du pain et laisse une plume : c’est Gaston ! = The customer pays with bread and leaves a feather: it’s Gaston! = *c’est* plus a name tells who someone is. *paie* sounds like peh. Only a goose pays in bread.
+@after Gaston bows, then asks if the café takes bread as a deposit for the next hundred orders.
+@next why does Gaston need a hundred crêpes? Time for the weekly test.
+@pins 70,170 190,264 330,172 90,334 352,392
+@tool Want, and polite ordering = *vouloir* means to want, and it changes in every person: *je veux*, *tu veux*, *il veut*, *nous voulons*, *vous voulez*, *ils veulent*. But *je veux* sounds blunt in a café. To order, say *je voudrais* (I would like) and finish with *s’il vous plaît*, which means please. They make a polite pair.
+Je voudrais une crêpe, s’il vous plaît. = I would like a crêpe, please. = *je voudrais* is the polite way to ask. *s’il vous plaît* literally says if it pleases you.
+Tu veux du sirop ? = Do you want some syrup? = *tu veux* is for a friend. The x is silent.
+Il veut payer. = He wants to pay. = *veut* sounds just like *veux*. After *vouloir*, the next verb stays whole: *payer*.
+Nous voulons une table. = We want a table. = *voulons* goes with *nous*. The stem has an ou here.
+Vous voulez un menu ? = Do you want a menu? = *voulez* is *vous* with *vouloir*. It ends in -ez, like *vous allez*.
+Elles veulent des crêpes. = They want some crêpes. = *veulent* sounds like *veut*: the -ent is silent. Another stem change, with eu.
+@word verre | un | m | glass | vouloir | to want | Verre, like vair | A verre is a glass you drink from. Say vair, with a throaty r, and let the final e stay silent. | a glass
+Le verre est petit et très léger. = The glass is small and very light. = *petit* and *léger* take no e, because *verre* is masculine.
+Est-ce que le verre est sur la table ? = Is the glass on the table? = *sur la table* is on the table. *est-ce que* starts the question.
+Il n’y a pas de verre dans le sac. = There’s no glass in the bag. = *un verre* turns into *de verre* after *pas*.
+Le verre est moins lourd que la bouteille. = The glass is lighter than the bottle. = *moins lourd que* is less heavy than. *lourd* has a silent d.
+Je pense que le verre d’eau est parfait après la soupe. = I think a glass of water is perfect after the soup. = *verre d’eau* is a glass of water, with *de* squeezed before *eau*.
+Zoé *veut* un verre de lait. = Zoé wants a glass of milk. = *veut* is *elle* with *vouloir*. It sounds like vuh, and the t is silent.
+Hier soir, Zoé *a voulu* boire un verre de lait. = Last night, Zoé wanted to drink a glass of milk. = *a voulu*: helper plus *voulu*. The next verb, *boire*, stays whole.
+Quand j’étais petit, je *voulais* toujours un verre de lait. = When I was little, I always used to want a glass of milk. = *toujours* shows the habit, so *voulais*. The ending sounds like eh.
+Après le match, tout le monde *voudra* un verre d’eau. = After the game, everyone will want a glass of water. = *tout le monde* takes a single verb, like *il*. *voudra* is the future.
+@clue Le client veut cent verres d’eau. = The customer wants a hundred glasses of water. = The customer wants a hundred glasses of milk. = The customer wants eighty glasses of water. = *cent verres* is a hundred glasses. That is a very thirsty crowd. = *lait* is milk. Look at what is in the glasses. = *quatre-vingts* is eighty. Check the number.
+@word assiette | une | f | plate | apporter | to bring | A plate with a double t | Assiette is a plate. Say a-syet, with the ending like the end of fourchette. | a plate
+L’assiette est blanche et petite. = The plate is white and small. = *blanche* and *petite* take an e, because *assiette* is feminine. *l’* hides the gender.
+Est-ce que l’assiette est propre ? = Is the plate clean? = *propre* ends in e for both genders. *l’assiette* is feminine anyway.
+Il n’y a pas d’assiette sur la table. = There’s no plate on the table. = *une assiette* turns into *d’assiette* after *pas*, with *d’* before the vowel.
+L’assiette est plus grande que le verre. = The plate is bigger than the glass. = *grande* has an e for feminine *assiette*. *que le* stays two words.
+Je pense que l’assiette de Zoé est très jolie. = I think Zoé’s plate is very pretty. = *jolie* takes an e for feminine *assiette*. *de Zoé* is Zoé’s.
+La serveuse *apporte* une assiette à Roy. = The waitress is bringing a plate to Roy. = *serveuse* is the feminine of *serveur*. *apporte* is the *elle* form, with a silent final e.
+Hier soir, vous *avez apporté* les assiettes au café. = Last night, you brought the plates to the café. = *avez apporté*: with *vous*, the helper is *avez*. *apporté* ends in ay.
+Chaque soir, mon père *apportait* les assiettes à la table. = Every evening, my father used to bring the plates to the table. = *chaque soir* shows a habit, so *apportait*. The ending is eh.
+Samedi, j’*apporterai* des assiettes à la fête. = On Saturday, I’ll bring some plates to the party. = *apporterai* is *je* with *apporter* in the future. The ending -ai sounds like ay.
+@clue Le client veut cent petites assiettes. = The customer wants a hundred little plates. = The customer wants a hundred big plates. = The customer wants ten little plates. = *petites assiettes* are little plates. A hundred tiny plates is odd for people. = *grandes* is big. Look at the size word. = *dix* is ten. Check the number.
+@word addition | une | f | bill, check | payer | to pay | Addition, but not math | In a café, the addition is the bill, though it also means adding numbers. Say a-dee-syohn. | a bill
+L’addition est longue et très chère. = The bill is long and very expensive. = *longue* and *chère* take an e, because *addition* is feminine.
+Est-ce que l’addition est déjà sur la table ? = Is the bill already on the table? = *déjà* is already. *l’addition* is feminine, though *l’* hides it.
+Il n’y a pas d’addition pour Zoé. = There’s no bill for Zoé. = *une addition* turns into *d’addition* after *pas*, with *d’* before the vowel. Zoé is six: somebody else pays.
+L’addition est plus longue que le menu. = The bill is longer than the menu. = *longue* has an e for feminine *addition*, and now the g is heard.
+Je trouve que l’addition est trop chère. = I think the bill is too expensive. = *trop* is too much. *chère* has an e for feminine *addition*.
+Roy *paie* l’addition au serveur. = Roy is paying the bill to the server. = *paie* is *il* with *payer*. It sounds like peh, and the final e is silent.
+Hier, nous *avons payé* l’addition avec trente dollars. = Yesterday, we paid the bill with thirty dollars. = *avons payé*: helper *avons* with *nous*. *payé* sounds like pay-yay.
+Chaque samedi, mon père *payait* l’addition. = Every Saturday, my father used to pay the bill. = *chaque samedi* shows a habit, so *payait*. The ending is eh.
+Demain, Roy *paiera* l’addition de tout le monde. = Tomorrow, Roy will pay everyone’s bill. = *paiera* is *il* with *payer* in the future. *de tout le monde* is everyone’s.
+@clue Le client paie l’addition avec du pain. = The customer pays the bill with bread. = The customer pays the bill with money. = The server pays the bill with bread. = *avec du pain* is with bread. Nobody pays a bill with bread! = *argent* is money, but there is no money here. Look at the last word. = Check who pays. The customer or the server?
+@word dessert | un | m | dessert | commander | to order | Dessert, double s | Dessert has two s in the middle, but you say it as if it had one. Say day-sair. | a dessert
+Le dessert est chaud et délicieux. = The dessert is warm and delicious. = *chaud* and *délicieux* take no e, because *dessert* is masculine.
+Est-ce que vous avez un dessert ? = Do you have a dessert? = *vous avez* is *vous* with *avoir*. It works for one server or for several.
+Zoé ne veut pas de dessert ce soir. = Zoé doesn’t want any dessert tonight. = *un dessert* turns into *de dessert* after *pas*. *veut* has a silent t.
+Le dessert est plus cher que la soupe. = The dessert is more expensive than the soup. = *plus cher que* compares the prices. *cher* has no e, since *dessert* is masculine.
+Je trouve que le dessert est parfait après la soupe. = I think the dessert is perfect after the soup. = *parfait* has no e, because *dessert* is masculine. *après* is after.
+Sam *commande* un dessert pour Zoé. = Sam is ordering a dessert for Zoé. = *commande* is the *il* form of *commander*, and it looks like *commande*, the noun.
+Hier soir, vous *avez commandé* un dessert au café. = Last night, you ordered a dessert at the café. = *avez commandé*: *avez* goes with *vous*. *commandé* ends in ay.
+Avant, nous *commandions* toujours un dessert. = Before, we always used to order a dessert. = *commandions* has the *nous* ending -ions. *toujours* shows the habit.
+Bientôt, je *commanderai* une crêpe comme dessert. = Soon, I’ll order a crêpe for dessert. = *commanderai* is *je* with *commander* in the future. *comme dessert* is for dessert.
+@clue Le client commande du pain avec du sirop comme dessert. = The customer orders bread with syrup for dessert. = The customer orders fish with syrup for dessert. = The server orders bread with syrup for dessert. = *du pain avec du sirop*: bread with syrup. A most unusual dessert. = *poisson* is fish. Look at the food. = Check who orders. The customer or the server?
+@word pourboire | un | m | tip | laisser | to leave | A tip, for drinking | Pourboire is a tip. It literally says for drinking, because it was money for a drink. Say poor-bwahr. | a tip
+Le pourboire est petit aujourd’hui. = The tip is small today. = *petit* takes no e, since *pourboire* is masculine. Its last t is silent.
+Est-ce que le pourboire est pour le serveur ? = Is the tip for the server? = *pour le serveur* is for the server. *pour* hints at the tip’s name.
+Il n’y a pas de pourboire sur la table. = There’s no tip on the table. = After *pas*, *un pourboire* turns into *de pourboire*.
+Le pourboire est moins grand que l’addition. = The tip is smaller than the bill. = *moins grand que* is less big than. *moins* is the opposite of *plus*.
+Je pense que le pourboire est important pour le serveur. = I think the tip is important for the server. = *important* takes no e, because *pourboire* is masculine.
+Léa *laisse* un pourboire sur la table. = Léa leaves a tip on the table. = *laisse* is *elle* with *laisser*. It rhymes with the English word less.
+Hier, Sam *a laissé* un pourboire de cinq dollars. = Yesterday, Sam left a five-dollar tip. = *a laissé*: helper *a* plus *laissé*, which ends in ay.
+Chaque soir, mon père *laissait* un pourboire au serveur. = Every evening, my father used to leave a tip for the server. = *au serveur* is *à* plus *le*. *chaque soir* shows the habit.
+Demain, nous *laisserons* un grand pourboire. = Tomorrow, we’ll leave a big tip. = *laisserons* is *nous* with *laisser* in the future: whole verb plus -ons.
+@clue Le client laisse une plume comme pourboire. = The customer leaves a feather as a tip. = The customer leaves a letter as a tip. = The server leaves a feather as a tip. = *une plume* is a feather. A white feather again! = *lettre* is letter. Which word means feather? = Check who leaves it. The customer or the server?
+@talk
+Bonjour ! Vous voulez un dessert ? = Hello! Do you want a dessert? = The server says *vous* to a customer. *voulez* ends in -ez. = Oui, je voudrais une crêpe, s’il vous plaît. = Yes, I’d like a crêpe, please. = *je voudrais* is polite. *s’il vous plaît* means please. = je voudrais …, s’il vous plaît
+Qu’est-ce que tu veux comme dessert ? = What do you want for dessert? = *tu veux*: the x is silent. *comme dessert* is for dessert. = Je veux du pain avec du sirop. = I want bread with syrup. = *je veux* is fine with friends. = je veux … · je ne veux pas de …
+Vous avez l’addition, s’il vous plaît ? = Do you have the bill, please? = *s’il vous plaît* uses *vous* even for one server. It’s the polite please. = Voilà l’addition, merci. = Here’s the bill, thanks. = *voilà* hands over something, like *voici*. = voilà l’addition
+Est-ce que Zoé et Sam veulent un verre d’eau ? = Do Zoé and Sam want a glass of water? = *veulent* sounds like *veut*. = Oui, ils veulent un verre d’eau. = Yes, they want a glass of water. = *ils veulent*: the -ent is silent. = ils veulent · ils ne veulent pas
+@model
+Solid = Bonjour ! Je voudrais un verre d’eau tout de suite, s’il vous plaît. Hier, nous avons payé l’addition, et demain, vous laisserez un pourboire. = Hello! I would like a glass of water right away, please. Yesterday, we paid the bill, and tomorrow, you will leave a tip.
+@gap
+Nous ___ un dessert. = voulons / veux / veulent = *voulons* goes with *nous*. = *veux* goes with *je* and *tu*. = *veulent* goes with *ils* and *elles*.
+Vous ___ un verre d’eau ? = voulez / veulent / voulons = *voulez* is the *vous* form of *vouloir*. = *veulent* goes with *ils* and *elles*. = *voulons* goes with *nous*.
+Madame, un dessert, s’il ___ plaît. = vous / tu / je = To a grown-up, *s’il vous plaît* is the polite way to say please. = *tu* is for friends, and it doesn’t fit this fixed phrase. = *je* doesn’t fit here. The phrase is s’il *vous* plaît.
+Hier, Léa ___ l’addition. = a payé / paie / paiera = *Hier* is over, so helper *a* plus the done form. = *paie* is now. *Hier* needs the past. = *paiera* is later. *Hier* means yesterday.
+@lie
+Nous voulez un dessert. = Nous voulons un dessert. = Vous voulez un dessert. = *nous* goes with *voulons*, not *voulez*. = This one is true French: *nous voulons*. = This one is true French: *vous voulez*.
+Le assiette est blanche. = L’assiette est blanche. = Le verre est blanc. = *assiette* starts with a vowel, so the little word shrinks to *l’*: *l’assiette*. = This one is true French: *l’assiette* is feminine. = This one is true French: *le verre* is masculine.
+Zoé veulent un pourboire. = Zoé veut un pourboire. = Zoé et Sam veulent un pourboire. = One person, *Zoé*, takes *veut*. = This one is true French: *Zoé veut*. = This one is true French: two people take *veulent*.
+@lex
+apporter | verb | to bring | Say a-por-tay. You bring something to someone. | apporte:bring,_brings apporté:brought apportait:used_to_bring apporterai:will_bring apporter:to_bring | J’apporte le menu. = I’m bringing the menu. ; Il a apporté du pain. = He brought some bread.
+commander | verb | to order | Say ko-mahn-day. Think of command: you command your food. | commande:order,_orders commandé:ordered commandions:used_to_order commanderai:will_order commander:to_order | Je commande une crêpe. = I’m ordering a crêpe. ; Il a commandé un jus. = He ordered a juice.
+s’il vous plaît | phrase | please | Say seel voo play. It literally says if it pleases you. Use it with grown-ups and strangers, and with several people. | s’il_vous_plaît:please | Un jus, s’il vous plaît. = A juice, please. ; Voici l’addition, s’il vous plaît. = Here’s the bill, please.
+tout de suite | phrase | right away | Say too d’sweet. It means with nothing in between: immediately. | tout_de_suite:right_away | J’arrive tout de suite. = I’m coming right away. ; Il paie tout de suite. = He pays right away.
+voilà | word | there it is, here you go | Say vwa-la. Use it when you hand something over or point at it. It is a close cousin of voici. | voilà:there_it_is | Voilà le dessert. = Here’s the dessert. ; Voilà Roy ! = There’s Roy!
+serveuse | noun, f | waitress, server | Say sair-vuhz. It is the feminine of serveur. | serveuse:waitress | La serveuse est gentille. = The waitress is kind. ; Où est la serveuse ? = Where is the waitress?
+bientôt | adverb | soon | Say byan-toe. The hat on the o changes nothing. | bientôt:soon | À bientôt ! = See you soon! ; Le dessert arrive bientôt. = The dessert is coming soon.
+bouteille | noun, f | bottle | Say boo-tay, with a y sound at the end. | bouteille:bottle | La bouteille est vide. = The bottle is empty. ; Voici une bouteille d’eau. = Here’s a bottle of water.
+@add
+payer | paie:pay,_pays payé:paid payait:used_to_pay paiera:will_pay
+laisser | laisse:leave,_leaves laissé:left laissait:used_to_leave laisserons:will_leave laisserez:will_leave
+vouloir | veut:want,_wants voulons:want veulent:want voulu:wanted voulais:used_to_want voudra:will_want
+petit | petite:small petites:small
+grand | grandes:big

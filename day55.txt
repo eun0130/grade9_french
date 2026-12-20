@@ -1,0 +1,8 @@
+@title Who ordered a hundred crêpes?
+@intro Twenty rounds on everything from Days 51 to 54. Get 16 right and the café mystery is solved.
+@prompt Write about a winter trip to a café: who is with you, what you eat and drink, how much it costs, and what you will do tomorrow.
+@end Gaston a invité cent oies au café ! = Gaston invited a hundred geese to the café! = *a invité*: helper plus *invité*, which never changes. Snow geese really do stop near Québec City by the thousands on their long trips.
+@lex
+@add
+inviter | invité:invited
+oie | oies:geese

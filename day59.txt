@@ -1,0 +1,101 @@
+@title Who has no invitation?
+@intro It is Friday, almost six o’clock. Léa gives the orders that get the room ready for the surprise: close, switch off, move, take off, keep quiet. One person has no invitation, and Inspector Roy still hasn’t guessed who.
+@prompt Write instructions for a surprise party: what to close, switch off, move, and what to keep quiet about.
+@end Tout le monde a une invitation, sauf Roy ! = Everyone has an invitation, except Roy! = *tout le monde* takes a singular verb: *a*. *sauf* means except, and it comes before the name.
+@after Roy checks the guest list twice. He finds everyone, except himself.
+@next who is the party for? Time for the final test.
+@pins 100,36 230,86 205,262 320,336 80,296
+@tool Giving orders = To give an order, French uses the verb without the pronoun. *Ferme la porte !* is for one friend, and *Fermez la porte !* is for an adult or a group. *Fermons la porte !* means let’s close it. With *tu* and an -er verb, the final s disappears: *tu fermes* becomes *ferme*. To forbid something, wrap *ne … pas* around the order.
+Ferme la porte, Sam ! = Close the door, Sam! = With a friend, *tu fermes* turns into *ferme*. French drops the s for an -er verb.
+Fermez la fenêtre, s’il vous plaît ! = Please close the window! = To an adult or to several people, the order looks like the *vous* form: *fermez*. *s’il vous plaît* is please.
+Fermons la porte ! = Let’s close the door! = *Fermons* is *nous fermons* without *nous*. It means let’s.
+Ne cours pas ! = Don’t run! = *ne … pas* wraps around the order, with *cours* between. *courir* is not an -er verb, so its s stays.
+Attends ici ! = Wait here! = *attendre* is not an -er verb either, so *tu attends* keeps its s even in an order.
+@word rideau | un | m | curtain | fermer | to close | A rideau hides the window | Rideau sounds like ree-doh. Picture a ride in the dark: the curtain hides the window. The plural is rideaux. | a curtain
+Le rideau est grand et rouge. = The curtain is big and red. = *rideau* ends in -eau, like *couteau*. The plural has an x: rideaux.
+Ferme le rideau, d’accord ? = Close the curtain, OK? = *ferme* is *tu fermes* without its s: an order to a friend. *d’accord ?* asks for a yes.
+Ne ferme pas encore le rideau ! = Don’t close the curtain yet! = *ne … pas* wraps around the order *ferme*. *encore* after *pas* makes it not yet.
+Ce rideau est plus long que cette fenêtre. = This curtain is longer than this window. = *ce* goes with masculine *rideau*, and *cette* with feminine *fenêtre*.
+Je pense que ce rideau est parfait pour la surprise. = I think this curtain is perfect for the surprise. = *parfait* has no e, so its t is silent: par-feh.
+Sam *ferme* le rideau près de la fenêtre. = Sam is closing the curtain near the window. = *fermer* is to close. *ferme* has a silent -e, and the er sound isn’t pronounced.
+Hier soir, Léa *a fermé* le rideau trop vite. = Last night, Léa closed the curtain too quickly. = Helper *a* plus *fermé*, with the ay sound. *trop vite* is too fast.
+Quand j’étais petit, ma mère *fermait* le rideau chaque soir. = When I was little, my mother used to close the curtain every evening. = *quand j’étais petit* and *chaque soir*: a past habit, so *fermait*.
+Vendredi, Zoé *fermera* le rideau à six heures. = On Friday, Zoé will close the curtain at six o’clock. = *fermera* is the whole verb plus -a. *à six heures* is at six o’clock.
+@clue Le rideau est fermé : la personne ne voit rien. = The curtain is closed: the person sees nothing. = The curtain is open: the person sees nothing. = The curtain is closed: the person sees everything. = *fermé* is closed. With a closed curtain, *ne voit rien* makes sense: nothing to see. = *fermé* and *ouvert* are opposites. Which one is in the sentence? = *rien* is nothing, but the wrong answer says everything. Check the end.
+@word lumière | une | f | light | allumer | to turn on | A lumière, a luminous light | Lumière sounds like luminous: both come from the same old word for light. Say loo-myair, with the ending like air. | a light
+La lumière est jaune et chaude. = The light is yellow and warm. = *jaune* ends in e for both genders, and *chaude* adds one for feminine *lumière*.
+Est-ce que la lumière est éteinte ? = Is the light off? = *éteinte* describes the light, so it agrees: feminine, with an e. Say ay-tan-t: the an goes through the nose, and the t is sounded.
+N’éteignons pas encore la lumière ! = Let’s not turn off the light yet! = *éteignons* is *nous* without *nous*: let’s. *ne … pas* wraps around it.
+Cette lumière est plus forte que cette lampe. = This light is stronger than this lamp. = *cette* twice, because *lumière* and *lampe* are both feminine.
+Je trouve que la lumière est trop forte. = I think the light is too bright. = French says strong for bright light: *forte* is feminine, to match *lumière*.
+Léa *allume* la lumière dans la cuisine. = Léa is turning on the light in the kitchen. = *allumer* is to turn on, and to light. *allume* has a silent -e, and the ll sounds like a single l.
+Hier soir, Sam *a allumé* la lumière trop tôt. = Last night, Sam turned on the light too early. = Helper *a* plus *allumé*. *tôt* is early, and the ô sounds like oh.
+Chaque soir, mon père *allumait* la lumière à six heures. = Every evening, my father used to turn on the light at six o’clock. = *chaque soir* is a habit, so *allumait*. The ending sounds like eh.
+À six heures, Léa *allumera* la lumière. = At six o’clock, Léa will turn on the light. = *allumera* is the whole verb plus -a. *à six heures* looks ahead to the party.
+@clue La lumière est éteinte : tout le monde est prêt. = The light is off: everyone is ready. = The light is on: everyone is ready. = The light is off: Max is ready. = *éteinte* is off. In the dark, *tout le monde* is waiting for the surprise. = *éteinte* is off, not on. Check the first part. = *tout le monde* is everyone. Who is it in the wrong answer?
+@word chaise | une | f | chair | déplacer | to move, to shift | A chaise to sit on | Chaise gives the English word chaise longue, a long chair. Say shez, with the sh like in shoe and the s like z. | a chair
+La chaise est petite et jaune. = The chair is small and yellow. = *petite* gets an e, because *chaise* is feminine. *jaune* already ends in e.
+Déplaçons cette chaise, d’accord ? = Let’s move this chair, OK? = *déplaçons* is *nous* without *nous*: let’s. The ç sounds like s before the o.
+Ne déplace pas cette chaise, Zoé ! = Don’t move this chair, Zoé! = *déplace* is the *tu* form minus its s: an order to one friend. *ne … pas* wraps around it.
+Cette chaise est plus lourde que ce sac. = This chair is heavier than this bag. = *cette chaise* is feminine, *ce sac* is masculine. *lourde* takes an e.
+Je pense que chaque invité a besoin d’une chaise. = I think every guest needs a chair. = *a besoin de* is needs: *de* plus *une* becomes *d’une*. *chaque* never changes.
+Léa *déplace* la chaise près de la porte. = Léa is moving the chair near the door. = *déplacer* is to move something. The c is soft before e: day-plass.
+Hier, Sam *a déplacé* cinq chaises dans la classe. = Yesterday, Sam moved five chairs in the classroom. = Helper *a* plus *déplacé*. The number *cinq* replaces *des*.
+Chaque matin, mon père *déplaçait* cette chaise pour lire. = Every morning, my father used to move this chair to read. = *chaque matin* is a habit, so *déplaçait*. The ç keeps the c soft before a.
+Vendredi, nous *déplacerons* les chaises ensemble. = On Friday, we will move the chairs together. = *déplacerons* is the whole verb plus -ons. The c is already soft before e.
+@clue Une chaise reste vide : c’est la chaise de la personne. = One chair stays empty: it’s the person’s chair. = One chair stays empty: it’s Léa’s chair. = Two chairs stay empty: they’re the person’s chairs. = *vide* is empty. One empty chair is waiting for the person. = Look at the end of the sentence. Whose chair is it? = Count the chairs at the start. Is it one or two?
+@word masque | un | m | mask | enlever | to take off | A mask, a masque | Masque looks like the English mask with an e. Say mask, with a short a. | a mask
+Ce masque est grand et noir. = This mask is big and black. = *masque* is masculine, so *ce*, and *grand* and *noir* take no e.
+Enlevez ce masque, d’accord ? = Take off this mask, OK? = *Enlevez* is the *vous* order: for an adult or a group. *d’accord ?* asks for a yes.
+N’enlève pas ce masque, Léa ! = Don’t take off this mask, Léa! = *enlève* is the *tu* form minus its s. *ne* shrinks to *n’* before the vowel.
+Ce masque est plus petit que ma tête. = This mask is smaller than my head. = *ma tête* is feminine: *ma*. *petit* has no e, because *masque* is masculine.
+Je trouve que ce masque est très drôle. = I think this mask is very funny. = *drôle* already ends in e. It stays the same for masculine *masque*.
+Zoé *enlève* son masque à midi. = Zoé is taking off her mask at noon. = *enlever* is to take off, and to remove. *enlève* has an accent: ahn-lev.
+Hier, Sam *a enlevé* son chapeau et son masque. = Yesterday, Sam took off his hat and his mask. = Helper *a* plus *enlevé*. *a enlevé* sounds like ah-ahn-luh-vay.
+Quand elle était petite, Léa *enlevait* toujours son masque trop tôt. = When she was little, Léa always used to take off her mask too early. = *toujours* and *quand elle était petite* show a past habit, so *enlevait*.
+À minuit, tout le monde *enlèvera* son masque. = At midnight, everyone will take off their mask. = *tout le monde* is singular, so *son*. The accent comes back in *enlèvera*.
+@clue Tout le monde porte un masque, sauf la personne. = Everyone is wearing a mask, except the person. = Everyone is wearing a mask, even the person. = Everyone is taking off a mask, except the person. = *sauf* is except. Everyone is masked, and the person is the one without a mask. = *sauf* is except, and *même* is even. Check the end. = *porte* is wearing. Check the verb in the first part.
+@word silence | un | m | silence | garder | to keep | A silence, a silent | Silence is the same word in English. Say see-lahns, with a soft s at the start and the ahn through your nose. | a silence
+Le silence est parfait ici. = The silence is perfect here. = *silence* is masculine, so *parfait* has no e. The t stays silent.
+Est-ce qu’on garde le silence ? = Are we keeping quiet? = *est-ce que* shrinks to *est-ce qu’* before *on*. *garder le silence* is to keep quiet.
+Ne parlez pas : gardez le silence ! = Don’t talk: keep quiet! = *ne … pas* wraps around the order *parlez*. *gardez* is the *vous* order: for a group.
+Ce silence est plus long que le match. = This silence is longer than the game. = *ce* for masculine *silence*. *plus long que* is longer than.
+Je pense que le silence est important pour la surprise. = I think silence is important for the surprise. = *important* has no e, because *silence* is masculine. *pour* is for.
+Tout le monde *garde* le silence. = Everyone is keeping quiet. = *tout le monde* takes a singular verb: *garde*. The -e is silent.
+Hier, Zoé *a gardé* le silence pendant une heure. = Yesterday, Zoé kept quiet for an hour. = Helper *a* plus *gardé*. *pendant une heure* is for an hour. A record for Zoé!
+Quand j’étais petit, nous *gardions* toujours le silence à la bibliothèque. = When I was little, we always used to keep quiet in the library. = A past habit, so *gardions*. The ending -ions sounds like yohn.
+Vendredi, tout le monde *gardera* le silence. = On Friday, everyone will keep quiet. = *gardera* is the whole verb plus -a, and *tout le monde* takes the *il* form.
+@clue Le silence est parfait : la personne n’entend rien. = The silence is perfect: the person hears nothing. = The silence is perfect: the person hears everything. = The silence is perfect: the person sees nothing. = *n’entend rien* is hears nothing. So the person never knows what is coming. = *rien* is nothing. Does the wrong answer say nothing? = *entend* is hears, and *voit* is sees. Check which verb you read.
+@talk
+Fermez le rideau, s’il vous plaît ! = Please close the curtain! = *fermez* is an order to *vous*: an adult or a group. *s’il vous plaît* is please. = D’accord, je ferme le rideau tout de suite. = OK, I’m closing the curtain right away. = *tout de suite* is right away. *je ferme* has a silent -e. = d’accord, je ferme …
+Léa, éteins la lumière ! = Léa, turn off the light! = *éteindre* is not an -er verb, so the order *éteins* keeps its s. = D’accord, j’éteins la lumière. = OK, I’m turning off the light. = *j’éteins*: the final letters are silent, so it sounds like zhay-tan. = d’accord, j’éteins …
+Ne cours pas dans la classe, Zoé ! = Don’t run in the classroom, Zoé! = *courir* is not an -er verb, so *cours* keeps its s. *ne … pas* wraps around it. = Non, je ne cours pas : je marche. = No, I’m not running: I’m walking. = *marche* has a silent -e. *je ne cours pas* is the same sandwich. = je ne cours pas …
+Déplaçons ces chaises, d’accord ? = Let’s move these chairs, OK? = *déplaçons* is *nous* without *nous*. *ces* is plural. = D’accord, déplaçons ces chaises dans le jardin. = OK, let’s move these chairs into the garden. = Same order, *déplaçons*, with the soft ç. = déplaçons …
+@model
+Solid = Ferme le rideau et éteins la lumière ! Hier, j’ai déplacé cinq chaises. Vendredi, nous garderons le silence et nous enlèverons nos masques. = Close the curtain and turn off the light! Yesterday, I moved five chairs. On Friday, we will keep quiet and take off our masks.
+@gap
+___ le rideau, Sam ! = Ferme / Fermes / Fermez = With a friend and an -er verb, the order drops the s: *ferme*. = *fermes* is the statement *tu fermes*. In an order the s drops. = *fermez* is for an adult or a group, and Sam is one friend.
+Ne ___ pas dans la classe, Zoé ! = cours / courez / courons = To Zoé, one child, French uses the *tu* order: *cours*. = *courez* is for an adult or a group. = *courons* means let’s run, and here it is an order to Zoé.
+Quand j’étais petit, ma mère ___ le rideau le soir. = fermait / ferme / fermera = *Quand j’étais petit* looks back at a habit, so *fermait*. = *ferme* is now. *Quand j’étais petit* looks back. = *fermera* looks ahead. Here we look back to childhood.
+Hier, Sam ___ cinq chaises dans la classe. = a déplacé / déplacera / déplaçait = *Hier* is over, so helper *a* plus the done form. = *déplacera* is for later. *Hier* is over. = *déplaçait* is for habits. This is one event.
+@lie
+Fermes la porte, Sam ! = Ferme la porte, Sam ! = Fermez la porte, s’il vous plaît ! = In an order to one friend, the -er verb loses its s: *ferme*. = This one is true French: *ferme* is the *tu* order. = This one is true French: *fermez* is the *vous* order.
+Ne pas cours dans la classe ! = Ne cours pas dans la classe ! = Ne courez pas dans la classe ! = *ne … pas* wraps around the verb, not before it. = This one is true French: *cours* sits inside the sandwich. = This one is true French: *courez* is the *vous* order, with the same sandwich.
+Hier, Léa a éteignu la lumière. = Hier, Léa a éteint la lumière. = Hier, Léa a ouvert le rideau. = The done form of *éteindre* is *éteint*. The form *éteignu* does not exist. = This one is true French: *a éteint*. = This one is true French: *ouvert* is the done form of *ouvrir*.
+@lex
+éteindre | verb | to turn off, to put out | You éteindre a light, a lamp or a fire. It is irregular, so look at the forms. Say ay-tahndr, with the ahn through the nose. | éteins:turn_off,_turns_off éteint:turned_off,_off éteinte:off éteignons:let’s_turn_off éteindre:to_turn_off | Je n’éteins pas la lumière. = I’m not turning off the light. ; Il a éteint la lampe. = He turned off the lamp.
+déplacer | verb | to move, to shift | Use it for moving a thing from one place to another. The ç keeps the c soft before a and o. Say day-plah-say. | déplace:move,_moves déplacé:moved déplaçait:used_to_move déplaçons:let’s_move déplacerons:will_move déplacer:to_move | Je déplace la table. = I’m moving the table. ; Il a déplacé la chaise. = He moved the chair.
+enlever | verb | to take off, to remove | You enlever a hat, a mask or a coat. Say ahn-luh-vay, with the first part through the nose. | enlève:take_off,_takes_off enlevé:took_off enlevait:used_to_take_off enlèvera:will_take_off enlevez:take_off enlever:to_take_off | Il enlève son chapeau. = He takes off his hat. ; Elle a enlevé son manteau. = She took off her coat.
+courir | verb | to run | Irregular, so learn the forms. Say koo-reer. The present is cours, courons, courez. | cours:run,_runs courez:run courons:let’s_run courir:to_run | Je cours vite. = I run fast. ; Nous courons dehors. = We run outside.
+s’il vous plaît | phrase | please | The polite way to ask an adult. Say seel voo play. With a friend, French says s’il te plaît. | s’il_vous_plaît:please | Fermez la porte, s’il vous plaît ! = Close the door, please! ; Un billet, s’il vous plaît. = One ticket, please.
+prêt | adjective | ready | Say preh, with the t silent. The feminine form is prête, with a sounded t. | prêt prête:ready prêts:ready | Léa est prête. = Léa is ready. ; Tout le monde est prêt. = Everyone is ready.
+invité | noun, m | guest | The same word as the done form of inviter. Say an-vee-tay. For a woman, add an e: une invitée. | invité invités:guests invitée:guest | Chaque invité apporte un gâteau. = Every guest brings a cake. ; un invité mystérieux = a mysterious guest
+tout de suite | phrase | right away, at once | Say too duh sweet. It means immediately. | tout_de_suite:right_away | Je ferme la porte tout de suite. = I’m closing the door right away. ; Ferme la porte tout de suite ! = Close the door right away!
+@add
+allumer | allumera:will_turn_on
+enlever | enlèverons:will_take_off
+garder | garderons:will_keep gardez:keep gardions:used_to_keep
+parler | parlez:talk,_speak
+fermer | ferme:close,_closes fermé:closed fermes:close fermez:close fermons:let’s_close fermait:used_to_close fermera:will_close
+aimer | aime:like
+attendre | attends:wait

@@ -1,0 +1,105 @@
+@title Who will take Roy’s place?
+@intro Inspector Roy is tired, and he wants someone to take his place. He is watching the candidates closely. First candidate: Gaston. Learn five words and see how he does.
+@prompt Write about jobs and things you do: what you love, what you like a lot, what you don’t like, and what you hate.
+@end Un bon inspecteur ne mange pas les preuves : ce n’est pas Gaston ! = A good inspector doesn’t eat the evidence: it isn’t Gaston! = *ne mange pas* wraps around the verb, and *ce n’est pas* does the same around *est*. *les preuves* are the clues he swallowed.
+@after Gaston burps, and a tiny corner of the report floats away.
+@next is it Max? He has the best nose in town, but he loves a nap.
+@pins 56,60 180,36 324,60 96,208 292,222
+@tool How much you like it = To say how much you like something, French has five steps. *j’adore* is I love, *j’aime beaucoup* is I like it a lot, *j’aime bien* is I like it, *je n’aime pas* is I don’t like it, and *je déteste* is I hate it. After them put a whole verb (*j’adore lire*) or *le*, *la*, *les* plus a noun.
+J’adore lire les contes. = I love reading tales. = *adore* is the top step. *lire* stays whole, with no *de* or *à* in between.
+J’aime beaucoup le sport. = I like sport a lot. = *beaucoup* means a lot, and it sits right after *aime*. French says *le sport*, where English says just sport.
+J’aime bien la musique. = I like music. = *aime bien* is a softer step than *aime beaucoup*. *la* goes with feminine *musique*.
+Je n’aime pas les devoirs. = I don’t like homework. = *ne … pas* wraps around *aime*, as usual. *les devoirs* is always plural.
+Je déteste attendre l’autobus. = I hate waiting for the bus. = *déteste* is the bottom step. *attendre* stays whole, and French needs no word for for.
+@word métier | un | m | job, trade | adorer | to love | English borrowed it | English also uses this word, for the thing someone does best. In French it simply means a job you learn. Say may-tyay. | a job
+Le métier d’inspecteur est passionnant mais long. = The job of inspector is exciting but long. = *d’inspecteur* is of inspector, with no *un*. *passionnant* has no e, because *métier* is masculine.
+Quel métier est-ce que tu veux faire ? = Which job do you want to do? = *quel* has no e, because *métier* is masculine. *est-ce que* turns the words into a question.
+Il n’y a pas de métier facile. = There’s no easy job. = After *ne … pas*, *un métier* turns into *de métier*. *facile* already ends in e.
+Le métier de Roy est plus difficile que mon métier. = Roy’s job is harder than my job. = *plus … que* compares the two jobs. *mon* goes with masculine *métier*.
+Je trouve que Roy adore vraiment son métier. = I think Roy really loves his job. = *vraiment* means really, and it sits right after the verb. *son* is his, and it goes with *métier*.
+Léa *adore* ce métier, mais Sam préfère le sport. = Léa loves this job, but Sam prefers sport. = *adore* is the top step of today’s tool. *ce* goes with masculine *métier*.
+Hier soir, Zoé *a adoré* la chanson de Léa. = Last night, Zoé loved Léa’s song. = Helper *a* plus *adoré*. The done form stays the same, even though *chanson* is feminine.
+Quand j’étais petit, j’*adorais* le hockey. = When I was little, I loved hockey. = *quand j’étais petit* sets the background, so *adorais*. With *je*, the ending sounds like eh.
+Hier, Zoé a demandé ce conte : elle l’*avait adoré* en classe. = Yesterday, Zoé asked for this tale: she had loved it in class. = *avait adoré* came first, in class. *a demandé* is the later moment. *l’* stands for *ce conte*.
+Un jour, tu *adoreras* ce métier. = One day, you will love this job. = *adoreras* is *adorer* plus -as, for *tu*. *un jour* looks far ahead, so this reads like a promise.
+@clue Roy est un peu fatigué : il cherche un nouvel inspecteur. = Roy is a bit tired: he is looking for a new inspector. = Roy is a bit tired: he is looking for a new hat. = Roy is not tired: he is looking for a new inspector. = *nouvel inspecteur*: Roy wants someone to take over. *un peu* is a bit. = *chapeau* is a hat. What does Roy want to replace? = *un peu fatigué* means a bit tired. Does the sentence say not?
+@word enquête | une | f | investigation | mener | to lead, to carry out | Think inquiry | Enquête is the French cousin of inquiry: a careful search for the truth, like a detective’s. Say ahn-ket, with the ahn through the nose. | an investigation
+L’enquête est longue et difficile. = The investigation is long and difficult. = *longue* has an e, because *enquête* is feminine. The u only keeps the g hard.
+Quand est-ce que l’enquête commence ? = When does the investigation start? = *quand est-ce que* builds a longer when-question. *commence* ends in a silent e.
+Il n’y a pas d’enquête aujourd’hui. = There’s no investigation today. = *une enquête* shrinks to *d’enquête* after *pas*, because *enquête* starts with a vowel sound.
+Cette enquête est plus longue que l’enquête de lundi. = This investigation is longer than Monday’s investigation. = *cette* goes with feminine *enquête*. *de lundi* is of Monday: French has no ’s.
+Je trouve que l’enquête est très intéressante. = I think the investigation is very interesting. = *intéressante* gains an e for feminine *enquête*, and now you hear the t.
+Roy *mène* l’enquête avec Léa. = Roy is leading the investigation with Léa. = *mener une enquête* is to carry out an investigation. *mène* has an accent and sounds like mehn.
+Hier, Sam *a mené* une enquête dans le parc. = Yesterday, Sam carried out an investigation in the park. = Helper *a* plus *mené*: the è of *mène* is a plain e again, and the last é sounds like ay. *dans le parc* is in the park.
+Avant, Roy *menait* toujours l’enquête seul. = Before, Roy always used to lead the investigation alone. = *avant* and *toujours* paint a habit, so *menait*. This ending sounds like eh.
+Quand Léa est arrivée, Roy *avait* déjà *mené* l’enquête. = When Léa arrived, Roy had already carried out the investigation. = *avait mené* happened first. *est arrivée* is the later moment.
+L’an prochain, tu *mèneras* l’enquête avec Roy. = Next year, you will lead the investigation with Roy. = *mèneras* is *mener* plus -as, for *tu*, and the accent stays. *l’an prochain* is next year.
+@clue Le nouvel inspecteur travaille trente minutes chaque jour. = The new inspector works thirty minutes every day. = The new inspector works thirty minutes every Sunday. = The old inspector works thirty minutes every day. = *trente minutes chaque jour*: the first clue about the person Roy wants. = *chaque dimanche* would be every Sunday. Look at the last two words. = *nouvel* is new. Look at the start of the sentence.
+@word talent | un | m | talent | montrer | to show | Talent, same as English | Same word, same meaning: what someone does really well. Say tah-lahn, with both ends through the nose and the t silent. | a talent
+Le talent de Max est grand et très utile. = Max’s talent is big and very useful. = *grand* has no e, because *talent* is masculine. *de Max* is Max’s: French says the talent of Max.
+Quel est le talent de Sam ? = What’s Sam’s talent? = *quel* has no e: *talent* is masculine. The question word comes first, then *est*.
+Gaston n’a pas de talent pour le hockey. = Gaston has no talent for hockey. = *ne … pas* wraps around *a*, and *du talent* turns into *de talent*. *pour le hockey* is for hockey.
+Mon talent est plus petit que le talent de Léa. = My talent is smaller than Léa’s. = *plus petit que* is smaller than. *petit* has no e, so its t stays silent.
+Je pense que Zoé a beaucoup de talent. = I think Zoé has a lot of talent. = *beaucoup de* is a lot of. After *beaucoup*, the little *de* never changes.
+Max *montre* son talent : il trouve la plume ! = Max shows his talent: he finds the feather! = *montrer* is to show, with a silent -e. *son talent* is his talent.
+Hier, Léa *a montré* le rapport à Roy. = Yesterday, Léa showed the report to Roy. = French says show the report to Roy, with *à* before the person. The done form is *montré*.
+Chaque soir, Roy *montrait* une photo à Zoé. = Every evening, Roy used to show Zoé a photo. = *chaque soir* shows a habit, so *montrait*. The ending sounds like eh.
+Quand Roy est entré, Sam *avait* déjà *montré* son talent. = When Roy came in, Sam had already shown his talent. = *avait montré* happened first. *est entré* is the later moment, with no e for Roy.
+Demain, Léa *montrera* son talent à Roy. = Tomorrow, Léa will show her talent to Roy. = *montrera* is the whole verb *montrer* plus -a, for *Léa*. *son* means her here.
+@clue Gaston a du talent, mais il mange les preuves. = Gaston has talent, but he eats the evidence. = Gaston has no talent, but he eats the evidence. = Gaston has talent, but he loses the evidence. = *du talent* is some talent, so Gaston is good. But *il mange les preuves*: not a great habit for an inspector. = *pas de talent* would be no talent. Look for the sandwich around *a*. = *perd* is loses. Look at the verb after *mais*.
+@word loupe | une | f | magnifying glass | utiliser | to use | English has it too | English also has loupe, a small magnifier. Say loop, and do pronounce the p at the end. | a magnifying glass
+La loupe est ronde et très lourde. = The magnifying glass is round and very heavy. = *ronde* and *lourde* have an e, because *loupe* is feminine.
+Où est la loupe de Roy ? = Where is Roy’s magnifying glass? = *de Roy* tells who owns it. *où est* starts the question.
+Il n’y a pas de loupe dans le sac. = There’s no magnifying glass in the bag. = *pas de loupe*: *une* disappears after *pas*. A sad day for a detective.
+La loupe de Roy est plus grande que ma loupe. = Roy’s magnifying glass is bigger than mine. = *grande* has an e for feminine *loupe*, and *ma* goes with it too.
+Je trouve que la loupe est un objet génial. = I think the magnifying glass is a great object. = *génial* has no e: it describes *objet*, which is masculine, though *loupe* is feminine.
+Léa *utilise* la loupe pour regarder la plume. = Léa uses the magnifying glass to look at the feather. = *pour* plus a whole verb means to: *pour regarder* is to look at.
+Hier, Sam *a utilisé* la loupe de Roy. = Yesterday, Sam used Roy’s magnifying glass. = Helper *a* plus *utilisé*, which sounds like ew-tee-lee-zay.
+Avant, Roy *utilisait* toujours une grande loupe. = Before, Roy always used a big magnifying glass. = *avant* and *toujours* make it a habit: *utilisait*. *grande* has an e for feminine *loupe*.
+Quand Sam est arrivé, Léa *avait* déjà *utilisé* la loupe. = When Sam arrived, Léa had already used the magnifying glass. = *avait utilisé* happened first. *est arrivé* is Sam’s moment, with no e for a boy.
+L’été prochain, nous *utiliserons* la loupe au camp. = Next summer, we will use the magnifying glass at camp. = *utiliserons* is the whole verb plus -ons, for *nous*. *au camp* is at camp.
+@clue Avec la loupe, Roy voit une plume sur le rapport. = With the magnifying glass, Roy sees a feather on the report. = With the magnifying glass, Roy sees a feather on the table. = With the magnifying glass, Léa sees a feather on the report. = *avec la loupe* is with the magnifying glass. A feather on the report: Gaston was here. = Look at the last noun. *table* is the table. = Look at who sees. This sentence says *Roy*.
+@word rapport | un | m | report | détester | to hate | Not only a friendly bond | English uses rapport for a friendly bond. French also uses it for a report. Say rah-por: no t at the end, but the r is pronounced. | a report
+Le rapport est long et ennuyeux. = The report is long and boring. = *ennuyeux* has no e for masculine *rapport*. Say ahn-nwee-yuh, with the ahn through the nose.
+Est-ce que le rapport est sur la table ? = Is the report on the table? = *est-ce que* turns the words into a question. *sur la table* is on the table.
+Il n’y a pas de rapport dans la boîte. = There’s no report in the box. = *pas de rapport*: the article drops out. *boîte* sounds like bwaht.
+Mon rapport est plus court que le rapport de Léa. = My report is shorter than Léa’s report. = *mon* goes with masculine *rapport*. *plus court que* is shorter than, and the t of *court* is silent.
+Je pense que le rapport est très important. = I think the report is very important. = *important* has no e for masculine *rapport*. *très* makes it stronger.
+Gaston *déteste* les rapports : il les mange ! = Gaston hates reports: he eats them! = *les* stands for *les rapports* and goes before *mange*. *déteste* is the bottom step of today’s tool.
+Hier, Zoé *a détesté* la pluie. = Yesterday, Zoé hated the rain. = With helper *a*, the done form *détesté* doesn’t agree with *Zoé*. *la pluie* is the rain: French uses *la*.
+Avant, Zoé *détestait* la douche. = Before, Zoé used to hate the shower. = *avant* looks back at how things used to be, so *détestait*. The ending sounds like eh.
+Hier, Sam a quitté le concert : il *avait détesté* le début. = Yesterday, Sam left the concert: he had hated the beginning. = *avait détesté* came first. *a quitté* is the later moment: he walked out.
+Un jour, Gaston *détestera* même le pain. = One day, Gaston will even hate bread. = *détestera* is the whole verb *détester* plus -a. *même* means even, and it comes before *le pain*.
+@clue Le rapport n’est plus sur la table : Gaston l’a mangé. = The report is no longer on the table: Gaston ate it. = The report is no longer on the table: Max ate it. = The report is still on the table: Gaston ate it. = *ne … plus* is no longer, and *l’a mangé* is ate it, with *l’* for *le rapport*. = Check who ate it. Look for the name before *l’a mangé*. = *encore* would be still. Look at the sandwich around *est*.
+@talk
+Inspecteur, est-ce que vous aimez les enquêtes ? = Inspector, do you like investigations? = *vous* is the polite word for one adult: here, Roy. = Oui, j’adore les enquêtes, mais je déteste les rapports. = Yes, I love investigations, but I hate reports. = *adore* and *déteste* are the two ends of today’s tool. = j’adore … · je déteste …
+Qu’est-ce que tu aimes bien faire le samedi ? = What do you like doing on Saturdays? = *le samedi* with *le* means every Saturday. *aimes bien* is a gentle like. = J’aime bien jouer au hockey, et j’adore dormir. = I like playing hockey, and I love sleeping. = *aime bien* and *adore* go right before a whole verb. = j’aime bien … · j’adore …
+Est-ce que tu aimes les rapports ? = Do you like reports? = *aimes* ends in s, but you don’t hear it. = Non, je n’aime pas les rapports : je déteste écrire. = No, I don’t like reports: I hate writing. = *n’aime pas* is a mild no, *déteste* is a strong one. = je n’aime pas … · je déteste …
+Qui montrera son talent demain ? = Who will show their talent tomorrow? = *montrera* is the future. French says *son talent* whoever it is. = Demain, Léa montrera son talent, et Sam utilisera la loupe. = Tomorrow, Léa will show her talent, and Sam will use the magnifying glass. = *utilisera* is the whole verb plus -a, for *Sam*. = demain, … montrera … · … utilisera …
+@model
+Solid = Roy adore son métier, mais il déteste les rapports. Hier, il a utilisé la loupe pour une enquête. Quand Léa est arrivée, il avait déjà montré son talent. L’an prochain, tu mèneras l’enquête avec Roy. = Roy loves his job, but he hates reports. Yesterday, he used the magnifying glass for an investigation. When Léa arrived, he had already shown his talent. Next year, you will lead the investigation with Roy.
+@gap
+Zoé ___ les rapports : elle ne les regarde jamais. = déteste / adore / aime beaucoup = *ne … jamais* means never, so the feeling is at the bottom of the scale: *déteste*. = *adore* is love. She never looks at them, so that can’t be right. = *aime beaucoup* is like a lot. Someone who never looks doesn’t like them a lot.
+Zoé n’aime pas ___ frites. = les / des / de = After *aimer*, French keeps *les* for things in general, even after *ne … pas*. = *des* means some. Zoé doesn’t dislike just some fries. = *de* is the usual stand-in after *pas*, but not after *aimer*.
+Hier, Roy ___ la loupe pour l’enquête. = a utilisé / utilise / utilisera = *Hier* is over, so helper *a* plus the done form. = *utilise* is now. *Hier* needs the past. = *utilisera* is for later. *Hier* is over.
+Quand Léa est arrivée, Roy ___ déjà mené l’enquête. = avait / avaient / aura = *avait* with *déjà* shows Roy had finished before Léa came. = *avaient* is for several people. *Roy* is one man. = *aura* looks ahead. *est arrivée* is already past.
+@lie
+J’adore de lire les contes. = J’adore lire les contes. = Je déteste lire les rapports. = *adorer* takes the whole verb directly, with no *de*. = This one is true French: *adore* plus *lire*. = This one is true French: *déteste* plus *lire*.
+Léa a utilise la loupe hier. = Léa a utilisé la loupe hier. = Léa utilise la loupe aujourd’hui. = After helper *a*, you need the done form *utilisé*, not *utilise*. = This one is true French: *a utilisé*. = This one is true French: *utilise* with *aujourd’hui*.
+Demain, Sam utiliserai la loupe. = Demain, Sam utilisera la loupe. = Demain, je montrerai la loupe. = *Sam* takes -a. The -ai ending is for *je*. = This one is true French: *utilisera* goes with *Sam*. = This one is true French: *montrerai* goes with *je*.
+@lex
+adorer | verb | to love, to adore | Stronger than aimer. You can adore a job, a song or a sport. Say a-do-ray. | adore:love,_loves adorais:used_to_love adoré:loved adoreras:will_love adorer:to_love | Il adore le hockey. = He loves hockey. ; J’adore lire. = I love reading.
+détester | verb | to hate | The strongest dislike. It looks like detest. Say day-tess-tay. | déteste:hate,_hates détesté:hated détestait:used_to_hate détestera:will_hate détester:to_hate | Je déteste attendre. = I hate waiting. ; Il déteste les rapports. = He hates reports.
+mener | verb | to lead, to carry out | Used for an investigation: mener une enquête. The e gets an accent in some forms. Say muh-nay. | mène:lead,_leads mené:led menait:used_to_lead mèneras:will_lead mener:to_lead | Roy mène l’enquête. = Roy leads the investigation. ; Il a mené une enquête. = He carried out an investigation.
+beaucoup | adverb | a lot | After a verb it means a lot: j’aime beaucoup. Before a noun it needs de: beaucoup de talent. Say boh-koo. | beaucoup | J’aime beaucoup le sport. = I like sport a lot. ; Il y a beaucoup de bruit. = There’s a lot of noise.
+vraiment | adverb | really | It sits right after the verb. Say vreh-mahn, with the last part through the nose. | vraiment | Elle aime vraiment le hockey. = She really likes hockey. ; Il est vraiment fatigué. = He is really tired.
+ennuyeux | adjective | boring | The opposite of exciting. Say ahn-nwee-yuh, with the first part through the nose. | ennuyeux | Le rapport est ennuyeux. = The report is boring. ; Un jeu ennuyeux = a boring game
+passionnant | adjective | exciting | Something so interesting that you can’t stop. No e for a masculine word. Say pa-syo-nahn. | passionnant | Le conte est passionnant. = The tale is exciting. ; Un métier passionnant = an exciting job
+minute | noun, f | minute | Same word as English. Say mee-newt. | minute minutes | Il attend dix minutes. = He waits ten minutes. ; Une minute, Roy ! = One minute, Roy!
+trente | number | thirty | Say trahnt, with the first part through the nose, and say the t at the end. | trente | trente minutes = thirty minutes ; Il part dans trente minutes. = He leaves in thirty minutes.
+un peu | phrase | a bit, a little | Say uh puh. It makes a word softer: un peu fatigué is a bit tired. | un_peu | Je suis un peu fatigué. = I’m a bit tired. ; Il est un peu lent. = He is a bit slow.
+@add
+aimer | aimez:like
+nouveau | nouvel:new
+montrer | montrait:used_to_show montrera:will_show montrerai:will_show
+utiliser | utilisait:used_to_use utiliserons:will_use utilisera:will_use utiliserai:will_use

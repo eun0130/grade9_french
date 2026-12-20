@@ -1,0 +1,109 @@
+@title Who called the café?
+@intro The class is visiting Québec City in winter, and the first stop is a café. This morning it got a strange phone order for one hundred crêpes, signed only “G.” Meet the café, the customer, the server, the menu and the order.
+@prompt Write about a visit to a café: who is with you, what you read on the menu, and what you ask the server.
+@end Le client est mystérieux : personne ne reconnaît sa voix ! = The customer is mysterious: nobody recognises his voice! = *personne ne* plus a verb means nobody. The little hat on the i of *reconnaît* changes nothing: say it like a plain i.
+@after Inspector Roy says he is not hungry. His stomach disagrees, loudly.
+@next what does the mysterious customer want to drink and eat?
+@pins 200,36 350,224 100,166 76,333 296,398
+@tool Vous, and four busy verbs = *Vous* means you for several people, and also for one grown-up you don’t know well, like a server. The verb is the same either way. Four busy verbs change in every person, so learn each as a set. With *vous* they are *vous êtes*, *vous avez*, *vous allez* and *vous faites*. Careful: *êtes* and *faites* end in -tes, not -ez.
+Je suis en retard. = I’m late. = *suis* is *je* with *être*. *en retard* is late.
+Tu as faim ? = Are you hungry? = *as* is *tu* with *avoir*. French says you have hunger, where English says you are hungry.
+Il va au parc. = He’s going to the park. = *va* is *il* with *aller*. *au* is *à* plus *le*.
+Nous faisons un gâteau. = We’re making a cake. = *faisons* goes with *nous*. The *ai* sounds like a soft uh, not like ay.
+Vous êtes très gentils. = You’re very kind. = *êtes* is *vous* with *être*. To one adult, you would write *gentil*, with no s.
+Ils font du sport. = They do sports. = *font* is *ils* with *faire*. It sounds like fohn.
+@word café | un | m | café | aller | to go | Café, like English | Café is the same word as in English, and it also means coffee. Say ka-fay, with the ay of day. | a café
+Le café est petit et joli. = The café is small and pretty. = *petit* and *joli* take no e, because *café* is masculine.
+Léa, Sam, est-ce que vous allez au café ? = Léa, Sam, are you going to the café? = *vous* here means you two. *au* is *à* plus *le*, so *au café*.
+Roy ne va pas au café ce matin. = Roy isn’t going to the café this morning. = *ne … pas* wraps around *va*. *ce matin* is this morning.
+Le café est plus petit que la bibliothèque. = The café is smaller than the library. = *plus petit que* is smaller than. *que la* stays two words.
+Je trouve que le café est parfait en hiver. = I think the café is perfect in winter. = *en hiver* is in winter. Say the n of *en* into the next word: ahn-nee-vair.
+Les élèves *vont* au café avec Roy. = The students go to the café with Roy. = *vont* is the *ils* and *elles* form of *aller*. It sounds like vohn.
+Hier soir, Léa *est allée* au café avec Zoé. = Last night, Léa went to the café with Zoé. = *aller* uses *est*, and *allée* gets an e for Léa.
+Chaque dimanche, nous *allions* au café avec ma mère. = Every Sunday, we used to go to the café with my mother. = *chaque dimanche* shows a habit, so *allions*: a-lee-ohn.
+L’hiver prochain, vous *irez* au café avec nous. = Next winter, you’ll go to the café with us. = *irez* is *vous* with *aller* in the future. It starts with i-, not a-.
+@clue Quelqu’un a appelé le café ce matin. = Someone called the café this morning. = Someone called the café this evening. = Someone called the school this morning. = *a appelé*: helper *a* plus the done form. It happened already, this very morning. = *ce soir* is this evening. Look at the time word. = *l’école* is the school. Look at what was called.
+@word client | un | m | customer | avoir | to have | Client is a friend | Client is the same word as in English, but say klee-ahn, with the ahn through the nose. | a customer
+Le client est petit et très drôle. = The customer is short and very funny. = *petit* and *drôle* take no e, since *client* is masculine. *très* goes before the describing word.
+Est-ce que le client a faim ? = Is the customer hungry? = *a faim* is has hunger, which is French for is hungry. *est-ce que* starts the question.
+Le client n’a pas de menu. = The customer doesn’t have a menu. = *un menu* becomes *de menu* after *pas*. *n’a* squeezes *ne* and *a* together.
+Le client est plus grand que Sam. = The customer is taller than Sam. = *plus grand que* is taller than. *grand* has no e, because *client* is masculine.
+Je pense que le client est très sympa. = I think the customer is very nice. = *je pense que* gives your opinion. *très sympa* is very nice.
+Les clients *ont* faim et soif. = The customers are hungry and thirsty. = *ont* is the *ils* form of *avoir*. Don’t mix it up with *sont*, which means are.
+Hier, le client *a eu* un problème avec le téléphone. = Yesterday, the customer had a problem with the phone. = *eu* is the done form of *avoir*. It sounds just like the letter u.
+Chaque matin, le café *avait* seulement quatre clients. = Every morning, the café used to have only four customers. = *avait* ends like eh in bed. *chaque matin* shows the habit.
+Samedi, vous *aurez* vingt clients dans le café. = On Saturday, you’ll have twenty customers in the café. = *aurez* is *vous* with *avoir* in the future. It starts with au-, which sounds like o.
+@clue Le client a une voix très bizarre au téléphone. = The customer has a very strange voice on the phone. = The customer has a very kind voice on the phone. = The server has a very strange voice on the phone. = *bizarre* is odd. A voice like that would make Léa scratch her head. = *gentille* is kind, not odd. Look at the describing word. = Check who owns the voice. The customer or the server?
+@word serveur | un | m | server, waiter | faire | to do, to make | Serve and serveur | A serveur is a person who serves you. Say sair-vuhr, with the r at the back of your throat. | a server
+Le serveur est grand et très sympa. = The server is tall and very nice. = *grand* has no e for masculine *serveur*. *très* goes before the describing word.
+Le serveur demande : « Qu’est-ce que vous faites ici ? » = The server asks: “What are you doing here?” = *vous faites* is *vous* with *faire*. *demande* is the *il* form, so its final e is silent.
+Le serveur ne fait pas de gâteau. = The server isn’t making a cake. = *un gâteau* turns into *de gâteau* after *pas*. *fait* has a silent t.
+Le serveur est plus rapide que le chauffeur d’autobus. = The server is faster than the bus driver. = *plus rapide que* compares them. *d’autobus* squeezes *de* before the vowel.
+Je pense que le serveur est très utile. = I think the server is very useful. = *utile* ends in e already, so masculine and feminine look the same.
+Le serveur *fait* un sandwich pour Roy. = The server is making a sandwich for Roy. = *fait* is the *il* form of *faire*. English says is making, but French needs only one verb.
+Hier, le serveur *a fait* un gâteau pour Zoé. = Yesterday, the server made a cake for Zoé. = *a fait* looks like the present *fait*, but the helper *a* in front shows it’s past.
+Le dimanche, le serveur *faisait* du pain. = On Sundays, the server used to make bread. = *le dimanche* with *le* means every Sunday. *faisait* starts with a soft uh, then zeh.
+Demain, le serveur *fera* un grand souper pour nous. = Tomorrow, the server will make a big supper for us. = *fera* is *faire* in the future. The first part sounds like fuh, and the ending is ra.
+@clue Le serveur ne reconnaît pas la voix. = The server doesn’t recognise the voice. = The server recognises the voice. = Roy doesn’t recognise the voice. = *ne … pas* wraps around *reconnaît*: the server has never heard that voice. = Without *ne … pas* he would know it. Look at the little words. = Check who is listening. The server or Roy?
+@word menu | un | m | menu | lire | to read | Menu, nearly English | Menu is spelled like the English word, but say muh-new, and make the end like the u of tu. | a menu
+Le menu est grand et blanc. = The menu is big and white. = *grand* and *blanc* take no e, since *menu* is masculine. The c of *blanc* is silent.
+Est-ce que vous avez votre menu ? = Do you have your menu? = *votre* is your when you say *vous*. The s of *vous* is said before *avez*: voo-zavay.
+Il n’y a pas de menu sur la table. = There’s no menu on the table. = *un menu* shrinks to *de menu* after *pas*. *il n’y a* is there is, with *ne* inside.
+Le menu est plus court que la liste. = The menu is shorter than the list. = *court* has a silent t. *plus court que* is shorter than.
+Je trouve que le menu est facile à lire. = I think the menu is easy to read. = *à lire* is to read: French puts *à* between *facile* and the verb.
+Nous *lisons* le menu devant la porte. = We’re reading the menu in front of the door. = *lisons* is the *nous* form of *lire*. The s sounds like z: lee-zohn.
+Hier, Sam *a lu* tout le menu. = Yesterday, Sam read the whole menu. = *lu* is the done form of *lire*. It’s one short sound, like the u of *tu*.
+Avant, ma mère *lisait* le menu pour moi. = Before, my mother used to read the menu for me. = *avant* sets the past habit. *lisait* has a z sound: lee-zeh.
+Samedi, vous *lirez* le menu avec Zoé. = On Saturday, you’ll read the menu with Zoé. = *lirez* is *vous* with *lire* in the future, and the ending sounds like ay.
+@clue Au téléphone, la voix a lu le menu très lentement. = On the phone, the voice read the menu very slowly. = On the phone, the voice read the menu very fast. = On the phone, Roy read the menu very slowly. = *a lu* is a finished reading, and *lentement* is slowly. This voice is odd, and also slow. = *vite* is fast. Look at the last word. = Look at who read. The voice or Roy?
+@word commande | une | f | order | prendre | to take | Order, a command | Commande is like command: you give a command, an order. Say ko-mahnd, with the ahn through the nose. | an order
+La commande est grande et difficile. = The order is big and hard. = *grande* takes an e, since *commande* is feminine. *difficile* looks the same for both.
+Est-ce que la commande est pour ce soir ? = Is the order for tonight? = *ce soir* is this evening, so tonight. *pour* means for.
+Il n’y a pas de commande ce matin. = There’s no order this morning. = After *pas*, *une commande* turns into *de commande*.
+La commande est plus longue que le menu. = The order is longer than the menu. = *longue* has an e for feminine *commande*, and now the g is heard: lohng.
+Je trouve que la commande est importante pour le café. = I think the order is important for the café. = *importante* takes an e for feminine *commande*, and now the t is heard.
+Le serveur *prend* la commande de Roy. = The server is taking Roy’s order. = *prend* is the *il* form of *prendre*. The d is silent.
+Hier, vous *avez pris* la commande de Sam. = Yesterday, you took Sam’s order. = *pris* is the done form of *prendre*. With *vous*, the helper is *avez*.
+Avant, je *prenais* toujours la commande au téléphone. = Before, I always used to take the order on the phone. = *prenais* has a changed stem: pruh-neh. *au téléphone* is on the phone.
+Dans une heure, le serveur *prendra* notre commande. = In an hour, the server will take our order. = *prendra* is *il* with *prendre* in the future. *dans* says how long until then.
+@clue La commande est pour demain soir, et le client signe avec une seule lettre. = The order is for tomorrow night, and the customer signs with just one letter. = The order is for tomorrow morning, and the customer signs with just one letter. = The order is for tomorrow night, and the customer signs with two letters. = *seule* is just one. A mystery customer who signs with a single letter. = *matin* is morning, not evening. Look at the time. = *deux* is two. Which word says one?
+@talk
+Ça va ? Est-ce que tu as faim ? = How’s it going? Are you hungry? = *tu as*: say tew-ah. = Oui, ça va, mais j’ai très faim ! = Yes, I’m fine, but I’m very hungry! = *j’ai* squeezes *je* and *ai*, and sounds like jay. = j’ai faim · je n’ai pas faim
+Est-ce que vous allez au café ensemble ? = Are you going to the café together? = To two or more friends, *vous* is the right word. = Bien sûr, nous allons au café avec Léa. = Of course, we’re going to the café with Léa. = *nous allons*: the s of *nous* links to *allons*, noo-za-lohn. = nous allons · nous n’allons pas
+Qu’est-ce que vous prenez ? = What are you having? = The server says *vous* to a customer. *prenez* ends in -ez, like *vous allez*. = Je prends un jus et un sandwich, merci. = I’ll have a juice and a sandwich, thanks. = *prends* goes with *je*, and the d is silent. = je prends · je ne prends pas
+Qu’est-ce que tu fais au café ? = What are you doing at the café? = To a friend, you say *tu fais*, and the s is silent. = Je lis le menu avec Zoé. = I’m reading the menu with Zoé. = *lis* goes with *je*, and the s is silent. = je lis · je ne lis pas
+@model
+Solid = Bonjour, madame ! Voici le menu : vous avez faim ? Hier, Léa a pris une commande, et samedi, nous irons au café. = Hello, madam! Here’s the menu: are you hungry? Yesterday, Léa took an order, and on Saturday, we will go to the café.
+@gap
+Léa et Sam, vous ___ au café ? = allez / allons / vont = *allez* is the *vous* form of *aller*. = *allons* goes with *nous*. The subject here is *vous*. = *vont* goes with *ils* and *elles*. The subject here is *vous*.
+Qu’est-ce que vous ___ ici ? = faites / fait / faisons = *vous* takes *faites*, one of the two odd -tes forms. = *fait* goes with *il* or *elle*, not with *vous*. = *faisons* goes with *nous*, not with *vous*.
+Les clients ___ faim et soif. = ont / sont / avons = *ont* is *avoir* for *ils*: they have hunger and thirst. = *sont* comes from *être*, which means are. French needs *avoir* here. = *avons* goes with *nous*. The clients are several people, not we.
+Hier, Léa ___ au café avec Zoé. = est allée / est allé / allait = *Hier* is finished, and Léa is a girl: *est allée* with an e. = *est allé* has no e, so it fits a boy. = *allait* describes a habit. *Hier* names one single time.
+@lie
+Vous allons au café avec Roy. = Vous allez au café avec Roy. = Nous allons au café avec Roy. = *vous* goes with *allez*, not *allons*. = This one is true French: *vous allez*. = This one is true French: *nous allons*.
+Hier, Léa est allé au café. = Hier, Léa est allée au café. = Hier, Sam est allé au café. = Léa is a girl, so *allée* needs its e. = This one is true French: *allée* has an e for Léa. = This one is true French: *allé* fits Sam, a boy.
+Les clients est dans le café. = Les clients sont dans le café. = Le client est dans le café. = Several clients need *sont*, not *est*. = This one is true French: *sont* goes with *les clients*. = This one is true French: one client takes *est*.
+@lex
+monsieur | noun, m | sir, Mr | Say muh-syuh. It is a polite word for a grown-up man, in a greeting or a thank-you. | monsieur:sir | Bonjour, monsieur ! = Hello, sir! ; Merci, monsieur. = Thank you, sir.
+madame | noun, f | madam, Mrs | Say ma-dam. Use it like monsieur, for a grown-up woman. | madame:madam | Bonjour, madame ! = Hello, madam! ; Merci, madame. = Thank you, madam.
+voici | word | here is, here are | Use it to hand something over, or to point at it. Say vwa-see. | voici:here_is | Voici le menu. = Here’s the menu. ; Voici la commande. = Here’s the order.
+votre | determiner | your (with vous) | Use it when you say vous. Votre goes with one thing, and vos with several. | votre:your vos:your | Votre menu est ici. = Your menu is here. ; Vos clients sont là. = Your customers are there.
+jus | noun, m | juice | Say zhew, and make the end like the u of tu. The s stays silent. | jus:juice | Je prends un jus. = I’ll have a juice. ; Zoé a un jus. = Zoé has a juice.
+seulement | adverb | only, just | Say suhl-mahn, with the ahn through the nose. It goes after the verb, or before a number. | seulement:only | J’ai seulement deux clients. = I only have two customers. ; Il mange seulement du pain. = He only eats bread.
+ça va | phrase | how’s it going, I’m fine | Say sa va. With a question mark it asks how things are. Without one, it answers. | ça_va:how’s_it_going,_I’m_fine | Ça va ? = How’s it going? ; Oui, ça va bien. = Yes, I’m doing well.
+bien sûr | phrase | of course | Say byan sewr, with the first part through the nose and a throaty r at the end. | bien_sûr:of_course | Bien sûr, Roy a faim. = Of course, Roy is hungry. ; Bien sûr ! = Of course!
+@add
+reconnaître | reconnaît:recognise,_recognises
+appeler | appelé:called
+gentil | gentille:kind gentils:kind
+seul | seule:alone,_just_one
+important | importante:important
+long | longue:long
+lire | lu:read lirez:will_read
+prendre | prenez:take,_have prenais:used_to_take prendra:will_take
+signer | signe:sign,_signs
+avoir | avez:have eu:had aurez:will_have
+être | êtes:are
+aller | allions:used_to_go irez:will_go
+faire | faites:do,_make faisons:do,_make font:do,_make
+élève | élèves:students

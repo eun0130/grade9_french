@@ -1,0 +1,106 @@
+@title Does Max understand?
+@intro Candidate number two is Max, the dog with the best nose in town. He comes to the office every morning, and Roy speaks to him politely in French. Will Max answer? Learn five words and find out.
+@prompt Write about a conversation at the office: where you come from, what you don’t understand, and what you ask the other person to repeat.
+@end Max dort pendant la conversation : il n’est pas le bon inspecteur ! = Max sleeps during the conversation: he isn’t the right inspector! = *pendant* is during. *il n’est pas* wraps *ne … pas* around *est*, and *le bon inspecteur* is the right one.
+@after Max wags his tail, yawns and falls asleep again. Roy takes notes.
+@next is it Sam? He is quick and clever, but his laugh shakes the windows.
+@pins 200,250 190,36 335,184 80,36 310,36
+@tool Coming from, and when you’re lost = *venir* is to come, with a form for each person: *je viens*, *tu viens*, *il vient*, *nous venons*, *vous venez*, *ils viennent*. Add *de* for where you come from: *je viens de l’école*. When you are lost, these rescue phrases help: *Pardon ?*, *Vous pouvez répéter, s’il vous plaît ?*, *Plus lentement*, *Je ne comprends pas*, *Qu’est-ce que ça veut dire ?*
+Je viens de l’école, et tu viens du parc. = I come from school, and you come from the park. = *viens* is the same for *je* and *tu*. *de l’école* and *du parc* both mean from.
+Léa vient de la bibliothèque. = Léa comes from the library. = *vient* is for one person: he or she. *de la* goes before a feminine place.
+Nous venons du lac, et vous venez de la gare. = We come from the lake, and you come from the station. = *venons* and *venez* keep the stem ven-. With *vous*, the ending is -ez.
+Les élèves viennent du parc. = The students come from the park. = *viennent* is for *ils* and *elles*. Its ending is silent, so it sounds just like *vient*.
+Pardon ? Vous pouvez répéter, s’il vous plaît ? = Sorry? Can you repeat, please? = *vous pouvez* is the polite you can. *répéter* stays whole right after it.
+Plus lentement, s’il vous plaît. Qu’est-ce que ça veut dire ? = More slowly, please. What does that mean? = *plus lentement* is more slowly. *ça* is it, and *veut dire* is means.
+@word bureau | un | m | office, desk | venir | to come | A bureau, but not a dresser | English uses bureau for a dresser or an agency. In French it is the office or desk where you work. Say bew-roh. | an office
+Le bureau de Roy est petit mais très joli. = Roy’s office is small but very pretty. = *petit* and *joli* have no e, because *bureau* is masculine. *très* makes *joli* stronger.
+Est-ce que tu viens au bureau demain ? = Are you coming to the office tomorrow? = *viens* is the *tu* form of *venir*, and the s is silent. *au* is *à* plus *le*.
+Je ne viens pas du bureau, mais de l’école. = I’m not coming from the office, but from school. = *venir de* is to come from. *du* is *de* plus *le*. After *mais*, the verb isn’t repeated: *mais de l’école*.
+Le bureau de Roy est plus grand que mon bureau. = Roy’s office is bigger than my office. = *mon* goes with masculine *bureau*, and *plus … que* compares the two.
+Je pense que le bureau est très calme. = I think the office is very quiet. = *calme* ends in e already, so it stays as it is. *je pense que* opens an opinion.
+Max *vient* au bureau chaque matin. = Max comes to the office every morning. = *vient* is for *il*: the t is silent, so it sounds like vyan. *chaque matin* is every morning.
+Hier, Léa *est venue* au bureau avec Sam. = Yesterday, Léa came to the office with Sam. = *venir* takes *est*, and *venue* has an e for Léa. *avec Sam* is with Sam.
+Avant, Roy *venait* au bureau à huit heures. = Before, Roy used to come to the office at eight o’clock. = *avant* shows a habit, so *venait*. The stem ven- is back, and the ending sounds like eh.
+Quand Léa est arrivée, Roy *était* déjà *venu* au bureau. = When Léa arrived, Roy had already come to the office. = *était venu* came first, with no e for Roy. *est arrivée* is the later moment.
+Lundi, un nouvel inspecteur *viendra* au bureau. = On Monday, a new inspector will come to the office. = *viendra* is irregular: the future stem is viendr-, plus -a. *lundi* alone means this coming Monday.
+@clue Max vient au bureau chaque matin, mais il dort. = Max comes to the office every morning, but he sleeps. = Max comes to the office every morning, and he works. = Max comes to the office every evening, but he sleeps. = *mais il dort*: he arrives, then goes straight back to sleep. A dog’s career. = *mais* means but, so the second part is the surprise. Does he work? = *chaque matin* is every morning. Check the time word.
+@word phrase | une | f | sentence | répéter | to repeat | Phrase, but a whole sentence | English phrase can be just a few words. A French phrase is a complete sentence. Say frahz, with the ahn through the nose. | a sentence
+La phrase est simple et courte. = The sentence is simple and short. = *courte* has an e for feminine *phrase*, and now you hear the t. *simple* ends in e already.
+Vous pouvez répéter la phrase, s’il vous plaît ? = Can you repeat the sentence, please? = *vous pouvez* is the polite you can, for one adult. *répéter* stays whole right after it.
+Il n’y a pas de phrase sur cette page. = There’s no sentence on this page. = *pas de phrase*: *une* drops out after *pas*. *cette* goes with feminine *page*.
+Ma phrase est plus longue que la phrase de Léa. = My sentence is longer than Léa’s sentence. = *ma* goes with feminine *phrase*. *plus longue que* is longer than.
+Je pense que cette phrase est très bizarre. = I think this sentence is very strange. = *bizarre* ends in e already, so it doesn’t change. *cette* goes with *phrase*.
+Zoé *répète* la phrase de Roy. = Zoé is repeating Roy’s sentence. = *répéter* swaps its second é for è before a silent ending: *répète*. Say ray-pet.
+Hier, Sam *a répété* la phrase en classe. = Yesterday, Sam repeated the sentence in class. = Helper *a* plus *répété*, which sounds like ray-pay-tay. *en classe* is in class.
+Chaque jour, le professeur *répétait* la même phrase. = Every day, the teacher used to repeat the same sentence. = *chaque jour* is a habit, so *répétait*. *la même phrase* is the same sentence.
+Quand Roy est entré, Zoé *avait* déjà *répété* la phrase. = When Roy came in, Zoé had already repeated the sentence. = *avait répété* came first. *est entré* is the later moment, with no e for Roy.
+Demain, nous *répéterons* cette phrase en classe. = Tomorrow, we will repeat this sentence in class. = *répéterons* is the whole verb plus -ons, for *nous*. *cette phrase* is this sentence.
+@clue Roy dit une phrase en français : Max ne répond pas. = Roy says a sentence in French: Max doesn’t answer. = Roy says a sentence in French: Max answers. = Max says a sentence in French: Roy doesn’t answer. = *ne répond pas*: Max tilts his head and wags his tail. = *répond* alone would mean he answers. Look for the sandwich around it. = Look at who speaks first. It is the name before *dit*.
+@word erreur | une | f | mistake, error | corriger | to correct | Error with an extra r | Erreur is error with a doubled r. Say eh-ruhr, with the r from the back of your throat. | a mistake
+L’erreur est petite mais importante. = The mistake is small but important. = *petite* and *importante* both have an e, because *erreur* is feminine. *l’* is *la* before a vowel.
+Je ne comprends pas : où est l’erreur ? = I don’t understand: where is the mistake? = *je ne comprends pas* is the rescue phrase for I don’t understand. *où est* starts the question.
+Il n’y a pas d’erreur dans mon rapport. = There’s no mistake in my report. = *d’erreur* is *de* shrunk before a vowel. *mon* goes with masculine *rapport*.
+Mon erreur est plus petite que ton erreur. = My mistake is smaller than your mistake. = *mon* and *ton* are used before a vowel, even for feminine *erreur*. *petite* still gets its e.
+Je pense que cette erreur est facile à trouver. = I think this mistake is easy to find. = *facile à trouver* is easy to find: *à* plus a whole verb. *cette* goes with *erreur*.
+Léa *corrige* l’erreur dans la phrase. = Léa is correcting the mistake in the sentence. = *corriger* is to correct. The g in *corrige* is soft, like zh: ko-reezh.
+Hier, Sam *a corrigé* son erreur. = Yesterday, Sam corrected his mistake. = Helper *a* plus *corrigé*. *son erreur* is his mistake: *son* is used before a vowel, even for feminine nouns.
+Avant, Roy *corrigeait* toujours les erreurs de Gaston. = Before, Roy always used to correct Gaston’s mistakes. = *corrigeait* keeps an e after the g, so the g stays soft. *toujours* shows a habit.
+Quand Sam est parti, Léa *avait* déjà *corrigé* l’erreur. = When Sam left, Léa had already corrected the mistake. = *avait corrigé* came first. *est parti* is the later moment, with no e for Sam.
+Demain, nous *corrigerons* les erreurs ensemble. = Tomorrow, we will correct the mistakes together. = *corrigerons* is the whole verb plus -ons. The e after the g stays, so the g stays soft.
+@clue Le nouvel inspecteur comprend le français et corrige les erreurs. = The new inspector understands French and corrects the mistakes. = The new inspector understands English and corrects the mistakes. = The new inspector doesn’t understand French but corrects the mistakes. = *comprend le français*: the second clue about the person Roy wants. = *l’anglais* is English. Look at the language. = *ne … pas* would be doesn’t. Look for the sandwich around *comprend*.
+@word accent | un | m | accent | imiter | to imitate | The accent that travels | English has this word too. French also uses it for the little marks on letters, like é and è. Say ak-sahn, with the ahn through the nose and the t silent. | an accent
+L’accent de Gaston est drôle et très fort. = Gaston’s accent is funny and very strong. = *drôle* ends in e already. *fort* has no e, because *accent* is masculine.
+Pardon ? Je ne comprends pas cet accent. = Sorry? I don’t understand this accent. = *cet* is *ce* before a vowel sound. *Pardon ?* politely asks for it again.
+Il n’y a pas d’accent sur ce mot. = There’s no accent on this word. = *d’accent* is *de* shrunk before a vowel. Here *accent* is a mark on a letter.
+L’accent de Roy est moins fort que l’accent de Gaston. = Roy’s accent is less strong than Gaston’s accent. = *moins fort que* is less strong than. *de Roy* and *de Gaston* name the owners.
+Je trouve que cet accent est magnifique. = I think this accent is magnificent. = *magnifique* ends in e already, so it fits any noun. *cet* goes with *accent*.
+Gaston *imite* l’accent de Roy. = Gaston imitates Roy’s accent. = *imiter* is to imitate. *imite* ends in a silent e, and sounds like ee-meet.
+Hier, Zoé *a imité* la voix du professeur. = Yesterday, Zoé imitated the teacher’s voice. = Helper *a* plus *imité*. *du professeur* is *de* plus *le*: of the teacher.
+Quand j’étais petit, j’*imitais* toujours mon frère. = When I was little, I always used to imitate my brother. = *quand j’étais petit* and *toujours* set a habit, so *imitais*.
+Quand Roy est entré, Gaston *avait* déjà *imité* son accent. = When Roy came in, Gaston had already imitated his accent. = *avait imité* came first. *est entré* is the later moment.
+Dans un an, tu *imiteras* l’accent de Roy. = In a year, you will imitate Roy’s accent. = *imiteras* is the whole verb plus -as, for *tu*. *dans un an* is in a year.
+@clue Roy a un accent drôle, mais le nouvel inspecteur le comprend. = Roy has a funny accent, but the new inspector understands it. = Roy has a funny accent, but the new inspector doesn’t understand it. = Roy has a funny accent, and Max understands it. = *le comprend*: *le* stands for *l’accent* and goes before the verb. = *ne … pas* would be doesn’t. Is there a sandwich around *comprend*? = Look at who understands. The sentence says *le nouvel inspecteur*.
+@word conversation | une | f | conversation | continuer | to continue, to go on | Conversation, same as English | Same word, but both ohn sounds go through the nose: kohn-vair-sa-syohn. | a conversation
+La conversation est longue et drôle. = The conversation is long and funny. = *longue* gets an e for feminine *conversation*. *drôle* already ends in e.
+Est-ce que tu aimes cette conversation ? = Do you like this conversation? = *aimes* ends in s, but you don’t hear it. *cette* goes with feminine *conversation*.
+Il n’y a pas de conversation aujourd’hui. = There’s no conversation today. = *pas de conversation*: the article drops out after *pas*. *aujourd’hui* is today.
+Ma conversation est plus drôle que la conversation de Léa. = My conversation is funnier than Léa’s conversation. = *ma* goes with feminine *conversation*. *plus drôle que* is funnier than, and *drôle* never changes.
+Je trouve que la conversation est utile en classe. = I think the conversation is useful in class. = *utile* already ends in e. *en classe* is in class.
+Léa *continue* la conversation en français. = Léa goes on with the conversation in French. = *continuer* is to go on. *continue* ends in a silent e, and sounds like kohn-tee-new.
+Hier, Roy *a continué* la conversation avec Léa. = Yesterday, Roy carried on the conversation with Léa. = Helper *a* plus *continué*, which sounds like kohn-tee-new-ay.
+Chaque soir, ma mère *continuait* la conversation au téléphone. = Every evening, my mother used to carry on the conversation on the phone. = *chaque soir* is a habit, so *continuait*. *au téléphone* is on the phone.
+Quand Zoé est entrée, nous *avions continué* la conversation sans elle. = When Zoé came in, we had carried on the conversation without her. = *avions* matches *nous*, and its -ions sounds like yohn. *sans elle* is without her.
+Plus tard, nous *continuerons* la conversation en français. = Later, we will carry on the conversation in French. = *continuerons* is the whole verb plus -ons. *plus tard* is later.
+@clue Roy veut continuer la conversation en français avec le nouvel inspecteur. = Roy wants to continue the conversation in French with the new inspector. = Roy wants to continue the conversation in English with the new inspector. = Roy wants to continue the conversation in French with Max. = *veut continuer* is wants to continue: *continuer* stays whole after *veut*. = *l’anglais* is English. Look at the language word. = Look at who the talk is with. The sentence ends with the new inspector.
+@talk
+Inspecteur, vous venez du bureau ? = Inspector, do you come from the office? = *vous venez* is the polite you for one adult: here, Roy. *du* is *de* plus *le*. = Oui, je viens du bureau, et je rentre à la maison. = Yes, I come from the office, and I’m going home. = *viens* goes with *je*. *à la maison* is home. = je viens de … · je viens du …
+Est-ce que tu viens de l’école ? = Do you come from school? = *viens* goes with *tu*, and *de l’école* shrinks before a vowel. = Non, je ne viens pas de l’école : je viens du parc. = No, I don’t come from school: I come from the park. = *ne … pas* wraps around *viens*. = je ne viens pas de … · je viens du …
+Il faut corriger cette erreur avant midi. = We have to correct this mistake before noon. = *il faut* plus a whole verb means you have to. *midi* is noon. = Pardon ? Plus lentement, s’il vous plaît. Je ne comprends pas. = Sorry? More slowly, please. I don’t understand. = Rescue phrases: *Pardon ?* asks for it again, and *plus lentement* slows the speaker down. = pardon ? · plus lentement · je ne comprends pas
+Quand est-ce que ton ami viendra au bureau ? = When will your friend come to the office? = *viendra* is the future of *venir*. *ton ami* is your friend. = Il viendra lundi, et nous continuerons la conversation. = He will come on Monday, and we will carry on the conversation. = *viendra* for *il*, *continuerons* for *nous*. *lundi* alone is this coming Monday. = il viendra … · nous continuerons …
+@model
+Solid = Léa vient du bureau de Roy. Hier, elle a corrigé une erreur dans la phrase. Quand Sam est arrivé, elle avait déjà fini. Lundi, nous continuerons la conversation. = Léa comes from Roy’s office. Yesterday, she corrected a mistake in the sentence. When Sam arrived, she had already finished. On Monday, we will carry on the conversation.
+@gap
+Nous ___ du parc, et vous venez de la gare. = venons / venez / viennent = *nous* takes *venons*. = *venez* is for *vous*, and *vous* is already in the second half. = *viennent* is for *ils* or *elles*. The subject here is *nous*.
+Pardon ? Vous pouvez ___ la phrase, s’il vous plaît ? = répéter / répète / répété = After *pouvez*, the next verb stays whole: *répéter*. = *répète* has an ending. After *vous pouvez*, it needs the whole verb. = *répété* is a done form. It needs a helper like *a* or *est* in front.
+Hier, Léa ___ au bureau avec Sam. = est venue / a venu / est venu = *venir* takes *est*, and *venue* has an e for Léa. = *venir* never takes *a* as its helper. = *est venu* has no e. *Léa* needs one.
+L’an prochain, un nouvel inspecteur ___ au bureau. = viendra / venait / est venu = *L’an prochain* looks ahead, so the future: *viendra*. = *venait* describes a past habit. Next year hasn’t come. = *est venu* is a finished past. Next year hasn’t come.
+@lie
+Les élèves vient du parc. = Les élèves viennent du parc. = Léa vient du parc. = *les élèves* is plural, so the verb needs *viennent*. = This one is true French: *viennent* goes with *les élèves*. = This one is true French: *vient* goes with *Léa*.
+Roy a venu au bureau hier. = Roy est venu au bureau hier. = Léa est venue au bureau hier. = *venir* takes *est*, not *a*, in the past. = This one is true French: *est venu*, with no e for Roy. = This one is true French: *est venue*, with an e for Léa.
+Demain, nous corrigerai les erreurs. = Demain, nous corrigerons les erreurs. = Demain, je corrigerai l’erreur. = *nous* takes -ons in the future. The -ai ending is for *je*. = This one is true French: *corrigerons* goes with *nous*. = This one is true French: *corrigerai* goes with *je*.
+@lex
+venir | verb | to come | Irregular, with a form for each person. To say where you come from, add de: je viens de l’école. Say vuh-neer. | viens:come,_comes venons:come venez:come viennent:come vient:comes venu:come venue:come venait:used_to_come viendra:will_come venir:to_come | Il vient du parc. = He comes from the park. ; Nous venons de l’école. = We come from school.
+répéter | verb | to repeat | The é changes to è before a silent ending: je répète. Say ray-pay-tay. | répète:repeat,_repeats répété:repeated répétait:used_to_repeat répéterons:will_repeat répéter:to_repeat | Il répète la phrase. = He repeats the sentence. ; Elle a répété le mot. = She repeated the word.
+corriger | verb | to correct | Think correct. The e after the g keeps the g soft, like zh. Say ko-ree-zhay. | corrige:correct,_corrects corrigé:corrected corrigeait:used_to_correct corrigerons:will_correct corrigerai:will_correct corriger:to_correct | Il corrige l’erreur. = He corrects the mistake. ; Léa a corrigé la phrase. = Léa corrected the sentence.
+imiter | verb | to imitate | Think imitate. You can imitate a voice, an accent or an animal. Say ee-mee-tay. | imite:imitate,_imitates imité:imitated imitais:used_to_imitate imiteras:will_imitate imiter:to_imitate | Il imite le chat. = He imitates the cat. ; Zoé a imité la voix. = Zoé imitated the voice.
+continuer | verb | to continue, to go on | Think continue. After vouloir, it stays whole: Roy veut continuer. Say kohn-tee-new-ay. | continue:continue,_continues continué:continued continuait:used_to_continue continuerons:will_continue continuer:to_continue | La classe continue. = The class goes on. ; Il a continué la phrase. = He carried on the sentence.
+dire | verb | to say, to tell | Irregular: il dit, he says. Say deer. The t of dit is silent. | dit:says dire:to_say | Roy dit une phrase. = Roy says a sentence. ; Que dit Léa ? = What does Léa say?
+pardon | interjection | sorry, pardon | A short, polite way to ask someone to say it again. Say par-dohn, with the last part through the nose. | pardon | Pardon ? Je ne comprends pas. = Sorry? I don’t understand. ; Pardon, Roy ! = Excuse me, Roy!
+ça | pronoun | it, that | The little tail under the c makes it sound like s. It means that or it. Say sah. | ça | Ça va bien. = That’s going well. ; Qu’est-ce que ça veut dire ? = What does that mean?
+vouloir dire | phrase | to mean | It is literally to want to say. Qu’est-ce que ça veut dire ? is what does that mean? | veut_dire:means | Que veut dire ce mot ? = What does this word mean? ; Ça veut dire oui. = That means yes.
+@lex
+s’il vous plaît | phrase | please | The polite word to finish a request. Literally, if it pleases you. Say seel voo pleh. | s’il_vous_plaît:please | Un sandwich, s’il vous plaît. = A sandwich, please. ; Plus lentement, s’il vous plaît. = More slowly, please.
+@add
+pouvoir | pouvez:can
+court | courte:short
+répondre | répond:answers

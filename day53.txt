@@ -1,0 +1,108 @@
+@title Feathers on the snow
+@intro The class is at the winter carnival in Québec City: snow statues, a big night parade and very cold noses. Somebody has left white feathers on the snow. Meet the carnival, the statue, the parade, the tuque and the sleigh, and count in tens as you shop.
+@prompt Write about the carnival: what you see, how much a tuque or a sleigh costs, and what you will do tomorrow.
+@end Quelqu’un a laissé des plumes blanches sur la neige ! = Someone left white feathers on the snow! = *a laissé*: helper plus *laissé*, which never changes. *blanches* has an e and an s, because *plumes* is feminine and plural.
+@after Roy collects one feather as evidence, then sneezes it away. Evidence lost.
+@next who asked for one hundred tiny plates?
+@pins 200,36 140,158 292,166 52,320 206,402
+@tool Thirty to one hundred = French counts in tens up to sixty: *trente*, *quarante*, *cinquante*, *soixante*. Then it gets playful: *soixante-dix* is sixty plus ten, *quatre-vingts* is four twenties, and *quatre-vingt-dix* is four twenties plus ten. The next stop is *cent*. Spelling trap: *quatre-vingts* has an s, but *quatre-vingt-dix* does not.
+Il a quarante ans. = He’s forty years old. = *quarante* is forty. French says he has forty years, not he is.
+Le billet coûte cinquante dollars. = The ticket costs fifty dollars. = *cinquante* is fifty. The price comes right after the verb *coûte*.
+Soixante-dix, c’est soixante plus dix. = Seventy is sixty plus ten. = French has no word of its own for seventy: it says sixty-ten. The x of *soixante* sounds like s.
+Quatre-vingts, c’est quatre fois vingt. = Eighty is four times twenty. = *quatre-vingts* ends in s when nothing follows it. *fois* is times.
+Quatre-vingt-dix, c’est quatre-vingts plus dix. = Ninety is eighty plus ten. = With *dix* after it, *quatre-vingt* loses its s.
+Il y a cent élèves à l’école. = There are a hundred students at the school. = *cent* is one hundred, and no *un* goes in front of it.
+@word carnaval | un | m | carnival | durer | to last | Carnival with a v | Carnaval is the word carnival, spelled with a v. Say kar-na-val, and stress the end. Québec City’s winter carnival has a night parade and snow statues. | a carnival
+Le carnaval est grand et très drôle. = The carnival is big and very funny. = *grand* and *drôle* take no e, because *carnaval* is masculine.
+Est-ce que le carnaval est près de la gare ? = Is the carnival near the train station? = *près de* is near, and *de* stays whole before *la*. *est-ce que* begins the question.
+Le carnaval ne dure pas soixante jours. = The carnival doesn’t last sixty days. = *ne … pas* wraps around *dure*. *soixante* starts with swa-, because the x sounds like s.
+Le carnaval est plus court que l’hiver. = The carnival is shorter than the winter. = *plus court que* is shorter than. The t of *court* stays silent.
+Je trouve que le carnaval est la meilleure fête d’hiver. = I think the carnival is the best winter party. = *meilleure* has an e, because *fête* is feminine. *d’hiver* is of winter.
+Le carnaval *dure* dix jours. = The carnival lasts ten days. = *dure* is the *il* form of *durer*, and its final e is silent. Before *jours*, *dix* sounds like dee.
+L’an dernier, le carnaval *a duré* dix jours. = Last year, the carnival lasted ten days. = *a duré*: helper *a* plus *duré*. *l’an dernier* is last year.
+Chaque hiver, le carnaval *durait* deux semaines. = Every winter, the carnival used to last two weeks. = *chaque hiver* is a habit, so *durait*. The ending sounds like eh.
+L’hiver prochain, le carnaval *durera* plus longtemps. = Next winter, the carnival will last longer. = *durera* is *durer* in the future. *plus longtemps* is longer, in time.
+@clue Pendant le carnaval, il y a des plumes blanches sur la neige. = During the carnival, there are white feathers on the snow. = During the carnival, there are black feathers on the snow. = After the carnival, there are white feathers on the snow. = *des plumes blanches* are white feathers, lying on white snow. Hard to spot. = *noires* is black. Look at the color word. = *après* is after. Look at the first word.
+@word statue | une | f | statue | admirer | to admire | Statue, same word | Statue is the same word as in English. Say sta-tew, with the u of tu. | a statue
+La statue est grande et blanche. = The statue is big and white. = *grande* and *blanche* take an e, because *statue* is feminine.
+Est-ce qu’il y a trente statues dans le parc ? = Are there thirty statues in the park? = *trente* is thirty, with an ahn through the nose in the middle. *qu’il* squeezes *que* and *il*.
+Il n’y a pas de statue devant l’hôtel. = There’s no statue in front of the hotel. = *une statue* becomes *de statue* after *pas*. *devant* is in front of.
+La statue est plus haute que la porte. = The statue is taller than the door. = *haute* has an e for feminine *statue*, and the h is silent.
+Je pense que la statue de neige est magnifique. = I think the snow statue is magnificent. = *de neige* is made of snow. *magnifique* ends in e for both masculine and feminine.
+Les élèves *admirent* quarante statues de neige. = The students admire forty snow statues. = *admirent* is the *ils* form of *admirer*. The -ent is silent.
+Hier soir, Zoé *a admiré* la statue devant l’hôtel. = Last night, Zoé admired the statue in front of the hotel. = *a admiré*: both a’s are said, one after the other.
+Chaque année, mon père *admirait* les statues de neige. = Every year, my father used to admire the snow statues. = *chaque année* shows a habit, so *admirait*.
+Demain, nous *admirerons* les statues avec Roy. = Tomorrow, we’ll admire the statues with Roy. = *admirerons* is *nous* with *admirer* in the future: whole verb plus -ons.
+@clue Il y a des plumes blanches sur la statue de neige. = There are white feathers on the snow statue. = There are black feathers on the snow statue. = There are no white feathers on the snow statue. = *sur la statue* is on the statue. The feathers are the same color as the snow. = *noires* is black. Look at the color word. = *Il n’y a pas de* would mean there are none. Look for it.
+@word défilé | un | m | parade | suivre | to follow | Parade, with two accents | Défilé is a parade. Say day-fee-lay, ay, ee, ay: both é sound like ay. | a parade
+Le défilé est long : il a soixante-dix groupes. = The parade is long: it has seventy groups. = *soixante-dix* is sixty plus ten. *il a* is he has, or it has.
+Est-ce que le défilé commence à huit heures ? = Does the parade start at eight o’clock? = *à huit heures* is at eight o’clock. *huit* sounds like weet, and the t is heard.
+Il n’y a pas de défilé le matin. = There’s no parade in the morning. = *un défilé* turns into *de défilé* after *pas*. *le matin* is in the morning.
+Le défilé est plus long que le match de hockey. = The parade is longer than the hockey game. = *plus long que* is longer than. *long* has no e for masculine *défilé*.
+Je pense que le défilé de nuit est magnifique. = I think the night parade is magnificent. = *de nuit* is by night. *magnifique* looks the same for both genders.
+Nous *suivons* le défilé avec Léa et Sam. = We follow the parade with Léa and Sam. = *suivons* is *nous* with *suivre*. The stem gets a v-sound here.
+Hier soir, Zoé *a suivi* le défilé avec ma mère. = Last night, Zoé followed the parade with my mother. = *suivi* is the done form of *suivre*. It sounds like swee-vee.
+Quand j’étais petit, je *suivais* le défilé avec mon père. = When I was little, I used to follow the parade with my father. = *quand j’étais petit* is a habit from long ago. *suivais* ends like eh.
+Samedi, vous *suivrez* le défilé avec le professeur. = On Saturday, you’ll follow the parade with the teacher. = *suivrez* is *vous* with *suivre* in the future. The ending sounds like ay.
+@clue Après le défilé, il y a des plumes blanches dans la rue. = After the parade, there are white feathers in the street. = Before the parade, there are white feathers in the street. = After the parade, there are white feathers in the café. = *après* is after. The feathers come once the parade is over. = *avant* is before. Look at the first word. = *café* is not the street. Look at the last word.
+@word tuque | une | f | tuque, wool hat | coûter | to cost | A Canadian hat | A tuque is a warm knitted winter hat: a very Canadian word. Say tewk, with the u of tu. | a tuque
+La tuque est bleue et très chaude. = The tuque is blue and very warm. = *bleue* and *chaude* take an e, because *tuque* is feminine.
+Combien coûte la tuque ? = How much does the tuque cost? = *combien* is how much. The verb *coûte* comes right after it. The hat on the u changes nothing.
+La tuque ne coûte pas quatre-vingts dollars. = The tuque doesn’t cost eighty dollars. = *quatre-vingts* keeps its s, because only *dollars* follows it.
+La tuque est plus chère que le chapeau. = The tuque is more expensive than the hat. = *chère* has an e for feminine *tuque*, and the accent leans the other way.
+Je pense que la tuque de Zoé est très jolie. = I think Zoé’s tuque is very pretty. = *jolie* takes an e for feminine *tuque*. *de Zoé* is Zoé’s.
+La tuque *coûte* trente dollars. = The tuque costs thirty dollars. = *coûte* sounds like koot. The final e is silent.
+Hier, la tuque de Sam *a coûté* quarante dollars. = Yesterday, Sam’s tuque cost forty dollars. = *a coûté*: helper *a* plus *coûté*. *quarante* is forty.
+Avant, une tuque *coûtait* seulement vingt dollars. = Before, a tuque used to cost only twenty dollars. = *avant* sets the old prices, so *coûtait*. *vingt* has a silent g and t.
+L’hiver prochain, la tuque *coûtera* soixante dollars. = Next winter, the tuque will cost sixty dollars. = *coûtera* is *coûter* in the future: whole verb plus -a.
+@clue Roy trouve une plume blanche dans sa tuque. = Roy finds a white feather in his tuque. = Roy finds a white feather in his bag. = Zoé finds a white feather in her tuque. = *sa tuque* is his tuque. Roy wears the proof on his head. = *sac* is bag. Look at the last word. = Check who finds it. Roy or Zoé?
+@word traîneau | un | m | sleigh | tirer | to pull | A sleigh with a hat | Traîneau is a sleigh, a sled. The little hat on the i changes nothing. Say tray-no. | a sleigh
+Le traîneau est rouge et très long. = The sleigh is red and very long. = *rouge* has no extra e, and *long* has none either. *traîneau* is masculine.
+Est-ce que le traîneau coûte cent dollars ? = Does the sleigh cost a hundred dollars? = *cent* is one hundred, with no *un*. *coûte* is the *il* form.
+Le traîneau ne coûte pas soixante-dix dollars. = The sleigh doesn’t cost seventy dollars. = *soixante-dix* is sixty plus ten. *ne … pas* wraps around *coûte*.
+Le traîneau est plus lent que la voiture. = The sleigh is slower than the car. = *plus lent que* is slower than. *lent* has no e for masculine *traîneau*.
+Je pense que le traîneau est parfait pour la neige. = I think the sleigh is perfect for the snow. = *parfait* has no e, because *traîneau* is masculine. *pour* is for.
+Max *tire* le traîneau dans la neige. = Max is pulling the sleigh through the snow. = *tire* is the *il* form of *tirer*. It sounds like teer.
+Hier, Max *a tiré* le traîneau de Zoé. = Yesterday, Max pulled Zoé’s sleigh. = *a tiré*: helper *a* plus *tiré*, which ends in ay.
+Avant, deux chevaux *tiraient* le traîneau. = Before, two horses used to pull the sleigh. = *chevaux* is the plural of *cheval*. *tiraient* sounds the same as the one-person form.
+Demain, nous *tirerons* le traîneau dans le parc. = Tomorrow, we’ll pull the sleigh in the park. = *tirerons* is *nous* with *tirer* in the future: whole verb plus -ons.
+@clue Dans le traîneau, il y a une plume blanche, mais il n’y a personne. = In the sleigh, there’s a white feather, but there’s nobody. = In the sleigh, there’s a black feather, but there’s nobody. = In the sleigh, there’s a white feather, and there’s a person. = *il n’y a personne* is there is nobody. A feather, but no driver. = *noire* is black. Look at the color word. = *et* adds, and *mais* contrasts. Look at the end.
+@talk
+Bonjour ! Vous voulez une tuque ? = Hello! Do you want a tuque? = The server says *vous* to a customer. *voulez* ends in -ez, like *vous allez*. = Oui, combien coûte la tuque ? = Yes, how much does the tuque cost? = *combien coûte* is how much does it cost. *coûte* sounds like koot. = combien coûte …
+Combien coûte le traîneau ? = How much does the sleigh cost? = *combien* is how much, and *coûte* follows right away. = Il coûte cent dollars. = It costs a hundred dollars. = *il* stands for *le traîneau*. *cent* needs no *un*. = il coûte … dollars
+Est-ce que tu suis le défilé ce soir ? = Are you following the parade tonight? = *tu suis*: the s is silent. = Oui, nous suivons le défilé avec Léa. = Yes, we’re following the parade with Léa. = *suivons* goes with *nous*. The s sounds like z. = nous suivons · nous ne suivons pas
+Il y a combien de statues dans le parc ? = How many statues are there in the park? = *combien de* is how many, and *de* stays small. = Il y a quarante statues. = There are forty statues. = *quarante* is forty, and *statues* is plural. = il y a … statues
+@model
+Solid = Le carnaval dure dix jours. La tuque coûte trente dollars, et le traîneau coûte cent dollars. Hier soir, nous avons suivi le défilé, et demain, nous admirerons les statues. = The carnival lasts ten days. The tuque costs thirty dollars, and the sleigh costs a hundred dollars. Last night, we followed the parade, and tomorrow, we will admire the statues.
+@gap
+Quarante plus quarante, c’est ___. = quatre-vingts / quatre-vingt-dix / soixante = Forty plus forty is eighty: *quatre-vingts*, four twenties. = *quatre-vingt-dix* is ninety, which is ten too many. = *soixante* is sixty, which is too small.
+Soixante plus dix, c’est ___. = soixante-dix / quatre-vingts / cent = *soixante-dix* is sixty plus ten, just as it sounds. = *quatre-vingts* is eighty, which is ten too many. = *cent* is a hundred, which is far too many.
+Cinquante plus cinquante, c’est ___. = cent / soixante-dix / quatre-vingt-dix = Fifty plus fifty is a hundred: *cent*. = *soixante-dix* is seventy. That is too small. = *quatre-vingt-dix* is ninety. That is too small.
+Hier, la tuque de Sam ___ quarante dollars. = a coûté / coûte / coûtera = *Hier* is over, so helper *a* plus the done form. = *coûte* is now. *Hier* needs the past. = *coûtera* is later. *Hier* means yesterday.
+@lie
+Le traîneau coûte quatre-vingts-dix dollars. = Le traîneau coûte quatre-vingt-dix dollars. = Le traîneau coûte quatre-vingts dollars. = *quatre-vingt-dix* has no s, because *dix* follows it. = This one is true French: no s before *dix*. = This one is true French: *quatre-vingts* keeps its s before *dollars*.
+Le statue est blanche. = La statue est blanche. = Le carnaval est grand. = *statue* is feminine, so it takes *la*. = This one is true French: *la statue* is feminine. = This one is true French: *le carnaval* is masculine.
+L’an dernier, le carnaval dure dix jours. = L’an dernier, le carnaval a duré dix jours. = Le carnaval dure dix jours. = *L’an dernier* is past: *a duré*, not *dure*. = This one is true French: *a duré* is the past. = This one is true French: *dure* is the present.
+@lex
+durer | verb | to last | Think of durable: something that lasts. Say dew-ray. | dure:last,_lasts duré:lasted durait:used_to_last durera:will_last durer:to_last | Le match dure deux heures. = The game lasts two hours. ; La neige a duré longtemps. = The snow lasted a long time.
+admirer | verb | to admire | Looks like admire. Say ad-mee-ray, and the first part is a clear ad. | admire:admire,_admires admirent:admire admiré:admired admirait:used_to_admire admirerons:will_admire admirer:to_admire | J’admire la statue. = I admire the statue. ; Ils admirent le parc. = They admire the park.
+coûter | verb | to cost | The hat on the u changes nothing. Say koo-tay. It is the verb for prices. | coûte:cost,_costs coûté:cost coûtait:used_to_cost coûtera:will_cost coûter:to_cost | Le billet coûte vingt dollars. = The ticket costs twenty dollars. ; Le sac a coûté cher. = The bag cost a lot.
+tirer | verb | to pull | Say tee-ray. You pull a sleigh, a rope or a door. | tire:pull,_pulls tiré:pulled tiraient:used_to_pull tirerons:will_pull tirer:to_pull | Je tire la corde. = I’m pulling the rope. ; Il a tiré la porte. = He pulled the door.
+trente | number | thirty | Say trahnt, with the ahn through the nose. | trente:thirty | Il a trente ans. = He’s thirty. ; Trente dollars, c’est cher. = Thirty dollars is a lot.
+quarante | number | forty | Say ka-rahnt. | quarante:forty | Nous avons quarante élèves. = We have forty students. ; Quarante dollars ! = Forty dollars!
+soixante | number | sixty | Say swa-sahnt. The x sounds like s. | soixante:sixty | Il a soixante ans. = He’s sixty. ; Soixante élèves sont là. = Sixty students are here.
+soixante-dix | number | seventy | It means sixty plus ten. Say swa-sahnt-dees. | soixante-dix:seventy | Soixante-dix groupes ! = Seventy groups! ; Il a soixante-dix ans. = He’s seventy.
+quatre-vingts | number | eighty | It means four twenties. Say ka-truh-van. It keeps its s when no other number follows it. | quatre-vingts:eighty | Il a quatre-vingts ans. = He’s eighty. ; Quatre-vingts dollars ! = Eighty dollars!
+quatre-vingt-dix | number | ninety | It means four twenties plus ten. Say ka-truh-van-dees. No s, because dix follows. | quatre-vingt-dix:ninety | Il a quatre-vingt-dix ans. = He’s ninety. ; Quatre-vingt-dix dollars ! = Ninety dollars!
+cent | number | one hundred | Say sahn, with the ahn through the nose. No un in front of it. | cent:one_hundred | Il y a cent élèves. = There are a hundred students. ; Cent dollars ! = A hundred dollars!
+fois | noun, f | time, times | It counts how many times. Say fwa. | fois:times | Quatre fois deux, c’est huit. = Four times two is eight. ; Une fois ! = Once!
+année | noun, f | year | Use it for a whole year as a stretch of time: chaque année, every year. An is a year as a count or an age. Say a-nay. | année:year | Chaque année, nous allons au lac. = Every year, we go to the lake. ; C’est une bonne année. = It’s a good year.
+@add
+suivre | suivons:follow suivi:followed suivais:used_to_follow suivrez:will_follow
+blanc | blanche:white blanches:white
+meilleur | meilleure:best
+haut | haute:high
+bleu | bleue:blue
+cher | chère:expensive
+joli | jolie:pretty
+cheval | chevaux:horses

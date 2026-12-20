@@ -1,0 +1,101 @@
+@title How many candles?
+@intro Léa and Sam prepare the surprise: candles, a knife for the cake, drinks and a few packages. Somebody counts the candles on the cake table. Who needs so many?
+@prompt Write about a party: what you are hungry or thirsty for, what you need, and what you feel like doing.
+@end La personne a besoin de plus de bougies que les élèves ! = The person needs more candles than the students! = *a besoin de* is needs. *plus de bougies que* is more candles than.
+@after Zoé counts the candles twice. She gets a different number each time.
+@next why does nobody say a word? The curtains are closing.
+@pins 70,160 200,36 130,222 330,150 160,390
+@tool Have, not be = English says I am hungry, thirsty or cold. French says I have it: *j’ai faim*, *j’ai soif*, *j’ai froid*, *j’ai chaud*. Fear works the same way: *avoir peur de*. Two more are very handy: *avoir besoin de* is to need, and *avoir envie de* is to feel like. Ages use *avoir* too: *j’ai six ans*.
+J’ai faim, mais Sam a soif. = I’m hungry, but Sam is thirsty. = Where English says I am, French says *j’ai*: I have hunger. For Sam it is *a*.
+Nous avons froid, et Léa a chaud. = We’re cold, and Léa is hot. = *avons* goes with *nous*, and *a* goes with *Léa*. Same verb, different endings.
+Zoé a peur de l’orage. = Zoé is afraid of the storm. = *avoir peur de* is to be afraid of. Before a vowel sound, *le* shrinks: *de l’orage*.
+Tu as besoin d’un couteau. = You need a knife. = *avoir besoin de* is to need. *de* plus *un* becomes *d’un*, because *un* starts with a vowel sound.
+J’ai envie de danser. = I feel like dancing. = *avoir envie de* is followed by a whole verb: *de danser*. The *de* stays.
+Max a six ans. = Max is six years old. = For an age, French also uses *avoir*, plus *ans*. The s of *ans* is silent.
+@word bougie | une | f | candle | souffler | to blow, to blow out | Boo! A candle | Think of the ghost sound boo, then add zhee: boo-zhee. The zh is like the s in measure. | a candle
+Cette bougie est petite et jaune. = This candle is small and yellow. = *petite* adds an e, because *bougie* is feminine. *jaune* already ends in e, so it stays the same.
+Est-ce que la bougie est sur le gâteau ? = Is the candle on the cake? = *sur le gâteau* is on the cake. *est-ce que* makes a yes-or-no question.
+Il n’y a pas de bougie sur ce gâteau ! = There’s no candle on this cake! = *une bougie* shrinks to *de bougie* after *il n’y a pas*. *ce gâteau*: masculine, so *ce*.
+Cette bougie est plus longue que mon doigt. = This candle is longer than my finger. = *longue* has an e for feminine *bougie*. *mon doigt* is masculine: *mon*.
+Je pense que cette bougie est très jolie. = I think this candle is very pretty. = *jolie* adds an e for *bougie*. You hear no difference, because the e is silent.
+Zoé *souffle* la bougie. = Zoé is blowing out the candle. = *souffler* is to blow, and to blow out. The ou is oo, as in soup, and the final -e is silent.
+Hier, Sam *a soufflé* la bougie pour rire. = Yesterday, Sam blew out the candle as a joke. = Helper *a* plus *soufflé*. *pour rire* is for fun, as a joke.
+Quand j’étais petit, mon père *soufflait* toujours les bougies avec moi. = When I was little, my father always used to blow out the candles with me. = *quand j’étais petit* and *toujours* point to a past habit: *soufflait*.
+Vendredi, nous *soufflerons* les bougies ensemble. = On Friday, we will blow out the candles together. = *soufflerons* is the whole verb plus -ons, for *nous*. *vendredi* alone means this coming Friday.
+@clue La personne a besoin de plus de bougies que Zoé. = The person needs more candles than Zoé. = Zoé needs more candles than the person. = The person has more candles than Zoé. = *a besoin de* is needs. *plus de … que Zoé* means the person needs more than Zoé does. = *que* is than. Zoé comes after *que*. Who comes first in the sentence? = *a besoin de* is needs, not has. Check the verb.
+@word surprise | une | f | surprise | préparer | to prepare | Surprise! Same word | Surprise is the same word in English, but the French r is made at the back of the throat. Say sur-preez. | a surprise
+La surprise est grande et mystérieuse. = The surprise is big and mysterious. = *grande* and *mystérieuse* both take the feminine ending, because *surprise* is feminine.
+Est-ce que la surprise est pour vendredi ? = Is the surprise for Friday? = *vendredi* without *le* means this coming Friday. *pour* is for.
+Ce n’est pas une surprise pour Léa. = It isn’t a surprise for Léa. = *être* keeps *une* even after *ne … pas*, unlike most other verbs.
+Cette surprise est plus grande que ce gâteau. = This surprise is bigger than this cake. = *plus grande que* is bigger than. *cette* for feminine *surprise*, *ce* for masculine *gâteau*.
+Je pense que cette surprise sera géniale. = I think this surprise will be great. = *sera* is the future of *être*. *géniale* gets an e for feminine *surprise*.
+Léa *prépare* la surprise dans la cuisine. = Léa is preparing the surprise in the kitchen. = *préparer* is to prepare, or to get ready. The first e sounds like ay, and the last -e is silent.
+Hier, Sam et Léa *ont préparé* la surprise. = Yesterday, Sam and Léa prepared the surprise. = *ont* goes with *Sam et Léa*, they. The done form *préparé* doesn’t change.
+Quand j’étais petit, mon père *préparait* une surprise chaque dimanche. = When I was little, my father used to prepare a surprise every Sunday. = *chaque dimanche* is a habit, so *préparait*. The ending sounds like eh.
+Demain, nous *préparerons* la surprise dans le jardin. = Tomorrow, we will prepare the surprise in the garden. = *préparerons* is the whole verb plus -ons. The ending goes through the nose.
+@clue Sam prépare la surprise pour vendredi à six heures. = Sam is preparing the surprise for Friday at six o’clock. = Sam is preparing the surprise for Friday at eight o’clock. = Léa is preparing the surprise for Friday at six o’clock. = *à six heures* is at six o’clock. The party starts in the early evening. = Check the number before *heures*. Is it six or eight? = Look at the name at the start of the sentence.
+@word couteau | un | m | knife | couper | to cut | Couteau cuts | Couteau starts like cut: picture a knife that cuts. Say koo-toh, with the eau sounding like oh. The plural is couteaux. | a knife
+Le couteau est long et froid. = The knife is long and cold. = *couteau* ends in -eau, like *chapeau*. The plural ends in an x: couteaux.
+Où est le couteau pour le gros gâteau ? = Where is the knife for the big cake? = *où* starts the question, so *est* follows it. *gros* goes before the noun, like *grand*.
+Sam n’a pas de couteau. = Sam doesn’t have a knife. = After *ne … pas*, *un couteau* becomes *de couteau*. *n’a* is *ne* shrunk before *a*.
+Ce couteau est plus léger que cette boîte. = This knife is lighter than this box. = *léger* has no e, because *couteau* is masculine. *cette boîte* is feminine.
+Je pense que ce couteau est dangereux. = I think this knife is dangerous. = *dangereux* is masculine, to match *couteau*. The x is silent: dahn-zhuh-ruh.
+Léa *coupe* le gâteau avec ce couteau. = Léa is cutting the cake with this knife. = *couper* is to cut. *avec ce couteau* is with this knife. The final -e is silent.
+Hier, Sam *a coupé* le pain pour le souper. = Yesterday, Sam cut the bread for supper. = Helper *a* plus *coupé*. *pour le souper* is for supper.
+Quand j’étais petit, ma grand-mère *coupait* le gâteau pour tout le monde. = When I was little, my grandmother used to cut the cake for everyone. = A past habit, so *coupait*. *tout le monde* is everyone.
+Vendredi, Sam *coupera* le gâteau avec ce couteau. = On Friday, Sam will cut the cake with this knife. = *coupera* is the whole verb plus -a. *vendredi* looks ahead to this Friday.
+@clue Le couteau est trop petit pour ce gros gâteau. = The knife is too small for this big cake. = The knife is too big for this small cake. = The knife isn’t too small for this big cake. = *trop petit pour ce gros gâteau*: the cake is huge, so it needs lots of candles. = Look at *petit* and *gros*. Which one describes the knife? = Look at the verb. Does *ne … pas* wrap around it?
+@word boisson | une | f | drink | apporter | to bring | Boisson, from boire | Boisson comes from boire, to drink: a boisson is something you drink. Say bwah-sohn, with the last part through your nose. | a drink
+La boisson est rouge et froide. = The drink is red and cold. = *rouge* has no extra e, and *froide* adds one, because *boisson* is feminine. You hear the d of *froide*.
+Quelle boisson préfères-tu ? = Which drink do you prefer? = *quelle* is the feminine form, to match *boisson*. *préfères-tu* flips *tu préfères* into a question.
+Je n’aime pas cette boisson : elle est trop chaude. = I don’t like this drink: it’s too hot. = *elle* stands for *la boisson*, which is feminine. *chaude* adds an e too.
+Cette boisson est moins chère que ce gâteau. = This drink is less expensive than this cake. = *moins chère que* is less expensive than. The e of *chère* is for feminine *boisson*.
+Je trouve que cette boisson est délicieuse. = I think this drink is delicious. = *délicieuse* is the feminine of *délicieux*. The final x becomes se, with a z sound.
+Sam *apporte* la boisson à la fête. = Sam is bringing the drink to the party. = *apporter* is to bring something along. The double p sounds like one p, and the final -e is silent.
+Hier, Léa *a apporté* la boisson au parc. = Yesterday, Léa brought the drink to the park. = *a apporté* has two a sounds in a row. Say them smoothly: ah-ah-por-tay.
+Quand j’étais petit, ma mère *apportait* toujours une boisson chaude au match. = When I was little, my mother always used to bring a hot drink to the game. = A past habit, so *apportait*. *au match* is *à* plus *le*.
+Vendredi, Léa *apportera* la boisson. = On Friday, Léa will bring the drink. = *apportera* is the whole verb plus -a. The ending is rah, with a throaty r.
+@clue Léa apporte la boisson, et Sam apporte le gâteau. = Léa brings the drink, and Sam brings the cake. = Sam brings the drink, and Léa brings the cake. = Léa brings the drink, and Sam brings the knife. = *apporte* is brings. Each friend carries one thing to the party. = Read the two names. Who goes with *la boisson*? = Look at the last noun. Is it *gâteau* or *couteau*?
+@word paquet | un | m | package, parcel | ouvrir | to open | A packet of mail | Paquet looks like packet: picture a packet that arrives in the mail. Say pah-keh, with a silent t at the end. | a package
+Ce paquet est grand et lourd. = This package is big and heavy. = *paquet* is masculine, so *ce*, and *grand* and *lourd* take no e. The t is silent.
+Est-ce que ce paquet est pour toi ? = Is this package for you? = *pour toi* is for you. *est-ce que* turns the statement into a question.
+Léa n’ouvre pas ce paquet. = Léa isn’t opening this package. = *ouvrir* ends in -ir, but its present takes the same endings as an -er verb, so *ouvre*.
+Ce paquet est plus grand que ce sac. = This package is bigger than this bag. = Two *ce*, because both nouns are masculine. *plus grand que* is bigger than.
+Je trouve que ce paquet sans nom est mystérieux. = I think this package without a name is mysterious. = *sans nom* is without a name, and needs no article. *mystérieux* has no e.
+Zoé *ouvre* le paquet avec Léa. = Zoé is opening the package with Léa. = *ouvre* is the *il*-type form. Say oo-vruh, with a quick, light last syllable.
+Hier, Sam *a ouvert* le paquet devant tout le monde. = Yesterday, Sam opened the package in front of everyone. = *ouvrir* has an irregular done form: *ouvert*. It doesn’t end in -i. The t is silent.
+Le matin de son anniversaire, Zoé *ouvrait* toujours un paquet. = On the morning of her birthday, Zoé always used to open a package. = *toujours* and the setting make a habit, so *ouvrait*. The ending sounds like eh.
+Bientôt, Zoé *ouvrira* ce grand paquet. = Soon, Zoé will open this big package. = *bientôt* looks ahead. *ouvrira* is the whole verb *ouvrir* plus -a.
+@clue Ce paquet est pour la personne : elle n’a pas d’invitation. = This package is for the person: they have no invitation. = This package is for the person: they have an invitation. = This package is for Léa: she has no invitation. = *elle* stands for *la personne*, always a feminine word. So it doesn’t tell us if it’s a man or a woman. = Look at the second part. Does *ne … pas* wrap around the verb? = Check who the package is for. Is it Léa?
+@talk
+Vous avez soif ? = Are you thirsty? = *vous avez* is polite for one adult. *soif* is thirst, so French says you have thirst. = Oui, j’ai besoin d’une boisson froide. = Yes, I need a cold drink. = *besoin de* plus *une* becomes *d’une*. = j’ai besoin de …
+Tu as faim ? Tu as envie de gâteau ? = Are you hungry? Do you feel like cake? = *tu as* is for a friend. *envie de* is a feeling, followed by what you want. = Oui, j’ai envie d’un gros gâteau ! = Yes, I feel like a big cake! = *envie de* plus *un* becomes *d’un*. *gros* is big, in a chunky way. = j’ai envie de …
+Qui apporte les boissons ? = Who is bringing the drinks? = *qui* is who. The verb stays *apporte*, even though *boissons* is plural. = Léa apporte la boisson, et moi, le gâteau. = Léa brings the drink, and I bring the cake. = *moi* stresses me: and as for me, the cake. = … apporte …
+As-tu peur des surprises ? = Are you afraid of surprises? = *as-tu* flips *tu as* into a question. *peur de* plus *les* becomes *des*. = Non, j’aime les surprises ! = No, I like surprises! = *aime* has *je* as subject, so the final -e is silent. = j’aime …
+@model
+Solid = Aujourd’hui, j’ai faim et j’ai soif. Hier, j’ai apporté une boisson et un paquet. Vendredi, nous soufflerons les bougies et nous couperons le gâteau. = Today, I’m hungry and thirsty. Yesterday, I brought a drink and a package. On Friday, we will blow out the candles and cut the cake.
+@gap
+J’ai ___ : je mange le gâteau. = faim / soif / peur = *avoir faim* is to be hungry, so you eat. = *soif* is thirst. You drink when you are thirsty, you don’t eat. = *peur* is fear. Fear doesn’t make you eat.
+Nous avons besoin ___ bougies. = de / à / pour = *avoir besoin de* always keeps *de*, and it needs nothing else here. = *à* doesn’t go with *besoin*. French says *besoin de*. = *pour* is for, but the fixed phrase is *besoin de*.
+Zoé a ___ de l’ours. = peur / faim / froid = *avoir peur de* is to be afraid of. A bear is a good reason. = *faim* is hunger. Nobody wants to eat the bear. = *froid* is cold. It doesn’t go with *de l’ours*.
+Hier, Sam ___ le paquet devant tout le monde. = a ouvert / ouvrira / ouvrait = *Hier* is over, so helper *a* plus the done form *ouvert*. = *ouvrira* is for later. *Hier* is over. = *ouvrait* is for habits. This is one finished event.
+@lie
+Je suis faim. = J’ai faim. = Sam a soif. = French says you have hunger: *j’ai faim*, never *je suis faim*. = This one is true French: *j’ai faim* uses *avoir*. = This one is true French: *a soif* goes with *Sam*.
+Hier, Zoé a ouvri le paquet. = Hier, Zoé a ouvert le paquet. = Hier, Zoé a fini son livre. = The done form of *ouvrir* is *ouvert*. A form ending in -i doesn’t exist for it. = This one is true French: *a ouvert* is correct. = This one is true French: *fini* is the done form of *finir*.
+Nous avons besoin un couteau. = Nous avons besoin d’un couteau. = Nous avons besoin de bougies. = *besoin* always needs *de*: *besoin d’un couteau*. = This one is true French: *d’un* is *de* plus *un*. = This one is true French: *besoin de* plus *bougies*.
+@lex
+vendredi | noun, m | Friday | Say vahn-druh-dee, with the first part through your nose. Days of the week have no capital letter in French. | vendredi | Vendredi, il y a une fête. = On Friday, there’s a party. ; Le vendredi, j’ai maths. = On Fridays, I have math.
+apporter | verb | to bring | You apporter something you can carry along. Say ah-por-tay. | apporte:bring,_brings apporté:brought apportait:used_to_bring apportera:will_bring apporter:to_bring | Léa apporte un gâteau. = Léa brings a cake. ; Il a apporté la boisson. = He brought the drink.
+besoin | noun, m | need | You need things with the phrase avoir besoin de. Say buh-zwan, with the last part through your nose. | besoin | J’ai besoin d’un livre. = I need a book. ; Il a besoin de toi. = He needs you.
+envie | noun, f | wish, feeling like | With the phrase avoir envie de, it means to feel like. Say ahn-vee, with the first part through your nose. | envie | J’ai envie de danser. = I feel like dancing. ; Léa a envie d’un gâteau. = Léa feels like having a cake.
+dangereux | adjective | dangerous | Say dahn-zhuh-ruh. The feminine form is dangereuse, which ends with a z sound. | dangereux dangereuse:dangerous | Le couteau est dangereux. = The knife is dangerous. ; un chemin dangereux = a dangerous path
+bientôt | adverb | soon | Say byan-toh, with the first part through your nose. It never changes. | bientôt | À bientôt ! = See you soon! ; La fête commence bientôt. = The party starts soon.
+gros | adjective | big, large, fat | It means big in a chunky way: a big cake, a big dog. For tall things and people, use grand. Say gro; the s is silent. | gros grosse:big | un gros gâteau = a big cake ; une grosse pomme = a big apple
+sans | preposition | without | Say sahn, through the nose. It is the opposite of avec. | sans | un gâteau sans bougie = a cake without a candle ; Il part sans moi. = He is leaving without me.
+@add
+avoir | avons:have a:has ai:have
+an | ans:years
+couper | coupait:used_to_cut coupera:will_cut couperons:will_cut
+ouvrir | ouvrait:used_to_open
+préparer | préparerons:will_prepare
+souffler | soufflerons:will_blow_out

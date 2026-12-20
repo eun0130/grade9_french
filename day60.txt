@@ -1,0 +1,6 @@
+@title Whose birthday is it?
+@intro Twenty rounds on everything from Days 56 to 59. Get 16 right and the mystery of the surprise party is solved.
+@prompt Write about a party: what you are wearing, the date, what you need, and what you will do before it starts.
+@end C’est l’anniversaire de l’inspecteur Roy, et il a oublié ! = It’s Inspector Roy’s birthday, and he forgot! = French has no ’s: *de l’inspecteur* is of the inspector. *il a oublié* is helper *a* plus *oublié*.
+@lex
+@add

@@ -1,0 +1,114 @@
+@title When is the birthday?
+@intro The invitation says Friday, but it still has no name. Léa, Sam and Zoé check the calendar. Léa’s birthday is in summer, Sam’s in spring and Zoé’s in autumn. So whose birthday is it?
+@prompt Write about your birthday and the seasons: the date, the season you like best, and what you will do next year.
+@end Léa, Sam et Zoé n’ont pas d’anniversaire en hiver ! = Léa, Sam and Zoé don’t have a birthday in winter! = After *ne … pas*, *un anniversaire* becomes *d’anniversaire*. *en hiver* is in winter.
+@after Roy circles four dates in red. He is very proud of his circles.
+@next who needs so many candles? The party table has a clue.
+@pins 90,36 300,36 100,214 300,226 300,380
+@tool Dates and seasons = To give a date, French says *le*, then the number, then the month, with no word for of: *le cinq mai*. The first of the month is special: *le premier mai*. Seasons take *en*: *en été*, *en automne*, *en hiver*. Spring is the odd one: *au printemps*. To say second or third, add -ième: *deuxième*, *troisième*.
+Mon anniversaire est le cinq mai. = My birthday is on May fifth. = *le cinq mai* is le, the number, then the month. French has no word for on or of here.
+C’est le premier juillet. = It’s July first. = Only the first uses *premier*. Every other day takes a plain number, like *le deux juillet*.
+En été, nous jouons au soccer. = In summer, we play soccer. = *en* goes with *été*, *automne* and *hiver*. Say ahn-nay-tay: the n links to *été*.
+Au printemps, il pleut souvent. = In spring, it often rains. = *printemps* is the odd season out: *au*, never *en*. Say pran-tahn: the m, p and s at the end stay silent.
+Mars est le troisième mois. = March is the third month. = *troisième* is *trois* plus -ième. *deuxième* works the same way for second.
+@word saison | une | f | season | passer | to pass, to go by | Saison sounds like season | Saison is nearly the English word season, with a different sound. Say seh-zohn, with the s like z and the ohn through the nose. | a season
+Cette saison est longue et froide. = This season is long and cold. = *saison* is feminine, so *cette*, and *longue* and *froide* take an e each.
+Quelle est ta saison préférée ? = What is your favourite season? = *quelle*, *ta* and *préférée* all take the feminine form, because *saison* is feminine.
+Léa n’aime pas cette saison : il fait trop froid. = Léa doesn’t like this season: it’s too cold. = *cette saison* keeps its *cette* after *pas*. It never turns into *de*.
+L’hiver est plus froid que l’automne. = Winter is colder than autumn. = *froid* has no e, because *hiver* is masculine. In *automne* the m is silent: oh-tonn.
+Je pense que cette saison est la plus belle. = I think this season is the nicest. = *la plus belle* is the nicest: *la* because *saison* is feminine, and *belle* has its feminine ending.
+Cette saison *passe* vite. = This season goes by fast. = *passer* is to pass, or to go by. French *passe* says goes by without any extra word. The final -e is silent.
+Cette saison *est passée* très vite. = This season went by very quickly. = *passer* takes *est* here, so *passée* agrees with feminine *saison*. Add an e, but you don’t hear it.
+Quand j’étais petit, l’été *passait* toujours trop vite. = When I was little, summer always went by too fast. = *quand j’étais petit* and *toujours* make a past habit, so *passait*. The ending is eh.
+L’an prochain, l’été *passera* encore plus vite. = Next year, summer will go by even faster. = *l’an prochain* looks ahead. *passera* is the whole verb plus -a.
+@clue Léa a son anniversaire en été : c’est sa saison. = Léa’s birthday is in summer: it’s her season. = Léa’s birthday is in winter: it’s her season. = Zoé’s birthday is in summer: it’s her season. = *en été* is in summer. Léa belongs to the warm season, so she can’t be our winter person. = *été* and *hiver* are two different seasons. Which one is in the sentence? = Look at the name at the start. Is it Zoé?
+@word anniversaire | un | m | birthday, anniversary | fêter | to celebrate | An anniversary of a birth | Anniversaire looks like the English anniversary: a yearly day to remember. Say ah-nee-vair-sair, with an r in the middle and the end. | a birthday
+L’anniversaire de Léa est génial. = Léa’s birthday is great. = *le* shrinks to *l’* before a vowel. *génial* has no e, because *anniversaire* is masculine.
+Quand est ton anniversaire ? = When is your birthday? = *quand* starts the question, and *est* comes right after. *ton* goes with masculine *anniversaire*.
+Ce n’est pas mon anniversaire aujourd’hui. = It isn’t my birthday today. = Here *ce* belongs to *c’est*, it is, and not to this. The n of *mon* links to *anniversaire*.
+Cet anniversaire est plus drôle que l’autre. = This birthday is funnier than the other one. = *cet*, because *anniversaire* is masculine and starts with a vowel. *l’autre* is the other one.
+Je trouve que mon anniversaire est le meilleur jour de l’année. = I think my birthday is the best day of the year. = *je trouve que* starts an opinion. *de l’année* is of the year.
+Léa *fête* son anniversaire au parc. = Léa is celebrating her birthday in the park. = *fêter* is to celebrate. The ê sounds like eh and the final -e is silent: fet.
+Hier, Sam *a fêté* son anniversaire avec nous. = Yesterday, Sam celebrated his birthday with us. = Helper *a* plus *fêté*. The é at the end sounds like ay.
+Quand j’étais petit, nous *fêtions* toujours mon anniversaire à la maison. = When I was little, we always used to celebrate my birthday at home. = A past habit, so *fêtions*. The ending -ions sounds like yohn.
+Le vingt avril, nous *fêterons* l’anniversaire de Sam. = On April twentieth, we will celebrate Sam’s birthday. = *le vingt avril* is a full date. *fêterons* is the whole verb plus -ons, for *nous*.
+@clue L’anniversaire de Sam est au printemps, en avril. = Sam’s birthday is in spring, in April. = Sam’s birthday is in spring, in September. = Zoé’s birthday is in spring, in April. = *au printemps*: spring, the odd season. *avril* is a spring month, so Sam isn’t our winter person. = Look at the last word. It names a month. Is it the one you chose? = Check the name at the start. Whose birthday is it?
+@word calendrier | un | m | calendar | regarder | to look at | A calendar, with a ier | Calendrier looks like calendar, plus -ier. Say kah-lahn-dree-ay: the first ahn through your nose, and the ending sounds like ay. | a calendar
+Le calendrier est grand et bleu. = The calendar is big and blue. = *calendrier* is masculine, so *grand* and *bleu* don’t take an e.
+Où est le calendrier de la classe ? = Where is the class calendar? = French says the calendar of the class: *de la classe*. There is no ’s in French.
+Il n’y a pas de calendrier dans la cuisine. = There’s no calendar in the kitchen. = After *il n’y a pas*, *un calendrier* shrinks to *de calendrier*.
+Ce calendrier est moins grand que cette carte. = This calendar is smaller than this map. = *ce* for masculine *calendrier*, *cette* for feminine *carte*. Each demonstrative matches its own noun.
+Je trouve que ce calendrier est très utile. = I think this calendar is very useful. = *utile* already ends in e, so it stays the same for masculine *calendrier*.
+Zoé *regarde* le calendrier de la cuisine. = Zoé is looking at the kitchen calendar. = *regarder* means to look at, so it needs no *à*. *regarde* covers is looking at.
+Hier, Léa *a regardé* le calendrier avec Sam. = Yesterday, Léa looked at the calendar with Sam. = Helper *a* plus *regardé*. The done form never changes after *a*.
+Chaque matin, mon père *regardait* le calendrier. = Every morning, my father used to look at the calendar. = *chaque matin* is a daily habit in the past, so *regardait*. It sounds like ruh-gar-deh.
+Demain, nous *regarderons* ce calendrier ensemble. = Tomorrow, we will look at this calendar together. = *regarderons* is the whole verb plus -ons, for *nous*. *ensemble* means together.
+@clue Sur ce calendrier, Zoé fête son anniversaire en octobre. = On this calendar, Zoé celebrates her birthday in October. = On this calendar, Zoé celebrates her birthday in April. = On this calendar, Léa celebrates her birthday in October. = *octobre* is in autumn. So Zoé can’t be our winter person either. = Look at the month at the end. Is it the same one? = Look at the name after the comma. Whose birthday is it?
+@word mois | un | m | month | finir | to finish, to end | A month, a mwa | Mois sounds like mwah, the s is silent. It has the same shape in the plural: un mois, des mois. | a month
+Ce mois est long et froid. = This month is long and cold. = *ce* and no e on *long*, because *mois* is masculine. The s of *mois* is silent: mwah.
+Quel est le mois de ton anniversaire ? = Which month is your birthday in? = *quel* is masculine, like *mois*. Literally: what is the month of your birthday.
+Ce mois n’est pas chaud : il neige. = This month isn’t warm: it’s snowing. = *ne … pas* wraps around *est*. *il neige* is a weather phrase: *il* means it.
+Février est plus court que mars. = February is shorter than March. = *plus court que* is shorter than. French months have no capital letter, except at the start of a sentence.
+Je pense que juillet est le meilleur mois. = I think July is the best month. = *le meilleur mois*: *meilleur* takes no e, because *mois* is masculine.
+Ce mois *finit* demain. = This month ends tomorrow. = *finir* is to finish, or to end. The t of *finit* is silent: fee-nee.
+Le mois de juin *a fini* sous la pluie. = The month of June ended in the rain. = Helper *a* plus *fini*. English says in the rain, French says under it: *sous la pluie*.
+Quand j’étais petit, chaque mois *finissait* avec un match de hockey. = When I was little, each month used to end with a hockey match. = A past habit, so *finissait*. The ss sounds sharp, like fee-nee-seh.
+Dans deux mois, l’hiver *finira*. = In two months, winter will end. = *dans deux mois* looks ahead. *finira* is the whole verb plus -a.
+@clue Nous sommes en janvier, un mois d’hiver. = We’re in January, a winter month. = We’re in January, a spring month. = We’re in June, a winter month. = French says we are in January: *nous sommes en janvier*. *d’hiver* means of winter. = *hiver* is winter, but the sentence says another season. = Look at the month right after *en*. Is it the one you chose?
+@word invitation | une | f | invitation | recevoir | to receive, to get | An invitation to the party | Invitation looks like the English word. Say ahn-vee-tah-syohn, with the ahn and the ohn through your nose. | an invitation
+Cette invitation est grande et jolie. = This invitation is big and pretty. = *invitation* is feminine, so *cette*, *grande* and *jolie* have an e.
+Est-ce que cette invitation est pour moi ? = Is this invitation for me? = *pour moi* means for me. *est-ce que* makes a yes-or-no question.
+Il n’y a pas de nom sur cette invitation. = There’s no name on this invitation. = *pas de nom*: *un nom* shrinks to *de nom* after *il n’y a pas*.
+Cette invitation est moins longue que cette lettre. = This invitation is shorter than this letter. = *longue* has an e for feminine *invitation*. *moins … que* is less … than.
+Je trouve que cette invitation est mystérieuse. = I think this invitation is mysterious. = *mystérieuse* is the feminine of *mystérieux*. The -x becomes -se, and the s sounds like z.
+Léa *reçoit* cette invitation ce matin. = Léa is getting this invitation this morning. = *recevoir* is to receive, or to get. The ç is a soft s, and *reçoit* sounds like ruh-swah.
+Hier, Zoé *a reçu* trois invitations ! = Yesterday, Zoé got three invitations! = Helper *a* plus *reçu*. The u sounds like ee with round lips.
+Avant, mon père *recevait* toujours une invitation de l’école. = In the past, my father always used to get an invitation from the school. = *avant* and *toujours* point to a past habit, so *recevait*. The ending sounds like eh.
+Demain, même Max *recevra* une invitation. = Tomorrow, even Max will get an invitation. = *même* before a name means even. *recevra* drops the -oir of *recevoir* and adds -ra.
+@clue Cette invitation est pour un anniversaire d’hiver. = This invitation is for a winter birthday. = This invitation is for a summer birthday. = This invitation is not for a winter birthday. = *d’hiver* means of winter: a birthday in the cold season. = *hiver* and *été* are two different seasons. Check the last word. = Look at the verb. Does *ne … pas* wrap around it?
+@talk
+Quand est ton anniversaire ? = When is your birthday? = *quand* starts the question, then *est*. *ton* because *anniversaire* is masculine. = Mon anniversaire est le dix mars. = My birthday is on March tenth. = *le dix mars* is le, the number, then the month. Before *mars*, *dix* sounds like dee. = mon anniversaire est le …
+Vous avez un calendrier, madame ? = Do you have a calendar, ma’am? = *vous avez* is polite to one adult. *calendrier* has no e. = Oui, aujourd’hui, c’est le douze janvier. = Yes, today it’s January twelfth. = *c’est le* plus a date tells today’s date. = c’est le …
+Qu’est-ce que tu fais en été ? = What do you do in summer? = *tu fais* is *faire* for *tu*. *en été* is in summer. = En été, je nage au lac avec Léa. = In summer, I swim at the lake with Léa. = *au lac* is *à* plus *le*. *nage* has a silent -e. = en été, je …
+Est-ce que tu as reçu l’invitation ? = Did you get the invitation? = *as reçu* is *tu* plus the done form of *recevoir*. = Non, je n’ai pas reçu d’invitation. = No, I didn’t get an invitation. = After *ne … pas*, *une invitation* becomes *d’invitation*. = je n’ai pas reçu …
+@model
+Solid = Mon anniversaire est le vingt juillet, en été. Hier, nous avons fêté l’anniversaire de Sam. Au printemps, il pleut, mais en été, nous nagerons au lac. = My birthday is on July twentieth, in summer. Yesterday, we celebrated Sam’s birthday. In spring it rains, but in summer we will swim in the lake.
+@gap
+Mon anniversaire est ___ cinq mai. = le / en / au = *le* plus the number, then the month: *le cinq mai*. = *en* goes with a season or a month alone, not with a full date. = *au* goes with *printemps*. It doesn’t introduce a date.
+___ printemps, il pleut souvent. = Au / En / À la = *printemps* is the odd season out: *au printemps*. = *en* goes with *été*, *automne* and *hiver*, but not with *printemps*. = *printemps* is masculine, so *à la* can’t go with it.
+Février est le ___ mois. = deuxième / deux / premier = *deuxième* means second, in order. = *deux* is the number two. It doesn’t say which one in line. = *premier* is first, and that is *janvier*.
+Hier, Léa ___ l’invitation à midi. = a reçu / reçoit / recevra = *Hier* is over, so helper *a* plus the done form. = *reçoit* is now. *Hier* looks back. = *recevra* is for later. *Hier* is finished.
+@lie
+En printemps, il pleut souvent. = Au printemps, il pleut souvent. = En hiver, il neige souvent. = *printemps* is the only season that takes *au*. = This one is true French: *au printemps* is correct. = This one is true French: *hiver* takes *en*.
+C’est le un mai. = C’est le premier mai. = C’est le deux mai. = The first of the month is *le premier*, never *le un*. = This one is true French: only the first day uses *premier*. = This one is true French: other days use a plain number, like *deux*.
+Cette saison est passé très vite. = Cette saison est passée très vite. = Le mois est passé très vite. = *saison* is feminine, so *passé* needs an extra e: *passée*. = This one is true French: *passée* agrees with *saison*. = This one is true French: *passé* has no e, because *mois* is masculine.
+@lex
+janvier | noun, m | January | Say zhahn-vee-ay, with the zh like the s in measure. Months have no capital letter in French. | janvier | Mon anniversaire est en janvier. = My birthday is in January. ; le cinq janvier = January fifth
+février | noun, m | February | Say fay-vree-ay. It is the shortest month. | février | Il neige en février. = It snows in February. ; le deux février = February second
+mars | noun, m | March | The s is sounded here: say marss. | mars | Mars est le troisième mois. = March is the third month. ; en mars = in March
+avril | noun, m | April | Say ah-vreel, with a throaty r. | avril | Mon anniversaire est en avril. = My birthday is in April. ; le vingt avril = April twentieth
+mai | noun, m | May | Say meh, like the start of the word measure. | mai | Il pleut en mai. = It rains in May. ; le cinq mai = May fifth
+juin | noun, m | June | Say zhwan, through the nose. The u and i glide together. | juin | Juin est un mois chaud. = June is a warm month. ; en juin = in June
+juillet | noun, m | July | Say zhwee-yeh. It has two l letters, but you hear a y sound. | juillet | Juillet est le meilleur mois. = July is the best month. ; le vingt juillet = July twentieth
+août | noun, m | August | Say oot, as in boot. | août | Août est un mois chaud. = August is a warm month. ; en août = in August
+septembre | noun, m | September | Say sep-tahmbr, with the ahm through the nose. School often starts in this month. | septembre | Septembre est un mois d’automne. = September is an autumn month. ; en septembre = in September
+octobre | noun, m | October | Say ok-tobr. It is almost the English word. | octobre | Zoé fête son anniversaire en octobre. = Zoé celebrates her birthday in October. ; le dix octobre = October tenth
+novembre | noun, m | November | Say no-vahmbr, with the ahm through the nose. | novembre | Novembre est froid. = November is cold. ; en novembre = in November
+décembre | noun, m | December | Say day-sahmbr, with the ahm through the nose. | décembre | Décembre est le dernier mois. = December is the last month. ; en décembre = in December
+automne | noun, m | autumn, fall | The m is silent: say oh-tonn. It goes with en, like été and hiver. | automne | L’automne est froid. = Autumn is cold. ; en automne = in autumn
+premier | adjective | first | Use it for the first of the month: le premier mai. It has a feminine form, première, for feminine nouns. | premier première:first | Le premier mois est janvier. = The first month is January. ; le premier juin = June first
+deuxième | adjective | second | It is deux plus -ième. It is the same for masculine and feminine. | deuxième deuxièmes:second | Février est le deuxième mois. = February is the second month. ; la deuxième saison = the second season
+troisième | adjective | third | It is trois plus -ième. It is the same for masculine and feminine. | troisième troisièmes:third | Mars est le troisième mois. = March is the third month. ; la troisième lettre = the third letter
+trois | number | three | Say trwah, with a silent s. | trois | Il y a trois mois. = There are three months. ; trois invitations = three invitations
+douze | number | twelve | Say dooz, with a z sound at the end. | douze | Un an a douze mois. = A year has twelve months. ; le douze janvier = January twelfth
+fêter | verb | to celebrate | Say fay-tay. The present looks like the word for a party, so look at the rest of the sentence to know which one it is. | fêté:celebrated fêtait:used_to_celebrate fêtions:used_to_celebrate fêterons:will_celebrate fêter:to_celebrate | Léa fête son anniversaire. = Léa celebrates her birthday. ; Sam a fêté son anniversaire. = Sam celebrated his birthday.
+@add
+aimer | aime:like
+faire | fais:do,_make
+nager | nage:swim,_swims nagerons:will_swim
+passer | passée:gone_by passera:will_go_by
+recevoir | reçoit:gets,_receives reçu:got,_received recevait:used_to_get recevra:will_get
+regarder | regardait:used_to_look_at regarderons:will_look_at
+finir | finit:ends,_finishes fini:ended finissait:used_to_end finira:will_end
+jouer | jouons:play
+avoir | avez:have

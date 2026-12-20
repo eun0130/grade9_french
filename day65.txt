@@ -1,0 +1,6 @@
+@title Who is the new inspector?
+@intro Thirty rounds on everything from Days 61 to 64, plus surprises from the whole course. Get 24 right and Roy will say the name of the new inspector.
+@prompt Write a short letter to Inspector Roy: say what you love, what you did yesterday, what you had already done before you began, and what you will do one day.
+@end Le nouvel inspecteur, c’est toi ! = The new inspector is you! = After *c’est*, French uses the strong word *toi*, not *tu*. *nouvel* is *nouveau* before a vowel sound. Roy has been watching you since the first day.
+@lex
+@add

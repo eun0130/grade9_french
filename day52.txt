@@ -1,0 +1,101 @@
+@title What does the customer want?
+@intro The mystery customer ordered a very strange meal. Look at the hot chocolate, the crêpes, the syrup, the soup and the sugar, and find out what he asked for, and what he did not.
+@prompt Write about a snack in Québec: what you drink, what you eat, and what you don’t want.
+@end Le client veut des crêpes, mais pas de viande et pas de fourchette ! = The customer wants crêpes, but no meat and no fork! = After *pas*, the small words shrink to *de*: *pas de viande*, *pas de fourchette*. With no verb, there is no *ne*.
+@after Roy tastes the syrup, the sugar and the soup. He says it is part of the investigation.
+@next who leaves white feathers on the snow at the carnival?
+@pins 84,160 208,330 316,164 92,334 320,338
+@tool Some: du, de la, de l’, des = English can say I drink water. French adds a little word that means some: *du* for a masculine thing, *de la* for a feminine thing, *de l’* before a vowel, *des* for several. After *ne … pas*, they all shrink to *de* or *d’*: *pas de pain*. Careful: after *être*, nothing shrinks.
+Je mange du pain. = I’m eating bread. = *du pain* is some bread. English drops the word, but French keeps it.
+Elle boit de l’eau. = She’s drinking water. = *de l’* is some, before the vowel of *eau*.
+Il y a de la neige. = There’s snow. = *de la* is some, before a feminine word like *neige*.
+Tu veux des frites ? = Do you want some fries? = *des* is some, before several things.
+Je ne mange pas de pain. = I’m not eating bread. = After *ne … pas*, *du* shrinks to *de*.
+Ce n’est pas du pain. = It isn’t bread. = After *être*, nothing shrinks: *du* stays *du*, even after *pas*.
+@word chocolat | un | m | chocolate, hot chocolate | boire | to drink | Chocolate, quietly | Chocolat is chocolate, with a sh at the start. Say sho-ko-la, and let the last t sleep. | a hot chocolate
+Le chocolat est chaud et très bon. = The hot chocolate is hot and very good. = *chaud* and *bon* take no e, since *chocolat* is masculine.
+Est-ce qu’il y a du chocolat dans la cuisine ? = Is there any chocolate in the kitchen? = *du chocolat* is some chocolate. *qu’il* squeezes *que* and *il*.
+Zoé ne veut pas de chocolat chaud. = Zoé doesn’t want any hot chocolate. = *du chocolat* shrinks to *de chocolat* after *ne … pas*. *veut* ends in a silent t.
+Le chocolat chaud est plus cher que le jus. = The hot chocolate is more expensive than the juice. = *plus cher que* compares the prices. *cher* has no e for masculine *chocolat*.
+Je pense que le chocolat chaud est délicieux. = I think hot chocolate is delicious. = *le* before *chocolat* is the French way to talk about it in general. *délicieux* has no e.
+Zoé *boit* du chocolat chaud avec Léa. = Zoé drinks hot chocolate with Léa. = *boit* is the *elle* form of *boire*. It sounds like bwah, and the t is silent.
+Hier, nous *avons bu* du chocolat chaud au café. = Yesterday, we drank hot chocolate at the café. = *avons bu*: *avons* goes with *nous*, and *bu* sounds like bew.
+Avant, mon frère *buvait* du chocolat chaud chaque soir. = Before, my brother used to drink hot chocolate every evening. = *buvait* adds a v-sound to the stem, and *chaque soir* shows the habit.
+Demain matin, vous *boirez* du chocolat chaud avec nous. = Tomorrow morning, you’ll drink hot chocolate with us. = *boirez* is *vous* with *boire* in the future. The stem gets short: boir-.
+@clue Le client veut du chocolat chaud pour tout le monde. = The customer wants hot chocolate for everyone. = The customer wants hot chocolate for Roy. = The customer wants hot soup for everyone. = *tout le monde* is everyone. That is a lot of cups for one phone call. = *Roy* is one person. Which words say everyone? = *soupe* is soup. What does the customer want to drink?
+@word crêpe | une | f | crêpe, thin pancake | manger | to eat | Crêpe, with a hat | The little hat on the e does nothing to the sound. Say krep, with the e of bed and a throaty r. A crêpe is a thin pancake. | a crêpe
+La crêpe est ronde et chaude. = The crêpe is round and hot. = *ronde* and *chaude* take an e, because *crêpe* is feminine. Now you hear the d.
+Est-ce qu’il y a des crêpes dans le sac ? = Are there any crêpes in the bag? = *des crêpes* is some crêpes. The plural s is silent.
+Nous n’avons pas de crêpes ce soir. = We have no crêpes tonight. = *des crêpes* shrinks to *de crêpes* after *ne … pas*.
+La crêpe est plus légère que le gâteau. = The crêpe is lighter than the cake. = *légère* has an e for feminine *crêpe*, and the accent changes direction.
+Je pense que la crêpe est un repas parfait. = I think the crêpe is a perfect meal. = *un repas parfait* is masculine, even though we’re talking about *la crêpe*.
+Zoé *mange* des crêpes avec du sirop. = Zoé eats crêpes with syrup. = *mange* sounds like mahnzh. *des* and *du* both mean some here.
+Hier, nous *avons mangé* des crêpes au souper. = Yesterday, we ate crêpes for supper. = The e after the g of *mangé* is silent, but it keeps the g soft.
+Quand j’étais petit, je *mangeais* des crêpes chaque dimanche. = When I was little, I used to eat crêpes every Sunday. = *mangeais* keeps an e after the g, so the g stays soft before a. The ending sounds like eh.
+Samedi, vous *mangerez* des crêpes au café. = On Saturday, you’ll eat crêpes at the café. = *mangerez* is *vous* with *manger* in the future, and it ends like ay.
+@clue Le client veut des crêpes, mais pas de viande. = The customer wants crêpes, but no meat. = The customer wants crêpes, but no cheese. = The customer wants meat, but no crêpes. = *pas de viande* is no meat. A customer who doesn’t eat meat. = *fromage* is cheese. Which word means meat? = Look at what comes first. Does he want crêpes or meat?
+@word sirop | du | m | syrup | verser | to pour | Silent p | Sirop is syrup, and the p at the end stays silent. Say see-ro. | -
+Le sirop est délicieux et chaud. = The syrup is delicious and hot. = *délicieux* and *chaud* take no e, since *sirop* is masculine.
+Est-ce qu’il y a du sirop sur la table ? = Is there any syrup on the table? = *du sirop* is some syrup. *sur la table* is on the table.
+Il n’y a pas de sirop dans la cuisine. = There’s no syrup in the kitchen. = After *pas*, *du sirop* turns into *de sirop*.
+Le sirop d’érable est plus cher que le sucre. = The maple syrup is more expensive than the sugar. = *d’érable* is of maple, with *de* squeezed before the vowel.
+Je trouve que le sirop est très bon sur les crêpes. = I think the syrup is very good on crêpes. = *les crêpes* with *les* talks about crêpes in general. *sur* is on.
+Léa *verse* du sirop sur sa crêpe. = Léa is pouring syrup on her crêpe. = *verse* is the *elle* form of *verser*. *sa* goes with feminine *crêpe*.
+Hier, Sam *a versé* du sirop sur le gâteau. = Yesterday, Sam poured syrup on the cake. = *a versé*: helper *a* plus *versé*, which ends in the sound ay.
+Chaque hiver, mon père *versait* du sirop sur la neige. = Every winter, my father used to pour syrup on the snow. = *chaque hiver* is a habit, so *versait*. In Québec, hot syrup on snow is a real treat.
+Demain, vous *verserez* du sirop sur chaque crêpe. = Tomorrow, you’ll pour syrup on every crêpe. = *verserez* is *vous* with *verser* in the future. *chaque* never changes.
+@clue Le client veut du sirop d’érable sur chaque crêpe. = The customer wants maple syrup on every crêpe. = The customer wants maple syrup on every cake. = The customer doesn’t want maple syrup on the crêpes. = *chaque crêpe* is every single crêpe. A hundred crêpes need a lot of syrup. = *gâteau* is cake. Look at the last word. = Look for *ne … pas*: it would turn wants into doesn’t want.
+@word soupe | de la | f | soup | servir | to serve | Soup with an e | Soupe is soup with an e on the end. Say soop, and the e stays silent. | -
+La soupe est chaude et rouge. = The soup is hot and red. = *chaude* takes an e for feminine *soupe*. *rouge* already ends in e.
+Est-ce qu’il y a de la soupe pour le souper ? = Is there any soup for supper? = *de la soupe* is some soup. *souper* is the evening meal in Québec.
+Nous ne mangeons pas de soupe aujourd’hui. = We aren’t eating soup today. = *de la soupe* shrinks to *de soupe* after *ne … pas*. *mangeons* keeps the e before o.
+La soupe est plus chaude que le chocolat. = The soup is hotter than the hot chocolate. = *plus chaude que* is hotter than. *chaude* has an e for feminine *soupe*.
+Je trouve que la soupe de Roy est bizarre. = I think Roy’s soup is odd. = *de Roy* is Roy’s: French has no apostrophe-s. *bizarre* ends in e for both genders.
+Le serveur *sert* la soupe à Roy. = The server is serving the soup to Roy. = *sert* is a form of *servir*, a relative of *serveur*. The t is silent.
+Hier, Sam *a servi* de la soupe chez Léa. = Yesterday, Sam served some soup at Léa’s house. = *servi* is the done form of *servir*. *chez Léa* is at Léa’s.
+Chaque soir, ma mère *servait* la soupe à six heures. = Every evening, my mother used to serve the soup at six o’clock. = *chaque soir* is a habit, so *servait*. The ending sounds like eh.
+Demain, Léa *servira* la soupe à Roy. = Tomorrow, Léa will serve the soup to Roy. = *servira* is *servir* in the future. The stem keeps its v, and the ending is ra.
+@clue Le client ne veut pas de soupe, il veut seulement des crêpes. = The customer doesn’t want any soup, he only wants crêpes. = The customer wants soup, but no crêpes. = The customer doesn’t want any crêpes, he only wants soup. = *ne … pas de soupe* is no soup. *seulement* means only. A hundred crêpes, and nothing else. = Is there a *ne … pas* with the soup? Look at the first half. = Look at the word after *seulement*. Is it crêpes or soup?
+@word sucre | du | m | sugar | ajouter | to add | Sugar with a u | Sucre looks like the word sugar. Say sewkr, with the u of tu and a throaty r at the end. | -
+Le sucre est blanc et léger. = The sugar is white and light. = *blanc* and *léger* take no e, since *sucre* is masculine.
+Est-ce que vous avez du sucre ? = Do you have any sugar? = *vous avez* is polite. *du sucre* is some sugar, and *vous* links to *avez*.
+Il n’y a pas de sucre dans le chocolat. = There’s no sugar in the hot chocolate. = *du sucre* turns into *de sucre* after *pas*. Not a good sign.
+Le sucre est moins cher que le sirop. = The sugar is cheaper than the syrup. = *moins cher que* is less expensive than. *moins* is the opposite of *plus*.
+Je pense que trop de sucre est mauvais pour les dents. = I think too much sugar is bad for your teeth. = *trop de sucre* is too much sugar. Here *de* is not some: it follows *trop*.
+Léa *ajoute* du sucre dans le chocolat. = Léa is adding sugar to the hot chocolate. = *ajoute* is the *elle* form of *ajouter*. Its final e is silent.
+Hier, Zoé *a ajouté* du sucre dans la soupe. = Yesterday, Zoé added sugar to the soup. = In *a ajouté*, two a’s stand side by side, and you say both.
+Chaque matin, mon père *ajoutait* du sucre dans son chocolat. = Every morning, my father used to add sugar to his hot chocolate. = *ajoutait* ends like eh. *son* goes with masculine *chocolat*.
+Demain, nous *ajouterons* du sucre sur les crêpes. = Tomorrow, we’ll add sugar to the crêpes. = *ajouterons* is *nous* with *ajouter* in the future, and it ends in -ons.
+@clue Le client veut du sucre sur les crêpes, mais pas de fourchette. = The customer wants sugar on the crêpes, but no fork. = The customer wants sugar on the crêpes, but no spoon. = The customer wants sugar on the crêpes, with a fork. = *pas de fourchette* is no fork. How strange: he wants crêpes, but no fork. = *cuillère* is spoon. Which word means fork? = *avec* means with. Does he want a fork or not?
+@talk
+Vous voulez du sirop sur vos crêpes ? = Do you want some syrup on your crêpes? = The server says *vous* to a customer, and *vos* goes with it. = Oui, je veux du sirop, merci. = Yes, I want some syrup, thanks. = *du sirop* is some syrup. *veux* has a silent x. = je veux du sirop · je ne veux pas de sirop
+Tu veux du lait dans ton chocolat ? = Do you want some milk in your hot chocolate? = To a friend, you say *tu veux*, and the x is silent. = Non, je ne veux pas de lait, merci. = No, I don’t want any milk, thanks. = After *ne … pas*, *du lait* becomes *de lait*. = je ne veux pas de lait
+Est-ce que vous avez de la soupe ? = Do you have any soup? = To a server, *vous* is polite. *de la soupe* is some soup. = Non, nous n’avons pas de soupe aujourd’hui. = No, we have no soup today. = *pas de soupe*: *de la* shrank to *de*. *nous n’avons* sounds like noo-na-vohn. = nous n’avons pas de soupe
+Qu’est-ce que tu manges au souper ? = What do you eat for supper? = *tu manges*: the s is silent, and the e keeps the g soft. = Je mange des crêpes avec du sucre. = I eat crêpes with sugar. = *des crêpes* and *du sucre* both mean some. = je mange des crêpes · je ne mange pas de crêpes
+@model
+Solid = Bonjour ! Nous avons de la soupe, mais je ne veux pas de soupe. Hier, Zoé a mangé des crêpes avec du sirop, et demain, vous boirez du chocolat chaud. = Hello! We have some soup, but I don’t want any soup. Yesterday, Zoé ate crêpes with syrup, and tomorrow, you will drink hot chocolate.
+@gap
+Elle boit ___ eau. = de l’ / de la / du = *eau* starts with a vowel sound, so *de l’*. = *de la* is for a feminine word that starts with a consonant sound. = *du* is for a masculine word. *eau* is feminine.
+Il n’y a pas ___ sucre dans le chocolat. = de / du / des = After *ne … pas*, some shrinks to *de*. = *du* is some, but it shrinks after *pas*. = *des* is for several things. There is one sugar.
+Je mange ___ crêpes. = des / du / de la = *crêpes* is plural, so *des*. = *du* is for one masculine thing. = *de la* is for one feminine thing, and here there are several crêpes.
+Hier, Léa ___ de la soupe. = a servi / sert / servira = *Hier* is over, so helper *a* plus the done form. = *sert* is now. *Hier* needs the past. = *servira* is later. *Hier* means yesterday.
+@lie
+Il n’y a pas de la soupe dans la cuisine. = Il n’y a pas de soupe dans la cuisine. = Il y a de la soupe dans la cuisine. = After *pas*, *de la* shrinks to *de*: *pas de soupe*. = This one is true French: *de la* shrank to *de*. = This one is true French: no *pas*, so *de la* stays.
+Ce n’est pas de soupe. = Ce n’est pas de la soupe. = Ce n’est pas du sucre. = After *être*, nothing shrinks: *de la soupe* stays whole. = This one is true French: *de la* stays after *est pas*. = This one is true French: *du* stays after *pas* too.
+Zoé boit de la chocolat. = Zoé boit du chocolat. = Zoé boit de l’eau. = *chocolat* is masculine, so *du*, not *de la*. = This one is true French: *du* goes with masculine *chocolat*. = This one is true French: *de l’* goes before the vowel of *eau*.
+@lex
+viande | noun, f | meat | Say vyahnd, with the ahn through the nose. Beef, pork and chicken are all meat. | viande:meat | Roy mange de la viande. = Roy eats meat. ; Il n’y a pas de viande. = There’s no meat.
+fourchette | noun, f | fork | Say foor-shet. It is the tool for your food with sharp points. | fourchette:fork | Voici une fourchette. = Here’s a fork. ; Zoé a une fourchette. = Zoé has a fork.
+cuillère | noun, f | spoon | Say kwee-yair. The first part sounds like kwee. | cuillère:spoon | Je mange la soupe avec une cuillère. = I eat the soup with a spoon. ; Voici votre cuillère. = Here’s your spoon.
+érable | noun, m | maple, maple tree | Say ay-rabl. Maple syrup is a famous treat in Québec. | érable:maple | Le sirop d’érable est bon. = Maple syrup is good. ; Il y a un érable dans le parc. = There’s a maple tree in the park.
+lait | noun, m | milk | Say leh, and leave the t silent. | lait:milk | Tu veux du lait ? = Do you want some milk? ; Zoé boit du lait. = Zoé drinks milk.
+verser | verb | to pour | Say vair-say. You pour a liquid into something or onto something. | verse:pour,_pours versé:poured versait:used_to_pour verserez:will_pour verser:to_pour | Je verse le chocolat. = I’m pouring the hot chocolate. ; Il a versé de l’eau. = He poured some water.
+servir | verb | to serve | Say sair-veer. A server serves you: it’s the same family as the word for server. | sert:serve,_serves sers:serve servi:served servait:used_to_serve servira:will_serve servir:to_serve | Je sers la soupe. = I’m serving the soup. ; Il a servi le souper. = He served supper.
+ajouter | verb | to add | Say a-zhoo-tay. | ajoute:add,_adds ajouté:added ajoutait:used_to_add ajouterons:will_add ajouter:to_add | J’ajoute du sucre. = I’m adding sugar. ; Il a ajouté un mot. = He added a word.
+@add
+boire | boirez:will_drink
+manger | mange:eat,_eats mangé:ate mangeais:used_to_eat mangerez:will_eat mangeons:eat
+vouloir | voulez:want
+chaud | chaude:hot
+rond | ronde:round
+léger | légère:light

@@ -1,0 +1,112 @@
+@title The goodbye ceremony
+@intro Candidate number four is Léa, the best detective in the class. Roy is organizing a goodbye ceremony with a speech, and he is ready to leave. But Léa has been dreaming of something else. Learn five words and look at all the tenses together.
+@prompt Write about a ceremony: what you listen to, which step you finished, what you keep in your memory, and what you imagine for the future.
+@end Léa veut écrire des livres : ce n’est pas elle ! = Léa wants to write books: it isn’t her! = *elle* is her here: it stands for Léa. *veut* is the *il* and *elle* form of *vouloir*, and *écrire* stays whole.
+@after Léa is already writing the first line of her first book. It is about a goose.
+@next who is the new inspector? Roy is about to say the name, and it is the very last day.
+@pins 200,36 166,200 300,232 64,200 338,184
+@tool Every tense at a glance = Here is one verb, *finir*, with one person, Roy, in every tense you know: now, the past, the future. The last two lines are for reading only: the future perfect and the book-only past. You will meet them in stories and in later grades. Just recognise them: you don’t need to use them yet.
+Roy finit son rapport. = Roy finishes his report. = Present: what happens now. *finit* has a silent t.
+Hier, Roy a fini son rapport. = Yesterday, Roy finished his report. = Passé composé: one finished event. Helper *a* plus *fini*.
+Le lundi, Roy finissait toujours son rapport. = On Mondays, Roy always used to finish his report. = Imperfect: a habit. *finir* adds -iss- before the ending *finissait*.
+Quand Léa est arrivée, Roy avait déjà fini son rapport. = When Léa arrived, Roy had already finished his report. = Pluperfect: the earlier past. *avait fini* came first.
+Ce soir, Roy va finir son rapport. = Tonight, Roy is going to finish his report. = Near future: *va* plus the whole verb, for something soon.
+L’an prochain, Roy finira son dernier rapport. = Next year, Roy will finish his last report. = Simple future: the whole verb plus -a, for something further away.
+Quand Léa arrivera, Roy aura fini son rapport. = When Léa arrives, Roy will have finished his report. = For reading only. Future perfect: *aura fini* will be done before another future moment.
+Roy finit son rapport, puis il partit. = Roy finished his report, then he left. = For reading only. Simple past, used in books: *partit* shows it is past, though *finit* looks like the present.
+@word cérémonie | une | f | ceremony | organiser | to organize | Ceremony with a French start | Same word as ceremony, but it begins with sé. Say say-ray-mo-nee, with four parts. | a ceremony
+La cérémonie est longue mais très belle. = The ceremony is long but very beautiful. = *longue* and *belle* both have an e, for feminine *cérémonie*.
+Est-ce que la cérémonie est dans l’école ? = Is the ceremony in the school? = *est-ce que* starts the yes-or-no question. *école* is feminine, but *l’* hides it.
+Roy ne veut pas de grande cérémonie pour sa retraite. = Roy doesn’t want a big ceremony for his retirement. = *ne … pas de*: *une grande cérémonie* turns into *de grande cérémonie*. *sa* goes with feminine *retraite*.
+La cérémonie est moins longue que l’examen. = The ceremony is shorter than the exam. = *moins longue que* is less long than. *longue* keeps its e for feminine *cérémonie*.
+Je trouve que la cérémonie est une bonne idée. = I think the ceremony is a good idea. = *bonne* has an e for feminine *idée*. The é of *idée* sounds like ay.
+Léa *organise* la cérémonie avec Sam. = Léa is organizing the ceremony with Sam. = *organiser* is to organize. *organise* ends in a silent e.
+Hier, Zoé *a organisé* une petite fête pour Roy. = Yesterday, Zoé organized a little party for Roy. = Helper *a* plus *organisé*. *petite* has an e for feminine *fête*.
+Avant, notre école *organisait* toujours une cérémonie en été. = Before, our school always used to organize a ceremony in summer. = *avant* and *toujours* make it a habit, so *organisait*. *en été* is in summer.
+Quand Roy est entré, Sam *avait* déjà *organisé* la cérémonie. = When Roy came in, Sam had already organized the ceremony. = *avait organisé* came first. *est entré* is the later moment.
+Dans cinq ans, Zoé *organisera* une grande cérémonie pour Roy. = In five years, Zoé will organize a big ceremony for Roy. = *organisera* is the whole verb plus -a, for *Zoé*. *dans cinq ans* is in five years.
+@clue Roy organise une cérémonie pour le nouvel inspecteur. = Roy is organizing a ceremony for the new inspector. = Roy is organizing a ceremony for the old inspector. = Léa is organizing a ceremony for the new inspector. = *pour le nouvel inspecteur*: the ceremony is for the person who takes over. = *nouvel* is new. Look at the last two words. = Look at who organizes. It is the name before the verb.
+@word discours | un | m | speech | écouter | to listen to | Discourse, but a speech | Discours looks like discourse, but it means a speech. Say dees-koor: the s at the end is silent, and the r is from your throat. | a speech
+Le discours est court mais très drôle. = The speech is short but very funny. = *court* has no e, because *discours* is masculine. *drôle* never changes.
+Est-ce que tu écoutes le discours de Roy ? = Are you listening to Roy’s speech? = *écoutes* ends in -es, which is silent. French needs no word for to after *écouter*.
+Il n’y a pas de discours sans Roy. = There’s no speech without Roy. = *pas de discours*: the article drops out. *sans* is without.
+Le discours de Roy est plus long que mon discours. = Roy’s speech is longer than my speech. = *discours* looks and sounds the same in singular and plural. Here it is one speech.
+À mon avis, le discours de Léa est génial. = In my opinion, Léa’s speech is great. = *génial* has no e for masculine *discours*. *à mon avis* opens the opinion.
+Zoé *écoute* le discours de Roy. = Zoé is listening to Roy’s speech. = *écouter* is to listen to. *écoute* has a silent final e.
+Hier, nous *avons écouté* le discours à l’école. = Yesterday, we listened to the speech at school. = *avons* is the *nous* helper. *écouté* never changes.
+Chaque année, tout le monde *écoutait* le discours du directeur. = Every year, everybody used to listen to the director’s speech. = *chaque année* is a habit, so *écoutait*. *tout le monde* takes the one-person form.
+Quand Roy est arrivé, Léa *avait* déjà *écouté* le discours. = When Roy arrived, Léa had already listened to the speech. = *avait écouté* came first. *est arrivé* is Roy’s moment, with no e.
+Demain, nous *écouterons* le discours de Roy. = Tomorrow, we will listen to Roy’s speech. = *écouterons* is the whole verb plus -ons, for *nous*.
+@clue Dans son discours, Roy dit que le nouvel inspecteur revient chaque jour. = In his speech, Roy says that the new inspector comes back every day. = In his speech, Roy says that the new inspector comes back every year. = In his speech, Roy says that the new inspector never comes back. = *revient chaque jour*: the fourth clue about the person Roy wants. = *chaque année* is every year. Look at the last word. = *ne … jamais* would be never. Look for the sandwich around *revient*.
+@word étape | une | f | step, stage | finir | to finish | A step on the path | An étape is one step of a longer path, like one stage of a race or a trip. Say ay-tap. | a stage
+L’étape est courte mais importante. = The stage is short but important. = *courte* and *importante* both have an e, for feminine *étape*. *l’* is *la* before a vowel.
+Quelle est la dernière étape ? = What is the last stage? = *quelle* and *dernière* both take an e for feminine *étape*.
+Il n’y a pas d’étape facile dans cette mission. = There’s no easy stage in this mission. = *une étape* shrinks to *d’étape* after *pas*. *facile* already ends in e.
+Cette étape est plus difficile que l’étape de lundi. = This stage is harder than Monday’s stage. = *cette* goes with feminine *étape*. *plus difficile que* is harder than.
+Je pense que cette étape est peut-être la plus importante. = I think this stage is maybe the most important. = *peut-être* is maybe. *la plus importante* is the most important, with an e for *étape*.
+Léa *finit* la dernière étape aujourd’hui. = Léa is finishing the last stage today. = *finit* has a silent t. *dernière* has an e for feminine *étape*.
+Hier, Sam *a fini* l’étape avec Zoé. = Yesterday, Sam finished the stage with Zoé. = Helper *a* plus *fini*: the done form just drops the r of *finir*.
+Avant, Roy *finissait* toujours chaque étape avant midi. = Before, Roy always used to finish every stage before noon. = *finir* adds -iss- before the imperfect ending: *finissait*. *toujours* shows a habit.
+Quand Zoé est arrivée, Sam *avait* déjà *fini* l’étape. = When Zoé arrived, Sam had already finished the stage. = *avait fini* came first. *est arrivée* has an e for Zoé.
+Bientôt, nous *finirons* la dernière étape. = Soon, we will finish the last stage. = *finirons* is the whole verb plus -ons. *bientôt* is soon: say byan-toh.
+@clue Léa finit la dernière étape, mais elle veut écrire des livres. = Léa finishes the last stage, but she wants to write books. = Léa finishes the last stage, but she wants to read books. = Sam finishes the last stage, but he wants to write books. = *veut écrire des livres*: Léa has bigger plans. = *lire* is to read. Look at the last verb. = Look at who finishes the stage: the first name.
+@word mémoire | une | f | memory | garder | to keep | Memory, with accents | A little like memory, with an accent on each side. Say may-mwahr, with the r from your throat. | a memory
+La mémoire de Roy est très bonne. = Roy’s memory is very good. = *bonne* has an e for feminine *mémoire*. *de Roy* is Roy’s.
+Est-ce que ta mémoire est bonne ? = Is your memory good? = *ta* goes with feminine *mémoire*. *est-ce que* starts the question.
+Je n’ai pas de mémoire pour les noms. = I have no memory for names. = *ne … pas* wraps around *ai*, and *une mémoire* turns into *de mémoire*. *pour les noms* is for names.
+La mémoire de Max est moins bonne que ma mémoire. = Max’s memory is not as good as my memory. = *moins bonne que* is less good than. *ma* goes with feminine *mémoire*.
+Je trouve que la mémoire est un vrai talent. = I think memory is a real talent. = *vrai* sits before the noun. *talent* is masculine, so *un*, even though *mémoire* is feminine.
+Roy *garde* seulement les bons souvenirs dans sa mémoire. = Roy keeps only the good memories in his memory. = *seulement* is only, and it sits right after the verb. *bons* has an s for plural *souvenirs*.
+Hier, Léa *a gardé* le diplôme de Roy. = Yesterday, Léa kept Roy’s diploma. = Helper *a* plus *gardé*. *de Roy* tells who it belongs to.
+Avant, Georgette *gardait* toujours une photo dans sa boîte. = Before, Georgette always used to keep a photo in her box. = *avant* and *toujours* paint a habit, so *gardait*. *sa* goes with feminine *boîte*.
+Hier, Zoé a parlé : elle *avait gardé* le secret pendant un an ! = Yesterday, Zoé talked: she had kept the secret for a year! = *avait gardé* came first. *a parlé* is the later moment, when the secret got out.
+Un jour, nous *garderons* les indices dans un coffre. = One day, we will keep the clues in a chest. = *garderons* is the whole verb plus -ons, for *nous*. *un coffre* is a chest.
+@clue Roy a une très bonne mémoire : il garde chaque indice. = Roy has a very good memory: he keeps every clue. = Roy has a very bad memory: he keeps every clue. = Roy has a very good memory: he loses every clue. = *très bonne mémoire*: Roy never forgets a clue. *chaque indice* is every clue. = *mauvaise* would be bad. Look at the adjective after *très*. = *perd* is loses. Look at the verb after the colon.
+@word avenir | un | m | future | imaginer | to imagine | The future ahead | Avenir is what is still to come: it is à venir, to come, squeezed into one word. Say av-neer, and the first e is nearly silent. | a future
+L’avenir est grand et très mystérieux. = The future is big and very mysterious. = *grand* and *mystérieux* have no e, because *avenir* is masculine. *l’* is *le* before a vowel.
+Est-ce que tu penses à l’avenir ? = Do you think about the future? = *penser à* is to think about. *à l’avenir* is about the future.
+Il n’y a pas d’avenir sans rêve. = There’s no future without a dream. = *pas d’avenir*: *un* drops out. *sans rêve* is without a dream, with no article.
+Mon avenir est plus long que l’avenir de Roy. = My future is longer than Roy’s future. = *mon* goes with masculine *avenir*. *plus long que* is longer than.
+Je trouve que l’avenir est passionnant. = I think the future is exciting. = *passionnant* has no e for masculine *avenir*. *je trouve que* opens the opinion.
+Zoé *imagine* un avenir avec des dragons. = Zoé imagines a future with dragons. = *imaginer* is to imagine. *des dragons* is some dragons.
+Hier soir, Léa *a imaginé* un conte pour Zoé. = Last night, Léa imagined a tale for Zoé. = Helper *a* plus *imaginé*, which sounds like ee-ma-zhee-nay.
+Quand j’étais petit, j’*imaginais* toujours un grand château. = When I was little, I always used to imagine a big castle. = *quand j’étais petit* and *toujours* make it a habit: *imaginais*.
+Quand Roy est parti, Léa *avait* déjà *imaginé* la fin. = When Roy left, Léa had already imagined the end. = *avait imaginé* came first. *est parti* is the later moment.
+Un jour, nous *imaginerons* un avenir meilleur. = One day, we will imagine a better future. = *imaginerons* is the whole verb plus -ons. *meilleur* has no e: *avenir* is masculine.
+@clue Pour l’avenir, Léa rêve de livres, pas d’enquêtes. = For the future, Léa dreams of books, not investigations. = For the future, Léa dreams of investigations, not books. = For the future, Sam dreams of books, not investigations. = *rêve de livres, pas d’enquêtes*: Léa wants to write, not to investigate. = Look at what comes after *pas*. That is what she doesn’t want. = Look at the name before *rêve*.
+@talk
+Inspecteur, quand est-ce que vous prenez votre retraite ? = Inspector, when are you retiring? = *vous prenez* is the polite you for one adult. *prendre sa retraite* is to retire. = Je prends ma retraite bientôt, après la cérémonie. = I’m retiring soon, after the ceremony. = *prends* goes with *je*, and *ma* goes with feminine *retraite*. = je prends ma retraite · bientôt …
+Qu’est-ce que tu as fait hier ? = What did you do yesterday? = *tu as fait* is the passé composé of *faire*. = Hier, j’ai écouté un discours, et j’ai fini une étape. = Yesterday, I listened to a speech, and I finished a stage. = Helper *ai* plus a done form, twice. = hier, j’ai … · j’ai …
+Qu’est-ce que tu imaginais quand tu étais petit ? = What did you imagine when you were little? = *imaginais* and *étais* are the imperfect: the background of childhood. = J’imaginais toujours un grand avenir avec un dragon. = I always imagined a big future with a dragon. = *toujours* shows a habit, so *imaginais*. = j’imaginais …
+Qu’est-ce que Roy avait déjà fait avant la cérémonie ? = What had Roy already done before the ceremony? = *avait fait* is the pluperfect of *faire*. = Il avait déjà organisé la cérémonie, et il avait fini son discours. = He had already organized the ceremony, and he had finished his speech. = Two *avait* plus a done form: both happened before the ceremony. = il avait déjà … · il avait …
+@model
+Solid = Hier, Roy a organisé la cérémonie. Il avait déjà fini son discours quand Léa est arrivée. Il garde chaque indice dans sa mémoire, et il va dire un nom. Un jour, nous imaginerons un nouvel avenir. = Yesterday, Roy organized the ceremony. He had already finished his speech when Léa arrived. He keeps every clue in his memory, and he is going to say a name. One day, we will imagine a new future.
+@gap
+Demain, nous ___ le discours de Roy. = écouterons / avons écouté / écoutions = *Demain* looks ahead, so the future: *écouterons*. = *avons écouté* is a finished past. *Demain* hasn’t come. = *écoutions* is the imperfect, a past habit. *Demain* looks ahead.
+Quand Zoé est arrivée, Sam ___ déjà fini l’étape. = avait / aura / avais = *avait* plus *fini* is the pluperfect: Sam finished before Zoé came. = *aura* looks ahead. *est arrivée* is already past. = *avais* is for *je* or *tu*. The subject is *Sam*.
+Avant, Roy ___ toujours chaque étape avant midi. = finissait / a fini / finira = *avant* and *toujours* paint a past habit: *finissait*. = *a fini* is one finished event. *toujours* shows a habit. = *finira* looks ahead. *avant* looks back.
+Hier, Léa ___ le diplôme de Roy. = a gardé / gardera / garde = *Hier* is over, so helper *a* plus the done form. = *gardera* is for later. *Hier* is over. = *garde* is now. *Hier* needs the past.
+@lie
+Demain, Léa a organisé la cérémonie. = Hier, Léa a organisé la cérémonie. = Demain, Léa organisera la cérémonie. = *demain* looks ahead, but *a organisé* is a finished past. They clash. = This one is true French: *hier* goes with *a organisé*. = This one is true French: *demain* goes with *organisera*.
+Roy avait déjà finir son discours. = Roy avait déjà fini son discours. = Roy a fini son discours hier. = After *avait*, you need the done form *fini*, not the whole verb. = This one is true French: *avait déjà fini*. = This one is true French: *a fini* with *hier*.
+Un jour, nous imaginerai un avenir meilleur. = Un jour, nous imaginerons un avenir meilleur. = Un jour, j’imaginerai un avenir meilleur. = *nous* takes -ons in the future. The -ai ending is for *je*. = This one is true French: *imaginerons* goes with *nous*. = This one is true French: *imaginerai* goes with *je*.
+@lex
+imaginer | verb | to imagine | Think imagine. You can imagine a future, a tale or a dragon. Say ee-ma-zhee-nay. | imagine:imagine,_imagines imaginé:imagined imaginais:used_to_imagine imaginerons:will_imagine imaginer:to_imagine | Il imagine un dragon. = He imagines a dragon. ; Zoé a imaginé un conte. = Zoé imagined a tale.
+rêve | noun, m | dream | Something you wish for, or something you see in your sleep. Say rehv. | rêve rêves | J’ai un grand rêve. = I have a big dream. ; Le rêve de Zoé est drôle. = Zoé’s dream is funny.
+idée | noun, f | idea | Think idea. The é at the end sounds like ay. Say ee-day. | idée idées | Bonne idée ! = Good idea! ; J’ai une idée. = I have an idea.
+retraite | noun, f | retirement | The time of life after work. French says prendre sa retraite, to take one’s retirement. Say ruh-trett. | retraite | Roy prend sa retraite. = Roy is retiring. ; Une belle retraite = a lovely retirement
+année | noun, f | year | The year as a stretch of time: chaque année is every year. An is the year as a point: dans un an. Say a-nay. | année années | Une année longue = a long year ; Chaque année, il neige. = Every year, it snows.
+peut-être | adverb | maybe | Say puh-tet-r, and do pronounce the t. | peut-être | Peut-être demain. = Maybe tomorrow. ; Il est peut-être là. = He may be there.
+seulement | adverb | only | Say sul-mahn, with the last part through the nose. | seulement | Il garde seulement le rapport. = He keeps only the report. ; Je veux seulement dormir. = I only want to sleep.
+bientôt | adverb | soon | Say byan-toh, with the first part through the nose. | bientôt | À bientôt ! = See you soon! ; Roy part bientôt. = Roy is leaving soon.
+votre | determiner | your (to an adult) | The vous word for your: votre bureau. Say votr, with the r from your throat. | votre | Votre bureau est joli. = Your office is pretty. ; Où est votre manteau ? = Where is your coat?
+@add
+finir | finissait:used_to_finish finira:will_finish finirons:will_finish
+organiser | organisait:used_to_organize organisera:will_organize
+écouter | écoutait:used_to_listen écouterons:will_listen
+garder | garderons:will_keep
+partir | partit:left
+bon | bons:good
+imaginer | imaginerai:will_imagine
+penser | penses:think
+prendre | prenez:take

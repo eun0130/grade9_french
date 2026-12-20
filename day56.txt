@@ -1,0 +1,101 @@
+@title Whose coat is grey?
+@intro An invitation lands at school: a surprise party on Friday, but there is no name on it. Who is it for? Inspector Roy takes the case, and he starts with the clothes: a shirt, a dress, a sweater, trousers and boots.
+@prompt Write about clothes: what you are wearing today, what you will buy, and which clothes you like. Use this and these.
+@end La personne porte un manteau gris : c’est un adulte ! = The person wears a grey coat: it’s an adult! = *porte* is the *il*-type form of *porter*. *c’est* means it is, and it isn’t the *ce* that means this.
+@after Roy writes “grey coat” in his notebook. He looks quite pleased with the clue.
+@next when is the birthday? The calendar will know.
+@pins 90,36 290,36 100,206 290,206 290,380
+@tool This and these = To point at something, French has four small words that match the noun. *ce* goes with a masculine noun, *cette* with a feminine one, and *ces* with plurals. Before a masculine noun that starts with a vowel sound, *ce* turns into *cet*. They mean this or that, and these or those.
+Ce manteau est gris. = This coat is grey. = *ce* is for a masculine noun that starts with a consonant sound. *manteau* is masculine.
+Cet hôtel est grand. = This hotel is big. = *hôtel* starts with a vowel sound, because the h is silent. So *ce* becomes *cet*, and you say it like *cette*.
+Cette lettre est pour Zoé. = This letter is for Zoé. = *lettre* is feminine, so *cette*. The final -e of *cette* is silent: you say set.
+Ces lunettes sont jaunes. = These glasses are yellow. = *ces* is for plurals, masculine or feminine. The s of *ces* is silent: it sounds like say.
+@word chemise | une | f | shirt | porter | to wear, to carry | Chemise, like a chemist’s coat | A shirt, a bit like a chemist’s white coat. Say shuh-meez, with the sh from ch and the s sounding like z. | a shirt
+Cette chemise est blanche et propre. = This shirt is white and clean. = *cette* is feminine, like *chemise*. *blanche* adds an e, while *propre* already ends in e.
+Est-ce que cette chemise est à Sam ? = Is this shirt Sam’s? = French has no ’s: *est à Sam* says it is to Sam, which means it is his.
+Cette chemise n’est pas chère. = This shirt isn’t expensive. = *ne … pas* wraps around *est*. *chère* takes an e for a feminine noun and sounds like shair.
+Cette chemise est plus grande que ce chandail. = This shirt is bigger than this sweater. = Two points, two words: *cette* for the feminine shirt, *ce* for the masculine sweater.
+Je trouve que cette chemise est trop courte. = I think this shirt is too short. = *courte* has an e for feminine *chemise*, so you hear the t.
+Léa *porte* cette chemise bleue. = Léa is wearing this blue shirt. = *porter* is to wear, and also to carry. English says is wearing, but French just *porte*, with a silent -e.
+Hier, Sam *a porté* cette chemise à l’école. = Yesterday, Sam wore this shirt to school. = Helper *a* plus *porté*. The -é ending sounds like ay in day.
+Le lundi, mon père *portait* toujours cette chemise grise. = On Mondays, my father always wore this grey shirt. = *le lundi* means every Monday: a habit, so *portait*. The ending sounds like eh.
+Demain, Roy *portera* cette chemise blanche. = Tomorrow, Roy will wear this white shirt. = *demain* looks ahead. *portera* is the whole verb plus -a. Say por-tuh-rah.
+@clue Cette chemise blanche est trop grande pour un élève. = This white shirt is too big for a student. = This white shirt is too small for a student. = This white shirt is too big for a teacher. = *trop grande pour un élève*: so its owner is bigger than any student. = *grande* and *petite* are opposites. Which one is in the sentence? = Look at the end. Who is the shirt too big for?
+@word robe | une | f | dress | essayer | to try on, to try | A robe is a dress | Robe looks like the English robe, but in French it is a dress. Say it like rob, with a French r, and the b pronounced. | a dress
+Cette robe est verte et très jolie. = This dress is green and very pretty. = *verte* and *jolie* both get an e, because *robe* is feminine. The t of *verte* is pronounced.
+Où est cette robe ? = Where is this dress? = *où* starts the question, so the verb *est* comes right after. *cette* matches feminine *robe*.
+Léa n’aime pas cette robe jaune. = Léa doesn’t like this yellow dress. = *n’aime pas*: *ne* shrinks before the vowel. *cette robe* stays as it is, even after *pas*.
+Cette robe est moins longue que ce manteau. = This dress is shorter than this coat. = *longue* is the feminine of *long*. It adds -ue, so the g stays hard.
+Je pense que cette robe est parfaite pour la fête. = I think this dress is perfect for the party. = *parfaite* adds an e, so you now hear the t. *pour la fête* is for the party.
+Zoé *essaie* cette robe rouge. = Zoé is trying on this red dress. = *essayer* is to try, and to try on. *essaie* sounds like eh-seh. French has no -ing form.
+Hier, Léa *a essayé* cinq robes ! = Yesterday, Léa tried on five dresses! = Helper *a* plus *essayé*. After a number, French doesn’t need *des*: *cinq robes*.
+Quand elle était petite, Zoé *essayait* toujours cette robe rouge. = When she was little, Zoé always used to try on this red dress. = *quand elle était petite* sets the past scene, so *essayait*. *petite* has an e for Zoé.
+Demain, Léa *essaiera* cette robe verte. = Tomorrow, Léa will try on this green dress. = Before the future ending, the y of *essayer* turns into i. Say eh-seh-rah.
+@clue Cette robe verte est à Léa, pas à la personne. = This green dress is Léa’s, not the person’s. = This green dress is the person’s, not Léa’s. = This green dress is Zoé’s, not the person’s. = *est à Léa, pas à la personne*: the dress has an owner, and it isn’t the person we are looking for. = Read the two names around *pas*. Which one owns the dress? = Look at the first name after *à*. Is it Zoé?
+@word chandail | un | m | sweater | tricoter | to knit | A sweater with a tail | In Québec, a sweater is a chandail. Hear shahn-dye: the ch is sh, and the ahn goes through your nose. | a sweater
+Ce chandail est chaud et doux. = This sweater is warm and soft. = *ce* goes with masculine *chandail*. *chaud* and *doux* get no e. The x of *doux* is silent.
+Est-ce que ce chandail est à toi ? = Is this sweater yours? = *à toi* means yours, as in belonging to you. *est-ce que* turns the sentence into a question.
+Ce chandail n’est pas cher. = This sweater isn’t expensive. = No e on *cher*, because *chandail* is masculine. *ne* shrinks to *n’* before *est*.
+Ce chandail est plus chaud que ma chemise. = This sweater is warmer than my shirt. = *plus chaud que* is warmer than. *ma* goes with feminine *chemise*.
+Je pense que ce chandail est très joli. = I think this sweater is very pretty. = *joli* has no e, because *chandail* is masculine. *très* is very.
+Ma grand-mère *tricote* ce chandail pour Zoé. = My grandmother is knitting this sweater for Zoé. = *tricoter* is to knit. Say tree-kot. The final -e is silent, and French has no -ing form.
+Hier, ma grand-mère *a tricoté* ce petit chandail. = Yesterday, my grandmother knitted this little sweater. = Helper *a* plus *tricoté*. The -é at the end sounds like ay.
+Chaque soir d’hiver, ma grand-mère *tricotait* près du feu. = Every winter evening, my grandmother used to knit by the fire. = *chaque soir* is a habit, so *tricotait*. *près du feu* is *près de* plus *le*.
+Cet hiver, ma grand-mère *tricotera* un nouveau chandail. = This winter, my grandmother will knit a new sweater. = *hiver* starts with a vowel sound, so *cet*. *tricotera* is the whole verb plus -a.
+@clue Ce petit chandail est à Zoé : la personne est plus grande. = This little sweater is Zoé’s: the person is taller. = This little sweater is Zoé’s: the person is smaller. = This little sweater is Léa’s: the person is taller. = *plus grande* is bigger or taller. The sweater is too little for the person. = *plus* means more. *grande* is the opposite of small. = Look at the name after *est à*. Is it the same one?
+@word pantalon | un | m | trousers, pants | acheter | to buy | A pantalon has two legs | Pantalon is one thing in French, although English says pants. Say pahn-tah-lohn, with both n sounds through the nose. | a pair of trousers
+Ce pantalon est noir et long. = These trousers are black and long. = French counts *pantalon* as one thing, so *ce* and *est* stay singular. English says these.
+Est-ce que ce pantalon est dans le sac ? = Are the trousers in the bag? = *dans le sac* is in the bag. The verb stays *est*, because *pantalon* is singular.
+Zoé n’achète pas ce pantalon. = Zoé isn’t buying these trousers. = *n’achète pas* wraps around the verb. *achète* has a grave accent and sounds like ah-shet.
+Ce pantalon est moins cher que cette robe. = These trousers are less expensive than this dress. = Each *ce* matches its own noun: *ce* for masculine *pantalon*, *cette* for feminine *robe*.
+Je pense que ce pantalon est trop long pour Sam. = I think these trousers are too long for Sam. = *long* has no e, because *pantalon* is masculine. The g of *long* stays silent.
+Mon frère *achète* ce pantalon noir. = My brother is buying these black trousers. = *acheter* is to buy. In *achète* the accent is a grave: ah-shet, with eh.
+Hier, Sam *a acheté* ce pantalon à la boutique. = Yesterday, Sam bought these trousers at the shop. = *a acheté*: helper plus the done form. Say a and acheté together: ah ash-tay.
+Chaque été, mon père *achetait* un nouveau pantalon pour l’école. = Every summer, my father used to buy new trousers for school. = *chaque été* is a habit, so *achetait*. *nouveau* comes before *pantalon*.
+Samedi, nous *achèterons* ces pantalons noirs. = On Saturday, we will buy these black trousers. = *ces* is plural for every gender. In *achèterons* the grave accent comes back: ah-shet-rohn.
+@clue La personne a ce pantalon noir et ce manteau gris. = The person has these black trousers and this grey coat. = The person has these black trousers and this blue coat. = The person doesn’t have these black trousers and this grey coat. = *a* is has. The person owns both: black trousers and a grey coat. = *gris* and *bleu* are two colours. Check the last word. = Look at the verb. Does *ne … pas* wrap around it?
+@word botte | une | f | boot | nettoyer | to clean | A boot, with a t | Botte looks like boot with an extra t and e. Say bot, with a short o, and the t at the end pronounced. | a boot
+Cette botte est grande et sale. = This boot is big and dirty. = *grande* adds an e for feminine *botte*, while *sale* already ends in e.
+Où sont ces bottes ? = Where are these boots? = *ces bottes* is plural, so the verb is *sont*, not *est*. The s of *ces* is silent.
+Ces bottes ne sont pas à moi. = These boots aren’t mine. = *ne … pas* wraps around *sont*. *à moi* means mine, as in belonging to me.
+Ces bottes sont plus lourdes que ces chaussettes. = These boots are heavier than these socks. = *lourdes* takes -es: feminine and plural. The two *ces* both mean these.
+Je trouve que ces bottes sont très chaudes. = I think these boots are very warm. = *chaudes* takes -es, because *bottes* is feminine plural. The d of *chaudes* is now pronounced.
+Léa *nettoie* ces bottes devant la porte. = Léa is cleaning these boots in front of the door. = *nettoyer* turns y into i before a silent e, so *nettoie*. Say neh-twah.
+Hier, Sam *a nettoyé* ces bottes dehors. = Yesterday, Sam cleaned these boots outside. = Helper *a* plus *nettoyé*. *dehors* means outside and never changes.
+Chaque soir d’hiver, mon père *nettoyait* ces bottes. = Every winter evening, my father used to clean these boots. = *chaque soir* is a habit, so *nettoyait*. It sounds like neh-twah-yeh.
+Ce soir, nous *nettoierons* ces bottes. = Tonight, we will clean these boots. = The y becomes i before the future ending, as in *nettoie*. *ce soir* is also today’s *ce*.
+@clue Ces bottes noires sont sous le manteau gris. = These black boots are under the grey coat. = These black boots are on the grey coat. = These black boots are under the grey hat. = *sous* is under. The boots hide beneath the grey coat. = *sous* and *sur* are opposites. Check which one you see. = Look at the last word. Is it a coat or a hat?
+@talk
+Vous cherchez un chandail, madame ? = Are you looking for a sweater, ma’am? = *vous* is polite for one adult. *cherchez* ends in -ez: shair-shay. = Oui, je cherche un chandail rouge. = Yes, I’m looking for a red sweater. = *cherche* with *je* has a silent -e at the end. = je cherche …
+Est-ce que tu aimes cette robe ? = Do you like this dress? = *tu* for a friend, *cette* because *robe* is feminine. = Non, je préfère cette chemise. = No, I prefer this shirt. = *préfère* has two accents: pray-fair. = je préfère …
+Est-ce que ces bottes sont à vous, monsieur ? = Are these boots yours, sir? = *à vous* is yours, said politely to an adult. *ces* is plural. = Non, elles sont à ma sœur. = No, they’re my sister’s. = *elles* stands for *les bottes*, which is feminine plural. = elles sont à …
+Quel pantalon portes-tu demain ? = Which trousers are you wearing tomorrow? = *quel* is masculine, like *pantalon*. *portes-tu* flips *tu portes* into a question. = Demain, je porterai ce pantalon noir. = Tomorrow, I will wear these black trousers. = *porterai* is the whole verb plus -ai, the ending for *je*. = demain, je porterai …
+@model
+Solid = Aujourd’hui, je porte cette chemise blanche et ce pantalon noir. Hier, j’ai essayé cette robe verte. Samedi, j’achèterai ces bottes. = Today, I’m wearing this white shirt and these black trousers. Yesterday, I tried on this green dress. On Saturday, I will buy these boots.
+@gap
+___ chemise est trop grande pour Zoé. = Cette / Ce / Ces = *chemise* is feminine and singular, so *cette*. = *ce* is for a masculine noun, like *pantalon*. = *ces* is for plurals. Here there is one shirt.
+___ hiver, ma grand-mère tricote un chandail. = Cet / Ce / Cette = *hiver* is masculine and starts with a vowel sound, so *cet*. = *ce* is for masculine nouns that start with a consonant sound. = *cette* is feminine, and *hiver* is masculine.
+Demain, Léa ___ cette robe verte. = essaiera / a essayé / essayait = *Demain* looks ahead, so the future *essaiera*. = *a essayé* is a finished past. *Demain* hasn’t come yet. = *essayait* describes a past habit. *Demain* looks ahead.
+Quand j’étais petit, mon père ___ ces bottes chaque soir. = nettoyait / nettoiera / nettoie = *Quand j’étais petit* plus *chaque soir*: a habit in the past, so *nettoyait*. = *nettoiera* looks ahead. *Quand j’étais petit* looks back. = *nettoie* is now. *Quand j’étais petit* looks back.
+@lie
+Ce robe est très jolie. = Cette robe est très jolie. = Ce pantalon est très joli. = *robe* is feminine, so it takes *cette*, not *ce*. = This one is true French: *cette* goes with *robe*. = This one is true French: *ce* and *joli* match masculine *pantalon*.
+Hier, Léa est essayé cette robe. = Hier, Léa a essayé cette robe. = Hier, Léa est arrivée à huit heures. = *essayer* takes *a* in the past, not *est*. = This one is true French: *a essayé* is helper *a* plus the done form. = This one is true French: *arriver* takes *est*, so *arrivée* has an e for Léa.
+Où est ces bottes ? = Où sont ces bottes ? = Où est cette botte ? = *ces bottes* is plural, so the verb must be *sont*. = This one is true French: plural *ces bottes* goes with *sont*. = This one is true French: singular *cette botte* goes with *est*.
+@lex
+tricoter | verb | to knit | Say tree-ko-tay. You do it with wool and two needles, and a chandail is a good thing to make. | tricote:knit,_knits tricoté:knitted tricotait:used_to_knit tricotera:will_knit tricoter:to_knit | Ma mère tricote. = My mother knits. ; Il a tricoté un chandail. = He knitted a sweater.
+sale | adjective | dirty | The same word for masculine and feminine. Say sal, like the English name Sal. | sale sales | Ma botte est sale. = My boot is dirty. ; un chapeau sale = a dirty hat
+doux | adjective | soft, gentle | The x is silent: say doo. The feminine form is douce, with a sharp s. | doux douce douces:soft | Ce chandail est doux. = This sweater is soft. ; une voix douce = a soft voice
+madame | noun, f | ma’am, Mrs., madam | A polite way to speak to a woman, or to put before her name. Say mah-dam. | madame mesdames:ladies | Bonjour, madame. = Hello, ma’am. ; Madame Roy arrive. = Mrs. Roy is arriving.
+monsieur | noun, m | sir, Mr. | A polite way to speak to a man. Say muh-syuh. | monsieur messieurs:gentlemen | Bonjour, monsieur. = Hello, sir. ; Monsieur Roy est ici. = Mr. Roy is here.
+boutique | noun, f | shop, boutique | A small shop, often for clothes. Say boo-teek. | boutique boutiques:shops | La boutique est près du pont. = The shop is near the bridge. ; à la boutique = at the shop
+adulte | noun, m/f | adult, grown-up | The word is the same for a man and a woman: un adulte, une adulte. The last e is silent. Say ah-dult. | adulte adultes:adults | Roy est un adulte. = Roy is an adult. ; une classe d’adultes = a class of adults
+chaussette | noun, f | sock | A chaussure goes outside, and a chaussette goes inside. Say sho-set. | chaussette chaussettes:socks | Une chaussette est sous le lit. = A sock is under the bed. ; deux chaussettes = two socks
+@add
+ce | cette:this,_that ces:these,_those
+acheter | achetait:used_to_buy achèterai:will_buy achèterons:will_buy
+chercher | cherchez:look_for,_are_looking_for
+essayer | essaiera:will_try_on
+jaune | jaunes:yellow
+lourd | lourdes:heavy
+nettoyer | nettoierons:will_clean
+porter | portera:will_wear porterai:will_wear

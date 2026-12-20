@@ -14,8 +14,12 @@ def er_sounds(v, inf, short=None):
     for e, x in dict(ais='ɛ', ait='ɛ', aient='ɛ', ons='ɔ̃').items(): P.setdefault(c + e, [s + x, ''])
     for e in ('e', 'es', 'ent'): P.setdefault(r + e, [short, ''])
 for v in '''pêcher pɛ.ʃe|attraper a.tʁa.pe|voler vɔ.le|toucher tu.ʃe|marquer maʁ.ke|coller kɔ.le|former fɔʁ.me|participer paʁ.ti.si.pe|fabriquer fa.bʁi.ke|creuser kʁø.ze
-briller bʁi.je|déranger de.ʁɑ̃.ʒe|organiser ɔʁ.ɡa.ni.ze|signer si.ɲe|publier py.bli.je py.bli|voter vɔ.te|ronfler ʁɔ̃.fle'''.replace('\n', '|').split('|'): er_sounds(*v.split())
+briller bʁi.je|déranger de.ʁɑ̃.ʒe|organiser ɔʁ.ɡa.ni.ze|signer si.ɲe|publier py.bli.je py.bli|voter vɔ.te|ronfler ʁɔ̃.fle|tricoter tʁi.kɔ.te'''.replace('\n', '|').split('|'): er_sounds(*v.split())
 for a, b in {'nettoie': 'ne.twa', 'nettoies': 'ne.twa', 'nettoyais': 'ne.twa.jɛ', 'nettoyait': 'ne.twa.jɛ', 'nettoyaient': 'ne.twa.jɛ'}.items(): P.setdefault(a, [b, ''])
+P.update({'crêpe': ['kʁɛp', ''], 'crêpes': ['kʁɛp', ''], 'soixante-dix': ['swa.sɑ̃t.dis', ''], 'quatre-vingt-dix': ['ka.tʁə.vɛ̃.dis', ''], 'quatre-vingts': ['ka.tʁə.vɛ̃', '']})
+P.update({f'admir{e}': [f'ad.mi.{x}', ''] for e, x in {'ais': 'ʁɛ', 'ait': 'ʁɛ', 'aient': 'ʁɛ', 'ions': 'ʁjɔ̃', 'iez': 'ʁje'}.items()})
+P.update({'peut-être': ['pø.tɛtʁ', ''], 'tremblent': ['tʁɑ̃bl', ''], 'tremble': ['tʁɑ̃bl', ''], 'mènera': ['mɛn.ʁa', ''], 'mèneras': ['mɛn.ʁa', '']})
+FIX += [(r'(?<=ɑ̃)t (?=ɑ̃)', '.t‿'), ('ʒii', 'ʒi'), (r'a\.və\.niʁ', 'av.niʁ')]
 NAMES |= {'zoé', 'max', 'georgette'}; P['georgette'] = ['ʒɔʁ.ʒɛt', '']
 P['aurai'] = ['o.ʁe', '']
 for a, b in dict(castor='kas.tɔʁ', castors='kas.tɔʁ', dragon='dʁa.ɡɔ̃', dragons='dʁa.ɡɔ̃', escalader='ɛs.ka.la.de').items(): P.setdefault(a, [b, ''])
@@ -64,13 +68,14 @@ def verb_sounds(v):
         for x in ('e', 's', 'es'): P.setdefault(m[1] + x, [snd(m[1]), ''])
 def say(t):
     r = ipa(t.replace('*', ''))
+    if 'dix,' in t: r = re.sub(r'di (?=sɛ)', 'dis ', r)  # a pause: dix keeps its s
     return r.replace('tus ', 'tu ') if re.search(r'\btous (mes|tes|ses|les|nos)\b', t) else r  # before a noun the s is silent
 LINES = [[0, 'ex', 0], [1, 'ex', 2], [0, 'ex', 1], [4, 'ex', 4], [3, 't', 'pc'], [2, 't', 'pres'], [0, 't', 'fp'], [3, 't', 'fp'], [1, 't', 'pc'], [4, 'ex', 3]]
-# the four verb lines of a day: from Day 21 the imperfect joins, from 36 the simple future, from 46 the pluperfect
-core = lambda n: ['pc', 'imp', 'pqp', 'fut'] if n > 45 else ['pres', 'pc', 'imp', 'fut'] if n > 35 else ['pres', 'pc', 'imp', 'fp'] if n > 20 else ['pres', 'pc', 'fp']
+# the four verb lines of a day: from Day 21 the imperfect joins, from 36 the simple future, 46 to 50 the pluperfect, 51 to 60 as from 36, from 61 all five
+core = lambda n: ['pres', 'pc', 'imp', 'pqp', 'fut'] if n > 60 else ['pc', 'imp', 'pqp', 'fut'] if 45 < n < 51 else ['pres', 'pc', 'imp', 'fut'] if n > 35 else ['pres', 'pc', 'imp', 'fp'] if n > 20 else ['pres', 'pc', 'fp']
 def swap(a, n):
     """practice lines ask only for tenses the day has"""
-    m = {'fp': 'fut', **({'pres': 'pqp'} if n > 45 else {})} if n > 35 else {}
+    m = {'fp': 'fut', **({'pres': 'pqp'} if 45 < n < 51 else {})} if n > 35 else {}
     return [x[:2] + [m.get(x[2], x[2])] for x in a]
 SAY = [[0, 'ex', 2], [1, 'ex', 1], [2, 'ex', 0], [3, 'ex', 2], [4, 't', 'pres'], [0, 't', 'pc'], [3, 't', 'fp'], [4, 't', 'pc']]
 d1 = load('data.js')
@@ -163,6 +168,7 @@ for n in DAYS[1:]:
         D['SAY'] = [[2, 'ex', 4], [4, 't', 'pc'], [5, 'ex', 1], [7, 't', 'fp'], [11, 't', 'pres'], [14, 'ex', 1], [16, 'ex', 1], [18, 'ex', 1]]
         if n > 20: D['LINES'][6] = [13, 't', 'imp']; D['LINES'][4] = [10, 't', 'imp']; D['SAY'][4] = [11, 't', 'imp']
         D['LINES'], D['SAY'] = swap(D['LINES'], n), swap(D['SAY'], n)
+        if n == 65: D['final'] = 1; D['XGAP'] = [g for k in DAYS if 1 < k < 61 and not days[k].get('test') for g in days[k]['GAP']]
         D['prompt'] = D.get('prompt') or 'Write about your week: your family, your home and your food. Use yesterday, today and tomorrow.'
     if n == 2:  # day 1 notes by sentence, for later reuse
         T1 = d1['TIP']; TIP1 = {}

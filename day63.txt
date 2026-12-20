@@ -1,0 +1,105 @@
+@title Roy’s big exam
+@intro Candidate number three is Sam. He is quick and clever, so Roy gives him a real exam: an exercise, a mission and a diploma waiting at the end. But Sam has one small problem with his laugh. Learn five words and watch the exam.
+@prompt Write about an exam: what you can do, what you have to do, and what you received at the end.
+@end Sam rit trop fort : un inspecteur doit rester calme ! = Sam laughs too loud: an inspector has to stay calm! = *doit* is the *il* form of *devoir*, and *rester* stays whole right after it. *trop fort* is too loud.
+@after Sam laughs once more, and a window opens all by itself.
+@next is it Léa? She is a great detective, but she has bigger plans: she wants to write books.
+@pins 92,212 212,214 90,36 340,362 320,36
+@tool Can and must = *pouvoir* is can, and *devoir* is must or have to. Each has six forms, and the next verb stays whole: *je peux venir*, *tu dois attendre*. Learn them in pairs: *je peux, je dois*; *il peut, il doit*; *nous pouvons, nous devons*; *vous pouvez, vous devez*; *ils peuvent, ils doivent*.
+Je peux venir, mais tu dois attendre. = I can come, but you have to wait. = *peux* and *dois* both fit *je* and *tu*. The verb after them stays whole: *venir*, *attendre*.
+Léa peut finir, mais elle doit corriger l’erreur. = Léa can finish, but she has to correct the mistake. = *peut* and *doit* are the one-person forms, for *il* and *elle*.
+Nous pouvons partir, mais nous devons finir le rapport. = We can leave, but we have to finish the report. = *pouvons* and *devons* both end in -ons, like most *nous* forms.
+Vous pouvez entrer, mais vous devez fermer la porte. = You can come in, but you have to close the door. = *vous pouvez* and *vous devez* end in -ez. *vous* here can be one adult or several people.
+Les élèves peuvent jouer, mais ils doivent finir les devoirs. = The students can play, but they have to finish the homework. = *peuvent* and *doivent* are for *ils*. You hear the v, which you don’t hear in *peut* or *doit*.
+Je ne peux pas venir : je dois travailler. = I can’t come: I have to work. = *ne … pas* wraps around *peux*, not around the verb after it.
+@word examen | un | m | exam, test | passer | to take (an exam), to pass by | Examination, shortened | Think examination: French cuts it down to examen. Say eg-zah-man, with the last part through the nose. | an exam
+L’examen est court et très facile. = The exam is short and very easy. = *court* has no e, because *examen* is masculine. *l’* is *le* before a vowel.
+À quelle heure est l’examen ? = At what time is the exam? = *quelle* has an e, because *heure* is feminine. *à* comes first, as in *à huit heures*.
+Il n’y a pas d’examen demain. = There’s no exam tomorrow. = *d’examen* is *de* shrunk before a vowel: *un examen* turns into *pas d’examen*.
+Cet examen est plus difficile que l’examen de maths. = This exam is harder than the maths exam. = *cet* is *ce* before a vowel sound. *de maths* is the usual way to say maths exam.
+Je pense que Léa va réussir l’examen. = I think Léa is going to pass the exam. = *réussir* is to pass an exam. After *va*, the verb stays whole.
+Léa *passe* l’examen aujourd’hui. = Léa is taking the exam today. = *passer un examen* is to take an exam, not to pass it. The final -e is silent.
+Hier, Sam *a passé* l’examen de maths. = Yesterday, Sam took the maths exam. = With an object, *passer* takes *a*. In *l’autobus est passé*, with no object, it takes *est*.
+Chaque été, mon frère *passait* un examen difficile. = Every summer, my brother used to take a hard exam. = *chaque été* shows a habit, so *passait*. The ending sounds like eh.
+Quand Roy est arrivé, Léa *avait* déjà *passé* l’examen. = When Roy arrived, Léa had already taken the exam. = *avait passé* came first. *est arrivé* is the later moment, with no e for Roy.
+Dans deux ans, nous *passerons* un grand examen. = In two years, we will take a big exam. = *passerons* is the whole verb plus -ons, for *nous*. *dans deux ans* is in two years.
+@clue Roy donne un examen sur tous les indices. = Roy gives an exam on all the clues. = Roy gives an exam on all the letters. = Léa gives an exam on all the clues. = *tous les indices*: the exam is about the whole case. Roy is testing someone. = *lettres* are letters. Look at the last word. = Look at who gives the exam. It is the name before *donne*.
+@word exercice | un | m | exercise | pouvoir | to be able to, can | Exercise, but with a c | English exercise ends in an s sound written se. French exercice is written with a c. Say eg-zehr-sees. | an exercise
+L’exercice est long mais très utile. = The exercise is long but very useful. = *long* has no e, because *exercice* is masculine. *utile* already ends in e.
+Où est l’exercice de français ? = Where is the French exercise? = *de français* is of French: the subject comes after *de*. *l’* is *le* before a vowel.
+Il n’y a pas d’exercice difficile aujourd’hui. = There’s no difficult exercise today. = *un exercice* turns into *d’exercice* after *pas*. *difficile* ends in e already.
+Cet exercice est moins long que l’examen. = This exercise is shorter than the exam. = *moins long que* is less long than. *cet* goes with masculine *exercice*.
+À mon avis, l’exercice est parfait pour la classe. = In my opinion, the exercise is perfect for the class. = *à mon avis* opens the opinion. *pour la classe* is for the class.
+Léa *peut* faire l’exercice avec Roy. = Léa can do the exercise with Roy. = *peut* is for *il* and *elle*. *faire* stays whole right after it.
+Hier, Zoé *a pu* finir l’exercice avant midi. = Yesterday, Zoé was able to finish the exercise before noon. = *pu* is the done form of *pouvoir*. It is tiny and sounds like pew.
+Avant, je ne *pouvais* pas lire seul. = Before, I couldn’t read by myself. = *ne … pas* wraps around *pouvais*. This is a state in the past, so the imperfect, ending in eh.
+Quand Roy est entré, Sam *avait* déjà *pu* finir l’exercice. = When Roy came in, Sam had already been able to finish the exercise. = *avait pu* came first. *est entré* is the later moment.
+Demain, tu *pourras* faire l’exercice sans moi. = Tomorrow, you will be able to do the exercise without me. = *pourras* is irregular: the future stem is pourr-, plus -as. *sans* is without.
+@clue Sam peut finir vite, mais les fenêtres tremblent quand il rit. = Sam can finish fast, but the windows shake when he laughs. = Sam can’t finish fast, but the windows shake when he laughs. = Sam can finish fast, but the windows shake when he sings. = *peut finir* is can finish. *quand il rit*: Sam’s laugh has a problem. = *ne … pas* would make it can’t. Look for the sandwich around *peut*. = *chante* is sings. Look at the verb after *quand*.
+@word mission | une | f | mission | devoir | to have to, must | Mission, same as English | Same word as English, with a French sound: mee-syohn, and the last part through the nose. | a mission
+La mission est longue, mais il y a plusieurs preuves. = The mission is long, but there are several pieces of evidence. = *longue* has an e for feminine *mission*. *plusieurs* means several, and never changes.
+Quelle est la mission de Roy ? = What is Roy’s mission? = *quelle* has an e for feminine *mission*. *de Roy* gives the owner.
+Il n’y a pas de mission aujourd’hui. = There’s no mission today. = *pas de mission*: the article drops out. A day off for the detectives.
+Ma mission est plus facile que ta mission. = My mission is easier than your mission. = *ma* and *ta* go with feminine *mission*. *plus facile que* compares the two.
+Je pense que cette mission est très utile. = I think this mission is very useful. = *utile* ends in e already. *cette* goes with feminine *mission*.
+Léa *doit* finir la mission ce soir. = Léa has to finish the mission tonight. = *doit* is for *il* and *elle*. The t is silent, so it sounds like dwah.
+Hier, Sam *a dû* attendre Roy devant l’école. = Yesterday, Sam had to wait for Roy in front of the school. = *dû* is the done form of *devoir*, with a little hat on the u. Say dew.
+Avant, nous *devions* finir la mission avant midi. = Before, we had to finish the mission before noon. = *devions* is the *nous* form of the imperfect: the -ions sounds like yohn.
+Quand Sam est arrivé, Léa *avait* déjà *dû* partir. = When Sam arrived, Léa had already had to leave. = *avait dû* came first. *est arrivé* is the later moment.
+Demain, vous *devrez* finir la mission ensemble. = Tomorrow, you will have to finish the mission together. = *devrez* is irregular: the future stem is devr-, plus -ez, for *vous*.
+@clue Le nouvel inspecteur lit tous les indices depuis le début. = The new inspector has been reading all the clues from the start. = The new inspector has been reading all the clues since yesterday. = The new inspector hasn’t read any clue from the start. = *depuis le début* is from the start. French uses the present for something that is still going on. = *hier* is yesterday. Look at the last words. = *ne … pas* would be hasn’t. Look for the sandwich around *lit*.
+@word effort | un | m | effort | faire | to do, to make | Effort, with a French sound | Same word as English, said with a French r: eh-for. The t at the end is silent. | an effort
+L’effort est grand mais utile. = The effort is big but useful. = *grand* has no e, because *effort* is masculine. *l’* is *le* before a vowel.
+Est-ce que tu fais un effort ? = Are you making an effort? = *fais* is the *tu* form of *faire*, and the s is silent. French says *faire un effort*.
+Gaston ne fait pas d’effort. = Gaston isn’t making any effort. = *ne … pas* wraps around *fait*, and *un effort* turns into *d’effort*.
+L’effort de Léa est plus grand que mon effort. = Léa’s effort is bigger than my effort. = *plus grand que* compares them. *mon* goes with masculine *effort*.
+Je trouve que Sam doit faire un effort. = I think Sam has to make an effort. = *doit* is for *Sam*, and *faire* stays whole right after it.
+Zoé *fait* un effort pour lire. = Zoé is making an effort to read. = *fait* is for *il* and *elle*, and the t is silent. *pour lire* is to read.
+Hier soir, Léa et Sam *ont fait* un effort. = Last night, Léa and Sam made an effort. = *ont* is the *ils* form of *avoir*. The done form *fait* looks just like the present.
+Avant, Roy *faisait* toujours un effort pour écouter Gaston. = Before, Roy always used to make an effort to listen to Gaston. = *faisait* sounds like fuh-zeh: the ai in the first part says uh.
+Quand l’examen a commencé, Léa *avait* déjà *fait* beaucoup d’efforts. = When the exam started, Léa had already made a lot of effort. = *beaucoup d’efforts*: *de* shrinks to *d’*. *avait fait* came first.
+Un jour, nous *ferons* un effort ensemble. = One day, we will make an effort together. = *ferons* is irregular: the stem is fer-, and you say fuh-ron.
+@clue Sam ne fait pas d’effort : il rit pendant l’examen. = Sam makes no effort: he laughs during the exam. = Sam makes an effort: he laughs during the exam. = Sam makes no effort: he sleeps during the exam. = *ne … pas d’effort* is no effort at all. *pendant* is during. = Look for the sandwich around *fait*. Is it there? = *dort* is sleeps. Look at the verb after the colon.
+@word diplôme | un | m | diploma | recevoir | to receive, to get | Diploma, with a hat | Same idea as diploma, but the o wears a little hat and the last letter is an e. Say dee-plohm. | a diploma
+Le diplôme est grand et très beau. = The diploma is big and very beautiful. = *grand* and *beau* have no e, because *diplôme* is masculine, even though it ends in e.
+Où est le diplôme de Léa ? = Where is Léa’s diploma? = *de Léa* tells whose it is. The ô sounds like oh.
+Il n’y a pas de diplôme dans la boîte. = There’s no diploma in the box. = *pas de diplôme*: the article drops out after *pas*.
+Le diplôme de Roy est plus vieux que mon diplôme. = Roy’s diploma is older than my diploma. = *vieux* has no e for masculine *diplôme*. *plus vieux que* is older than.
+Je pense que Léa est fière de son diplôme. = I think Léa is proud of her diploma. = *fière* has an e, for Léa. *de son diplôme* is of her diploma: *son* means her here.
+Léa *reçoit* le diplôme avec un grand sourire. = Léa receives the diploma with a big smile. = *reçoit* has a cedilla: the ç sounds like s. The t is silent.
+Hier, Sam *a reçu* un diplôme de Roy. = Yesterday, Sam received a diploma from Roy. = *reçu* is the done form of *recevoir*, and sounds like ruh-sew. *de Roy* is from Roy.
+Avant, chaque élève *recevait* un diplôme à la fin. = Before, every student used to receive a diploma at the end. = *chaque élève* and *avant* point to a habit, so *recevait*. No cedilla: the c is already soft before e.
+Quand Roy est parti, Léa *avait* déjà *reçu* son diplôme. = When Roy left, Léa had already received her diploma. = *avait reçu* came first. *est parti* is the later moment, with no e for Roy.
+Dans dix ans, Zoé *recevra* un grand diplôme. = In ten years, Zoé will receive a big diploma. = *recevra* has the future stem recevr-, plus -a. *dans dix ans* is in ten years.
+@clue Roy a un diplôme pour le nouvel inspecteur. = Roy has a diploma for the new inspector. = Roy has a diploma for the old inspector. = Roy has no diploma for the new inspector. = *un diplôme pour le nouvel inspecteur*: Roy is already planning the ceremony. = *nouvel* is new. Look at the last two words. = Look for the sandwich around *a*. Is it there?
+@talk
+Inspecteur, est-ce que vous pouvez montrer le diplôme ? = Inspector, can you show the diploma? = *vous pouvez* is polite, for one adult: here, Roy. *le diplôme* is masculine. = Oui, je peux le montrer, mais je dois d’abord finir le rapport. = Yes, I can show it, but I first have to finish the report. = *le* stands for *le diplôme*. *je peux* and *je dois* both take a whole verb. = je peux … · je dois …
+Est-ce que tu dois passer un examen cette semaine ? = Do you have to take an exam this week? = *dois* is the *tu* form of *devoir*. *cette semaine* is this week. = Oui, un examen de maths, mais je suis prêt. = Yes, a maths exam, but I’m ready. = *prêt* is ready, with no e for a boy. *de maths* names the subject. = je dois passer … · je suis prêt
+Qu’est-ce que tu peux faire avec une loupe ? = What can you do with a magnifying glass? = *peux* is the *tu* form of *pouvoir*. *avec une loupe* is with a magnifying glass. = Je peux chercher des indices et trouver les erreurs. = I can look for clues and find the mistakes. = *peux* is followed by two whole verbs: *chercher* and *trouver*. = je peux chercher … · je peux trouver …
+Qu’est-ce que tu feras quand tu recevras le diplôme ? = What will you do when you receive the diploma? = After *quand*, French uses the future: *quand tu recevras*. = Quand je recevrai mon diplôme, je ferai une grande fête. = When I receive my diploma, I will have a big party. = *quand je recevrai* and *je ferai* are both future. *faire une fête* is to have a party. = quand je recevrai … · je ferai …
+@model
+Solid = Hier, Sam a passé l’examen de maths. Il peut faire l’exercice, mais il doit rester calme. Quand Roy est parti, Léa avait déjà reçu son diplôme. Demain, nous ferons un effort ensemble. = Yesterday, Sam took the maths exam. He can do the exercise, but he has to stay calm. When Roy left, Léa had already received her diploma. Tomorrow, we will make an effort together.
+@gap
+Léa ___ finir l’exercice avant midi. = peut / peuvent / pouvons = *Léa* is one person, so *peut*. = *peuvent* is for several people: *ils* or *elles*. = *pouvons* goes with *nous*, not with *Léa*.
+Nous ___ attendre Roy devant l’école. = devons / doit / doivent = *nous* takes *devons*, like most *nous* forms in -ons. = *doit* is for one person, he or she. = *doivent* is for *ils* or *elles*.
+Hier, Sam ___ un diplôme de Roy. = a reçu / reçoit / recevra = *Hier* is over, so helper *a* plus the done form. = *reçoit* is now. *Hier* needs the past. = *recevra* is for later. *Hier* is over.
+Dans dix ans, Zoé ___ un grand diplôme. = recevra / recevait / a reçu = *dans dix ans* looks far ahead, so the future: *recevra*. = *recevait* describes the past. Ten years from now hasn’t come. = *a reçu* is a finished past. Ten years from now hasn’t come.
+@lie
+Ils peut venir demain. = Ils peuvent venir demain. = Il peut venir demain. = *ils* is plural, so *peuvent*. *peut* is for one person. = This one is true French: *peuvent* goes with *ils*. = This one is true French: *peut* goes with *il*.
+Tu dois à attendre Roy. = Tu dois attendre Roy. = Vous devez attendre Roy. = *devoir* takes the whole verb directly, with no *à*. = This one is true French: *dois* plus *attendre*. = This one is true French: *devez* goes with *vous*.
+Hier, Zoé a passer l’examen. = Hier, Zoé a passé l’examen. = Zoé passe l’examen aujourd’hui. = After helper *a*, you need the done form *passé*, not the whole verb. = This one is true French: *a passé*. = This one is true French: *passe* goes with *aujourd’hui*.
+@lex
+réussir | verb | to pass (an exam), to succeed | Think succeed. For an exam, French says passer to take it and réussir to pass it. Say ray-oo-seer. | réussir:to_pass | Je veux réussir l’examen. = I want to pass the exam. ; Léa va réussir. = Léa is going to succeed.
+indice | noun, m | clue | A small sign that helps you solve a case. Say an-dees, with the an through the nose. | indice indices | Roy cherche un indice. = Roy is looking for a clue. ; Les indices sont sur la table. = The clues are on the table.
+sans | preposition | without | The opposite of avec. Say sahn, with the sound through the nose. | sans | un sandwich sans fromage = a sandwich without cheese ; Il part sans moi. = He leaves without me.
+plusieurs | adjective | several | It never changes, and it only goes with plural words. Say plew-zyuhr. | plusieurs | Il y a plusieurs livres. = There are several books. ; plusieurs jours = several days
+fier | adjective | proud | The feminine is fière, with a grave accent. Say fyehr. | fier fière | Léa est fière. = Léa is proud. ; Roy est fier de Sam. = Roy is proud of Sam.
+trembler | verb | to shake | Windows tremble when something is very loud. Say trahn-blay. | tremble:shake,_shakes tremblent:shake trembler:to_shake | Les fenêtres tremblent. = The windows shake. ; Il tremble de froid. = He shakes with cold.
+prêt | adjective | ready | The t is silent, so it sounds like preh. The feminine is prête, with the t heard. | prêt prête | Je suis prêt. = I’m ready. ; Léa est prête. = Léa is ready.
+faire un effort | phrase | to make an effort | French says make an effort, as English does. Say fehr uhn eh-for. | fait_un_effort:makes_an_effort | Il fait un effort. = He makes an effort. ; Je fais un effort. = I’m making an effort.
+@add
+pouvoir | peux:can pouvons:can peuvent:can pu:been_able pouvais:used_to_be_able pourras:will_be_able
+devoir | dois:must devons:must devez:must dû:had_to devions:used_to_have_to devrez:will_have_to
+recevoir | recevait:used_to_receive recevra:will_receive recevras:will_receive recevrai:will_receive
+passer | passait:used_to_pass passerons:will_take
+faire | faisait:used_to_do ferons:will_do
