@@ -1,0 +1,6 @@
+@title Bring Gaston home
+@intro Twenty rounds on everything from Days 1 to 4. Get 16 right and Gaston is back at school by Monday.
+@end Gaston est rentré à l’école ! = Gaston is back at school! = *rentrer* is a coming-and-going verb, so the helper is *est*. One goose, masculine: no extra e.
+@lex
+@add
+rentrer | rentré:gone_back

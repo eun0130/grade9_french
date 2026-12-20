@@ -1,0 +1,125 @@
+# head | kind | English | explanation | forms met | examples (French = English), separated by ;
+le | article | the | Four shapes: le for masculine, la for feminine, l’ before a vowel sound, les for more than one. French often uses it where English has nothing: l’anglais est difficile = English is hard. | le la l’ les | le cahier = the notebook ; la neige = the snow ; les jours = the days
+cour | noun, f | yard, courtyard | It sounds exactly like cours (class), so listen for the little word: la cour is the yard, le cours is the class. | cour | Je suis dans la cour. = I’m in the yard. ; La cour est calme. = The yard is quiet.
+de | preposition | of, from, about | Shrinks to d’ before a vowel. It also glues nouns together: un cours de maths. | de d’ | le cahier de Léa = Léa’s notebook ; un cours d’anglais = an English class ; près de la classe = near the classroom
+être | verb | to be | The most irregular verb in French. It’s also a helper: it builds the past of aller, arriver, partir, sortir, rentrer and tomber. | être est es suis sont était étaient étions sera fut | Je suis ici. = I’m here. ; Tu es en retard. = You’re late. ; Ils sont dans la classe. = They are in the classroom.
+grand | adjective | big, tall | Add e for feminine, and then the d wakes up: grand, grande. | grand grande | un grand sandwich = a big sandwich ; une grande classe = a big classroom
+aller | verb | to go | Irregular, and the engine of the near future: je vais + verb. | aller vas va vais vont allons allée alla allait ira | Je vais à Montréal. = I’m going to Montréal. ; Nous allons jouer. = We’re going to play.
+tu | pronoun | you (one friend) | For friends, family and people your age. Adults you don’t know get vous. | tu | Tu es ici ? = Are you here? ; Tu joues avec Léa. = You play with Léa.
+à | preposition | to, at | The accent matters: a means has, à means to or at. With a city it can also mean in: je suis à Montréal = I’m in Montréal. | à | Je vais à l’école. = I go to school. ; à midi = at noon ; à six heures = at six o’clock
+à pied | phrase | on foot | Literally at foot. One foot, even if you use two. | à_pied | Je vais au cours à pied. = I walk to class. ; C’est long à pied. = It’s a long walk.
+il y a | phrase | there is, there are | One phrase for both. Say it fast: ee-lya. | il_y_a y | Il y a un sandwich ici. = There’s a sandwich here. ; Il y a deux autobus. = There are two buses.
+il | pronoun | he, it | ils with a silent s means they. | il ils | Il est rapide. = He’s fast. ; Ils sont en retard. = They’re late.
+ne … pas | negation | not | A sandwich with the verb in the middle: ne + verb + pas. ne becomes n’ before a vowel. | ne n’ pas | Je ne joue pas. = I’m not playing. ; Ce n’est pas long. = It’s not long.
+avoir | verb | to have | French has some things that English is: j’ai faim = I’m hungry, j’ai dix ans = I’m ten. It’s also the main helper for the past: j’ai fini. | avoir ai as a avons ont avais avait avaient avions aura auront aurai aurons eut eurent eus eûmes | J’ai un cahier. = I have a notebook. ; Nous avons faim. = We’re hungry. ; Tu as fini ? = Did you finish?
+uniforme | noun, m | uniform | Almost English. Say the u like ew: ew-nee-form. | uniforme | J’ai un uniforme. = I have a uniform. ; un uniforme de hockey = a hockey uniform
+dans | preposition | in, inside | The s is silent and the n hums through your nose. | dans | dans mon sandwich = in my sandwich ; Gaston est dans la neige. = Gaston is in the snow.
+notre | possessive | our | Same for masculine and feminine. More than one thing: nos. | notre | notre classe = our class ; Notre autobus est ici. = Our bus is here.
+mon | possessive | my | mon, ma, mes: it matches the thing, not you. For one thing that starts with a vowel sound, use mon, even if it’s feminine: mon amie. For more than one, always mes: mes amis. | mon ma mes | mon cahier = my notebook ; mon amie Léa = my friend Léa ; mes amis = my friends
+plus | adverb | more | plus … que = more … than. The s stays quiet here. | plus | plus rapide = faster ; Léa est plus grande que Sam. = Léa is taller than Sam.
+que | connector | than, that | The hook of a sentence: plus grand que, je pense que. Becomes qu’ before a vowel. | que qu’ | Je pense que c’est long. = I think that it’s long. ; plus long que le match = longer than the game
+ton | possessive | your (one friend) | ton, ta, tes. Same pattern as mon, ma, mes. | ton tes | ton sandwich = your sandwich ; tes matchs = your games
+je | pronoun | I | Never capital in the middle of a sentence. Becomes j’ before a vowel. | je j’ | Je joue. = I play. ; J’ai faim. = I’m hungry.
+trouver | verb | to find; to think | je trouve que = in my opinion. You found an opinion. | trouve trouver | Je trouve Gaston ! = I find Gaston! ; Je trouve que c’est bon. = I think it’s good.
+sympa | adjective | nice, cool | Short for sympathique. Same spelling for boys and girls. | sympa | Léa est sympa. = Léa is nice. ; un cours sympa = a fun class
+fatigué | adjective | tired | Think fatigue. Feminine adds e, plural adds s. They all sound the same. | fatigué fatiguée fatigués | Je suis fatigué. = I’m tired. (boy) ; Je suis fatiguée. = I’m tired. (girl)
+elle | pronoun | she, it | A feminine thing is also elle: la neige, elle est là. | elle | Elle est ici. = She’s here. ; Elle joue au soccer. = She plays soccer.
+dès que | phrase | as soon as | Starts a fast chain of events: this, then immediately that. | dès_que | dès que je finis = as soon as I finish ; dès que tu es là = as soon as you’re there
+neige | noun, f | snow | de la neige = some snow. Here de la means some, not of the. The verb is neiger: il neige = it’s snowing. | neige | La neige est là ! = The snow is here! ; J’ai faim et il y a de la neige. = I’m hungry and there’s snow.
+tomber | verb | to fall | Picture a tomb: you fall in. La neige tombe. | tomba tombe tomber | La neige tombe. = The snow is falling. ; Gaston tombe dans la neige. = Gaston falls in the snow.
+ce | pointing word | this, that, it | ce jour = this day or that day. Use ce only with masculine words that start with a consonant sound; other words need a different form. c’est = it is. | ce c’ | ce cahier = this notebook ; C’est ici. = It’s here. ; C’est bon ! = It’s good!
+matin | noun, m | morning | le matin already means in the morning, so don’t add a word for in. ce matin = this morning. | matin | ce matin = this morning ; Je joue le matin. = I play in the morning.
+là | adverb | there; that | Usually there, but also here when someone or something has arrived: la neige est là ! Stuck on a time word, it means that: ce jour-là = that day. | là | Gaston est là ! = Gaston is there! ; ce soir-là = that evening
+avant | adverb, preposition | before, in the past | Alone, it means in the past, and it often introduces an old habit: avant, il jouait. In front of another word, it means before. It’s about time, not place. | avant | avant midi = before noon ; avant le cours = before class
+hier | adverb | yesterday | It points to the day before today. Use it for a finished event (hier, j’ai joué) or to set a scene (hier, il était ici). | hier | hier soir = last night ; Hier, j’ai joué. = Yesterday, I played.
+aujourd’hui | adverb | today | Literally on the day of today. The longest way to say today. | aujourd’hui | Aujourd’hui, c’est lundi. = Today is Monday. ; Je suis fatigué aujourd’hui. = I’m tired today.
+midi | noun, m | noon | mi (middle) + di (day, as in lundi). | midi | Il est midi. = It’s noon. ; Le cours finit à midi. = Class ends at noon.
+déjà | adverb | already | You know it from déjà vu: already seen. | déjà | J’ai déjà fini. = I’ve already finished. ; Il est déjà midi ! = It’s already noon!
+demain | adverb | tomorrow | The time signal for the future. à demain = see you tomorrow. | demain | demain matin = tomorrow morning ; Demain, je vais jouer. = Tomorrow, I’m going to play.
+français | noun, adjective | French | No capital letter for the language. The ç is a soft s. | français | Je suis en cours de français. = I’m in French class. ; un sandwich français = a French sandwich
+lundi | noun, m | Monday | Moon day, from la lune. Le lundi = every Monday. | lundi | lundi matin = Monday morning ; Je joue le lundi. = I play on Mondays.
+maths | noun, f plural | math | Say maht: the h does nothing and the s sleeps. | maths | mon cahier de maths = my math notebook ; J’ai maths à dix heures. = I have math at ten.
+long | adjective | long | The g is silent. Feminine is longue. | long | Le match est long. = The game is long. ; un long silence = a long silence
+anglais | noun, adjective | English | Language names stay lowercase: l’anglais, le français. | anglais | un cahier d’anglais = an English notebook ; L’anglais est difficile. = English is hard.
+difficile | adjective | hard, difficult | The opposite is facile. | difficile | C’est difficile. = It’s hard. ; un match difficile = a hard game
+quand | adverb, connector | when | Asks a question or joins two events. Before a vowel the d sounds like t. | quand | Quand est le match ? = When is the game? ; quand il neige = when it snows
+arriver | verb | to arrive | Uses être in the past: elle est arrivée. | arrivée arrive arriver | J’arrive ! = I’m coming! ; L’autobus arrive à midi. = The bus arrives at noon.
+commencer | verb | to start | Needs ç before a and o to keep the soft s: commença, nous commençons. | commencer commence commencé commença commençait commencera | Je commence ! = I’ll start! ; Le match commence. = The game is starting.
+ouvrir | verb | to open | The past participle is ouvert. ouvrit is the storybook past. | ouvrit ouvre ouvrir | Je vais ouvrir mon cahier. = I’m going to open my notebook. ; J’ouvre la classe. = I open the classroom.
+son | possessive | his, her, its | It matches the thing, not the owner, so son cahier can be his or her notebook. Before a vowel sound, use son even for a feminine word: son amie. | son | son cahier = his or her notebook ; Léa et son amie = Léa and her friend
+cahier | noun, m | notebook | Say kah-yay. The h is silent. | cahier cahiers | J’ouvre mon cahier. = I open my notebook. ; deux cahiers = two notebooks
+en | preposition | in, at | en usually has no the after it: en classe = in class, en retard = late. dans means inside a place and needs a word like la: dans la classe. en also means by: en autobus. | en | en classe = in class ; en anglais = in English
+silence | noun, m | silence | Same spelling as English. End it like lahnss. | silence | Silence ! = Quiet! ; Nous jouons en silence. = We play in silence.
+en retard | phrase | late | For people and buses. tard is late on the clock. | en_retard | Je suis en retard ! = I’m late! ; L’autobus est en retard. = The bus is late.
+an | noun, m | year | In French you have your age: j’ai dix ans is literally I have ten years. Always keep the word ans. It sounds just like en, but the meaning is different. | an ans | l’an dernier = last year ; J’ai dix ans. = I’m ten. ; huit ans = eight years
+dernier | adjective | last | Position changes the meaning. After a day or year, it’s the one just past: lundi dernier. Before a noun, it’s the final one: le dernier match. Feminine: dernière. | dernier | lundi dernier = last Monday ; le dernier match = the last game
+huit | number | eight | The h is silent. Alone or before a vowel: weet. Before a consonant, the t goes quiet too: huit jours sounds like wee zhoor. | huit | huit élèves = eight students ; à huit heures = at eight o’clock
+heure | noun, f | hour, o’clock | In English you can say it’s eight. In French you must add heures: il est huit heures. Noon is the exception: il est midi. The h is silent. | heure heures | une heure = one hour, one o’clock ; Il est dix heures. = It’s ten o’clock.
+dix | number | ten | Alone: deess. Before a vowel: deez. Before a consonant: dee. | dix | dix élèves = ten students ; dix jours = ten days
+et | connector | and | Say ay. The t never sounds. | et | Léa et Gaston = Léa and Gaston ; toi et moi = you and me
+disparaître | verb | to disappear | disparu = disappeared. Gaston’s favourite verb. | disparu disparaître | Mon sandwich a disparu ! = My sandwich disappeared! ; Gaston va disparaître. = Gaston is going to disappear.
+vingt | number | twenty | Say van through your nose. Before a vowel the t wakes up. | vingt | vingt jours = twenty days ; vingt élèves = twenty students
+classe | noun, f | class, classroom | The room or the group. The lesson itself is un cours. | classe | ma classe = my class ; La classe est en silence. = The class is silent.
+combien | question word | how much, how many | Add de before a noun: combien de jours. | combien | Combien de matchs ? = How many games? ; C’est combien ? = How much is it?
+-t- | sound glue | (no meaning) | Two vowels would crash in a il, so French drops in a t: a-t-il. | t | Y a-t-il un match ? = Is there a game? ; Va-t-elle à l’école ? = Is she going to school?
+moins | adverb | less, fewer | Before an adjective, use it alone: moins long. Before a noun, add de: moins de matchs. The minus sign in math is also moins. | moins | moins long = shorter ; moins de devoirs = less homework
+un | article, number | a, an, one | un for masculine, une for feminine, des for some. | un une des | un match = a game ; une heure = an hour ; des amis = some friends
+très | adverb | very | The s sounds like z before a vowel: très utile. | très | très bon = very good ; Je suis très fatigué. = I’m very tired.
+bon | adjective | good | bon, bonne. bonjour = good day. | bon bonne | un bon match = a good game ; une bonne classe = a good class
+jouer | verb | to play | jouer au for sports. Say zhoo-ay. | jouer joue joues jouons jouait joué jouent jouaient jouèrent joueront jouerai | Je joue au hockey. = I play hockey. ; Tu vas jouer ? = Are you going to play?
+au | preposition + article | to the, at the | à + le = au, so you never say à le. Only le does this. With la or l’, nothing changes: à la, à l’. | au | Je vais au cours. = I’m going to class. ; jouer au soccer = to play soccer
+hockey | noun, m | hockey | Say oh-keh. You don’t hear the h, but it still blocks the short form: le hockey, de hockey, never l’hockey. | hockey | un match de hockey = a hockey game ; Le hockey est rapide. = Hockey is fast.
+rentrer | verb | to go home, go back in | re + entrer: enter again. | rentrèrent rentre rentrer | Je rentre à six heures. = I get home at six. ; Nous allons rentrer. = We’re going to go home.
+jour | noun, m | day | Hidden in bonjour. | jour jours | un jour = one day ; tous les jours = every day
+soccer | noun, m | soccer | The Canadian word. In France it’s le football. | soccer | Je joue au soccer le lundi. = I play soccer on Mondays. ; un match de soccer = a soccer game
+deux | number | two | Silent x. Before a vowel it buzzes like z: deux heures. | deux | deux heures = two o’clock, two hours ; deux jours = two days
+match | noun, m | game, match | Borrowed from English. Both matchs and matches are accepted. | match matchs | un match de hockey = a hockey game ; Le match est à midi. = The game is at noon.
+voir | verb | to see | vu = seen. That’s the vu in déjà vu. | vu voir | J’ai vu Gaston ! = I saw Gaston! ; Je vais voir le match. = I’m going to see the game.
+plume | noun, f | feather | Also an old-time pen, because pens were feathers. | plume plumes | une grande plume = a big feather ; Il y a une plume ici ! = There’s a feather here!
+après | preposition | after | The opposite of avant. | après | après le match = after the game ; après le cours = after class
+faire | verb | to do, to make | Irregular and everywhere: homework, sports, sandwiches. | faire fais fait | Je fais un sandwich. = I’m making a sandwich. ; Tu fais tes devoirs ? = Are you doing your homework?
+finir | verb | to finish | The model for many -ir verbs: je finis, je finissais. But partir, sortir and ouvrir follow their own patterns. | finir fini finis finit finissais finirai | J’ai fini ! = I’m done! ; Le match va finir. = The game is going to end.
+soir | noun, m | evening | bonsoir = good evening. | soir | ce soir = tonight ; demain soir = tomorrow evening
+autant | adverb | as much, as many | autant de … que = as much … as. | autant | autant de matchs que toi = as many games as you ; autant de plumes = as many feathers
+moi | pronoun | me (stressed) | The strong version of je. Use it after et, avec, pour and c’est. | moi | C’est moi ! = It’s me! ; avec moi = with me
+toi | pronoun | you (stressed) | Used after que, avec, pour, or alone: Et toi ? | toi | Et toi ? = And you? ; avec toi = with you
+penser | verb | to think | Think pensive. penser à = to think about someone or something. je pense que starts an opinion. | pense penser | Je pense à Gaston. = I’m thinking about Gaston. ; Je pense que oui. = I think so.
+utile | adjective | useful | Think utility. The opposite is inutile. | utile utiles | C’est utile. = It’s useful. ; un cahier utile = a useful notebook
+sortir | verb | to go out | Uses être in the everyday past: je suis sorti. In novels you’ll see je sortis, which also means I went out. | sortis sortir | Je vais sortir. = I’m going to go out. ; sortir avec des amis = to go out with friends
+tard | adverb | late | Late on the clock. If you’re the late one: en retard. | tard | Il est tard. = It’s late. ; plus tard = later
+six | number | six | Alone: seess. Before a vowel: seez. Before a consonant: see, as in six matchs. | six | six élèves = six students ; six matchs = six games
+souper | noun, m | supper, dinner | In Canada, the evening meal. In France, people say le dîner. | souper | après le souper = after supper ; Le souper est à six heures. = Supper is at six.
+dehors | adverb | outside | Say duh-or. The h and the s are both silent. | dehors | Je vais dehors. = I’m going outside. ; Gaston est dehors. = Gaston is outside.
+manger | verb | to eat | A manger is where animals eat. | mangé mange manges manger | Je mange à midi. = I eat at noon. ; Gaston va manger mon sandwich ! = Gaston is going to eat my sandwich!
+frère | noun, m | brother | Think fraternity. Sister is sœur. | frère frères | mon frère Sam = my brother Sam ; J’ai deux frères. = I have two brothers.
+prendre | verb | to take | Irregular: je prends, nous prenons, j’ai pris. Also for food and transport. | prendre prend prends prenons pris prenions prendrons prîmes | Je prends un sandwich. = I’ll have a sandwich. ; Prends ton cahier. = Take your notebook.
+tout | adjective | all, every | tout = all, the whole. Before a noun, tous sounds like too: tous les jours. Alone, meaning everyone, you hear the s: bonjour à tous (tooss). | tous tout | tous les élèves = all the students ; tout le match = the whole game
+quel | question word | what, which | It matches its noun: quel jour, quelle heure. | quelle quel | Quelle heure est-il ? = What time is it? ; Quel jour ? = What day?
+partir | verb | to leave | part looks like English part: you part ways. | part pars partir | Je vais partir. = I’m going to leave. ; Le métro part à midi. = The metro leaves at noon.
+rapide | adjective | fast | Rapids are fast water. | rapide | Le métro est rapide. = The metro is fast. ; Léa est très rapide. = Léa is very fast.
+métro | noun, m | metro, subway | Short for métropolitain. Montréal has one. | métro | Je prends le métro. = I take the metro. ; Le métro arrive ! = The metro is coming!
+lent | adjective | slow | The t is silent. Feminine: lente, and the t wakes up. | lent | Je suis lent le matin. = I’m slow in the morning. ; un autobus lent = a slow bus
+mais | connector | but | Turns a sentence around. Say meh. | mais | Je suis fatigué, mais je joue. = I’m tired, but I’m playing. ; mais oui ! = but of course!
+gratuit | adjective | free (costs nothing) | A gratuity is something given. Not the same as libre, free to move. | gratuit | C’est gratuit ! = It’s free! ; un sandwich gratuit = a free sandwich
+nous | pronoun | we, us | Means we, and also us after words like avec: avec nous. In conversation, people often replace we with on, which takes the same verb form as il. | nous | Nous jouons dehors. = We play outside. ; avec nous = with us
+mauvais | adjective | bad, wrong | It goes before the noun. With le, it often means the wrong one: le mauvais autobus. | mauvais | un mauvais match = a bad game ; C’est le mauvais cahier. = It’s the wrong notebook.
+neiger | verb | to snow | Only used with il: il neige. | neigea neigé neiger | Il va neiger. = It’s going to snow. ; Il a neigé hier. = It snowed yesterday.
+sept | number | seven | The p is silent: set. | sept | sept jours = seven days ; à sept heures = at seven o’clock
+pour | preposition | for, in order to | pour + verb gives your reason. | pour | pour toi = for you ; pour jouer = in order to play
+bonjour | greeting | hello | bon + jour: good day. Say it before anything else. | bonjour | Bonjour, Léa ! = Hi, Léa! ; Bonjour à tous ! = Hello, everyone!
+ici | adverb | here | Think of X marks the spot: ee-see. | ici | Je suis ici. = I’m here. ; Gaston est ici ! = Gaston is here!
+oui | answer | yes | Say wee. | oui | Oui, c’est moi. = Yes, it’s me. ; Mais oui ! = Of course!
+s’appeler | verb | to be called | Literally to call oneself: je m’appelle. | m’appelle t’appelles | Je m’appelle Léa. = My name is Léa. ; Comment t’appelles-tu ? = What’s your name?
+comment | question word | how | It means how. French uses aller (to go) to ask how someone is: comment vas-tu ? Add a place and it asks how you travel. The final t is silent. | comment | Comment vas-tu ? = How are you? ; Comment va Léa ? = How is Léa?
+avec | preposition | with | Sounds like ah-vek. | avec | avec mon frère = with my brother ; avec Léa = with Léa
+ami | noun | friend | Add e for a girl: amie. Both sound the same. | ami amie amis | un bon ami = a good friend ; mes amis = my friends
+qu’est-ce que | phrase | what | Keh-skuh. Learn it as one block and put a normal sentence after it. | qu’est_ce_que | Qu’est-ce que tu manges ? = What are you eating? ; Qu’est-ce que c’est ? = What is it?
+chercher | verb | to look for | No word for for: je cherche Gaston. | chercher cherche cherches | Je cherche mon cahier. = I’m looking for my notebook. ; Tu cherches un ami ? = Are you looking for a friend?
+d’abord | adverb | first | Step one of any story. | d’abord | D’abord, je mange. = First, I eat. ; d’abord toi = you first
+ensuite | adverb | then, next | Step two. en + suite: in what follows. | ensuite | Ensuite, je pars. = Then, I leave. ; Et ensuite ? = And then?
+calme | adjective | calm, quiet | Same for masculine and feminine. | calme | un soir calme = a quiet evening ; Léa est calme. = Léa is calm.
+près de | phrase | near | Not to be confused with prêt, ready. | près_de près | près d’ici = near here ; près de mon école = near my school
+faim | noun, f | hunger | French people have hunger: j’ai faim. Think famine. | faim | J’ai très faim. = I’m very hungry. ; Tu as faim ? = Are you hungry?
+parce que | phrase | because | Answers pourquoi, why. Becomes parce qu’ before a vowel. | parce_que | parce que c’est bon = because it’s good ; parce que je suis fatigué = because I’m tired
+sandwich | noun, m | sandwich | Same word, French accent. Gaston approves. | sandwich | un sandwich = a sandwich ; Mon sandwich est là. = My sandwich is there.
+même | adjective | same | The little hat marks a lost s, like é in école. | même | le même jour = the same day ; la même classe = the same class

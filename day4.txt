@@ -1,0 +1,90 @@
+@title The great fry robbery
+@intro Gaston is awake and hungry. Follow the crumbs through the kitchen before supper disappears.
+@prompt Tell Inspector Roy about food at your house: what you eat, what you ate yesterday, and what you are going to eat tonight.
+@end Gaston a mangé toutes les frites ! = Gaston ate all the fries! = *toutes les frites*: all the fries. *tout* becomes *toutes* because *frites* is feminine and plural.
+@after He’s lying on the kitchen floor, very round and very happy.
+@next can you bring him back to school? The weekly test is your last chance.
+@word pain | un | m | bread | couper | to cut | No pain, just bread | It’s spelled like pain, but it sounds like pan, through your nose. Picture a loaf in a frying pan. | a loaf of bread
+Le pain est sur la table. = The bread is on the table. = *sur* is on. Compare *sous*, under: one letter moves the bread.
+Est-ce qu’il y a du pain ? = Is there any bread? = *du pain* is some bread. Use *du* for food you don’t count, when it’s masculine.
+Il n’y a pas de pain ce matin. = There’s no bread this morning. = After *pas*, *du* turns into *de*. You know this rule from *pas de plumes*.
+Le pain est moins cher que le fromage. = Bread is cheaper than cheese. = Less expensive than: *moins cher que*. For food in general French says *le pain*, *le fromage*.
+Je trouve que ce pain est délicieux. = I think this bread is delicious. = *ce* is this, before a masculine word like *pain*.
+Mon père *coupe* le pain. = My father is cutting the bread. = *coupe* for he or she. A coupon is a piece you cut out: same family.
+Hier, j’*ai coupé* le pain. = Yesterday, I cut the bread. = English uses cut for now and then. French shows the difference: *coupe*, *ai coupé*.
+Zoé *va couper* le pain. = Zoé is going to cut the bread. = *va* plus *couper*. Maybe with some help: she’s six.
+@clue Quelqu’un a mangé tout le pain. = Someone ate all the bread. = Someone bought some bread. = Someone is cutting the bread. = *tout le pain* is all the bread. And *a mangé* is over: too late. = Bought would be *a acheté*. Which verb do you see after *a*? = Is cutting would be *coupe*. Here the bread has a bigger problem: *mangé*.
+@word fromage | un | m | cheese | donner | to give | From age | Good cheese comes from age: from-age. Say froh-mahzh. | a cheese
+Il y a du fromage dans mon sandwich. = There’s cheese in my sandwich. = *du* again: some cheese, not a whole one.
+Veux-tu du fromage ? = Do you want some cheese? = *tu veux* turned around. A friendly way to offer something.
+Le chien ne mange pas de fromage. = The dog doesn’t eat cheese. = *pas de*, never pas du, after a normal verb like *mange*.
+Le fromage est plus cher que le pain. = Cheese is more expensive than bread. = *cher* matches *fromage*. Add an e for a feminine word: *chère*.
+Je pense que ce fromage est bon. = I think this cheese is good. = *bon* for taste. Say *bonne* with a feminine word, like *une bonne pomme*.
+Je *donne* du fromage au chien. = I give some cheese to the dog. = First the thing, then *à* and the person. *à* plus *le* makes *au*.
+Hier, Zoé *a donné* du fromage à Gaston. = Yesterday, Zoé gave Gaston some cheese. = English can say gave Gaston cheese. French needs *à* before Gaston.
+Nous *allons donner* du fromage à Gaston. = We’re going to give Gaston some cheese. = *allons* plus *donner*. Same order as before: the cheese, then *à* Gaston.
+@clue Gaston n’aime pas le fromage. = Gaston doesn’t like cheese. = Gaston has no cheese. = Gaston likes cheese. = With *aimer*, French keeps *le*, even after *pas*: you don’t like cheese in general. = Has no would be *n’a pas de*. The verb here is *aime*. = Careful, *n’* and *pas* are wrapped around *aime*. They turn it into a no.
+@word pomme | une | f | apple | manger | to eat | A pom-pom on a tree | Picture a tree full of red pom-poms instead of apples. Say pum. | an apple
+La pomme est rouge. = The apple is red. = *rouge* already ends in e, so it’s the same for both teams. Like the red on your cheeks.
+Combien de pommes as-tu ? = How many apples do you have? = *combien de* plus the thing, then *as-tu*.
+Je n’ai pas de pomme aujourd’hui. = I don’t have an apple today. = *une* becomes *de* after *pas*. The thing can stay singular.
+Ma pomme est plus petite que ta pomme. = My apple is smaller than your apple. = *ma* and *ta* both go with *pomme*. *petite* matches too.
+J’aime les pommes, mais je préfère les frites. = I like apples, but I prefer fries. = After *aimer* and *préférer*, use *les* for things in general.
+Je *mange* une pomme à midi. = I eat an apple at noon. = *une pomme*, not du: you can count apples.
+Hier, nous *avons mangé* des pommes. = Yesterday, we ate apples. = English says just apples. French says *des pommes*, some apples.
+Demain, Léa *va manger* une pomme. = Tomorrow, Léa is going to eat an apple. = *va* for Léa, then *manger* in one piece.
+@clue Il y a une pomme sous la table. = There’s an apple under the table. = There’s an apple on the table. = There’s a red apple on the bed. = *sous* is under. Who drops apples under tables? = On is *sur*. Look at the little word again: is there an r, or an o? = Nothing here tells you the colour. And *table* isn’t bed: that’s *lit*.
+@word frites | des | b | fries | partager | to share | Fried, and free to share | frites comes from frit, fried. Say freet. In Québec, add cheese and gravy and you have a poutine. | some fries
+Les frites sont chaudes. = The fries are hot. = Plural and feminine, so *chaudes* gets both e and s. You only hear the d.
+Qui a mangé mes frites ? = Who ate my fries? = *qui* plus the helper *a*. A question every family knows.
+Je ne partage pas mes frites ! = I’m not sharing my fries! = *mes* stays *mes* after *pas*. Only *un*, *une*, *des* and *du* change to *de*.
+Les frites sont plus chères que les pommes. = Fries are more expensive than apples. = *chères*: an accent, an e and an s. It matches *frites*.
+Je trouve que les frites sont délicieuses. = I think fries are delicious. = *délicieux* becomes *délicieuses*. The x turns into a buzzing s.
+Nous *partageons* les frites. = We share the fries. = Why the extra e? Without it, the g would sound hard, like in go.
+Hier, Léa *a partagé* ses frites avec moi. = Yesterday, Léa shared her fries with me. = *ses* is his or her for more than one thing. After *avec*, use *moi*.
+Ce soir, nous *allons partager* des frites. = Tonight, we’re going to share some fries. = *allons* plus the whole verb. Good friends use this verb a lot.
+@clue Gaston a pris les frites du père. = Gaston took the father’s fries. = The father gave Gaston some fries. = Gaston is going to share the fries. = *du père* is of the father: here *du* is *de* plus *le*. = Who took what? The first name is the one who acts, and *pris* comes from *prendre*. = Going to needs *va*. *a pris* already happened, and nobody shared.
+@word cuisine | une | f | kitchen | préparer | to prepare, to make | Cuisine needs a kitchen | In English, cuisine is the food. In French, it’s also the room where you make it. Say kwee-zeen. | a kitchen
+La cuisine est petite, mais belle. = The kitchen is small but beautiful. = Two describing words, both with an e for *cuisine*.
+Qui est dans la cuisine ? = Who is in the kitchen? = *qui est* is who is. You’ll need it at night, when you hear a noise.
+Il n’y a pas de chien dans la cuisine. = There’s no dog in the kitchen. = *un chien* becomes *pas de chien*. No dog, but what about a goose?
+La cuisine est plus chaude que le jardin. = The kitchen is warmer than the garden. = *chaud* means hot and warm. *chaude* matches *cuisine*.
+Je pense que Gaston est dans la cuisine. = I think Gaston is in the kitchen. = *je pense que*, then a whole normal sentence. You can build any opinion this way.
+Ma mère *prépare* le souper dans la cuisine. = My mother is making supper in the kitchen. = To make a meal is *préparer*. In Canada the evening meal is *le souper*.
+Hier, mon père *a préparé* un sandwich dans la cuisine. = Yesterday, my father made a sandwich in the kitchen. = *préparé* sounds just like *préparer*. The helper tells you it’s the past.
+Demain, nous *allons préparer* le souper. = Tomorrow, we’re going to make supper. = *allons* plus *préparer*. Who washes the dishes?
+@clue La fenêtre de la cuisine est ouverte. = The kitchen window is open. = The kitchen has no window. = The kitchen door is closed. = The window of the kitchen: that’s how a goose gets in. = Has no would be *n’a pas de*. This sentence says nothing negative. = Door is *porte* and closed is *fermée*. Here it’s the other way around twice!
+@talk
+Qu’est-ce que tu manges le matin ? = What do you eat in the morning? = *le matin* already means in the morning. = Le matin, je mange du pain et une pomme. = In the morning, I eat bread and an apple. = *du* for bread, because you don’t count it; *une* for an apple, because you do. = le matin, je mange …
+Veux-tu des frites ? = Do you want some fries? = *veux-tu* to offer, and *des* because fries are plural. = Oui, j’aime les frites ! = Yes, I like fries! = After *aimer* it’s *les*, for fries in general. = oui, j’aime … · non, merci
+Qui prépare le souper ? = Who makes supper? = After *qui*, the verb takes the he or she form. = Ma mère prépare le souper. = My mother makes supper. = Just replace *qui* with the person. The rest doesn’t move. = mon père prépare … · je prépare …
+Qu’est-ce que tu vas manger ce soir ? = What are you going to eat tonight? = *tu vas manger*: a plan for tonight. = Ce soir, je vais manger du pain et du fromage. = Tonight, I’m going to eat bread and cheese. = Say *du* again before each food. French repeats it every time. = ce soir, je vais manger …
+@model
+Solid = Le matin, je mange du pain et une pomme. Hier soir, ma mère a préparé le souper. J’ai partagé mes frites avec ma sœur. Je trouve que le fromage est délicieux. Ce soir, nous allons manger dans la cuisine. = In the morning, I eat bread and an apple. Last night, my mother made supper. I shared my fries with my sister. I think cheese is delicious. Tonight, we’re going to eat in the kitchen.
+@gap
+Je mange ___ pain le matin. = du / de la / des = *pain* is masculine and you don’t count it, so some bread is *du pain*. = *de la* is also some, but for feminine words, like *de la neige*. = *des* is for things you count, more than one: *des pommes*.
+Il n’y a pas ___ frites. = de / des / les = After *pas*, *des* shrinks to *de*. No fries left. = *des frites* is right when there are some. After *pas* it becomes *de*. = *les* would mean the fries. After *il n’y a pas* you need *de*.
+Hier, nous ___ le souper. = avons préparé / préparons / allons préparer = *Hier*: finished. Helper *avons* plus *préparé*. = *préparons* is we’re making, now. *Hier* is yesterday. = *allons préparer* is a plan for later. Yesterday is behind us.
+Zoé donne du fromage ___ chien. = au / à le / du = To the dog: *à* plus *le* always melts into *au*. = Right idea, but *à le* never stays like that. It becomes *au*. = *du* is some or of the. To give to someone, you need *à*.
+@lie
+Je n’aime pas de fromage. = Je n’aime pas le fromage. = Je ne mange pas de fromage. = *aimer* talks about cheese in general, so it keeps *le*, even after *pas*. = This one is true French: *aimer* plus *le*. = This one is true French: with *manger*, it’s *pas de*.
+Les frites sont chaud. = Les frites sont chaudes. = Le pain est chaud. = *frites* is feminine and plural, so *chaud* needs e and s. = This one is true French: *chaudes* matches *frites*. = This one is true French: *pain* is masculine and single, so *chaud* stays plain.
+Hier, j’ai manger une pomme. = Hier, j’ai mangé une pomme. = Je vais manger une pomme. = After the helper *ai* you need the done form *mangé*. They sound the same, so check with your eyes. = This one is true French: *ai* plus *mangé*. = This one is true French: after *vais*, the whole verb is right.
+@lex
+du | article | some, of the | Two jobs. With food you don’t count: du pain, some bread. And de plus le: le billet du père, the father’s ticket. | du:some/of_the | Je mange du pain. = I’m eating bread. ; la porte du jardin = the garden door
+couper | verb | to cut | A coupon is a piece you cut out. | coupe:cut, cuts coupé:cut couper:to_cut | Je coupe la pomme. = I’m cutting the apple. ; Il a coupé le pain. = He cut the bread.
+cher | adjective | expensive, dear | It means both, like dear in English. Feminine: chère. | cher chère:expensive chères:expensive | C’est cher ! = It’s expensive! ; un billet cher = an expensive ticket
+délicieux | adjective | delicious | Stronger than bon. The feminine is délicieuse. Never put très in front. | délicieux délicieuse:delicious délicieuses:delicious | C’est délicieux ! = It’s delicious! ; une pomme délicieuse = a delicious apple
+quelqu’un | pronoun | someone | quelque plus un: some one. The verb takes the he or she form. | quelqu’un | Quelqu’un est là. = Someone is there. ; Je cherche quelqu’un. = I’m looking for someone.
+vouloir | verb | to want | Veux-tu … ? is a friendly offer. To ask politely for yourself, say je voudrais. | veux:want voudrais:would_like vouloir:to_want | Je veux une pomme. = I want an apple. ; Je voudrais du pain. = I would like some bread.
+donner | verb | to give | Think donate. You give something à someone. | donne:give, gives donné:given donner:to_give | Je donne une plume à Zoé. = I give Zoé a feather. ; Il a donné son billet. = He gave his ticket.
+aimer | verb | to like, to love | For things, it means to like. For people, it can mean to love. Always use le, la or les after it. | aime:like, likes aimes:like aimer:to_like | J’aime le hockey. = I like hockey. ; Tu aimes les chiens ? = Do you like dogs?
+rouge | adjective | red | Colours go after the noun: une pomme rouge. | rouge | une porte rouge = a red door ; un autobus rouge = a red bus
+préférer | verb | to prefer, to like better | Look at the second accent: it flips in je préfère. | préfère:prefer, prefers préférer:to_prefer | Je préfère le soccer. = I prefer soccer. ; Elle préfère l’hiver. = She prefers winter.
+chaud | adjective | hot, warm | The d is silent, until you add the e: chaude. | chaud chaude:hot chaudes:hot | Le pain est chaud. = The bread is warm. ; une maison chaude = a warm house
+partager | verb | to share | Think of a part for everyone. With nous it keeps an e: nous partageons. | partage:share, shares partageons:share partagé:shared partager:to_share | Je partage mon sandwich. = I’m sharing my sandwich. ; Il a partagé son pain. = He shared his bread.
+préparer | verb | to prepare, to make | Use it for meals, and for getting a test ready. | prépare:prepare, prepares préparons:prepare préparé:prepared préparer:to_prepare | Je prépare un sandwich. = I’m making a sandwich. ; Nous préparons le match. = We’re getting ready for the game.
+@add
+son | ses:his/her
+tout | toutes:all
+manger | mangeons:eat

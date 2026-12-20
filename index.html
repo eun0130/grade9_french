@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Notes</title>
+<meta name="claude:search" content="Personal study notes. The course map of a phone-sized French course told as a detective story: open a day, see what is finished, and read what comes in the next weeks.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Gabarito:wght@700&family=Noto+Sans&display=swap">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<section class="poster"><div class="in"><h2>Where is Gaston?</h2><p>A runaway school goose, thirteen weeks of French. Thirty minutes a day, Monday to Thursday, and a test on Friday.</p></div></section>
+<main class="in map" style="padding-bottom:48px">
+<h3>Week 1: school, family, home, food</h3>
+<p class="mut">Now, yesterday and tomorrow: the three tenses you need first.</p>
+<div class="days" id="days"></div>
+<h3>Coming next</h3>
+<div id="weeks"></div>
+<p class="mut sm" style="margin-top:24px">Your progress is saved in this browser only. Voices are computer-made.</p>
+</main>
+<script>
+{
+const days=[["Gaston disappears","école, cours, élève, devoirs, autobus"],["Who bought the ticket?","famille, mère, père, sœur, chien"],["A goose in the house","maison, chambre, jardin, fenêtre, lit"],["The great fry robbery","pain, fromage, pomme, frites, cuisine"],["Bring Gaston home","Weekly test: 20 rounds on Days 1 to 4"]];
+const weeks=[["Me and my friends","describing people"],["My day","clock time and routines"],["Around town","places and directions"],["Hobbies","what I used to do"],["Comparing things","more, less, the best"],["Opinions","saying why"],["Travel","what I will do"],["The outdoors","weather and nature"],["Stories","what had happened before"],["Québec and the French-speaking world","music, food, festivals"],["Plans and dreams","what will have changed"],["The last case","everything together"]];
+const done=n=>{try{return(JSON.parse(localStorage.getItem("bcf9-day"+n+"-v2"))||{}).done||{}}catch(e){return{}}};
+const ok=days.map((_,i)=>!!done(i+1).play),now=ok.indexOf(false);
+document.getElementById("days").innerHTML=days.map((d,i)=>`<a href="day${i+1}.html" class="${ok[i]?"done":i===now?"now":""}"><span class="n">${ok[i]?"✓":i+1}</span><span><b>${d[0]}</b><span class="mut sm" ${i<4?'lang="fr"':""}>${d[1]}</span></span></a>`).join("");
+document.getElementById("weeks").innerHTML=weeks.map((w,i)=>`<div class="wk"><b>Week ${i+2}</b><span>${w[0]}<span class="mut sm"> · ${w[1]}</span></span></div>`).join("");
+}
+</script>
+</body>
+</html>

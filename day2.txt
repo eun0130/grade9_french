@@ -1,0 +1,92 @@
+@title Who bought the ticket?
+@intro Gaston took the bus, and somebody paid for him. Meet Léa’s family and find out who.
+@prompt Introduce your family to Inspector Roy: who lives with you, what they do, and what you are going to do tomorrow.
+@end La sœur de Léa a acheté le billet ! = Léa’s sister bought the ticket! = *a acheté* is the snapshot of *acheter*: bought. It was Zoé, the little sister.
+@after Zoé is six, and she has a goose in her backpack.
+@next where is she hiding him?
+@word famille | une | f | family | habiter | to live | Everyone in the frame | famille and family are twins. Picture one photo frame with everybody squeezed in. The end sounds like mee-y, with a soft y. | a family
+Ma famille est grande. = My family is big. = *Ma* because *famille* is feminine, and *grande* gets an e for the same reason. The whole sentence matches.
+Où habite ta famille ? = Where does your family live? = Start with the question word *où*, then the verb, then the person. No extra word for does.
+Ma famille n’habite pas à Montréal. = My family doesn’t live in Montréal. = *habite* starts with a silent h, so *ne* shrinks to *n’*. Then *pas* closes the sandwich.
+Ma famille est plus grande que ta famille. = My family is bigger than your family. = *plus … que* works around the describing word: more big than.
+Je trouve que ta famille est sympa. = I think your family is nice. = *je trouve que* opens an opinion. French keeps the *que*, even when English drops that.
+Ma famille *habite* près de l’école. = My family lives near the school. = A family is many people, but *famille* is one word, so the verb stays in the he or she form.
+L’an dernier, ma famille *a habité* à Montréal. = Last year, my family lived in Montréal. = Helper *a* plus *habité*. The stay is over, so it’s a snapshot.
+Un jour, nous *allons habiter* à Montréal. = One day, we’re going to live in Montréal. = *allons* plus the whole verb. Only *allons* changes with the person.
+@clue Léa a une grande famille et un chien. = Léa has a big family and a dog. = Léa has a small family and no dog. = Léa is looking for a big dog. = Two things Léa has, joined by *et*. *grande* goes before *famille*, like in English. = *grande* means big. And nothing here says no: there’s no *pas*. = Looking for would be *cherche*. Here the verb is *a*: has. And *grande* goes with *famille*.
+@word mère | une | f | mother | parler | to speak, to talk | The mare in the hat | mère sounds like mare, a mother horse. Picture a mare in a big hat, talking on the phone. | a mother
+Ma mère est professeure de maths. = My mother is a math teacher. = Jobs take no article: not une professeure, just *professeure*. The final e is for a woman.
+Ta mère parle français ? = Does your mother speak French? = The easiest question there is: a normal sentence, with your voice going up at the end.
+Ma mère n’est pas là ce soir. = My mother isn’t here tonight. = *là* usually means there, but *n’est pas là* is how you say someone isn’t here.
+Ma mère est moins calme que mon père. = My mother is less calm than my father. = *moins … que* is less … than. *calme* already ends in e, so it looks the same for both parents.
+Je trouve que ta mère est très sympa. = I think your mother is very nice. = *ta mère* with *ta*, because *mère* is feminine. *très* makes *sympa* stronger.
+Ma mère *parle* anglais et français. = My mother speaks English and French. = After *parler*, languages need no article. Small letters too: *français*, not Français.
+Hier, ma mère *a parlé* avec le chauffeur. = Yesterday, my mother talked with the driver. = *parler* becomes *parlé*. Same sound, new spelling, and the helper *a* in front.
+Demain, ma mère *va parler* à mon professeur. = Tomorrow, my mother is going to talk to my teacher. = To talk to someone is *parler à*. Uh-oh, what did you do?
+@clue La mère de Léa a parlé au chauffeur. = Léa’s mother talked to the driver. = Léa’s mother is the driver. = The driver is going to talk to Léa. = *au* is *à* plus *le*: to the. So the mother talks, and the driver listens. = Is would be *est*. Here you see *a parlé*, talked, and then *au*, to the. = Who comes first in the sentence? And *a parlé* is already over.
+@word père | un | m | father | travailler | to work | A pair of slippers | père sounds like pair. Picture a father who owns one pair of giant slippers and wears them to work. | a father
+Mon père est très calme. = My father is very calm. = *Mon* because *père* is masculine. Compare *ma mère*.
+À quelle heure rentre ton père ? = What time does your father get home? = Question first, then the verb, then the person: at what hour returns your father.
+Mon père ne travaille pas le lundi. = My father doesn’t work on Mondays. = *le lundi* means every Monday. Just *lundi* would mean this Monday.
+Mon père est plus grand que ma mère. = My father is taller than my mother. = For people, *grand* usually means tall. It matches the father, so no e.
+Je pense que mon père est fatigué. = I think my father is tired. = *fatigué* without an extra e, because we’re talking about a man.
+Mon père *travaille* à l’école. = My father works at the school. = *travaille* ends like eye: tra-vye. It looks a little like travel, but it means work.
+Hier, mon père *a travaillé* dehors. = Yesterday, my father worked outside. = Helper plus *travaillé*. *dehors* at the end tells you where.
+Ce soir, mon père *va travailler* tard. = Tonight, my father is going to work late. = *ce soir* is this evening, or tonight. *va* plus the whole verb makes the plan.
+@clue Le père de Léa a vu une oie dehors. = Léa’s father saw a goose outside. = Léa’s father has a goose at home. = Léa’s father is going to work outside. = *a vu* is saw. The goose, *une oie*, sounds like ewn wah. Yes, really. = Has would be just *a*. With *vu* after it, *a* is only a helper: he saw. = Going to needs *va*. And to work is *travailler*, which isn’t here.
+@word sœur | une | f | sister | acheter | to buy | O and E hold hands | In sœur the o and the e are glued together, like two sisters holding hands. Say sur, with an English ur. | a sister
+Ma petite sœur a six ans. = My little sister is six. = French has an age: *a six ans*, has six years. *petite* goes before the noun.
+Comment s’appelle ta sœur ? = What’s your sister’s name? = Word for word: how calls herself your sister? You answer *elle s’appelle* plus the name.
+Ma sœur n’est pas à l’école aujourd’hui. = My sister isn’t at school today. = *ne … pas* around *est*. Lucky sister!
+Ma sœur est moins grande que moi. = My sister is shorter than me. = After *que*, use the strong *moi*, never *je*.
+Je pense que ta sœur est drôle. = I think your sister is funny. = *drôle* already ends in e, so it’s the same for a brother and a sister.
+Ma sœur *achète* un sandwich à midi. = My sister buys a sandwich at noon. = Look at the accent: *acheter* has none, but *achète* does. It marks the open eh sound.
+Hier, ma sœur *a acheté* un billet. = Yesterday, my sister bought a ticket. = In *acheté* the accent moves to the end. Helper *a*, then the done form.
+Demain, nous *allons acheter* un cahier. = Tomorrow, we’re going to buy a notebook. = After *allons*, the verb is whole, so there’s no accent at all.
+@clue La sœur de Léa a deux billets d’autobus. = Léa’s sister has two bus tickets. = Léa has two sisters on the bus. = Léa’s sister lost her bus ticket. = Two tickets: one for her, and one for a passenger with feathers? = What is there two of? Look at the word right after *deux*. = Here *a* stands alone, with no done form after it. So it simply means has.
+@word chien | un | m | dog | jouer | to play | She-an the dog | chien sounds like shee-an, said fast. Picture a dog named Shee-Ann who never stops playing. | a dog
+Notre chien s’appelle Max. = Our dog is called Max. = *notre* is the same for masculine and feminine. Easy!
+Est-ce que ton chien est gentil ? = Is your dog nice? = Put *est-ce que* in front of any sentence and it becomes a question. Nothing else moves.
+Le chien ne mange pas de plumes. = The dog doesn’t eat feathers. = After *pas*, *des* turns into *de*: *pas de plumes*.
+Mon chien est plus rapide que Gaston. = My dog is faster than Gaston. = *plus rapide que*: more fast than. French has no -er ending like faster.
+Je trouve que les chiens sont drôles. = I think dogs are funny. = For dogs in general French says *les chiens*. Everything goes plural: *sont*, *drôles*.
+Le chien *joue* dans la neige. = The dog is playing in the snow. = *joue* means plays and is playing. One French present for both.
+Hier soir, le chien *a joué* avec Gaston ! = Last night, the dog played with Gaston! = *hier soir* is yesterday evening, so last night. Finished, so it’s a snapshot.
+Après l’école, je *vais jouer* avec mon chien. = After school, I’m going to play with my dog. = *vais* for me, then the whole verb *jouer*.
+@clue Le chien a une plume de Gaston. = The dog has one of Gaston’s feathers. = The dog ate Gaston. = The dog is playing with a pen. = *une plume de Gaston*: a feather of Gaston. French has no apostrophe-s. = Ate would be *a mangé*. Here *a* has no done form after it, so it means has. Gaston is fine! = Playing would be *joue*. And remember what *plume* means in this story.
+@talk
+Combien de personnes y a-t-il dans ta famille ? = How many people are there in your family? = *y a-t-il* is *il y a* turned around for a question. The t is only there for the sound. = Nous sommes quatre dans ma famille. = There are four of us in my family. = French says we are four. Change the number and it’s your answer. = nous sommes …
+As-tu un chien ? = Do you have a dog? = *tu as* turned around: *as-tu*. No word for do. = Oui, j’ai un chien. Il s’appelle Max. = Yes, I have a dog. His name is Max. = No dog? Say *je n’ai pas de chien*. = oui, j’ai … · il s’appelle …
+Où habites-tu ? = Where do you live? = *où* with the accent is where. Then the verb and *tu*, with a hyphen. = J’habite près de l’école. = I live near the school. = *je* becomes *j’* because the h of *habite* is silent. = j’habite à … · près de …
+Qu’est-ce que tu as acheté hier ? = What did you buy yesterday? = *qu’est-ce que* is what. After it, the normal order: *tu as acheté*. = Hier, j’ai acheté un sandwich. = Yesterday, I bought a sandwich. = Copy the question’s verb and change the helper: *tu as* becomes *j’ai*. = hier, j’ai acheté …
+@model
+Solid = Dans ma famille, nous sommes quatre. Ma mère parle français et mon père travaille à l’école. Ma petite sœur a six ans. Hier, j’ai joué avec mon chien. Demain, nous allons acheter un billet d’autobus. = There are four of us in my family. My mother speaks French and my father works at the school. My little sister is six. Yesterday, I played with my dog. Tomorrow, we’re going to buy a bus ticket.
+@gap
+___ mère parle français. = Ma / Mon / Mes = *mère* is feminine and there’s only one, so it’s *ma*. = *mon* goes with masculine words like *père*, or before a vowel sound. *mère* starts with m. = *mes* is for more than one. Here there’s just one mother.
+Hier, ma sœur ___ un billet. = a acheté / achète / va acheter = *Hier* is yesterday: finished. Helper *a* plus the done form *acheté*. = *achète* is buys, now. *Hier* tells you it’s over. = *va acheter* is going to buy. That’s a plan, and yesterday is too late for plans.
+Ma sœur a six ___. = ans / heures / jours = To give an age, French counts years: *a six ans*. = *heures* are hours. *six heures* is six o’clock, not an age. = *jours* are days. A six-day-old sister can’t buy a ticket!
+Où ___ ta famille ? = habite / habites / habiter = *ta famille* is one group, like she, so the ending is -e. = *habites* with an s is only for *tu*. Here the person is *ta famille*. = *habiter* is the whole verb, to live. It needs a real ending after a person.
+@lie
+Mon mère est là. = Ma mère est là. = Mon père est là. = *mère* is feminine, so *mon* must be *ma*. = This one is true French: *ma* matches *mère*. = This one is true French: *mon* matches *père*.
+Ma sœur est six ans. = Ma sœur a six ans. = Ma sœur est petite. = For an age, French uses *avoir*: she has six years. So it’s *a*, not *est*. = This one is true French: *a* plus a number plus *ans*. = This one is true French: *petite* describes her, so *est* is right.
+Les chien sont drôles. = Les chiens sont drôles. = Le chien est drôle. = *Les* and *sont* are plural, so *chien* needs its s: *chiens*. = This one is true French: plural all the way through. = This one is true French: one dog, so everything is singular.
+@lex
+où | question word | where | The accent matters: où is where, ou without it is or. They sound the same. | où | Où est Gaston ? = Where is Gaston? ; Où vas-tu ? = Where are you going?
+habiter | verb | to live (in a place) | Think inhabit. The h is silent, so je becomes j’. Use it with à for a city. | habite:live, lives habites:live habité:lived habiter:to_live | J’habite ici. = I live here. ; Tu habites à Montréal ? = Do you live in Montréal?
+parler | verb | to speak, to talk | Think of a parlour, a room for talking. Parler à is to talk to; parler avec is to talk with. | parle:speak, speaks parlé:spoken parler:to_speak parles:speak | Je parle français. = I speak French. ; Tu parles avec Léa ? = Are you talking with Léa?
+travailler | verb | to work | Not travel! It means to work. The ill sounds like the y in yes. | travaille:work, works travaillé:worked travailler:to_work | Je travaille ce soir. = I’m working tonight. ; Il travaille dehors. = He works outside.
+acheter | verb | to buy | The middle e is nearly silent: ash-tay. With je, tu and il it gets an accent: j’achète. | achète:buy, buys acheté:bought acheter:to_buy | J’achète une plume. = I’m buying a feather. ; J’ai acheté un cahier. = I bought a notebook.
+professeur | noun, m or f | teacher | Not only for university. It’s any teacher from middle school up. For a woman, add an e: professeure. | professeur professeure | mon professeur de maths = my math teacher ; Elle est professeure. = She’s a teacher.
+chauffeur | noun, m | driver | English borrowed this one. In French it’s any driver, with or without a fancy car. | chauffeur | le chauffeur d’autobus = the bus driver ; Le chauffeur est sympa. = The driver is nice.
+oie | noun, f | goose | Only three letters, and it sounds like wah. Because it starts with a vowel sound, une oie links up: ew-nwah. | oie oies:geese | Gaston est une oie. = Gaston is a goose. ; Il y a deux oies dehors. = There are two geese outside.
+petit | adjective | small, little | It goes before the noun. Add an e for feminine, and then you hear the t: petite. | petit petite:small | un petit chien = a little dog ; une petite plume = a little feather
+drôle | adjective | funny | Think droll. Same form for masculine and feminine. | drôle drôles:funny | Gaston est drôle. = Gaston is funny. ; un match drôle = a funny game
+billet | noun, m | ticket | It sounds like bee-yeh. Use it for the bus, a show or a game. | billet billets:tickets | un billet d’autobus = a bus ticket ; J’ai deux billets. = I have two tickets.
+est-ce que | question starter | (makes a question) | It has no meaning of its own. Put it before a sentence and you have a yes or no question. Before a vowel sound: est-ce qu’. | est_ce_que:(question) est_ce_qu’:(question) | Est-ce que tu joues ? = Are you playing? ; Est-ce qu’il est là ? = Is he here?
+gentil | adjective | nice, kind | Not gentle! It means kind. The l is silent: zhahn-tee. | gentil | Mon frère est gentil. = My brother is kind. ; un chien gentil = a kind dog
+personne | noun, f | person | Always feminine, even for a man. | personne personnes:people | une personne calme = a calm person ; six personnes = six people
+quatre | number | four | In fast speech the end almost disappears: kat. | quatre | quatre heures = four o’clock ; quatre chiens = four dogs
+@add
+ton | ta:your
+s’appeler | s’appelle:calls_himself/herself
+être | sommes:are

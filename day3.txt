@@ -1,0 +1,93 @@
+@title A goose in the house
+@intro Zoé brought Gaston home. Search the house, room by room, before her parents find out.
+@prompt Describe your home to Inspector Roy: the rooms, what is in them, what you did there yesterday and what you are going to do tonight.
+@end Gaston dort dans le lit de Zoé ! = Gaston is sleeping in Zoé’s bed! = *dort* comes from *dormir*. The t is silent: dor. Shh, don’t wake him up.
+@after He’s snoring under the blanket, with one wing on the pillow.
+@next the fries have disappeared. Guess who’s awake?
+@word maison | une | f | house, home | entrer | to go in, to enter | The mason’s house | A mason builds houses. Say may-zohn, and let the last n go up your nose. | a house
+Notre maison est petite. = Our house is small. = *petite* with an e, because *maison* is feminine.
+Où est ta maison ? = Where is your house? = The shortest useful question: *où est* plus the thing.
+Il n’y a pas d’oie dans la maison. = There’s no goose in the house. = After *pas*, *une* turns into *d’*. That’s what Zoé says, anyway.
+La maison est plus calme que l’école. = The house is calmer than the school. = *plus calme que*. *calme* doesn’t change.
+Je trouve que ta maison est belle. = I think your house is beautiful. = *beau* is irregular: for feminine words it becomes *belle*.
+Zoé *entre* dans la maison à cinq heures. = Zoé goes into the house at five. = French says enter in: *entrer dans*. Don’t forget *dans*.
+Hier, Zoé *est entrée* dans la maison avec une oie. = Yesterday, Zoé went into the house with a goose. = *entrer* is a coming-and-going verb, so its helper is *être*. Zoé is a girl: extra e.
+Nous *allons entrer* dans la maison. = We’re going to go into the house. = *allons* plus the whole verb *entrer*. Here *allons* only says going to.
+@clue Il y a des plumes devant la maison. = There are feathers in front of the house. = There are feathers under the house. = There is a goose in front of the house. = *devant* is in front of. Feathers at the front door: somebody came this way. = Under is *sous*. *devant* tells you another place. Think of a visitor arriving. = What is there exactly? Look at the word after *des*.
+@word chambre | une | f | bedroom | dormir | to sleep | The sleeping chamber | chambre is chamber, but just for sleeping. A classroom is never a chambre. Say shahmbr. | a bedroom
+Il y a un lit et une table dans ma chambre. = There’s a bed and a table in my bedroom. = *il y a* works for one thing or many. It never changes.
+Est-ce que ta chambre est grande ? = Is your bedroom big? = *est-ce que* plus a normal sentence. The safest way to ask.
+Je ne mange pas dans ma chambre. = I don’t eat in my bedroom. = *ne* and *pas* hug the verb *mange*. The rest stays outside.
+Ma chambre est plus petite que ta chambre. = My bedroom is smaller than your bedroom. = More small than: *plus petite que*. French doesn’t mind repeating *chambre*.
+Je pense que ma chambre est parfaite. = I think my bedroom is perfect. = *parfaite* ends in e for *chambre*. With that e, you hear the t.
+Ma sœur *dort* dans sa chambre. = My sister is sleeping in her bedroom. = *sa* matches *chambre*, not the sister. A brother also says *sa chambre*.
+Hier, le chien *a dormi* dans ma chambre. = Yesterday, the dog slept in my bedroom. = *dormir* drops its r to become *dormi*. The helper is *a*.
+Ce soir, je *vais dormir* dans ma chambre. = Tonight, I’m going to sleep in my bedroom. = *vais* plus *dormir*. After *vais*, always the whole verb.
+@clue La chambre de Zoé est fermée. = Zoé’s bedroom is closed. = Zoé is closing the school. = Zoé’s bedroom is very big. = *fermée* works like an adjective here, so it gets an e for *chambre*. What is she hiding? = Find the subject: the thing at the start of the sentence. Is it Zoé, or her room? = Big would be *grande*. *fermée* comes from *fermer*, to close.
+@word jardin | un | m | garden, yard | chercher | to look for | Garden with a J | Change the g of garden to a j, and you have jardin. Say zhar-dan, through your nose at the end. | a garden
+Il y a de la neige dans le jardin. = There’s snow in the garden. = *de la neige* is some snow. English can skip some; French can’t.
+Qui est dans le jardin ? = Who is in the garden? = *qui* is who, and it sounds like key. The verb follows right away.
+Le chien n’est pas dans le jardin. = The dog isn’t in the garden. = *ne* becomes *n’* before *est*. Then *pas*.
+Notre jardin est moins grand que la cour. = Our garden is smaller than the schoolyard. = Less big than: *moins grand que*. *grand* matches *jardin*, so no e.
+Je pense que le jardin est beau en hiver. = I think the garden is beautiful in winter. = *beau* for masculine. And with winter it’s *en hiver*, with no article.
+Léa *cherche* Gaston dans le jardin. = Léa is looking for Gaston in the garden. = *chercher* already contains for. Never add *pour*.
+Hier, nous *avons cherché* Gaston dans le jardin. = Yesterday, we looked for Gaston in the garden. = With *nous* the helper is *avons*. The done form *cherché* stays the same.
+Demain, Léa *va chercher* des plumes dans le jardin. = Tomorrow, Léa is going to look for feathers in the garden. = *va* for Léa, then the whole verb *chercher*.
+@clue Gaston n’est pas dans le jardin. = Gaston isn’t in the garden. = Gaston is sleeping in the garden. = Gaston doesn’t have a garden. = *n’est pas* is isn’t. So cross the garden off the list. = Sleeping would be *dort*. And watch for *n’* and *pas*: they say no. = Doesn’t have would be *n’a pas*. Look closely: is it *a* or *est*?
+@word fenêtre | une | f | window | fermer | to close | The S went out the window | Like école, this word lost an s: it was fenestre. The little hat on ê marks the spot. The s flew out the window. | a window
+La fenêtre de ma chambre est petite. = My bedroom window is small. = English stacks words: bedroom window. French uses *de*: the window of my bedroom.
+Est-ce que la fenêtre est ouverte ? = Is the window open? = *ouverte* with an e for *fenêtre*. That e wakes up the t.
+Je n’ouvre pas la fenêtre en hiver. = I don’t open the window in winter. = *ne* becomes *n’* before *ouvre*. Good idea in Canada.
+La fenêtre est plus grande que la porte. = The window is bigger than the door. = Both words are feminine, and *grande* matches the first one, *fenêtre*.
+Je pense que Gaston est à la fenêtre ! = I think Gaston is at the window! = *à la* before a feminine word. With a masculine one it would be *au*.
+Je *ferme* la fenêtre le soir. = I close the window in the evening. = *le soir* means every evening, so no word for in.
+Hier soir, Zoé *a fermé* la fenêtre. = Last night, Zoé closed the window. = Helper *a* plus *fermé*. No extra e here: with *avoir* the girl doesn’t change the verb.
+Il est tard : je *vais fermer* la fenêtre. = It’s late: I’m going to close the window. = *il est tard* is it’s late, for the clock. A late person is *en retard*.
+@clue Une oie est à la fenêtre de Zoé ! = A goose is at Zoé’s window! = Zoé is opening the window for her dog. = A goose broke Zoé’s window. = *est à* is simply is at. And *la fenêtre de Zoé* is Zoé’s window. = Who is at the window? Read the first two words again. = There’s no action here. The verb is *est*: is.
+@word lit | un | m | bed | faire | to do, to make | Lee’s bed | lit sounds like Lee. The t is asleep, of course: it’s in bed. | a bed
+Mon lit est petit, mais parfait. = My bed is small but perfect. = *petit* and *parfait* have no e, because *lit* is masculine. Both final t’s are silent.
+Qui dort dans ton lit ? = Who is sleeping in your bed? = After *qui* the verb takes the he or she form: *dort*. Ask the three bears.
+Je ne mange pas dans mon lit. = I don’t eat in my bed. = Same sandwich as always: *ne*, verb, *pas*. No sandwich in bed, though.
+Mon lit est moins long que ton lit. = My bed is shorter than your bed. = Less long than: *moins long que*. *long* sounds like lohn, with a silent g.
+Je pense que le chien est sous le lit. = I think the dog is under the bed. = *sous* is under. It sounds like soo, with a silent s.
+Le matin, je *fais* mon lit. = In the morning, I make my bed. = Like in English, you make your bed: *faire mon lit*.
+Ce matin, j’*ai fait* mon lit. = This morning, I made my bed. = The done form of *faire* is *fait*. Learn it as one piece: *j’ai fait*.
+Zoé *va faire* son lit. = Zoé is going to make her bed. = *son* matches *lit*, so it’s *son* even for a girl.
+@clue Il y a une oie dans le lit de Zoé. = There’s a goose in Zoé’s bed. = Zoé’s goose is under the bed. = Zoé is making her bed. = *dans* is in, and *le lit de Zoé* is Zoé’s bed. Case closed? = Under is *sous*. Which little word do you see before *le lit*? = Making would be *fait*. Here *il y a* only says there is.
+@talk
+Comment est ta maison ? = What’s your house like? = *Comment est* asks you to describe something. How is it? = Ma maison est petite, mais elle est belle. = My house is small, but it’s beautiful. = It for *maison* is *elle*, because the word is feminine. = ma maison est …
+Qu’est-ce qu’il y a dans ta chambre ? = What is there in your bedroom? = *qu’est-ce que* plus *il y a*. The e drops out before *il*. = Il y a un lit, une table et une fenêtre. = There’s a bed, a table and a window. = Make a list with *un* or *une* each time, and *et* before the last thing. = il y a un … et une …
+À quelle heure vas-tu dormir ? = What time are you going to sleep? = *tu vas dormir* turned around: *vas-tu dormir*. = Je vais dormir à dix heures. = I’m going to sleep at ten. = Keep *dormir* whole, and always say *heures*. = je vais dormir à …
+As-tu vu Gaston dans ton jardin ? = Did you see Gaston in your garden? = *tu as vu* turned around. The helper moves, and *vu* stays behind. = Non, je n’ai pas vu Gaston. = No, I didn’t see Gaston. = In the past, *ne … pas* goes around the helper only: *n’ai pas*, then *vu*. = oui, j’ai vu … · non, je n’ai pas vu …
+@model
+Solid = Ma maison est petite, mais elle est belle. Dans ma chambre, il y a un lit et une table. Hier soir, j’ai fermé la fenêtre. Ensuite, j’ai dormi dans mon lit. Ce soir, je vais chercher Gaston dans le jardin. = My house is small, but it’s beautiful. In my bedroom, there’s a bed and a table. Last night, I closed the window. Then I slept in my bed. Tonight, I’m going to look for Gaston in the garden.
+@gap
+Hier, Zoé ___ dans la maison. = est entrée / a entré / entre = *entrer* is a coming-and-going verb: helper *être*, and an extra e for Zoé. = Good thinking, it does need a helper. But *entrer* takes *est*, like *aller* and *arriver*. = *entre* is goes in, now. *Hier* needs a finished action.
+Je ___ dans ma chambre ce soir. = vais dormir / ai dormi / dormir = *ce soir* is still ahead, so make a plan: *vais* plus *dormir*. = *ai dormi* is slept. Tonight hasn’t happened yet. = *dormir* alone is to sleep. After *je* you need a verb with an ending, like *vais*.
+Le chien est ___ le lit. = sous / sur la / dans de = *sous* goes straight before *le lit*: under the bed. = *sur* could work, but *la* can’t: *lit* is masculine and already has *le*. = *dans* never takes *de* after it. Just *dans le lit*.
+La fenêtre est ___. = ouverte / ouvert / ouvrir = *fenêtre* is feminine, so open is *ouverte*, with an e. = *ouvert* is for masculine words. *fenêtre* is feminine. = *ouvrir* is the verb to open. After *est* you need the describing word.
+@lie
+Zoé dort dans son chambre. = Zoé dort dans sa chambre. = Zoé dort dans son lit. = *chambre* is feminine, so it’s *sa*. The word matters, not the girl. = This one is true French: *sa* matches *chambre*. = This one is true French: *lit* is masculine, so *son* is right, even for a girl.
+Il y a pas une oie dans le jardin. = Il n’y a pas d’oie dans le jardin. = Il y a une oie dans le jardin. = In writing you need *n’* before *y a*, and after *pas* the *une* becomes *d’*. = This one is true French: *n’*, *pas* and *d’* are all in place. = This one is true French: there is a goose. Nothing to deny.
+Je cherche pour Gaston. = Je cherche Gaston. = Je vais chercher Gaston. = *chercher* already means to look for, so *pour* is one for too many. = This one is true French: no extra word after *cherche*. = This one is true French: *vais* plus the whole verb, and no *pour*.
+@lex
+beau | adjective | beautiful, handsome | Goes before the noun. The feminine form is very different: belle. | beau belle:beautiful | un beau jardin = a beautiful garden ; une belle maison = a beautiful house
+entrer | verb | to enter, to go in | Always entrer dans for a place. It takes être in the past: je suis entré. | entre:go_in, goes_in entrée:gone_in entrer:to_go_in | J’entre dans la classe. = I go into the classroom. ; Elle est entrée. = She went in.
+cinq | number | five | Say sank. Five o’clock is cinq heures: the q links to the h that you don’t hear. | cinq | cinq heures = five o’clock ; cinq personnes = five people
+devant | preposition | in front of | Think advance: the thing is ahead of you. No de after it, unlike in front of. | devant | devant l’école = in front of the school ; Il est devant moi. = He’s in front of me.
+table | noun, f | table | Same spelling as English, new sound: tahbl. | table | la table de Léa = Léa’s table ; sous la table = under the table
+parfait | adjective | perfect | Like the dessert! The t is silent, until you add the e: parfaite. | parfait parfaite:perfect | C’est parfait ! = It’s perfect! ; une maison parfaite = a perfect house
+dormir | verb | to sleep | A dormitory is where you sleep. In the present the m disappears for je, tu and il: je dors, il dort. | dort:sleeps dors:sleep dormi:slept dormir:to_sleep | Je dors tard. = I sleep late. ; J’ai dormi ici. = I slept here.
+fermer | verb | to close, to shut | Firm it up: close it tight. Fermé is closed, and you’ll see it on shop doors. | ferme:close, closes fermé:closed fermée:closed fermer:to_close | Je ferme mon cahier. = I close my notebook. ; L’école est fermée. = The school is closed.
+qui | question word | who | Sounds like key. The verb comes right after it, in the he or she form. | qui | Qui est là ? = Who’s there? ; Qui parle ? = Who’s speaking?
+hiver | noun, m | winter | Think hibernate. The h is silent, so it’s l’hiver and en hiver. | hiver | en hiver = in winter ; L’hiver est long. = Winter is long.
+porte | noun, f | door | Think portal. | porte | la porte de la classe = the classroom door ; Je ferme la porte. = I close the door.
+sous | preposition | under | A submarine goes under: think sous for sub. The final s is silent. | sous | sous le lit = under the bed ; sous la neige = under the snow
+sur | preposition | on | One letter away from sous, and the opposite place. Say it with rounded lips. | sur | sur la table = on the table ; sur mon lit = on my bed
+non | answer word | no | Let the n go up your nose: nohn. | non | Non, merci. = No, thank you. ; Mais non ! = Of course not!
+merci | polite word | thank you | Use it every day. Non, merci is how you refuse politely. | merci | Merci, Léa ! = Thank you, Léa! ; Merci pour le billet. = Thank you for the ticket.
+@add
+son | sa:his/her
+ouvrir | ouvert:open ouverte:open
+chercher | cherché:looked_for
+qu’est-ce que | qu’est_ce_qu’:what
