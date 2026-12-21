@@ -1,0 +1,96 @@
+@title Interrupted!
+@intro You take the box to the park to ask around. But a storm is coming, and it interrupts everything. Learn five park words, then read about Malik’s family parties.
+@prompt Write about a day at the park that something interrupted: what you were doing, and what happened.
+@end Il y a une médaille sous le toutou ! = There is a medal under the teddy bear! = *sous* is under. *une médaille* is feminine, so *une*. The toutou was hiding it all along.
+@after Max hears the thunder, hides under the merry-go-round and refuses to come out.
+@next is it fear or courage? A notebook is full of secrets.
+@pins 90,214 310,222 200,284 62,168 330,150
+@tool Interrupted: quand = Use *quand* when one thing was going on and something interrupted it. The thing in progress is in the imperfect, and the interruption is in the passé composé. You can start with either part: *Nous jouions quand l’orage a commencé*, or *Quand l’orage a commencé, nous jouions encore*.
+Nous jouions au parc quand l’orage a commencé. = We were playing at the park when the storm began. = *jouions* is in progress. *a commencé* is the interruption.
+Zoé poussait la balançoire quand le tonnerre a grondé. = Zoé was pushing the swing when the thunder rumbled. = *poussait* is the background action, and *a grondé* breaks in.
+Max dormait quand l’éclair a brillé. = Max was sleeping when the lightning flashed. = *dormait* is going on. *a brillé* is a single flash.
+Quand la pluie est arrivée, Sam glissait encore. = When the rain arrived, Sam was still sliding. = *est arrivée* has an e because *pluie* is feminine. *glissait* is the action in progress.
+Quand Léa a vu l’éclair, elle riait. = When Léa saw the lightning, she was laughing. = *a vu* is the quick event. *riait* shows what she was doing.
+@word glissoire | une | f | slide | glisser | to slide | Glisse, glisse, glissoire | In Canada a glissoire is a playground slide. It comes from glisser, to slide. Say glee-swar. | a slide
+La glissoire est haute et plus rapide que la balançoire. = The slide is high and faster than the swing. = *haute* has an e because *glissoire* is feminine. The h is silent.
+Il n’y a pas de glissoire dans la cour. = There’s no slide in the yard. = *pas de glissoire*: no article after *pas*. *cour* means yard.
+Sam *glissait* sur la glissoire quand Max a couru vers Zoé. = Sam was sliding down the slide when Max ran toward Zoé. = *quand* joins the two: *glissait* is in progress, and *a couru* is the interruption.
+Hier, Léa *a glissé* sur la glissoire de la cour. = Yesterday, Léa slid down the slide in the yard. = One slide, finished: *a glissé*. *de la cour* is of the yard, so the yard’s slide.
+@clue Nous attendions sous la glissoire quand la pluie a commencé. = We were waiting under the slide when the rain began. = We were waiting under the slide when the snow began. = We were waiting under the swing when the rain began. = *attendions* is in progress, and *a commencé* is the interruption. = *neige* is snow. Which weather arrives? = *sous la glissoire* is under the slide. Where do they wait?
+@word balançoire | une | f | swing | pousser | to push | Balance, then swing | A balançoire is a swing: it balances back and forth. Say bah-lahn-swar, with the first two parts through your nose. | a swing
+La balançoire est jaune, et l’autre est bleue. = The swing is yellow, and the other one is blue. = *jaune* ends in e already. *l’autre* stands for the other swing.
+Est-ce que tu veux la balançoire ou la glissoire ? = Do you want the swing or the slide? = *veux* is the *tu* form of *vouloir*. *ou* means or.
+Zoé *poussait* la balançoire quand le tonnerre a grondé. = Zoé was pushing the swing when the thunder rumbled. = *poussait* is in progress: she was pushing. *a grondé* is the interruption.
+Malik *a poussé* la balançoire de Zoé trois fois. = Malik pushed Zoé’s swing three times. = *a poussé* is a done action. *trois fois* is three times.
+@clue Les enfants près de la balançoire ne connaissent pas la boîte. = The children near the swing don’t know the box. = The children near the swing know the box. = The children near the swing don’t know Malik. = *ne … pas* wraps around *connaissent*: nobody there knows the box. = *ne … pas* means they do not know. = The sentence is about the box, not about Malik.
+@word manège | un | m | merry-go-round | tourner | to turn | A manège turns | A manège is a merry-go-round or a playground roundabout. It turns round and round. Say mah-nezh. | a merry-go-round
+Le manège est rouge et plus grand que la glissoire. = The merry-go-round is red and bigger than the slide. = *grand* has no e: *manège* is masculine. The accent sounds like eh.
+Est-ce que le manège est encore ouvert ? = Is the merry-go-round still open? = *est-ce que* turns the words into a question. *ouvert* has no e for masculine *manège*.
+Le manège *tournait* vite quand Gaston a fait tomber la boîte. = The merry-go-round was turning fast when Gaston dropped the box. = *tournait* is in progress, and *a fait tomber* is the interruption.
+Hier, Sam *a tourné* sur le manège avec Zoé. = Yesterday, Sam spun on the merry-go-round with Zoé. = *a tourné* is one finished ride. *sur* means on.
+@clue Le manège tournait quand Gaston a fait tomber la boîte. = The merry-go-round was turning when Gaston dropped the box. = The merry-go-round was turning when Gaston found the box. = The merry-go-round stopped when Gaston dropped the box. = *tournait* is the background, and *a fait tomber* is the event. The box falls open. = *a trouvé* is found. Look at the verb after *Gaston*. = *tournait* means it was still turning. Was it stopped?
+@word tonnerre | le | m | thunder | gronder | to rumble | A tonne of noise | Tonnerre is thunder. A tonne is a heavy weight: think of the big heavy noise. Say taw-nair. | -
+Le tonnerre est très fort cet après-midi. = The thunder is very loud this afternoon. = *fort* has no e: *tonnerre* is masculine. *cet* goes before a vowel sound.
+Max n’aime pas le tonnerre. = Max doesn’t like thunder. = French says *le tonnerre* where English says just thunder. *ne … pas* wraps around *aime*.
+Le tonnerre *grondait* au loin quand nous sommes arrivés. = The thunder was rumbling far away when we arrived. = *grondait* is in progress. *sommes arrivés* is the arrival: *arriver* uses *être*.
+Le tonnerre *a grondé*, et Max a couru vers Zoé. = The thunder rumbled, and Max ran toward Zoé. = *a grondé* is one event. *gronder* can also mean to scold, but thunder rumbles.
+@clue Le tonnerre a grondé, et le toutou est tombé de la boîte. = The thunder rumbled, and the teddy bear fell out of the box. = The thunder rumbled, and the notebook fell out of the box. = The thunder rumbled, and the teddy bear fell into the box. = *est tombé* is a movement, so *être* is the helper. *de la boîte* is out of the box. = *carnet* is the notebook. What fell? = *de* is out of. Which way does the toutou go?
+@word éclair | un | m | lightning, flash | briller | to shine | Not only a pastry | Éclair is a flash of lightning. It is also a pastry, but not today! Say ay-clair. | a flash of lightning
+L’éclair est blanc et très rapide. = The lightning is white and very fast. = *blanc* has no e: *éclair* is masculine. The é at the start sounds like ay.
+Est-ce que tu vois l’éclair dans le ciel ? = Do you see the lightning in the sky? = *vois* is the *tu* form of *voir*. *dans le ciel* is in the sky.
+L’éclair *brillait* sur le lac quand Léa a crié. = The lightning was flashing over the lake when Léa shouted. = *brillait* is the scene, and *a crié* is the reaction. *lac* ends in a hard c.
+Un éclair *a brillé* dans le ciel noir. = A flash of lightning shone in the black sky. = One flash: *a brillé*. *noir* has no e for masculine *ciel*.
+@clue Dans la lumière d’un éclair, Malik voit une médaille sous le toutou. = In the light of a flash of lightning, Malik sees a medal under the teddy bear. = In the light of a flash of lightning, Malik sees a notebook under the teddy bear. = In the light of a flash of lightning, Malik sees a medal under the kite. = *voit* is the *il* form of *voir*. A medal is hiding under the toutou. = *carnet* is the notebook. What does Malik see? = *sous le toutou* is under the teddy bear. Where is it?
+@talk
+Qu’est-ce que tu faisais quand l’orage a commencé ? = What were you doing when the storm began? = *faisais* tells what was in progress, and *a commencé* is the interruption. = Je jouais sur le manège quand l’orage a commencé. = I was playing on the merry-go-round when the storm began. = *jouais* is in progress. *quand* joins it to the interruption. = je jouais … · quand l’orage …
+Qu’est-ce que Max a fait quand le tonnerre a grondé ? = What did Max do when the thunder rumbled? = *a fait* is one finished action, the reaction. = Il a couru sous la glissoire. = He ran under the slide. = *a couru* is one quick event. *sous* means under. = il a couru … · sous la …
+@model
+Solid = Nous jouions au parc quand l’orage a commencé. Le tonnerre a grondé, et un éclair a brillé dans le ciel. Max dormait sous la glissoire, mais il a couru vers moi. Après l’orage, nous allons regarder la boîte. = We were playing at the park when the storm began. The thunder rumbled, and a flash of lightning shone in the sky. Max was sleeping under the slide, but he ran to me. After the storm, we are going to look at the box.
+@gap
+Zoé poussait la balançoire quand le tonnerre ___. = a grondé / grondait / gronde = *a grondé* is the interruption: one event. = *grondait* is in progress, but the thunder is the sudden event. = *gronde* is now, and the sentence is in the past.
+Nous ___ au parc quand l’orage a commencé. = jouions / avons joué / jouerons = *jouions* is in progress when the storm breaks in. = *avons joué* is a finished event, and it does not wait for *quand*. = *jouerons* is the future, but *a commencé* is past.
+Max ___ quand l’éclair a brillé. = dormait / dort / dormira = *dormait* is the action in progress. = *dort* is present, but the lightning is past. = *dormira* is for later.
+Le manège ___ vite quand Gaston a fait tomber la boîte. = tournait / tourne / tournera = *tournait* is in progress when the box falls. = *tourne* is present, but the sentence is past. = *tournera* is the future.
+@lie
+Nous jouions quand l’orage commençait. = Nous jouions quand l’orage a commencé. = Zoé riait quand le tonnerre a grondé. = The interruption needs the passé composé: *a commencé*, not *commençait*. = This one is true French: *jouions* then the event *a commencé*. = This one is true French: *riait* in progress, *a grondé* as the event.
+La balançoire est jaune et grand. = La balançoire est jaune et grande. = Le manège est rouge et grand. = *grande* needs an e, because *balançoire* is feminine. = This one is true French: *grande* agrees with *balançoire*. = This one is true French: *grand* agrees with *manège*.
+Il n’y a pas des glissoires dans la cour. = Il n’y a pas de glissoire dans la cour. = Il y a une glissoire dans la cour. = After *ne … pas*, *des* turns into *de*. = This one is true French: *pas de glissoire*. = This one is true French: *il y a une glissoire* has no *pas*.
+@read read = Malik’s family parties
+L’orage a commencé, alors nous sommes rentrés chez Malik pour boire du chocolat chaud avec Gaston. = The storm began, so we went back to Malik’s house to drink hot chocolate with Gaston.
+Malik parle de sa famille : dans sa famille, les fêtes sont très importantes et très longues. = Malik talks about his family: in his family, parties are very important and very long.
+À Noël, toute la famille arrive à Montréal pour célébrer ensemble. Les enfants jouent dans la neige. = At Christmas, the whole family arrives in Montréal to celebrate together. The children play in the snow.
+C’est une tradition : le dîner est à midi, et le souper est très tard. = It’s a tradition: lunch is at noon, and supper is very late.
+Sa grand-mère prépare un gros gâteau, et tout le monde chante après le souper. = His grandmother prepares a big cake, and everybody sings after supper.
+Un jour, une amie de Malik a parlé de sa famille métisse. Elle est fière de sa langue. = One day, a friend of Malik’s talked about her Métis family. She is proud of her language.
+Dans certaines familles métisses, on parle le michif à la maison et à la fête. = In some Métis families, people speak Michif at home and at parties.
+Le michif mélange des mots français et des mots cris : souvent, les noms sont français, et les verbes sont cris. Malik trouve ça passionnant. = Michif mixes French words and Cree words: often, the nouns are French, and the verbs are Cree. Malik finds that exciting.
+@rq Why did the friends go to Malik’s house? = A storm began = They were hungry = Malik asked them = *L’orage a commencé, alors nous sommes rentrés chez Malik*: the storm began, so they went back. = Nobody says they were hungry. Look at the first sentence. = Nobody says Malik asked. Look at the first sentence.
+@rq When is the Christmas lunch in Malik’s family? = At noon = In the evening = At midnight = *le dîner est à midi*: in Canada, *dîner* is lunch. The evening meal is *le souper*. = *souper* is the evening meal. Read the *dîner* line. = Nobody mentions midnight. Read the *dîner* line.
+@rq What does Michif mix? = French and Cree = French and English = Cree and English = *Le michif mélange des mots français et des mots cris*. = English is not in the text. Read the last sentence. = English is not in the text. Read the last sentence.
+@culture Michif is a language spoken in some Métis families. The Métis are one of the Indigenous peoples of Canada, and Michif mixes mainly French nouns with Cree verbs.
+@source Gabriel Dumont Institute, Virtual Museum of Métis History and Culture; Ministry of Education and Child Care of British Columbia, Core French curriculum
+@cognate tradition = a custom passed down = a translation = a trade
+@cognate dîner = lunch (the midday meal, in Canada) = dinner (the evening meal) = a small restaurant
+@cognate célébrer = to celebrate = to cancel = to cook
+@lex
+Noël | noun, m | Christmas | A big family party in December. Say no-el. | Noël | Noël est en hiver. = Christmas is in winter. ; À Noël, la famille arrive. = At Christmas, the family arrives.
+tradition | noun, f | tradition | Same word as English: a custom that families keep. Say trah-dee-syohn, with the last part through your nose. | tradition traditions | C’est une tradition. = It’s a tradition. ; Chaque famille a ses traditions. = Every family has its traditions.
+célébrer | verb | to celebrate | Like English, with accents. Say say-lay-bray. | célébrer:to_celebrate | Nous allons célébrer. = We are going to celebrate. ; Ils veulent célébrer Noël. = They want to celebrate Christmas.
+dîner | noun, m | lunch | In Canada le dîner is the midday meal, and le souper is the evening meal. The same word is the verb to have lunch. Say dee-nay. | dîner dîners | Le dîner est à midi. = Lunch is at noon. ; Après le dîner, nous jouons. = After lunch, we play.
+gronder | verb | to rumble | What thunder does. It can also mean to scold someone. Say grohn-day, with the first part through your nose. | gronde:rumbles grondait:was_rumbling grondé:rumbled gronder:to_rumble | Le tonnerre gronde. = The thunder rumbles. ; Il a grondé hier. = It rumbled yesterday.
+michif | noun, m | Michif | A language of the Métis that mixes French and Cree. Say mee-sheef. | michif | Elle parle le michif. = She speaks Michif. ; Le michif est une langue métisse. = Michif is a Métis language.
+métis | adjective | Métis | The Métis are one of the Indigenous peoples of Canada. The feminine is métisse. Say may-teess. | métis métisse métisses | Une famille métisse = a Métis family ; Un ami métis = a Métis friend
+mélanger | verb | to mix | Put different things together. Say may-lahn-zhay, with the ahn through your nose. | mélange:mix,_mixes mélanger:to_mix | Il mélange le sucre. = He mixes the sugar. ; Cette langue mélange deux langues. = This language mixes two languages.
+verbe | noun, m | verb | Same as English: the word for an action. Say vairb. | verbe verbes | Le verbe est « jouer ». = The verb is “to play”. ; Le verbe est court. = The verb is short.
+cri | adjective | Cree | Cree is a First Nations language and people. The plural is cris. Say kree. | cri cris | Un mot cri = a Cree word ; Les verbes sont cris. = The verbs are Cree.
+certain | adjective | some, certain | In the plural it means some: certaines familles. Say sair-tan, with the end through your nose. | certain certains certaine certaines | Certaines familles parlent le michif. = Some families speak Michif. ; Certains jours sont longs. = Some days are long.
+@add
+attendre | attendions:were_waiting
+connaître | connaissent:know
+parler | parlent:speak
+long | longues:long
+courir | couru:run
+important | importantes:important
+rentrer | rentrés:gone_back
+faire | faisais:were_doing
+tourner | tournait:was_turning tournera:will_turn

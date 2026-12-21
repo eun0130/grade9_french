@@ -1,0 +1,90 @@
+@title Chore chart
+@intro In Roy’s kitchen, Malik finds an old chore chart on the wall. Every day has a job, except one. Gaston stares at it as if it were a menu. Learn five words about chores, then read the chart like a detective.
+@end Le samedi, il y a une étoile : Roy a un secret ! = On Saturdays, there is a star: Roy has a secret! = *le samedi* means every Saturday. *étoile* is feminine, so *une*. After a colon, the sentence goes on with the explanation.
+@after Gaston tries to eat the star sticker. Malik stops him just in time.
+@next who is giving the orders?
+@pins 62,232 160,236 240,396 338,168 275,250
+@tool Chores at home = Chores come in set phrases, so learn each one as a block: *faire le ménage* (to clean the house), *faire le lavage* (to do the laundry), *passer l’aspirateur* (to vacuum), *sortir les poubelles* (to take out the garbage) and *ranger* (to tidy up). Say the day with *le*: *le lundi* means every Monday.
+Samedi, je fais le ménage dans ma chambre. = On Saturday, I clean my room. = *faire le ménage* is a set phrase. *fais* goes with *je*.
+Le dimanche, Sam fait le lavage. = On Sundays, Sam does the laundry. = *faire le lavage* is the Canadian way to say it. *le dimanche* means every Sunday.
+Malik passe l’aspirateur dans la cuisine. = Malik vacuums the kitchen. = French says *passer l’aspirateur*: you pass the vacuum cleaner over the floor.
+Zoé sort les poubelles le lundi. = Zoé takes out the garbage on Mondays. = *sortir les poubelles* is plural here, because there are several cans. *sort* has a silent t.
+Après le souper, nous rangeons la cuisine. = After supper, we tidy the kitchen. = *ranger* keeps its e before -ons: *rangeons*. *souper* is supper in Canadian French.
+@word poubelle | une | f | garbage can | sortir | to take out | Say poo-BELL | A poubelle is a garbage can. Say poo-BELL, and do say the l at the end. | a garbage can
+La poubelle est grande, mais très vieille. = The garbage can is big but very old. = *grande* and *vieille* have an e for feminine *poubelle*.
+Qui sort la poubelle le lundi ? = Who takes out the garbage on Mondays? = *qui* is who. *sort* has a silent t, for *il* or *elle*.
+Malik *sort* la poubelle après le souper. = Malik takes out the garbage after supper. = *sortir* is to go out, or to take out. *sort* ends in a silent t.
+Hier, Sam *a sorti* la poubelle. = Yesterday, Sam took out the garbage. = With a thing to take out, *sortir* uses *a*, not *est*. *sorti* is the done form.
+@clue Le lundi, Roy sort la poubelle. = On Mondays, Roy takes out the garbage. = On Sundays, Roy takes out the garbage. = On Mondays, Max takes out the garbage. = *le lundi* is every Monday. The chart gives Roy a job each day. = *dimanche* is Sunday. Look at the first word after the comma. = Look at the name before *sort*. It is not the dog.
+@word aspirateur | un | m | vacuum cleaner | passer | to run, to pass | It breathes in | An aspirateur is a vacuum cleaner. It is a machine that breathes in dust. Say ass-pee-ra-TUR. | a vacuum cleaner
+L’aspirateur est plus lourd que le balai. = The vacuum cleaner is heavier than the broom. = *plus lourd que* is heavier than. *lourd* has no e for masculine *aspirateur*.
+Est-ce que tu passes l’aspirateur le vendredi ? = Do you vacuum on Fridays? = *passes* ends in -es, which is silent. *le vendredi* is every Friday.
+Léa *passe* l’aspirateur dans sa chambre. = Léa vacuums her room. = *passer* is to pass. *sa* goes with feminine *chambre*.
+Hier, Zoé *a passé* l’aspirateur sous le lit. = Yesterday, Zoé vacuumed under the bed. = Helper *a* plus *passé*. *sous le lit* is under the bed.
+@clue Le vendredi, Roy passe l’aspirateur. = On Fridays, Roy vacuums. = On Mondays, Roy vacuums. = On Fridays, Léa vacuums. = *le vendredi*: the chart says what Roy does on Friday. = *lundi* is Monday. Look at the day. = Look at the name before *passe*.
+@word ménage | un | m | housework | faire | to do | Not a marriage | Ménage is the housework, the cleaning. Faire le ménage is the usual way to say you clean the house. Say may-NAZH. | -
+Le ménage est plus long que le lavage. = The housework is longer than the laundry. = *plus long que* is longer than. *long* has no e for masculine *ménage*.
+Est-ce que tu fais le ménage dans ta chambre ? = Do you clean your room? = *fais* goes with *tu*. *ta* goes with feminine *chambre*.
+Léa *fait* le ménage avec Malik. = Léa does the housework with Malik. = *fait* is the *il* and *elle* form of *faire*. The t is silent.
+Hier, nous *avons fait* le ménage ensemble. = Yesterday, we did the housework together. = *avons fait* is the *nous* helper plus the done form. *ensemble* is together.
+@clue Le samedi, Roy ne fait pas le ménage. = On Saturdays, Roy doesn’t do the housework. = On Saturdays, Roy does the housework. = On Sundays, Roy doesn’t do the housework. = *ne fait pas*: no housework for Roy on Saturday. = *ne … pas* makes it a no. Look at the little word before *fait*. = *samedi* is Saturday. Look at the day.
+@word balai | un | m | broom | utiliser | to use | Same sound as ballet | Balai sounds exactly like ballet, the dance, though it is spelled differently. Say ba-LAY. | a broom
+Le balai est plus petit que l’aspirateur. = The broom is smaller than the vacuum cleaner. = *plus petit que* is smaller than. *petit* has no e for masculine *balai*.
+Est-ce que tu balaies le sol avec le balai ? = Do you sweep the floor with the broom? = *balayer* is the verb that goes with *balai*. *balaies* ends in a silent -es.
+Zoé *utilise* le balai dans l’escalier. = Zoé uses the broom on the stairs. = *utiliser* is to use. *utilise* has a silent e.
+Hier, Léa *a utilisé* le balai et l’aspirateur. = Yesterday, Léa used the broom and the vacuum cleaner. = Helper *a* plus *utilisé*. *utilisé* never changes here.
+@clue Le samedi, Roy prend le balai et une clé. = On Saturdays, Roy takes the broom and a key. = On Saturdays, Roy takes the broom and a lamp. = On Sundays, Roy takes the broom and a key. = *prend* is takes. A broom and a key: a strange pair for a secret job. = *lampe* is lamp. Look at the last word. = *samedi* is Saturday. Look at the day.
+@word recyclage | le | m | recycling | trier | to sort | Looks like recycling | Recyclage is recycling. Say ruh-see-KLAZH, with the last part like the s in pleasure. | -
+Le recyclage est dans une grande boîte bleue. = The recycling is in a big blue box. = *grande* and *bleue* have an e for feminine *boîte*. *recyclage* is masculine, so *le*.
+Est-ce que tu tries le recyclage à la maison ? = Do you sort the recycling at home? = *trier* is to sort. *tries* ends in -es, which is silent.
+Malik *trie* le recyclage après le souper. = Malik sorts the recycling after supper. = *trier* is to sort. *trie* ends in a silent e.
+Hier, Sam *a trié* le recyclage avec Zoé. = Yesterday, Sam sorted the recycling with Zoé. = Helper *a* plus *trié*. The é at the end sounds like ay.
+@clue Le samedi, il n’y a pas de recyclage : il y a une étoile. = On Saturdays, there is no recycling: there is a star. = On Saturdays, there is recycling: there is a star. = On Saturdays, there is no recycling: there is a garbage can. = *il n’y a pas de recyclage*: no job that day, only a star. *étoile* is a star. = *pas de* makes it a no. Look at the start of the sentence. = *étoile* is star, not garbage can. Look at the end.
+@talk
+Qu’est-ce que tu fais le samedi ? = What do you do on Saturdays? = *le samedi* is every Saturday. *fais* goes with *tu*. = Le samedi, je fais le ménage, et je sors la poubelle. = On Saturdays, I do the housework, and I take out the garbage. = *fais* and *sors* are both for *je*. *sors* has a silent s. = le samedi, je fais … · je sors …
+Excusez-moi, madame, qui passe l’aspirateur ici ? = Excuse me, ma’am, who vacuums here? = *excusez-moi* is the polite way to get attention. *madame* shows it is *vous*. = Moi, je passe l’aspirateur, et mon frère range la cuisine. = Me, I vacuum, and my brother tidies the kitchen. = *moi, je* puts the stress on who does it. *range* has a silent e. = moi, je passe … · mon frère range …
+@model
+Solid = Le lundi, Roy sort la poubelle et trie le recyclage. Le vendredi, il passe l’aspirateur. Le samedi, il ne fait pas le ménage : il prend un balai et une clé. Quel est son secret ? = On Mondays, Roy takes out the garbage and sorts the recycling. On Fridays, he vacuums. On Saturdays, he doesn’t do the housework: he takes a broom and a key. What is his secret?
+@gap
+Le lundi, Roy ___ la poubelle. = sort / fait / passe = *sortir la poubelle* is to take out the garbage: *sort*. = *faire* goes with *le ménage* or *le lavage*, not the garbage can. = *passer* goes with *l’aspirateur*.
+Léa ___ l’aspirateur dans la cuisine. = passe / fait / sort = *passer l’aspirateur* is the set phrase: *passe*. = *faire* goes with *le ménage*, not the vacuum cleaner. = *sortir* goes with *les poubelles*.
+Le dimanche, Sam fait le ___. = lavage / aspirateur / balai = *faire le lavage* is the set phrase for doing the laundry. = *l’aspirateur* goes with *passer*, not *faire*. = *balai* goes with *utiliser*, not *faire le*.
+Hier, Malik ___ le recyclage. = a trié / trie / trier = *Hier* is over, so helper *a* plus the done form. = *trie* is now. *Hier* needs the past. = *trier* needs a helper like *va* or *a* in front of it.
+@lie
+Léa fait l’aspirateur dans la cuisine. = Léa passe l’aspirateur dans la cuisine. = Léa fait le ménage dans la cuisine. = French uses *passer* with *l’aspirateur*, not *faire*. = This one is true French: *passe l’aspirateur*. = This one is true French: *fait le ménage*.
+Nous rangons la cuisine après le souper. = Nous rangeons la cuisine après le souper. = Je range ma chambre le samedi. = *ranger* keeps its e before -ons: *rangeons*. = This one is true French: *rangeons*. = This one is true French: *range* goes with *je*.
+Hier, Sam a sorti les poubelle. = Hier, Sam a sorti les poubelles. = Hier, Sam a sorti la poubelle. = *les* means more than one, so *poubelles* needs its s. = This one is true French: *les poubelles*. = This one is true French: *la poubelle*, one can.
+@read read = The chore chart
+Dans la cuisine de Roy, tu trouves un énorme tableau. = In Roy’s kitchen, you find an enormous chart.
+C’est le tableau du ménage de Roy, quand il était petit. = It is Roy’s chore chart from when he was little.
+Le lundi, Roy sort les poubelles, et il trie le recyclage. = On Mondays, Roy takes out the garbage, and he sorts the recycling.
+Le vendredi, il passe l’aspirateur et il range sa chambre. = On Fridays, he vacuums and he tidies his room.
+Le dimanche, il fait le lavage avec son frère. = On Sundays, he does the laundry with his brother.
+Mais le samedi, il n’y a rien : seulement une petite étoile ! = But on Saturdays, there is nothing: only a little star!
+« Roy avait un secret le samedi ! » dit Malik. = “Roy had a secret on Saturdays!” says Malik.
+Par la fenêtre, tu vois l’escalier extérieur de la maison. = Through the window, you see the outside staircase of the house.
+« À Montréal, beaucoup de vieilles maisons ont un escalier dehors », dit Malik. = “In Montréal, many old houses have a staircase outside,” says Malik.
+Tu regardes encore le tableau. Qu’est-ce que Roy fait le samedi ? = You look at the chart again. What does Roy do on Saturdays?
+@rq Where do you find the old chart? = In Roy’s kitchen = In Roy’s bedroom = At the school = *Dans la cuisine de Roy, tu trouves un énorme tableau*: the chart is in the kitchen. = *chambre* is not in this story line. Look at the first words. = *école* is not mentioned. Look at whose room it is.
+@rq What does Roy do on Fridays? = He vacuums and tidies his room = He does the laundry = He takes out the garbage = *Le vendredi, il passe l’aspirateur et il range sa chambre.* = The laundry is for Sunday: *le dimanche, il fait le lavage*. = The garbage is for Monday: *le lundi, Roy sort les poubelles*.
+@rq What is odd about Saturday? = Only a little star is on the chart = The list of jobs is very long = Roy does the laundry with his brother = *il n’y a rien : seulement une petite étoile*: no job, only a star. = *rien* means nothing, so the list is not long. = The laundry with the brother is Sunday.
+@culture In Montréal, many older apartment buildings have a staircase on the outside, called an escalier extérieur, that leads up to the apartments on the upper floors. It is a typical sight on many Montréal streets.
+@source Ville de Montréal
+@cognate énorme = huge = normal = tiny
+@cognate recyclage = recycling = bicycle repair = garbage can
+@cognate extérieur = outside = extra = expensive
+@lex
+tableau | noun, m | chart, board | A flat board or chart on a wall. Say ta-BLOH. | tableau tableaux | Le tableau est dans la cuisine. = The chart is in the kitchen. ; Un grand tableau noir = a big blackboard
+énorme | adjective | huge | Think enormous. It does not change in the feminine: un énorme tableau, une énorme poubelle. Say ay-NORM. | énorme énormes | Un énorme chat = a huge cat ; La boîte est énorme. = The box is huge.
+extérieur | adjective | outside, outer | The opposite of inside. After a noun it goes with the noun: un escalier extérieur. Say ek-stay-ree-UR. | extérieur extérieure | Un escalier extérieur = an outside staircase ; La porte extérieure est bleue. = The outside door is blue.
+trier | verb | to sort | To put things in groups: paper here, glass there. Say tree-ay. | trie:sorts tries:you_sort trié:sorted a_trié:sorted trier:to_sort | Je trie le recyclage. = I sort the recycling. ; Sam a trié les photos. = Sam sorted the photos.
+lavage | noun, m | laundry, washing | In Canadian French, faire le lavage is to do the laundry. Say la-VAZH. | lavage | Je fais le lavage. = I do the laundry. ; Le lavage est long. = The laundry takes long.
+balayer | verb | to sweep | To clean the floor with a broom. Say ba-lay-YAY. | balaie:sweeps balaies:you_sweep balayer:to_sweep | Il balaie la cuisine. = He sweeps the kitchen. ; Tu balaies le sol. = You sweep the floor.
+excusez-moi | phrase | excuse me | The polite way to get an adult’s attention. Say ex-kew-zay MWA. | excusez-moi | Excusez-moi, madame ! = Excuse me, ma’am! ; Excusez-moi, où est la gare ? = Excuse me, where is the station?
+par | preposition | through, by | Par la fenêtre is through the window. Say par. | par | Par la fenêtre, je vois le parc. = Through the window, I see the park. ; Il passe par la porte. = He goes through the door.
+sol | noun, m | floor, ground | The surface you walk on. Say sol, like the musical note. | sol sols | Le sol est propre. = The floor is clean. ; Un sol rouge = a red floor
+@add
+vieux | vieilles:old
+sortir | sort:goes_out sors:go_out sorti:taken_out
+passer | passes:you_pass
+trouver | trouves:you_find

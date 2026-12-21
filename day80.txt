@@ -1,0 +1,14 @@
+@test
+@title Who is the postcard thief?
+@intro Twenty rounds on everything from Days 11 to 14. Get 16 right and the postcard thief will be named. Then you speak for thirty seconds and write sixty words.
+@prompt Rewrite your trip review from Day 14 in about 60 words: say where you went, what it was like, what you did, why you liked it, and use y once.
+@end C’est Noah, le petit frère de Malik : il collectionne les cartes postales ! = It’s Noah, Malik’s little brother: he collects postcards! = *collectionner* is to collect. The cards are safe in a *casier* next to the hotel *piscine*, where Noah hid them.
+@after Gaston takes a deep bow: he is not the thief, and he wants it written down.
+@next what is hiding in the old dusty box?
+@speak Parle d’un voyage : où est-ce que tu es allé, comment c’était, et qu’est-ce que tu as fait ? = L’été dernier, je suis allé à Québec avec ma famille. Il faisait chaud, et la ville était belle. Nous avons visité la capitale, et je voudrais y aller encore une fois. = Last summer, I went to Québec City with my family. It was hot, and the city was beautiful. We visited the capital, and I would like to go there again. = 30
+@rubric I said where I went with à, en or au / I used the imperfect and the passé composé / I used y once
+@aim 60
+@lex
+collectionner | verb | to collect | You can collect stamps, cards or marbles. Say ko-lek-syo-nay. | collectionne:collect,_collects collectionner:to_collect | Noah collectionne les cartes postales. = Noah collects postcards. ; Zoé collectionne les plumes. = Zoé collects feathers.
+Noah | name | Noah | A boy’s name. Say no-a. | Noah | Noah est le petit frère de Malik. = Noah is Malik’s little brother. ; Où est Noah ? = Where is Noah?
+@add

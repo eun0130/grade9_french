@@ -1,5 +1,5 @@
 """day2..5.txt -> dayN.js + dayN.html. Dictionary entries pile up day after day: each word is explained on the day it first appears."""
-import glob, json, os, re, sys, unicodedata
+import glob, hashlib, json, os, random, re, subprocess, sys, unicodedata
 from build_lex import ipa, P, NAMES, L, G, B, errs, FIX
 P.update({'zoé': ['zo.e', ''], 'max': ['maks', ''], 'sur': ['syʁ', ''], 'quelqu’un': ['kɛl.kœ̃', ''], 'gentil': ['ʒɑ̃.ti', '']})
 P.update({'oie': ['wa', ''], 'oies': ['wa', ''], 'd’oie': ['dwa', '']})
@@ -20,6 +20,10 @@ P.update({'crêpe': ['kʁɛp', ''], 'crêpes': ['kʁɛp', ''], 'soixante-dix': [
 P.update({f'admir{e}': [f'ad.mi.{x}', ''] for e, x in {'ais': 'ʁɛ', 'ait': 'ʁɛ', 'aient': 'ʁɛ', 'ions': 'ʁjɔ̃', 'iez': 'ʁje'}.items()})
 P.update({'peut-être': ['pø.tɛtʁ', ''], 'tremblent': ['tʁɑ̃bl', ''], 'tremble': ['tʁɑ̃bl', ''], 'mènera': ['mɛn.ʁa', ''], 'mèneras': ['mɛn.ʁa', '']})
 FIX += [(r'(?<=ɑ̃)t (?=ɑ̃)', '.t‿'), ('ʒii', 'ʒi'), (r'a\.və\.niʁ', 'av.niʁ')]
+# Grade 10 words the pronunciation dictionary lacks
+for a, b in dict(toutou='tu.tu', toutous='tu.tu', glissoire='ɡli.swaʁ', glissoires='ɡli.swaʁ', cauchemar='koʃ.maʁ', cauchemars='koʃ.maʁ', bille='bij', billes='bij', bidule='bi.dyl', bidules='bi.dyl',
+                 colombie='kɔ.lɔ̃.bi', britannique='bʁi.ta.nik', michif='mi.ʃif', alberta='al.bɛʁ.ta', édouard='e.dwaʁ', ontario='ɔ̃.ta.ʁjo', métis='me.tis', métisse='me.tis', métisses='me.tis').items(): P.setdefault(a, [b, ''])
+for v in ('gronder ɡʁɔ̃.de', 'collectionner kɔ.lɛk.sjɔ.ne'): er_sounds(*v.split())
 NAMES |= {'zoé', 'max', 'georgette'}; P['georgette'] = ['ʒɔʁ.ʒɛt', '']
 P['aurai'] = ['o.ʁe', '']
 for a, b in dict(castor='kas.tɔʁ', castors='kas.tɔʁ', dragon='dʁa.ɡɔ̃', dragons='dʁa.ɡɔ̃', escalader='ɛs.ka.la.de').items(): P.setdefault(a, [b, ''])
@@ -27,6 +31,29 @@ for a, b in dict(auras='o.ʁa', aurez='o.ʁe', aurons='o.ʁɔ̃', auront='o.ʁɔ
                  fera='fə.ʁa', feras='fə.ʁa', ferez='fə.ʁe', ferons='fə.ʁɔ̃').items(): P.setdefault(a, [b, ''])
 O = ['pqp', 'pa', 'ps', 'imp', 'pc', 'pres', 'fa', 'fut', 'fp']
 PR, AL = ['je', 'tu', 'il', 'nous', 'vous', 'ils'], ['vais', 'vas', 'va', 'allons', 'allez', 'vont']
+# SVG colours: light-dark(A,B) becomes var(--sN); the pairs live in app.css between the svg-vars markers (old Safari lacks light-dark)
+SVRX = re.compile(r'light-dark\(\s*([^,()]+?)\s*,\s*([^()]+?)\s*\)')
+def svg_read():
+    css = open('app.css', encoding='utf-8').read(); m = re.search(r'/\*svg-vars\*/(.*?)/\*svg-vars-end\*/', css, re.S)
+    if not m: return {}
+    r = m[1]; a = re.match(r'\s*:root\{(.*?)\}', r, re.S)[1]; b = re.search(r'prefers-color-scheme:dark\)\{:root\{(.*?)\}', r, re.S)[1]
+    pa = dict(re.findall(r'--s(\d+):([^;]+)', a)); pb = dict(re.findall(r'--s(\d+):([^;]+)', b))
+    return {(pa[i].lower(), pb[i].lower()): (int(i), pa[i], pb[i]) for i in pa}
+SV = svg_read()
+def sv(t):
+    def one(m):
+        k = (m[1].lower(), m[2].lower())
+        if k not in SV: SV[k] = (max([v[0] for v in SV.values()] + [0]) + 1, m[1], m[2])
+        return f'var(--s{SV[k][0]})'
+    return SVRX.sub(one, t)
+def svg_write():
+    v = sorted(SV.values()); L = lambda i: ';'.join(f'--s{x[0]}:{x[i]}' for x in v)
+    blk = f'/*svg-vars*/\n:root{{{L(1)}}}\n@media (prefers-color-scheme:dark){{:root{{{L(2)}}}}}\n:root[data-theme=light]{{{L(1)}}}\n:root[data-theme=dark]{{{L(2)}}}\n/*svg-vars-end*/'
+    css = open('app.css', encoding='utf-8').read()
+    css = re.sub(r'/\*svg-vars\*/.*?/\*svg-vars-end\*/', lambda m: blk, css, flags=re.S) if '/*svg-vars*/' in css else css.rstrip('\n') + '\n' + blk + '\n'
+    open('app.css', 'w', encoding='utf-8', newline='\n').write(css)
+js = open('app.js', encoding='utf-8').read(); js2 = sv(js)
+if js2 != js: open('app.js', 'w', encoding='utf-8', newline='\n').write(js2)
 def load(f): return json.loads(open(f, encoding='utf-8').read().removeprefix('const D=').rstrip().rstrip(';'))
 def regular(v):
     """regular -er verb that the TCF tables lack"""
@@ -78,125 +105,440 @@ def swap(a, n):
     m = {'fp': 'fut', **({'pres': 'pqp'} if 45 < n < 51 else {})} if n > 35 else {}
     return [x[:2] + [m.get(x[2], x[2])] for x in a]
 SAY = [[0, 'ex', 2], [1, 'ex', 1], [2, 'ex', 0], [3, 'ex', 2], [4, 't', 'pres'], [0, 't', 'pc'], [3, 't', 'fp'], [4, 't', 'pc']]
-d1 = load('data.js')
+# Grade table: the app and the map read it through course.js. Grade 9 week and day titles are the old map texts.
+GRADES = [dict(g=9, first=1, last=65, final=65, story='Where is Gaston?', weeks=[
+    ('Week 1: school, family, home, food', 'Now, yesterday and tomorrow: the three tenses you need first.', 'Where is Gaston?'),
+    ('Week 2: me and my friends', 'Who writes the secret letters? Describe people to find out.', 'Who writes the secret letters?'),
+    ('Week 3: my day', 'Who changed the school clock? Follow a whole day, from alarm to bed.', 'Who changed the school clock?'),
+    ('Week 4: around town', 'Where is the golden feather? Ask the way and find it.', 'Where is the golden feather?'),
+    ('Week 5: hobbies, then and now', 'Who is the goose in the old photo? Learn to say what people used to do.', 'Who is the goose in the old photo?'),
+    ('Week 6: comparing things', 'Who took the gold medal? More, less, better and the best.', 'Who took the gold medal?'),
+    ('Week 7: opinions', 'Who votes against Gaston? Say what you think, and why.', 'Who votes against Gaston?'),
+    ('Week 8: travel', 'Where is Gaston going? Say what will happen one day.', 'Where is Gaston going?'),
+    ('Week 9: the outdoors', 'What makes that terrible noise at night? Weather, nature and what happens if.', 'What makes that terrible noise?'),
+    ('Week 10: stories', 'Who took the last page? Say what had happened before.', 'Who took the last page?'),
+    ('Week 11: Québec', 'Who ordered a hundred crêpes? Vous, some, numbers to 100, polite orders.', 'Who ordered a hundred crêpes?'),
+    ('Week 12: clothes and birthdays', 'Whose birthday is it? This and these, dates, avoir phrases, giving orders.', 'Whose birthday is it?'),
+    ('Week 13: the last case', 'Who is the new inspector? Likes, venir, can and must, every tense.', 'Who is the new inspector?'),
+    ], days=[
+    ('Gaston disappears', 'école, cours, élève, devoirs, autobus'), ('Who bought the ticket?', 'famille, mère, père, sœur, chien'), ('A goose in the house', 'maison, chambre, jardin, fenêtre, lit'), ('The great fry robbery', 'pain, fromage, pomme, frites, cuisine'), ('Bring Gaston home', ''),
+    ('The person in the yard', 'fille, garçon, cheveux, yeux, lunettes'), ('Left in the snow', 'manteau, chapeau, sac, chaussure, couleur'), ('A letter for a goose', 'lettre, question, réponse, voix, secret'), ('An invitation for Gaston', 'fête, cadeau, musique, jeu, photo'), ('Unmask the writer', ''),
+    ('The clock that runs late', 'réveil, douche, dent, miroir, serviette'), ('The recess that never ends', 'horaire, récréation, casier, livre, note'), ('Who is in the library?', 'sport, équipe, piscine, guitare, bibliothèque'), ('Gaston’s secret night', 'émission, vaisselle, message, histoire, nuit'), ('Who changed the clock?', ''),
+    ('The golden feather is gone', 'rue, magasin, parc, pont, place'), ('Follow the feathers', 'coin, feu, carte, chemin, panneau'), ('Gaston pays in feathers', 'argent, prix, boulangerie, vendeur, caisse'), ('The goose took the ferry', 'vélo, traversier, plage, pluie, parapluie'), ('Find the golden feather', ''),
+    ('The old school album', 'album, dessin, danse, chanson, enfance'), ('The toy cupboard', 'jouet, ballon, patin, corde, cabane'), ('Grandma’s village', 'grand-mère, village, champ, cheval, lac'), ('The school concert', 'concert, piano, scène, groupe, costume'), ('Who is the old goose?', ''),
+    ('Animals on the starting line', 'chat, oiseau, lapin, souris, tortue'), ('The big day of the contest', 'concours, médaille, juge, foule, course'), ('Arms, wings and noses', 'bras, main, aile, bec, nez'), ('Up in the tree', 'arbre, nid, trou, point, objet'), ('Who took the gold medal?', ''),
+    ('No more goose at school', 'débat, avis, raison, problème, règle'), ('Gaston on the complaints list', 'bruit, odeur, tache, repas, sourire'), ('Posters on every door', 'affiche, directeur, réunion, signature, journal'), ('The vote', 'vote, boîte, liste, résultat, valise'), ('Who votes against Gaston?', ''),
+    ('Is Gaston at the airport?', 'voyage, aéroport, avion, passeport, siège'), ('Whistles at the station', 'train, gare, quai, voyageur, arrêt'), ('A room for a goose', 'hôtel, clé, musée, souvenir, île'), ('Which country is it?', 'pays, langue, téléphone, adresse, retour'), ('Where is Gaston going?', ''),
+    ('Is it the storm?', 'soleil, nuage, vent, orage, température'), ('Is it the river?', 'forêt, montagne, rivière, sentier, étoile'), ('Is it a bear?', 'tente, lampe, bois, moustique, ours'), ('Is it a beaver?', 'castor, eau, déchet, planète, plante'), ('What makes that terrible noise?', ''),
+    ('The missing page', 'page, titre, personnage, auteur, conte'), ('The thief who left', 'voleur, trace, témoin, preuve, escalier'), ('The tale in the book', 'roi, reine, château, trésor, dragon'), ('The new ending', 'fin, début, mot, larme, coffre'), ('Who took the last page?', ''),
+    ('Who called the café?', 'café, client, serveur, menu, commande'), ('What does the customer want?', 'chocolat, crêpe, sirop, soupe, sucre'), ('Feathers on the snow', 'carnaval, statue, défilé, tuque, traîneau'), ('Who is the customer?', 'verre, assiette, addition, dessert, pourboire'), ('Who ordered a hundred crêpes?', ''),
+    ('Whose coat is grey?', 'chemise, robe, chandail, pantalon, botte'), ('When is the birthday?', 'saison, anniversaire, calendrier, mois, invitation'), ('How many candles?', 'bougie, surprise, couteau, boisson, paquet'), ('Who has no invitation?', 'rideau, lumière, chaise, masque, silence'), ('Whose birthday is it?', ''),
+    ('Who will take Roy’s place?', 'métier, enquête, talent, loupe, rapport'), ('Does Max understand?', 'bureau, phrase, erreur, accent, conversation'), ('Roy’s big exam', 'examen, exercice, mission, effort, diplôme'), ('The goodbye ceremony', 'cérémonie, discours, étape, mémoire, avenir'), ('Who is the new inspector?', ''),
+    ]),
+    dict(g=10, first=66, last=130, diag=66, story='Inspector You', weeks=[
+    ('Week 1: back to school', 'Who is Malik? Meet the new student and talk about yourself.', 'Who is Malik?'),
+    ('Week 2: my home', 'Where is Roy’s map? Describe rooms and say where things are.', 'Where is Roy’s map?'),
+    ('Week 3: trips and places', 'Who took the postcards? Tell what happened on a trip.', 'Who took the postcards?'),
+    ('Week 4: memories', 'Whose is the memory box? Say how things used to be.', 'Whose is the memory box?'),
+    ])]
+
+# ---- Grade 10 helpers -------------------------------------------------------------------------------------------------------
+NAMES |= {'malik', 'tremblay', 'gagnon', 'noah', 'québec', 'vancouver', 'alex', 'm'}  # m: M. Gagnon
+for a, b in dict(malik='ma.lik', noah='nɔ.a', vancouver='vɑ̃.ku.vɛʁ', alex='a.lɛks', tremblay='tʁɑ̃.blɛ', gagnon='ɡa.ɲɔ̃', québec='ke.bɛk').items(): P.setdefault(a, [b, ''])
+class BErr(Exception): pass
+LN = 0
+def gr(n): return next((x for x in GRADES if x['first'] <= n <= x['last']), None)
+fold = lambda t: re.sub(r'[\u0300-\u036f]', '', unicodedata.normalize('NFD', t.lower().replace('œ', 'oe')))  # same as app.js fold()
+wc = lambda t: len([x for x in t.split() if re.search(r'\w', x)])
+READ_RANGE = lambda mode, week: (75, 85) if mode == 'both' else ((62, 72) if week < 4 else (90, 100)) if mode == 'listen' else ((90, 120) if week < 4 else (130, 150))
+TN = dict(pres='présent', pc='passé composé', imp='imparfait', fut='futur simple')
+KINDS = dict(lesson=(10, 3), test=(20, 16), final=(30, 24), diag=(30, None))
+core10 = lambda n: ['pres', 'pc'] if (n - 66) // 5 < 2 else ['imp', 'pc']
+def spread(nw, core):
+    """LINES (10) and SAY (8) for a Grade 10 day from its word count: spread over all words and both sentence kinds, no fixed indexes"""
+    if not nw: return [], []
+    O = [(i, r) for r in range(4) for i in range(nw)]
+    Pk = [O[j * len(O) // 18] for j in range(18)] if len(O) >= 18 else [O[j % len(O)] for j in range(18)]
+    row = lambda p: [p[0], 'ex', p[1] // 2] if p[1] % 2 == 0 else [p[0], 't', core[p[1] // 2]]
+    return [row(Pk[i]) for i in (0, 2, 3, 5, 6, 8, 9, 11, 12, 14)], [row(Pk[i]) for i in (1, 4, 7, 10, 13, 15, 16, 17)]
+def plural(w, art, g, given):
+    """Grade 10 plural field: the given one, else word + s; '' when the word is always plural or the plural sounds and looks the same"""
+    p = given if given is not None else ('' if g == 'b' or w.endswith(('s', 'x', 'z')) else w + 's')
+    return '' if p == w else p
+
+# ---- state --------------------------------------------------------------------------------------------------------------
+d1 = load('data.js'); d1['kind'] = 'lesson'
 days = {1: d1}
 LEX = [dict(e, d=1) for e in L]
 GL = dict(G)
+SNAP = {1: (list(LEX), dict(GL))}   # dictionary after each day (the dictionary file is made from these)
+FD1 = {f: 1 for e in LEX for f in e['f']}  # first day a form is in the dictionary
+READS = {}   # (grade, week) -> [(day, folded text)]
+FAIL = []
 
 def words_as_entries(D, n):
-    """a finished day's five words join the dictionary of the next days"""
+    """a finished day's words join the dictionary of the next days"""
+    g = gr(n)
     for w in D['W']:
-        f = [w['w']] + ([w['w'] + 's'] if w['w'][-1] != 's' and w['a'] != 'des' else [])
-        LEX.append(dict(h=w['w'], k=f'Day {n} word', en=w['en'], note=f"{w['trick'][0]}. {w['trick'][1]}", ipa=w['ipa'], f=f, x=[s[:3] for s in w['ex'][:2]], d=n, w=n))
+        if g['g'] == 9: f = [w['w']] + ([w['w'] + 's'] if w['w'][-1] != 's' and w['a'] != 'des' else []); k = f'Day {n} word'
+        else: f = [w['w']] + ([w['pl']] if w['pl'] else []) + w.get('xf', []); k = f"Grade {g['g']} Day {n - g['first'] + 1} word"
+        LEX.append(dict(h=w['w'], k=k, en=w['en'], note=f"{w['trick'][0]}. {w['trick'][1]}", ipa=w['ipa'], f=f, x=[s[:3] for s in w['ex'][:2]], d=n, w=n))
 
-LAST = max(int(re.search(r'\d+', f)[0]) for f in glob.glob('day*.txt'))
-DAYS = [1] + [n for n in range(2, LAST + 1) if os.path.exists(f'day{n}.txt')]
+FILES = sorted(int(f[3:-4]) for f in glob.glob('day*.txt') if re.fullmatch(r'day\d+\.txt', f) and gr(int(f[3:-4])))
+DAYS = [1] + [n for n in FILES if n >= 2]
+LASTG = {x['g']: max([n for n in DAYS if gr(n) == x] + [0]) for x in GRADES}
 for n in DAYS[1:]:
     for a, b in re.findall(r'(?m)^@word .*?\| [mfb] \| .*? \| (\S+) \||^(\S+) \| verb', open(f'day{n}.txt', encoding='utf-8').read()): verb_sounds(a or b)
-    prev = DAYS[DAYS.index(n) - 1]
-    if not days[prev].get('test'): words_as_entries(days[prev], prev)
+
+def make_diag():
+    """Grade 10 Day 1: 30 questions from Grade 9, fixed seed. Item = {q, c (concept), k (Grade 9 day), ...}; options come right answer first, the app shuffles"""
+    R = random.Random(66); g9 = [k for k in sorted(days) if 1 < k <= 65 and days[k]['W'] and not days[k].get('test')]
+    items = []
+    for v in ('être', 'avoir', 'aller', 'faire'):
+        t = conj(v)['pres']
+        for i in R.sample(range(6), 2):
+            sp = lambda x: re.split(r'(?<=’)|(?<= )', x, maxsplit=1) if '’' in x.split(' ')[0] else x.split(' ', 1)
+            p, f = sp(t[i]); p = p.strip(); o = [f] + R.sample(list(dict.fromkeys(sp(x)[1] for x in t if sp(x)[1] != f)), 3)
+            k = FD1.get(f) or FD1.get(v) or 2
+            items.append(dict(q='conj', s=f"{p}{'' if p.endswith('’') else ' '}___ ({v})", o=o, c='verbs', k=k if k in days and k <= 65 else 2))
+    for tk, c in (('pres', 'present'), ('pc', 'pc'), ('imp', 'imp'), ('fut', 'fut')):
+        cand = [(k, w['t'][tk]) for k in g9 for w in days[k]['W'] if tk in w['t'] and re.search(r'\*', w['t'][tk][0])]
+        ks = sorted({k for k, _ in cand})
+        for k in R.sample(ks, 4):
+            r = R.choice([x for kk, x in cand if kk == k])
+            items.append(dict(q='tense', s=r[0], f=re.search(r'\*(.+?)\*', r[0])[1], en=r[2], o=[TN[tk]] + [TN[x] for x in TN if x != tk], c=c, k=k))
+    tk = [k for k in g9 if days[k].get('TOOL')]
+    for i, k in enumerate(R.sample(tk, 6)):
+        D = days[k]; tag = f'Grade 9, Day {k} sentences'  # neutral: the day's TOOL title names an unrelated topic
+        items.append(dict(q='gap', g=R.choice(D['GAP']), tag=tag, c='grammar', k=k) if i < 3 else dict(q='lie', l=R.choice(D['LIE']), tag=tag, c='grammar', k=k))
+    R.shuffle(items); assert len(items) == 30, len(items)
+    return items
+
+def build(n):
+    """one day file -> day dict; raises on any problem (the caller prints file:line and goes on)"""
+    global LN, TIP1
+    G = gr(n); g = G['g']; k = n - G['first'] + 1; week = (k - 1) // 5 + 1
+    src = open(f'day{n}.txt', encoding='utf-8').read().split('\n')
+    flags = {m[1] for l in src if (m := re.match(r'@(diag|test|final)\s*$', l.strip()))}
+    kind = 'diag' if 'diag' in flags or G.get('diag') == n else 'final' if 'final' in flags or G.get('final') == n else 'test' if 'test' in flags or (g == 9 and k % 5 == 0) else 'lesson'
+    NEX = 5 if g == 9 else 2; CORE = core(n) if g == 9 else core10(n)
     D = dict(day=n, W=[], C={}, TALK=[], MODEL=[], GAP=[], LIE=[], CLW=[], ART={}, TIPM={}, B=B, LINES=LINES, SAY=SAY)
-    if n > 20:
+    if g == 9 and n > 20:
         sw = lambda a, at: [x if i != at else [x[0], 't', 'imp'] for i, x in enumerate(a)]
-        D.update(core=core(n), LINES=swap(sw(LINES, 8), n), SAY=swap(sw(SAY, 5), n))
-    sec = None; w = None; gl = {}; talks = []
-    for raw in open(f'day{n}.txt', encoding='utf-8'):
+        D.update(core=CORE, LINES=swap(sw(LINES, 8), n), SAY=swap(sw(SAY, 5), n))
+    elif g == 10: D.update(core=CORE, LINES=[], SAY=[])
+    sec = None; w = None; gl = {}; talks = []; extra = {}
+    def need(c, cnt, what):
+        if len(c) != cnt: raise BErr(f'{what}: expected {cnt} fields separated by " = ", found {len(c)}')
+    for LN, raw in enumerate(src, 1):
         s = raw.strip()
         if not s: continue
         if s[0] == '@':
             tag, _, rest = s[1:].partition(' ')
             if tag in ('title', 'intro', 'prompt', 'after', 'next'): D[tag] = rest
+            elif tag in ('diag', 'test', 'final'): pass
             elif tag == 'pins': D['PINS'] = [[int(z) for z in y.split(',')] for y in rest.split()]
-            elif tag == 'end':
-                a, b, c = rest.split(' = '); D['END'] = [a, say(a), b]; D['TIPM'][a] = c
+            elif tag == 'end': c = rest.split(' = '); need(c, 3, '@end'); a, b, c = c; D['END'] = [a, say(a), b]; D['TIPM'][a] = c
             elif tag == 'word':
-                h, art, g, en, v, ven, t1, t2, one = rest.split(' | ')
-                w = dict(w=h, a=art, g=g, ipa=say(h), v=v, en=en, ven=ven, trick=[t1, t2], ex=[], t={}); D['W'].append(w); D['C'][v] = conj(v)
-                sec = 'word'
+                p = rest.split(' | ')
+                if len(p) != 9 and not (g == 10 and len(p) == 10): raise BErr(f'@word: expected 9 fields separated by " | "{" (10 with the plural)" if g == 10 else ""}, found {len(p)}')
+                h, art, gen, en, v, ven, t1, t2, one = p[:9]
+                if gen not in ('m', 'f', 'b'): raise BErr(f'@word {h}: gender must be m, f or b, not {gen!r}')
+                if g == 10 and (any(e['h'] == h for e in LEX) or any(x['w'] == h for x in D['W'])): raise BErr(f'@word {h}: already in the dictionary (use @add for new forms)')
+                w = dict(w=h, a=art, g=gen, ipa=say(h), v=v, en=en, ven=ven, trick=[t1, t2], ex=[], t={})
+                if g == 10: w['pl'] = plural(h, art, gen, p[9] if len(p) == 10 else None)
+                try: D['C'][v] = conj(v)
+                except (AssertionError, KeyError, OSError): raise BErr(f'@word {h}: no conjugation table for the verb {v!r}')
+                D['W'].append(w); sec = 'word'
                 if one != '-': D['ART'][len(D['W']) - 1] = one  # '-': no a/an question (uncountable)
             elif tag == 'clue':
-                a, r, x1, x2, tip, n1, n2 = rest.split(' = '); w['clue'] = [a, say(a), r, x1, x2]; D['TIPM'][a] = tip; D['CLW'].append([n1, n2])
-            elif tag == 'tool': t, x = rest.split(' = '); D['TOOL'] = dict(t=t, x=x, ex=[]); sec = 'tool'
+                if w is None: raise BErr('@clue before any @word')
+                c = rest.split(' = '); need(c, 7, '@clue'); a, r, x1, x2, tip, n1, n2 = c; w['clue'] = [a, say(a), r, x1, x2]; D['TIPM'][a] = tip; D['CLW'].append([n1, n2])
+            elif tag == 'tool': c = rest.split(' = '); need(c, 2, '@tool'); D['TOOL'] = dict(t=c[0], x=c[1], ex=[]); sec = 'tool'
+            elif g == 9 and tag in ('read', 'rq', 'speak', 'around', 'sound', 'culture', 'source', 'cognate', 'aim', 'check', 'rubric', 'pair', 'table'): raise BErr(f'@{tag} is a Grade 10 tag')
+            elif tag == 'read':
+                c = rest.split(' = ', 1)
+                if len(c) != 2 or c[0] not in ('listen', 'read', 'both'): raise BErr('@read: expected "@read listen|read|both = Title"')
+                D['READ'] = dict(mode=c[0], t=c[1], lines=[]); sec = 'read'
+            elif tag == 'sound':
+                c = rest.split(' = ', 1); need(c, 2, '@sound'); D['SOUND'] = dict(t=c[0], x=c[1], lines=[]); sec = 'sound'
+            elif tag == 'rq':
+                c = rest.split(' = '); need(c, 7, '@rq')
+                for i, x in enumerate(c):
+                    if not x.strip(): raise BErr(f'@rq: field {i + 1} is empty' + (' (the right answer)' if i == 1 else ''))
+                D.setdefault('RQ', []).append(c)
+            elif tag == 'speak':
+                c = rest.split(' = '); need(c, 4, '@speak')
+                if not c[3].strip().isdigit(): raise BErr('@speak: the last field must be the seconds')
+                D.setdefault('SPEAK', []).append([c[0], say(c[0]), c[1], say(c[1]), c[2], int(c[3])])
+            elif tag == 'around': c = rest.split(' = '); need(c, 3, '@around'); D.setdefault('AROUND', []).append([c[0], c[1], say(c[1]), c[2]])
+            elif tag == 'aim':
+                if not rest.strip().isdigit(): raise BErr('@aim: expected a number')
+                D['AIM'] = int(rest)
+            elif tag == 'check':
+                c = rest.split(' = '); need(c, 3, '@check (description = regex = sentence that must NOT match)')
+                try: re.compile(c[1])
+                except re.error as e: raise BErr(f'@check: bad regex {c[1]!r}: {e}')
+                D.setdefault('CHECK', []).append([c[0], c[1]]); extra.setdefault('chk', []).append((LN, c))
+            elif tag == 'rubric':
+                c = [x.strip() for x in rest.split(' / ')]
+                if len(c) != 3 or not all(c): raise BErr(f'@rubric: expected 3 lines separated by " / ", found {len(c)}')
+                D['RUBRIC'] = c
+            elif tag == 'culture': D['CULT'] = rest
+            elif tag == 'source': D['SRC'] = rest
+            elif tag == 'cognate':
+                c = rest.split(' = '); need(c, 4, '@cognate')
+                if not all(x.strip() for x in c): raise BErr('@cognate: an empty field')
+                D.setdefault('COG', []).append(c); extra.setdefault('cog', []).append((LN, c[0]))
+            elif tag == 'pair':
+                c = rest.split(' = ', 1); need(c, 2, '@pair'); q = [x.strip() for x in c[1].split(' / ')]
+                if len(q) != 6 or not all(q): raise BErr(f'@pair: expected 6 questions separated by " / ", found {len(q)}')
+                D['PAIR'] = dict(role=c[0], q=[[x, say(x)] for x in q])
+            elif tag == 'table':
+                D['TABLE'] = []
+                for v in rest.split():
+                    try: t = conj(v)['pres']
+                    except (AssertionError, KeyError, OSError): raise BErr(f'@table: no conjugation table for {v!r}')
+                    fs = [v] + [re.split(r'[ ’]', x)[-1] for x in t]; fdays = [FD1[f] for f in fs if f in FD1]
+                    if not fdays: raise BErr(f'@table: {v!r} is not in the dictionary yet')
+                    D['TABLE'].append([v, min(fdays), t])
             else: sec = tag
+            if tag in ('rq', 'speak', 'around', 'aim', 'check', 'rubric', 'culture', 'source', 'cognate', 'pair', 'table', 'diag', 'test', 'final'): sec = None
             continue
         c = s.split(' = ')
         if sec == 'word':
-            assert len(c) == 3, s
+            need(c, 3, 'sentence line (French = English = note)')
             row = [c[0], say(c[0]), c[1], 0]; D['TIPM'][c[0].replace('*', '')] = c[2]
-            if len(w['ex']) < 5: w['ex'].append(row)
-            else: w['t'][core(n)[len(w['t'])]] = row
-        elif sec == 'tool': assert len(c) == 3, s; D['TOOL']['ex'].append([c[0], say(c[0]), c[1], 0]); D['TIPM'][c[0].replace('*', '')] = c[2]
+            if len(w['ex']) < NEX: w['ex'].append(row)
+            elif len(w['t']) < len(CORE): w['t'][CORE[len(w['t'])]] = row
+            else: raise BErr(f"word {w['w']}: too many sentence lines ({NEX} sentences + {len(CORE)} verb lines, then @clue)")
+        elif sec == 'tool': need(c, 3, 'tool line (French = English = note)'); D['TOOL']['ex'].append([c[0], say(c[0]), c[1], 0]); D['TIPM'][c[0].replace('*', '')] = c[2]
         elif sec == 'talk':
-            assert len(c) == 7, s
+            need(c, 7, '@talk line')
             D['TALK'].append([c[0], say(c[0]), c[1], c[3], say(c[3]), c[4], c[6]]); D['TIPM'][c[0]] = c[2]; D['TIPM'][c[3]] = c[5]
-        elif sec == 'model': assert len(c) == 3, s; D['MODEL'].append(c)
-        elif sec == 'gap': assert len(c) == 5, s; D['GAP'].append([c[0], c[1].split(' / '), c[2:]]); assert len(D['GAP'][-1][1]) == 3, s
-        elif sec == 'lie': assert len(c) == 6, s; D['LIE'].append(c[:3] + [c[3:]])
+        elif sec == 'model': need(c, 3, '@model line'); D['MODEL'].append(c)
+        elif sec == 'gap':
+            need(c, 5, '@gap line'); D['GAP'].append([c[0], c[1].split(' / '), c[2:]])
+            if len(D['GAP'][-1][1]) != 3 or '___' not in c[0]: raise BErr('@gap: need ___ and 3 options separated by " / "')
+        elif sec == 'lie': need(c, 6, '@lie line'); D['LIE'].append(c[:3] + [c[3:]])
+        elif sec in ('read', 'sound'): need(c, 2, f'@{sec} line (French = English)'); D[sec.upper()]['lines'].append([c[0], say(c[0]), c[1]])
         elif sec in ('lex', 'add'):
             p = s.split(' | ')
+            if sec == 'lex' and len(p) != 6: raise BErr(f'@lex line: expected 6 fields separated by " | ", found {len(p)}')
+            if sec == 'add' and len(p) != 2: raise BErr(f'@add line: expected 2 fields separated by " | ", found {len(p)}')
             fs = [(x.split(':') + [''])[:2] for x in (p[4] if sec == 'lex' else p[1]).replace('est_ce', 'est-ce').replace(', ', ',_').split()]
             fs = [(a.replace('_', ' '), b.replace('_', ' ')) for a, b in fs]
             if sec == 'lex':
-                h, k, en, note = p[:4]
+                h, k_, en, note = p[:4]
                 old = next((i for i, e in enumerate(LEX) if e['h'] == h), None)
                 if old is not None or any(w['w'] == h for w in D['W']):  # explained before: only new forms are added
                     if old is not None: LEX[old] = dict(LEX[old], f=LEX[old]['f'] + [a for a, _ in fs if a not in LEX[old]['f']])
                     for a, b in fs: GL.setdefault(a, b or en)
                     continue
-                e = dict(h=h, k=k, en=en, note=note, ipa={'est-ce que': 'ɛs kə', 'cinq': 'sɛ̃k'}.get(h) or say(h), f=[a for a, _ in fs], d=n,
-                         x=[[a, say(a), b] for a, b in (y.split(' = ') for y in p[5].split(' ; '))]); LEX.append(e)
-                GL.setdefault(h, en.split(',')[0].split(' (')[0])
+                e = dict(h=h, k=k_, en=en, note=note, ipa={'est-ce que': 'ɛs kə', 'cinq': 'sɛ̃k'}.get(h) or say(h), f=[a for a, _ in fs], d=n,
+                         x=[[a, say(a), b] for a, b in (y.split(' = ') for y in p[5].split(' ; '))])
+                o = next((i for i, x in enumerate(LEX) if g == 10 and h in x['f']), None)  # same spelling as a form of another word (entre / il entre)
+                if o is not None:
+                    e0 = en.split(',')[0].split(' (')[0]; HOMO.add(h); print(f'day {n}: same spelling', h, '=', LEX[o]['h'])
+                    e['homo'] = [[h, GL.get(h, LEX[o]['h']), n]]; LEX[o] = dict(LEX[o], homo=LEX[o].get('homo', []) + [[h, e0, n]]); GL[h] = f"{GL.get(h, LEX[o]['h'])} / {e0}"
+                LEX.append(e); GL.setdefault(h, en.split(',')[0].split(' (')[0])
             else:
-                i = next(i for i, e in enumerate(LEX) if e['h'] == p[0]); LEX[i] = dict(LEX[i], f=LEX[i]['f'] + [a for a, _ in fs if a not in LEX[i]['f']])
+                i = next((i for i, e in enumerate(LEX) if e['h'] == p[0]), None)
+                if i is not None: LEX[i] = dict(LEX[i], f=LEX[i]['f'] + [a for a, _ in fs if a not in LEX[i]['f']])
+                elif g == 10 and any(x['w'] == p[0] for x in D['W']):  # forms of a word taught today: they join its entry tomorrow
+                    x = next(x for x in D['W'] if x['w'] == p[0]); x['xf'] = x.get('xf', []) + [a for a, _ in fs if a not in x.get('xf', [])]
+                else: raise BErr(f'@add: {p[0]!r} is not in the dictionary')
             for a, b in fs:
                 if b: GL[a] = b
                 elif a not in GL: GL[a] = GL.get(p[0], p[0])
+        elif g == 10: raise BErr(f'line outside a section: {s[:50]!r}')
+    LN = len(src)
+    # ---- checks and assembly ------------------------------------------------------------------------------------------
+    if kind == 'lesson' and not D['W']: raise BErr('a lesson day has no @word (use @test, @final or @diag for the other days)')
     for w in D['W']:
-        assert len(w['ex']) == 5 and len(w['t']) == len(core(n)) and w['clue'], w['w']
-        GL[w['w']] = w['en'].split(',')[0]; GL[w['w'] + 's'] = GL[w['w']] if w['g'] == 'b' else GL[w['w']] + ('es' if GL[w['w']].endswith(('ch', 's')) else 's')
-    if not D['W']:  # weekly test: everything from the four days
-        D['test'] = 1; off = 0; D['days'] = [k for k in DAYS if n - 5 < k < n]; D['ART'] = {} if n > 5 else {0: 'a school', 1: 'a class', 3: 'homework, the whole pile', 4: 'a bus'}; keep = {}
-        for k in D['days']:
-            S = days[k]
-            D['W'] += S['W']; D['C'].update(S['C']); D['TALK'].append(S['TALK'][[1, 2, 0, 0][(k - 1) % 5]]); D['MODEL'] += S['MODEL'][:1] if k > 1 and D['MODEL'] is not None else []
+        if len(w['ex']) != NEX or len(w['t']) != len(CORE) or 'clue' not in w: raise BErr(f"word {w['w']}: needs {NEX} sentences, {len(CORE)} verb lines and a @clue (has {len(w['ex'])}, {len(w['t'])}, {'a clue' if 'clue' in w else 'no clue'})")
+        GL[w['w']] = w['en'].split(',')[0]
+        if g == 9: GL[w['w'] + 's'] = GL[w['w']] if w['g'] == 'b' else GL[w['w']] + ('es' if GL[w['w']].endswith(('ch', 's')) else 's')
+        elif w['pl']: GL[w['pl']] = GL[w['w']] + ('es' if GL[w['w']].endswith(('ch', 's', 'x')) else 's')
+    if g == 10 and D.get('PINS') and len(D['PINS']) != len(D['W']): raise BErr(f"@pins has {len(D['PINS'])} places for {len(D['W'])} words")
+    if 'READ' in D:
+        R = D['READ']; R['n'] = wc(' '.join(x[0] for x in R['lines'])); lo, hi = READ_RANGE(R['mode'], week)
+        if not lo <= R['n'] <= hi: raise BErr(f"@read {R['mode']}: {R['n']} words, expected {lo} to {hi} in week {week}")
+        want = 5 if R['mode'] == 'both' else 3
+        if len(D.get('RQ', [])) != want: raise BErr(f"@read {R['mode']} needs {want} @rq lines, found {len(D.get('RQ', []))}")
+        READS.setdefault((g, week), []).append((n, fold(' '.join(x[0] for x in R['lines']))))
+    if 'SOUND' in D and len(D['SOUND']['lines']) != 3: raise BErr(f"@sound needs 3 lines, found {len(D['SOUND']['lines'])}")
+    mod = fold(' '.join(m[1] for m in D['MODEL']))
+    for ln, c in extra.get('chk', []):
+        LN = ln
+        if not re.search(c[1], mod): raise BErr(f'@check {c[0]!r}: the regex does not match the @model text')
+        if re.search(c[1], fold(c[2])): raise BErr(f'@check {c[0]!r}: the regex also matches the counter-example {c[2]!r}')
+    for ln, wd in extra.get('cog', []):
+        LN = ln; fw = fold(wd)
+        if not any(d <= n and re.search(r'(?<![a-z])' + re.escape(fw) + r'(?![a-z])', t) for d, t in READS.get((g, week), [])): raise BErr(f'@cognate {wd!r} is not in a @read text of this week (this day or earlier)')
+    LN = len(src)
+    D.update(g=g, k=k, week=week, kind=kind)
+    D['skill'] = D['READ']['mode'] if 'READ' in D else ('write' if 'AIM' in D else 'speak' if 'SPEAK' in D or 'AROUND' in D else 'lesson') if kind == 'lesson' else 'diag' if kind == 'diag' else 'test'
+    if g == 10: D['NQ'], D['NEED'] = KINDS[kind]
+    if g == 10 and kind == 'lesson': D['LINES'], D['SAY'] = spread(len(D['W']), CORE)
+    if kind == 'diag': D['DIAG'] = make_diag()
+    if kind in ('test', 'final'):  # weekly test: everything from the week's lesson days
+        D['test'] = 1; off = 0; D['days'] = [x for x in DAYS if x < n and x in days and gr(x) == G and (x - G['first']) // 5 == (k - 1) // 5 and days[x]['kind'] == 'lesson']; keep = {}
+        D['ART'] = {0: 'a school', 1: 'a class', 3: 'homework, the whole pile', 4: 'a bus'} if g == 9 and n == 5 else {}
+        for x in D['days']:
+            S = days[x]
+            D['W'] += S['W']; D['C'].update(S['C']); D['TALK'].append(S['TALK'][[1, 2, 0, 0][(x - 1) % 5] % len(S['TALK'])]) if S['TALK'] else None; D['MODEL'] += S['MODEL'][:1] if x > 1 else []
             D['GAP'] += S.get('GAP', []); D['LIE'] += S.get('LIE', [])
-            for i, x in S.get('ART', {}).items(): D['ART'][off + int(i)] = x
-            if k == 1: D['TIPM'].update(TIP1)
+            for i, v in S.get('ART', {}).items(): D['ART'][off + int(i)] = v
+            if x == 1: D['TIPM'].update(TIP1)
             else: D['TIPM'].update({a: b for a, b in S['TIPM'].items()})
-            off += 5
-        D['LINES'] = [[0, 'ex', 0], [5, 'ex', 0], [6, 't', 'pc'], [8, 't', 'fp'], [10, 't', 'pres'], [11, 'ex', 2], [13, 't', 'pc'], [15, 'ex', 0], [17, 't', 'pres'], [19, 'ex', 4]]
-        D['SAY'] = [[2, 'ex', 4], [4, 't', 'pc'], [5, 'ex', 1], [7, 't', 'fp'], [11, 't', 'pres'], [14, 'ex', 1], [16, 'ex', 1], [18, 'ex', 1]]
-        if n > 20: D['LINES'][6] = [13, 't', 'imp']; D['LINES'][4] = [10, 't', 'imp']; D['SAY'][4] = [11, 't', 'imp']
-        D['LINES'], D['SAY'] = swap(D['LINES'], n), swap(D['SAY'], n)
-        if n == 65: D['final'] = 1; D['XGAP'] = [g for k in DAYS if 1 < k < 61 and not days[k].get('test') for g in days[k]['GAP']]
-        D['prompt'] = D.get('prompt') or 'Write about your week: your family, your home and your food. Use yesterday, today and tomorrow.'
+            off += len(S['W'])
+        if g == 9:
+            D['LINES'] = [[0, 'ex', 0], [5, 'ex', 0], [6, 't', 'pc'], [8, 't', 'fp'], [10, 't', 'pres'], [11, 'ex', 2], [13, 't', 'pc'], [15, 'ex', 0], [17, 't', 'pres'], [19, 'ex', 4]]
+            D['SAY'] = [[2, 'ex', 4], [4, 't', 'pc'], [5, 'ex', 1], [7, 't', 'fp'], [11, 't', 'pres'], [14, 'ex', 1], [16, 'ex', 1], [18, 'ex', 1]]
+            if n > 20: D['LINES'][6] = [13, 't', 'imp']; D['LINES'][4] = [10, 't', 'imp']; D['SAY'][4] = [11, 't', 'imp']
+            D['LINES'], D['SAY'] = swap(D['LINES'], n), swap(D['SAY'], n)
+            D['prompt'] = D.get('prompt') or 'Write about your week: your family, your home and your food. Use yesterday, today and tomorrow.'
+        else:
+            D['LINES'], D['SAY'] = spread(len(D['W']), CORE)
+            D['RQS'] = [r + [x] for x in D['days'] for r in days[x].get('RQ', [])]
+            sc = D['SPEAK'][0][5] if D.get('SPEAK') else (30 if week < 4 else 45); D['REC'] = dict(prep=60, rec=30, play=30) if sc < 45 else dict(prep=30, rec=sc, play=sc)
+            D['prompt'] = D.get('prompt') or 'Rewrite your Thursday text, longer.'
+        if kind == 'final': D['final'] = 1; D['XGAP'] = [gp for x in DAYS if G['first'] < x <= G['last'] - 5 and gr(x) == G and days[x]['kind'] == 'lesson' for gp in days[x]['GAP']]
     if n == 2:  # day 1 notes by sentence, for later reuse
         T1 = d1['TIP']; TIP1 = {}
         for i, x in enumerate(d1['W']):
-            for j, r in enumerate(x['ex'] + [x['t'][k] for k in O] + [x['clue']]): TIP1[r[0].replace('*', '')] = T1[i * 15 + j]
+            for j, r in enumerate(x['ex'] + [x['t'][k_] for k_ in O] + [x['clue']]): TIP1[r[0].replace('*', '')] = T1[i * 15 + j]
         for i, q in enumerate(d1['TALK']): TIP1[q[0]] = T1[75 + 2 * i]; TIP1[q[3]] = T1[76 + 2 * i]
-    D['REV'] = [[w['w'], w['ipa'], w['en'], w['trick'], k] for k in DAYS if k < n and not days[k].get('test') for w in days[k]['W']]
-    D['LEX'] = list(LEX); D['G'] = dict(GL)
-    if os.path.exists(f'day{n}.svg'): D['scene'] = open(f'day{n}.svg', encoding='utf-8').read().strip()
+    if os.path.exists(f'day{n}.svg'): D['scene'] = sv(open(f'day{n}.svg', encoding='utf-8').read().strip())
     if D.get('PINS'): D['PIN'] = [[*p, w['w']] for p, w in zip(D['PINS'], D['W'])]
-    D['more'] = n < LAST
+    D['more'] = n < LASTG[g]
     days[n] = D
     seen = set()
     for i, e in enumerate(LEX):
-        keep_f = [f for f in e['f'] if f not in seen]; seen |= set(e['f'])
+        keep_f = [f for f in e['f'] if f not in seen or f in HOMO]; seen |= set(e['f'])
         if len(keep_f) < len(e['f']): print(f'day {n}: shared form', e['h'], sorted(set(e['f']) - set(keep_f))); LEX[i] = dict(e, f=keep_f)
-    D['LEX'] = list(LEX)
     # every word of every sentence must be explained somewhere
-    forms = {f.lower() for e in LEX for f in e['f']} | {x for w in D['W'] for x in (w['w'], w['w'] + 's')}
-    dup = [f for e in LEX for f in e['f']]; dup = {f for f in dup if dup.count(f) > 1}
+    pls = lambda w: (w['w'], w['w'] + 's') if g == 9 else (w['w'], w['pl'])
+    forms = {f.lower() for e in LEX for f in e['f']} | {x for w in D['W'] for x in pls(w) if x}
+    dup = [f for e in LEX for f in e['f']]; dup = {f for f in dup if dup.count(f) > 1 and f not in HOMO}
+    for k in [k for k in GL if k != k.lower()]: GL.setdefault(k.lower(), GL[k])  # names in @lex: the app looks glosses up in lower case
     phr = sorted((f for f in forms if ' ' in f or '-' in f or '’' in f[:-1]), key=len, reverse=True)
     rx = re.compile('|'.join(re.escape(p) + r'(?!\w)' for p in phr) + r'|[^\W\d_]+’|[^\W\d_]+', re.I)
     tok = lambda t: {x.lower() for x in rx.findall(t.replace('*', ''))}
-    sents = list(D['TIPM']) + [m[1] for m in D['MODEL']] + [x[0] for e in LEX for x in e['x']] + [g[0].replace('___', o) for g in D['GAP'] for o in g[1][:1]] + [x for l in D['LIE'] for x in l[1:3]]
+    fr_new = [x[0] for x in D.get('READ', {}).get('lines', [])] + [x[0] for x in D.get('SOUND', {}).get('lines', [])] + [x[0] for x in D.get('SPEAK', [])] + [x[2] for x in D.get('SPEAK', [])] + \
+             [x[1] for x in D.get('AROUND', [])] + [x[0] for x in D.get('PAIR', {}).get('q', [])] + [x[0] for x in D.get('COG', [])]
+    sents = list(D['TIPM']) + [m[1] for m in D['MODEL']] + [x[0] for e in LEX for x in e['x']] + [gp[0].replace('___', o) for gp in D['GAP'] for o in gp[1][:1]] + [x for l in D['LIE'] for x in l[1:3]] + fr_new
     notes = [q for t in D['TIPM'].values() for q in re.findall(r'\*(.+?)\*', t)]
     print(f'day {n}:', len(LEX), 'entries | unexplained', sorted({t for s in sents for t in tok(s)} - forms - NAMES), '| double', dup,
-          '| no gloss', sorted(f for f in forms if f not in GL and f not in {w["w"] + "s" for w in D["W"]}), '| only in notes', sorted({t for s in notes for t in tok(s)} - forms - NAMES))
-    open(f'day{n}.js', 'w', encoding='utf-8', newline='\n').write('const D=' + json.dumps(D, ensure_ascii=False).replace('}, {', '},\n{') + ';\n')
-    h = open('day1.html', encoding='utf-8').read().replace('>Day 1<', f'>Day {n}<').replace('src="data.js"', f'src="day{n}.js"')
-    open(f'day{n}.html', 'w', encoding='utf-8', newline='\n').write(h)
+          '| no gloss', sorted(f for f in forms if f not in GL and f not in {x for w in D["W"] for x in pls(w)}), '| only in notes', sorted({t for s in notes for t in tok(s)} - forms - NAMES))
+    SNAP[n] = (list(LEX), dict(GL))
+    for e in LEX:
+        for f in e['f']: FD1.setdefault(f, n)
+    return D
+
+HOMO = set(); TIP1 = {}
+done = [1]
+for n in DAYS[1:]:
+    prev = done[-1]
+    st = (list(LEX), dict(GL), set(HOMO), dict(FD1))
+    try:
+        if not days[prev].get('test'): words_as_entries(days[prev], prev)
+        build(n); done.append(n)
+    except Exception as e:
+        FAIL.append(n); print(f"day{n}.txt:{LN}: {e}" if isinstance(e, BErr) else f"day{n}.txt:{LN}: {type(e).__name__}: {e}")
+        LEX[:] = st[0]; GL.clear(); GL.update(st[1]); HOMO.clear(); HOMO |= st[2]; FD1.clear(); FD1.update(st[3]); days.pop(n, None); SNAP.pop(n, None)
+DAYS = done
+LASTG = {x['g']: max([n for n in DAYS if gr(n) == x] + [0]) for x in GRADES}
+
+# ---- dictionary file: every entry once, forms with the day they came (and went) --------------------------------------------
+def lex_build():
+    ent = {}; order = []; fd = {}; td = {}; fl = {}; gd = {}; gv = {}; prevsets = {}
+    for n in sorted(SNAP):
+        lx, gl = SNAP[n]
+        for h, e in enumerate(lx):  # position in the list is the key: two entries can share a headword
+            if h not in ent: order.append(h); fd[h] = {}; td[h] = {}; fl[h] = []
+            ent[h] = e
+            cur = set(e['f'])
+            for f in e['f']:
+                if f not in fd[h]: fd[h][f] = n; fl[h].append(f)
+                elif f in td[h]: print('dictionary: form comes back', h, f, n); del td[h][f]
+            for f in fd[h]:
+                if f not in cur and f not in td[h]: td[h][f] = n
+        for f, v in gl.items():
+            gd.setdefault(f, n); vs = gv.setdefault(f, [])
+            if not vs or vs[-1][1] != v: vs.append([n, v])
+    out = []
+    for h in order:
+        e = dict(ent[h]); e['f'] = fl[h]; e['fd'] = fd[h]
+        if td[h]: e['td'] = td[h]
+        out.append(e)
+    last = SNAP[max(SNAP)][1]
+    LF = dict(LEX=out, G={f: gv[f][0][1] for f in gv}, GD=gd, REV=[[w['w'], w['ipa'], w['en'], w['trick'], k] for k in DAYS if not days[k].get('test') for w in days[k]['W']])
+    ch = {f: v for f, v in gv.items() if len(v) > 1}
+    if ch: LF['GV'] = ch
+    return LF
+LF = lex_build()
+txt = 'const LEXF=' + json.dumps(LF, ensure_ascii=False, separators=(',', ':')).replace('},{"h"', '},\n{"h"') + ';\n'
+LEXNAME = 'lex-' + hashlib.sha256(txt.encode('utf-8')).hexdigest()[:8] + '.js'
+open(LEXNAME, 'w', encoding='utf-8', newline='\n').write(txt)
+def lex_in_use():
+    """dictionary files named by the day pages committed in git (HEAD); None when git cannot tell (then nothing is deleted)"""
+    try:
+        git = lambda *a: subprocess.run(['git', *a], capture_output=True, encoding='utf-8', timeout=60, cwd=os.path.dirname(os.path.abspath(__file__)))
+        ls = git('ls-tree', '--name-only', 'HEAD')
+        if ls.returncode: return None
+        used = set()
+        for pg in ls.stdout.split('\n'):
+            if not re.fullmatch(r'day\d+\.html', pg): continue
+            sh = git('show', 'HEAD:' + pg)
+            if sh.returncode: return None
+            used |= set(re.findall(r'lex-[0-9a-f]{8}\.js', sh.stdout))
+        return used
+    except (OSError, subprocess.SubprocessError): return None
+USED = lex_in_use()  # old cached pages and the committed (live) pages still point at these: never delete them
+if USED is not None:
+    for f in glob.glob('lex-*.js'):
+        if f != LEXNAME and f not in USED: os.remove(f)
+
+# ---- course.js ------------------------------------------------------------------------------------------------------------
+def course_sub(n, G, D):
+    k = n - G['first'] + 1
+    if D['kind'] == 'diag': return 'Thirty questions on Grade 9: what to review'
+    if D['kind'] == 'final': return 'Final test: 30 rounds on the whole course'
+    if D['kind'] == 'test':
+        if G['g'] == 9: return f'Weekly test: 20 rounds on Days {n - 4} to {n - 1}'
+        ds = [x - G['first'] + 1 for x in D['days']]
+        return 'Weekly test: 20 rounds' + (f' on Days {ds[0]} to {ds[-1]}' if len(ds) > 1 else f' on Day {ds[0]}' if ds else '')
+    return ', '.join(w['w'] for w in D['W'])
+CD = []
+for n in DAYS:
+    G = gr(n); D = days[n]; k = n - G['first'] + 1
+    title = G['days'][k - 1][0] if G['g'] == 9 else D.get('title', '')
+    sub = (G['days'][k - 1][1] or course_sub(n, G, D)) if G['g'] == 9 else course_sub(n, G, D)
+    CD.append(dict(n=n, g=G['g'], k=k, week=(k - 1) // 5 + 1, kind=D['kind'], title=title, sub=sub, done=0))
+CJ = dict(v=1, grades=[dict(g=x['g'], first=x['first'], last=x['last'], **({'final': x['final']} if 'final' in x else {}), **({'diag': x['diag']} if 'diag' in x else {}), story=x['story'],
+          weeks=[dict(w=i + 1, title=a, blurb=b, case=c) for i, (a, b, c) in enumerate(x['weeks'])]) for x in GRADES],
+          kinds={a: dict(nq=b[0], need=b[1]) for a, b in KINDS.items()}, days=CD)
+open('course.js', 'w', encoding='utf-8', newline='\n').write('const COURSE=' + json.dumps(CJ, ensure_ascii=False).replace('}, {"n"', '},\n{"n"') + ';\n')
+
+# ---- day files and pages --------------------------------------------------------------------------------------------------
+svg_write()
+fh = lambda f: hashlib.sha256(open(f, 'rb').read()).hexdigest()[:8]
+def stamp(h): return re.sub(r'((?:src|href)=")([^"?#:]+\.(?:js|css))(?:\?v=\w+)?"', lambda m: f'{m[1]}{m[2]}?v={fh(m[2])}"' if os.path.exists(m[2]) else m[0], h)
+TPL = open('day1.html', encoding='utf-8').read()
+TPL = re.sub(r'<script src="(?:course|lex-[0-9a-f]{8})\.js[^"]*"></script>\n?', '', TPL); TPL = re.sub(r'\?v=\w+', '', TPL)
+for n in DAYS:
+    G = gr(n); D = days[n]
+    if n > 1:
+        D['lex'] = LEXNAME
+        open(f'day{n}.js', 'w', encoding='utf-8', newline='\n').write('const D=' + json.dumps(D, ensure_ascii=False).replace('}, {', '},\n{') + ';\n')
+    label = f'Day {n}' if G['g'] == 9 else f"Grade {G['g']} · Day {n - G['first'] + 1}"
+    scripts = '<script src="course.js"></script>\n' + ('' if n == 1 else f'<script src="{LEXNAME}"></script>\n') + f'<script src="{"data" if n == 1 else f"day{n}"}.js"></script>'
+    h = TPL.replace('>Day 1<', f'>{label}<').replace('<script src="data.js"></script>', scripts)
+    open(f'day{n}.html', 'w', encoding='utf-8', newline='\n').write(stamp(h))
+ix = open('index.html', encoding='utf-8').read()
+if 'course.js' not in ix: ix = ix.replace('<script>\n{', '<script src="course.js"></script>\n<script>\n{', 1)
+open('index.html', 'w', encoding='utf-8', newline='\n').write(stamp(ix))
 for e in errs: print(*e)
+if FAIL: print('FAILED days:', FAIL); sys.exit(1)

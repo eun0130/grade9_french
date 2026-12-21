@@ -1,0 +1,86 @@
+@title Where is Roy’s map?
+@intro Roy’s letter says he hid a map in his old apartment building. Malik, who is Roy’s nephew, opens the door of Roy’s old room and Gaston waddles in behind you. Learn five things you find in a room, then search them one by one.
+@end Roy n’a pas caché la carte dans sa chambre ! = Roy didn’t hide the map in his room! = *n’a pas caché* wraps around the helper *a*. *sa chambre* is his room, with *sa* for feminine *chambre*.
+@after Gaston falls asleep on the cushion and calls it a very good clue.
+@next what is the chore chart hiding?
+@pins 96,64 213,196 330,392 98,222 322,62
+@tool Review: where things are = You know *sur* (on), *sous* (under) and *devant* (in front of). Now add *derrière* (behind), *entre … et …* (between), *à côté de* (next to), *en face de* (across from) and *au-dessus de* (above). Before *le* and *les*, the little *de* joins in: *du*, *des*.
+La carte est derrière la porte. = The map is behind the door. = *derrière* is behind. Say dair-yair, with the r from your throat.
+La lampe est entre la porte et la fenêtre. = The lamp is between the door and the window. = *entre* needs two things joined by *et*: *entre … et …*.
+Le sac est à côté du lit. = The bag is next to the bed. = *de* plus *le* squeezes into *du*: *à côté du lit*. With *la*, you keep *de la*.
+La porte est en face de la fenêtre. = The door is across from the window. = *en face de* is across from: the two things look at each other.
+La lampe est au-dessus du bureau. = The lamp is above the desk. = *au-dessus de* is one long block. *du* again, because *bureau* is masculine.
+@word étagère | une | f | shelf | ranger | to put away, to tidy | A shelf with accents | The word for a shelf. Say ay-ta-ZHAIR: three parts, and the end sounds like air. | a shelf
+L’étagère est plus grande que le bureau. = The shelf is bigger than the desk. = *grande* has an e for feminine *étagère*. *plus … que* is more … than.
+Est-ce qu’il y a une carte sur l’étagère ? = Is there a map on the shelf? = *est-ce que* becomes *est-ce qu’* before *il*. *sur* is on.
+Malik *range* les livres sur l’étagère. = Malik puts the books away on the shelf. = *ranger* is to put in order. *range* has a silent e.
+Hier, Sam *a rangé* les cahiers sur l’étagère. = Yesterday, Sam put the notebooks away on the shelf. = Helper *a* plus *rangé*: the r of *ranger* turns into é, said ay.
+@clue Il n’y a pas de carte sur l’étagère. = There is no map on the shelf. = There is a map on the shelf. = There is no key on the shelf. = *il n’y a pas de carte*: the shelf is empty of maps. After *pas*, *une* turns into *de*. = Look at the part around *y a*: it is a no. = Look at the last word: what is missing, a map or a key?
+@word tiroir | un | m | drawer | ouvrir | to open | Say teer-WAHR | A drawer is a tiroir. Say teer-WAHR, with the r from your throat, and a long last part. | a drawer
+Le tiroir est petit, mais très vieux. = The drawer is small but very old. = *petit* and *vieux* have no e, because *tiroir* is masculine.
+Est-ce que le tiroir est fermé à clé ? = Is the drawer locked? = *fermé à clé* is closed with a key, so locked. *fermé* has no e for masculine *tiroir*.
+Malik *ouvre* le tiroir avec la clé. = Malik opens the drawer with the key. = *ouvre* ends in -e, even though *ouvrir* does not end in -er.
+Hier, Gaston *a ouvert* le tiroir avec son bec. = Yesterday, Gaston opened the drawer with his beak. = *ouvert* is the done form of *ouvrir*. Its t is silent.
+@clue Dans le tiroir, il y a seulement un vieux crayon. = In the drawer, there is only an old pencil. = In the drawer, there is only an old book. = In the drawer, there is a map and an old pencil. = *seulement* means only: nothing but a pencil. *crayon* is a pencil. = *livre* is a book. Look at the last word. = *seulement* means only. Is a map there?
+@word tapis | un | m | rug | nettoyer | to clean | A rug that never changes | Tapis is a rug, and it looks the same in the plural: un tapis, des tapis. Say ta-PEE: the s is silent. | a rug | tapis
+Le tapis est rouge et très doux. = The rug is red and very soft. = *rouge* already ends in e, so it stays the same. *doux* has no e for masculine *tapis*.
+Pourquoi est-ce que le tapis est devant la porte ? = Why is the rug in front of the door? = *pourquoi* opens the question. *devant* is in front of.
+Léa *nettoie* le tapis avant la fête. = Léa cleans the rug before the party. = *nettoyer* changes y to i before a silent e: *nettoie*.
+Hier, Malik *a nettoyé* le vieux tapis. = Yesterday, Malik cleaned the old rug. = Helper *a* plus *nettoyé*. *vieux* has no e, because *tapis* is masculine.
+@clue Sous le tapis, il n’y a rien. = Under the rug, there is nothing. = Under the rug, there is a key. = On the rug, there is nothing. = *il n’y a rien* means there is nothing. *sous* is under. = *rien* is nothing, not a key. Look at the end of the sentence. = *sur* is on and *sous* is under. Look at the first word.
+@word coussin | un | m | cushion | poser | to put down | Cousin or cushion? | Coussin looks like cousin, but it means a cushion. Say koo-SAN, with the last part through the nose. | a cushion
+Le coussin est plus doux que le tapis. = The cushion is softer than the rug. = *plus doux que* is softer than. *doux* has no e for masculine *coussin*.
+Le coussin n’est pas sur le lit. = The cushion is not on the bed. = *ne … pas* wraps around *est*, so *ne* shrinks to *n’*.
+Sam *pose* le coussin sur le lit. = Sam puts the cushion on the bed. = *poser* is to put down. *pose* has a silent e.
+Hier, Léa *a posé* une lettre derrière le coussin. = Yesterday, Léa put a letter behind the cushion. = Helper *a* plus *posé*. *derrière* is behind.
+@clue Derrière le coussin, il y a une note : « Pas ici ! » = Behind the cushion, there is a note: “Not here!” = Behind the cushion, there is a note: “Here!” = Under the cushion, there is a note: “Not here!” = *derrière* is behind, and the note says *pas ici*: not here. = *pas ici* has *pas* in it: the note says no. = *derrière* is behind, and *sous* is under. Look at the first word.
+@word garde-robe | une | f | closet | fouiller | to search | A robe guard | In Canadian French, a garde-robe is the closet in a bedroom. Say gard-ROHB, with a clear b at the end. | a closet
+La garde-robe est petite, mais très vieille. = The closet is small but very old. = *petite* and *vieille* have an e for feminine *garde-robe*.
+Est-ce que la carte est dans la garde-robe ? = Is the map in the closet? = *dans* is in. *la* stays before *garde-robe*, because the word is feminine.
+Gaston *fouille* la garde-robe avec Malik. = Gaston searches the closet with Malik. = *fouiller* is to search by digging around. *fouille* has a silent e.
+Hier, nous *avons fouillé* la garde-robe de Roy. = Yesterday, we searched Roy’s closet. = *avons* is the *nous* helper. *fouillé* is the done form.
+@clue Dans la garde-robe, il y a une photo de la maison. = In the closet, there is a photo of the house. = In the closet, there is a photo of the school. = In the drawer, there is a photo of the house. = *une photo de la maison*: the next clue is outside the room. *maison* is a house. = *école* is school. Look at the last word. = *dans la garde-robe* is the closet. Look at the first words.
+@talk
+Où est ton sac ? = Where is your bag? = *ton* goes with masculine *sac*. *où* is where. = Mon sac est sous le lit, à côté de la porte. = My bag is under the bed, next to the door. = *à côté de la* keeps *de la*, because *porte* is feminine. = mon sac est … · à côté de …
+Qu’est-ce que vous cherchez, monsieur ? = What are you looking for, sir? = *vous* is the polite you for one adult. *cherchez* ends in -ez. = Je cherche la carte de Roy. Elle est peut-être derrière l’étagère. = I’m looking for Roy’s map. It may be behind the shelf. = *peut-être* is maybe. *elle* stands for *la carte*. = je cherche … · peut-être derrière …
+@model
+Solid = Dans la chambre de Roy, il y a une étagère, un tiroir et un tapis. Un coussin est sur le lit, et Gaston dort derrière le coussin. Tu fouilles la garde-robe : la carte n’est pas ici. = In Roy’s room, there is a shelf, a drawer and a rug. A cushion is on the bed, and Gaston sleeps behind the cushion. You search the closet: the map is not here.
+@gap
+Le tiroir est ___ du lit. = à côté / sur / entre = *à côté de* plus *du* means next to the bed. = *sur* is on, and it takes no *de*. = *entre* needs two things: *entre … et …*.
+Le coussin est ___ le lit et la fenêtre. = entre / derrière / sur = *entre … et …* joins two things: between the bed and the window. = *derrière* goes with one thing, not two. = *sur* goes with one thing, not two.
+Sam ___ le coussin sur le lit. = pose / posons / posé = *Sam* is one person, so *pose*. = *posons* is for *nous*. = *posé* needs a helper like *a* in front.
+Hier, nous ___ la garde-robe. = avons fouillé / fouillons / fouille = *Hier* is over, so helper *avons* plus the done form. = *fouillons* is now. *Hier* needs the past. = *fouille* is for *je* or *il*, and it is now.
+@lie
+Le sac est à côté de le lit. = Le sac est à côté du lit. = Le sac est à côté de la porte. = *de le* always squeezes into *du*: *à côté du lit*. = This one is true French: *du lit*. = This one is true French: *de la* stays with *la porte*.
+Les clés est sous le tapis. = Les clés sont sous le tapis. = La clé est sous le tapis. = *les clés* is plural, so the verb is *sont*, not *est*. = This one is true French: *sont* goes with *clés*. = This one is true French: *est* goes with one *clé*.
+Hier, Malik a ouvrir le tiroir. = Hier, Malik a ouvert le tiroir. = Malik ouvre le tiroir. = After *a*, you need the done form *ouvert*, not the whole verb. = This one is true French: *a ouvert*. = This one is true French: *ouvre* goes with *Malik*.
+@read listen = In Roy’s old room
+Malik ouvre la porte de la chambre de Roy. = Malik opens the door of Roy’s room.
+Il y a un lit, une étagère et un tapis rouge. = There is a bed, a shelf and a red rug.
+Gaston dort sur le coussin ! = Gaston is sleeping on the cushion!
+Tu regardes dans le tiroir : il n’y a rien. = You look in the drawer: there is nothing.
+Malik fouille la garde-robe et regarde sous le lit. = Malik searches the closet and looks under the bed.
+Il trouve seulement une vieille photo de la maison. = He finds only an old photo of the house.
+« La carte n’est pas ici ! » dit Malik. = “The map is not here!” says Malik.
+Tu dis : « Roy a caché la carte plus loin ! » = You say: “Roy hid the map farther away!”
+@rq Who is sleeping on the cushion? = Gaston = Malik = You = *Gaston dort sur le coussin*: *dort* is sleeps, and the cushion is the *coussin*. = Malik is the one who opens the door and searches. Listen to the sleeper’s name. = You are the one who looks in the drawer. Listen to who sleeps.
+@rq What is in the drawer? = Nothing = A key = A photo = *il n’y a rien* means there is nothing. = *clé* never comes up. Listen to what is said after *il n’y a*. = The photo is found later, and not in the drawer. Listen to the drawer sentence.
+@rq What does Malik find? = An old photo of the house = An old map = A new key = *il trouve seulement une vieille photo de la maison*: only a photo. = The map is not found: *la carte n’est pas ici*. = *clé* is not in the story. Listen for *photo*.
+@sound s and ss = Between two vowels, one s sounds like z: *cousin* is koo-zan (a relative), and *maison* is may-zon. Two s’s keep the s sound: *coussin* is koo-san (a cushion). At the start of a word, s is always s, as in *sous*.
+Mon cousin est dans la maison. = My cousin is in the house.
+Le coussin est sous la chaise. = The cushion is under the chair.
+Une grosse chaise est devant la porte. = A big chair is in front of the door.
+@lex
+ranger | verb | to put away, to tidy | Put things back in order. You ranger your books, your room or your desk. Say rahn-zhay. | range:put_away,_puts_away rangé:put_away rangeons:we_tidy ranger:to_tidy | Je range ma chambre. = I tidy my room. ; Sam a rangé les livres. = Sam put the books away.
+fouiller | verb | to search | To search by digging around in a place: a closet, a bag, a pocket. Say foo-yay. | fouille:searches fouilles:you_search fouillons:we_search fouillé:searched avons_fouillé:we_searched fouiller:to_search | Il fouille son sac. = He searches his bag. ; Nous avons fouillé la chambre. = We searched the room.
+derrière | preposition | behind | The opposite of devant. Say dair-yair, with the r from your throat. | derrière | Le chat est derrière la porte. = The cat is behind the door. ; Derrière le coussin = behind the cushion
+entre | preposition | between | Use it with two things: entre le lit et la porte. Say AHN-truh. The verb entrer has the same spelling in il entre, but means to enter. | entre | La lampe est entre le lit et la fenêtre. = The lamp is between the bed and the window. ; Entre toi et moi = between you and me
+à côté de | preposition | next to | Side by side. Before le it turns into à côté du. Say a ko-tay duh. | à_côté_de à_côté_du:next_to_the | Le sac est à côté du lit. = The bag is next to the bed. ; Je suis à côté de Léa. = I am next to Léa.
+en face de | preposition | across from | Two things that look at each other. Before le it turns into en face du. | en_face_de en_face_du:across_from_the | La porte est en face de la fenêtre. = The door is across from the window. ; L’école est en face du parc. = The school is across from the park.
+au-dessus de | preposition | above | Higher than something else. Before le it turns into au-dessus du. Say oh-duh-SUE duh. | au-dessus_de au-dessus_du:above_the | La lampe est au-dessus du bureau. = The lamp is above the desk. ; Un nuage est au-dessus de l’école. = A cloud is above the school.
+crayon | noun, m | pencil | The thing you write with. Say kray-YON, with the last part through the nose. | crayon crayons | Un crayon rouge = a red pencil ; Où est mon crayon ? = Where is my pencil?
+cousin | noun, m | cousin (a relative) | The child of your aunt or uncle. Say koo-ZAN, with a z sound, because one s sits between two vowels. | cousin cousins | Mon cousin est ici. = My cousin is here. ; Le cousin de Malik = Malik’s cousin
+loin | adverb | far | Say lwan, with the last part through the nose. | loin | C’est loin d’ici. = It is far from here. ; Plus loin = farther
+@add
+dire | dis:say
+poser | posons:we_put

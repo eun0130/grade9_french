@@ -1,0 +1,71 @@
+@title Who knows whom?
+@intro The attic door is locked, and nobody seems to know where the key is. Time to meet the neighbours, and the concierge, M. Gagnon, who looks after the whole building. Learn five words about where people live, then write a guide to your own room.
+@prompt Write a guide to your room for a visitor: what is in it, where things are, and what you did or are going to do there. About 36 words.
+@end Le voisin ne sait pas où est la clé du grenier ! = The neighbour doesn’t know where the attic key is! = *sait* is for a fact, so French uses *savoir*, not *connaître*. *où est la clé* is where the key is.
+@after Gaston says hello to the elevator. It doesn’t answer, because it is broken.
+@next will the test open the hidden room?
+@pins 60,176 60,120 310,40 180,86 170,176
+@tool Two ways to know = French has two verbs for to know. *savoir* is for facts and skills: *je sais où il est*, *je sais nager*. *connaître* is for people and places you are familiar with: *je connais Malik*, *je connais le quartier*. Ask yourself: is it a fact or a skill, or is it someone or somewhere?
+Je sais nager, mais je ne connais pas la plage. = I know how to swim, but I don’t know the beach. = *sais* is a skill, and *connais* is a place. *ne … pas* wraps around each verb.
+Tu connais Malik, mais tu ne sais pas où il habite. = You know Malik, but you don’t know where he lives. = *connais* goes with a person, and *sais* goes with a fact: *où il habite* is where he lives.
+Sam sait où est le gymnase, et il connaît tous les élèves. = Sam knows where the gym is, and he knows all the students. = *sait* is for the fact *où est le gymnase*. *connaît* is for people: the î has a hat.
+Nous connaissons bien ce quartier. = We know this neighbourhood well. = *connaissons* is the *nous* form: it adds -ss-. A neighbourhood is a place, so *connaître*.
+Vous savez parler français, et vous connaissez Montréal. = You know how to speak French, and you know Montréal. = *savez* is for the skill of speaking. *connaissez* is for the city.
+@word voisin | un | m | neighbour | saluer | to greet | Say vwa-ZAN | A voisin is a neighbour. Say vwa-ZAN: the s between two vowels sounds like z, and the end goes through the nose. | a neighbour
+Le voisin est gentil, mais très curieux. = The neighbour is kind but very curious. = *gentil* and *curieux* have no e, because *voisin* is masculine.
+Est-ce que tu connais le voisin de Roy ? = Do you know Roy’s neighbour? = *connaître* is for a person. *de Roy* tells whose neighbour it is.
+Le voisin *salue* Malik chaque matin. = The neighbour greets Malik every morning. = *saluer* is to greet. *salue* ends in a silent e. *chaque matin* is every morning.
+Hier, le voisin *a salué* Gaston dans l’escalier. = Yesterday, the neighbour greeted Gaston on the stairs. = Helper *a* plus *salué*. *dans l’escalier* is on the stairs.
+@clue Le voisin ne sait pas où est la clé. = The neighbour doesn’t know where the key is. = The neighbour knows where the key is. = The neighbour doesn’t know where the map is. = *ne sait pas*: the neighbour has no idea. *savoir* goes with a fact. = Look for the *ne … pas* around *sait*. It is a no. = *clé* is key, and *carte* is map. Look at the last word.
+@word quartier | un | m | neighbourhood | visiter | to visit | A quarter of a town | Quartier comes from quart, a quarter, but today it means a neighbourhood. Say kar-TYAY. | a neighbourhood
+Le quartier est vieux, mais très joli. = The neighbourhood is old but very pretty. = *vieux* and *joli* have no e, because *quartier* is masculine.
+Il n’y a pas de parc dans ce quartier. = There is no park in this neighbourhood. = After *ne … pas*, *un parc* turns into *de parc*. *ce* goes with masculine *quartier*.
+Malik *visite* le quartier avec Gaston. = Malik visits the neighbourhood with Gaston. = *visiter* is to visit. *visite* ends in a silent e.
+Hier, nous *avons visité* le vieux quartier de Roy. = Yesterday, we visited Roy’s old neighbourhood. = *avons* is the *nous* helper. *visité* is the done form.
+@clue Dans le quartier, tout le monde connaît Roy. = In the neighbourhood, everybody knows Roy. = In the neighbourhood, everybody knows Max. = In the building, everybody knows Roy. = *connaît Roy*: you know a person, so *connaître*. *tout le monde* is everybody. = Look at the name at the end. It is not the dog. = *quartier* is the neighbourhood, and *immeuble* is the building. Look at the first words.
+@word immeuble | un | m | apartment building | habiter | to live in | Not movable | Immeuble means not movable: im- (not) plus meuble, which once meant movable. A building can’t move! Say ee-MUH-bluh. | an apartment building
+L’immeuble est plus haut que la maison de Léa. = The building is taller than Léa’s house. = *plus haut que* is taller than. *haut* has no e for masculine *immeuble*.
+Est-ce que l’immeuble a un ascenseur ? = Does the building have an elevator? = *a* is the *il* form of *avoir*: does it have. *ascenseur* is masculine, so *un ascenseur*.
+Un voisin de Roy *habite* dans cet immeuble. = A neighbour of Roy’s lives in this building. = *cet* is *ce* before a vowel sound: *cet immeuble*. *habite* has a silent e.
+Roy *a habité* dans cet immeuble pendant dix ans. = Roy lived in this building for ten years. = Helper *a* plus *habité*. *pendant dix ans* is for ten years.
+@clue Dans l’immeuble de Roy, il y a un grenier et un sous-sol. = In Roy’s building, there is an attic and a basement. = In Roy’s building, there is a garage and a basement. = In Roy’s school, there is an attic and a basement. = *il y a un grenier et un sous-sol*: you already know both rooms. = *grenier* is attic, and *garage* is garage. Look at the first noun. = *immeuble* is the building, and *école* is the school. Look at the start.
+@word ascenseur | un | m | elevator | prendre | to take | Think ascend | An ascenseur takes you up, like ascend. Say a-sahn-SUR, with the first part through the nose. | an elevator
+L’ascenseur est petit, mais très rapide. = The elevator is small but very fast. = *petit* and *rapide* have no e here, because *ascenseur* is masculine. *l’* is *le* before a vowel.
+L’ascenseur ne marche pas aujourd’hui. = The elevator isn’t working today. = *marcher* also means to work, for machines. *ne … pas* wraps around *marche*.
+Léa *prend* l’ascenseur avec Malik. = Léa takes the elevator with Malik. = *prendre* is to take. *prend* ends in a silent d.
+Hier, nous *avons pris* l’escalier, pas l’ascenseur. = Yesterday, we took the stairs, not the elevator. = *pris* is the done form of *prendre*. *pas* before *l’ascenseur* says not that.
+@clue L’ascenseur ne marche pas : il faut prendre l’escalier. = The elevator isn’t working: we have to take the stairs. = The elevator works well: we have to take the stairs. = The elevator isn’t working: we have to stay here. = *ne marche pas*: broken. *il faut* plus *prendre l’escalier*: we have to take the stairs. = *ne … pas* is a no. Look at the first part. = *prendre l’escalier* is to take the stairs. Look at the end.
+@word concierge | un | m | caretaker, concierge | aider | to help | The building’s helper | In Québec, a concierge is the person who looks after an apartment building. Say kon-SYAIRZH, with the first part through the nose. | a concierge
+Le concierge est gentil, mais très occupé. = The concierge is kind but very busy. = *gentil* and *occupé* have no e, because *concierge* is masculine here.
+Est-ce que le concierge connaît tous les voisins ? = Does the concierge know all the neighbours? = *connaît* goes with people. *tous* has a silent s, for masculine plural *voisins*.
+Le concierge *aide* les voisins tous les jours. = The concierge helps the neighbours every day. = *aider* is to help. *aide* ends in a silent e. *tous les jours* is every day.
+Hier, le concierge *a aidé* Léa à ouvrir la porte. = Yesterday, the concierge helped Léa open the door. = Helper *a* plus *aidé*. After *aider*, French uses *à* before the whole verb.
+@clue Le concierge connaît bien l’immeuble, mais il ne dit rien. = The concierge knows the building well, but he says nothing. = The concierge knows the building badly, but he says nothing. = The concierge knows the building well, and he says everything. = *connaît bien l’immeuble*: he knows the building well. *il ne dit rien*: he stays quiet. = *mal* would be badly. Look at the word after *connaît*. = *rien* is nothing, not everything. Look at the end.
+@talk
+Qui est ton voisin ? = Who is your neighbour? = *ton* goes with masculine *voisin*. *qui* is who. = Mon voisin s’appelle Sam. Il est gentil, et je le connais bien. = My neighbour’s name is Sam. He is kind, and I know him well. = *connais* is for a person. *le* stands for *Sam* here. = mon voisin … · je le connais …
+Savez-vous où est la clé, monsieur ? = Do you know where the key is, sir? = *savez-vous* is the polite *vous* question. *où est la clé* is a fact. = Non, je ne sais pas, mais je connais le concierge. = No, I don’t know, but I know the concierge. = *sais* is for the fact. *connais* is for a person. = je ne sais pas · je connais …
+@model
+Solid = Voici ma petite chambre. Le lit est à côté de la fenêtre, et mon bureau est devant la porte. Sur l’étagère, il y a mes livres. Hier, j’ai rangé ma chambre. Demain, je vais passer l’aspirateur. = Here is my little room. The bed is next to the window, and my desk is in front of the door. On the shelf, there are my books. Yesterday, I tidied my room. Tomorrow, I am going to vacuum.
+@gap
+Je ___ nager, mais je ne connais pas la plage. = sais / connais / savons = *savoir* goes with a skill: *je sais nager*. = *connaître* goes with people and places, not skills. = *savons* is for *nous*, not *je*.
+Tu ___ le concierge ? = connais / sais / connaissons = *le concierge* is a person, so *connaître*: *tu connais*. = *savoir* goes with facts, not people. = *connaissons* is for *nous*, not *tu*.
+Léa ___ où est le grenier. = sait / connaît / sais = *où est le grenier* is a fact, so *savoir*: *sait*. = *connaît* goes with a person or place name, not a question word. = *sais* is for *je*, not *Léa*.
+Hier, le concierge ___ Léa. = a aidé / aide / aidera = *Hier* is over, so helper *a* plus the done form. = *aide* is now. *Hier* needs the past. = *aidera* looks ahead. *Hier* looks back.
+@lie
+Je connais nager. = Je sais nager. = Je connais Malik. = To know how to do something is *savoir*: *je sais nager*. = This one is true French: *savoir* for a skill. = This one is true French: *connaître* for a person.
+Tu sais le quartier de Roy. = Tu connais le quartier de Roy. = Tu sais où est le quartier de Roy. = A place you are familiar with is *connaître*, not *savoir*. = This one is true French: *connaître* for a place. = This one is true French: *savoir* before the question *où est*.
+Hier, le voisin a saluer Gaston. = Hier, le voisin a salué Gaston. = Le voisin salue Gaston chaque matin. = After the helper *a*, French needs the done form *salué*, not the whole verb. = This one is true French: *a salué*. = This one is true French: *salue* is now.
+@check a word for where things are = \b(sur|sous|devant|derriere|entre|a cote|en face|au-dessus)\b = Ma chambre est jolie et grande.
+@check a sentence about yesterday = j.ai \w+ = Je range ma chambre.
+@check a plan with je vais = \bvais \w+ = Je passe l’aspirateur.
+@rubric I said where things are (sur, devant, à côté de …) / I used 2 tenses (now and yesterday or tomorrow) / I wrote at least 36 words
+@aim 36
+@lex
+savoir | verb | to know (a fact, a skill) | Use it for facts and for things you can do: je sais où il est, je sais nager. Say sa-vwar. | sais:know sait:knows savez:you_know savons:we_know savez-vous:do_you_know savoir:to_know | Je sais nager. = I know how to swim. ; Léa sait la réponse. = Léa knows the answer.
+connaître | verb | to know (a person, a place) | Use it for people and places you are familiar with: je connais Malik, je connais le quartier. Say ko-nay-truh. | connais:know connaît:knows connaissons:we_know connaissez:you_know connaître:to_know | Je connais ce quartier. = I know this neighbourhood. ; Tu connais Léa ? = Do you know Léa?
+curieux | adjective | curious, nosy | Someone who wants to know everything. The feminine is curieuse. Say kew-ree-UH. | curieux curieuse | Gaston est très curieux. = Gaston is very curious. ; Une fille curieuse = a curious girl
+mal | adverb | badly | The opposite of bien. Say mal. | mal | Il chante mal. = He sings badly. ; Je connais mal ce quartier. = I know this neighbourhood badly.
+meuble | noun, m | piece of furniture | A bed, a desk or a shelf is a meuble. Say MUH-bluh. | meuble meubles | Le lit est un meuble. = The bed is a piece of furniture. ; Un vieux meuble = an old piece of furniture
+mur | noun, m | wall | The side of a room. Say mur, with the French u: say ee with round lips. | mur murs | Le tableau est sur le mur. = The chart is on the wall. ; Un mur blanc = a white wall
+@add
+aider | aidera:will_help

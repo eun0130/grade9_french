@@ -1,0 +1,6 @@
+@diag
+@title Roy’s letter: your first test
+@intro Inspector Roy has retired, and he wrote you a letter: you are the new inspector, Inspector You! Before your first case he wants a first test, 30 questions on Grade 9, to see what you should review. There is no pass mark, so relax. Gaston, your new assistant, is already sniffing the envelope.
+@end Bonjour, inspecteur ! Ton enquête commence demain. = Hello, inspector! Your investigation starts tomorrow. = *enquête* is feminine, but French says *ton enquête*, because the word starts with a vowel sound. *commence* ends in a silent e.
+@after Gaston nibbles the corner of the envelope, but the letter is safe.
+@next a new student arrives from Montréal, and he acts very strangely.

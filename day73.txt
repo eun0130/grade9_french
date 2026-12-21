@@ -1,0 +1,74 @@
+@title Orders from the inspector
+@intro Roy’s star means a secret job, so you search the whole building. You are the inspector, which means you give the orders: down to the basement, up to the attic, out onto the balcony. Learn five places, then practise giving orders and describing things without their names.
+@end Le grenier est fermé à clé : il faut trouver la clé ! = The attic is locked: we have to find the key! = *fermé à clé* is closed with a key, so locked. *il faut* plus a whole verb means we have to.
+@after Gaston tries to give an order too. It is mostly honking.
+@next who knows whom?
+@pins 344,380 48,150 50,214 340,238 200,36
+@tool Review: giving orders = To give an order, use the *tu*, *nous* or *vous* form with no pronoun in front. With *-er* verbs, the *tu* form drops its s: *monte !* For no, wrap *ne … pas* around it: *ne monte pas !* The *nous* form means let’s: *montons !* The *vous* form is polite, or for several people: *montez !*
+Monte vite au grenier, Gaston ! = Go up to the attic quickly, Gaston! = *monte* has no s, unlike *tu montes*. The name at the end shows who gets the order.
+Descendons vite au sous-sol, mes amis ! = Let’s go down to the basement quickly, my friends! = The *nous* order means let’s. It ends in -ons, and there is no *nous* in front.
+Ouvrez la porte, s’il vous plaît. = Open the door, please. = *ouvrez* is the *vous* order: polite, or for several people. *s’il vous plaît* is please.
+Ne cours pas sur le toit ! = Don’t run on the roof! = *ne … pas* wraps around the order. *cours* keeps its s, because *courir* is not an -er verb.
+Ne fermez pas la porte du garage. = Don’t close the garage door. = The same wrap around the *vous* order. *du garage* is of the garage.
+@word sous-sol | un | m | basement | descendre | to go down | Under the floor | Sous means under and sol means ground, so a sous-sol is the part under the ground floor. Say soo-SOL. | a basement
+Le sous-sol est plus froid que le garage. = The basement is colder than the garage. = *plus froid que* is colder than. *froid* has no e for masculine *sous-sol*.
+Ne descends pas seul au sous-sol ! = Don’t go down to the basement alone! = *descends* keeps its s in an order, because *descendre* is not an -er verb. *seul* has no e for one boy.
+Gaston *descend* au sous-sol avec Malik. = Gaston goes down to the basement with Malik. = *descendre* is to go down. *descend* ends in a silent d.
+Hier, Malik *est descendu* au sous-sol. = Yesterday, Malik went down to the basement. = *descendre* uses *est* here. *Malik* is one boy, so *descendu* has no extra letter.
+@clue Au sous-sol, il y a seulement des boîtes vides. = In the basement, there are only empty boxes. = In the basement, there are only blue boxes. = In the garage, there are only empty boxes. = *seulement des boîtes vides*: nothing useful down there. *vides* has an s for plural *boîtes*. = *vides* is empty. Look at the last word. = *au sous-sol* is the first place. Look at the start.
+@word grenier | un | m | attic | monter | to go up | A grain loft | A grenier was first a place to keep grain, and the word looks like grain. Today it is the attic. Say gruh-NYAY. | an attic
+Le grenier est plus petit que le sous-sol. = The attic is smaller than the basement. = *plus petit que* is smaller than. *petit* has no e for masculine *grenier*.
+Est-ce que le grenier est ouvert ? = Is the attic open? = *ouvert* has no e for masculine *grenier*. *est-ce que* starts the question.
+Léa *monte* au grenier avec une lampe. = Léa goes up to the attic with a lamp. = *monter* is to go up. *monte* ends in a silent e.
+Hier, Sam *est monté* au grenier. = Yesterday, Sam went up to the attic. = *monter* uses *est* here. *Sam* is a boy, so *monté* has no e.
+@clue Le grenier est fermé à clé. = The attic is locked. = The attic is open. = The garage is locked. = *fermé à clé* is locked. This is the big discovery of the day. = *ouvert* is open. Look at the last words. = *grenier* is not *garage*. Look at the first word.
+@word balcon | un | m | balcony | sortir | to go out | Say bal-KOHN | A balcon is a balcony. Say bal-KOHN, with the last part through the nose. | a balcony
+Le balcon est petit, mais très joli. = The balcony is small but very pretty. = *petit* and *joli* have no e, because *balcon* is masculine.
+Est-ce qu’on voit la rue du balcon ? = Can you see the street from the balcony? = *on* means you or people in general, and it takes the *il* form *voit*. *du balcon* is from the balcony.
+Zoé *sort* sur le balcon avec Max. = Zoé goes out onto the balcony with Max. = *sortir* is to go out. *sort* ends in a silent t.
+Hier, nous *sommes sortis* sur le balcon. = Yesterday, we went out onto the balcony. = *sortir* uses *sommes* here. *sortis* has an s for plural *nous*.
+@clue Du balcon, tu vois l’escalier extérieur. = From the balcony, you see the outside staircase. = From the balcony, you see the street. = From the roof, you see the outside staircase. = *l’escalier extérieur*: the staircase is on the outside of the building. = *rue* is street. Look at the last word. = *du balcon* is from the balcony. Look at the first words.
+@word garage | un | m | garage | fermer | to close | Same word, new sound | Garage is the same word as in English, but say ga-RAZH, with the French zh sound and the stress at the end. | a garage
+Le garage est grand, mais très vieux. = The garage is big but very old. = *grand* and *vieux* have no e, because *garage* is masculine.
+Il n’y a pas de voiture dans le garage. = There is no car in the garage. = *pas de voiture*: after *ne … pas*, *une* drops out and *de* appears.
+Gaston *ferme* la porte du garage avec son bec. = Gaston closes the garage door with his beak. = *fermer* is to close. *ferme* ends in a silent e.
+Hier soir, Malik *a fermé* le garage. = Last night, Malik closed the garage. = Helper *a* plus *fermé*. *hier soir* is last night.
+@clue Dans le garage, il y a seulement le vieux vélo de Roy. = In the garage, there is only Roy’s old bike. = In the garage, there is only Roy’s old book. = In the garage, there is only Roy’s old car. = *seulement le vieux vélo*: no map, only a bike. = *livre* is book, and *vélo* is bike. Look at the last noun. = *vélo* is bike. A car is *une voiture*.
+@word toit | un | m | roof | réparer | to repair | One sound | Toit is a roof. It sounds like twah, and the t at the end is silent. | a roof
+Le toit est plus haut que le balcon. = The roof is higher than the balcony. = *plus haut que* is higher than. *haut* has no e for masculine *toit*.
+Ne marche pas sur le toit ! = Don’t walk on the roof! = *marcher* is an -er verb, so the order drops the s: *marche*.
+Sam *répare* le toit de la cabane. = Sam repairs the roof of the shed. = *réparer* is to repair. *répare* ends in a silent e.
+Hier, nous *avons réparé* le toit du garage. = Yesterday, we repaired the garage roof. = *avons* is the *nous* helper. *réparé* ends in é, said ay.
+@clue Sur le toit, il y a seulement de la neige. = On the roof, there is only snow. = On the roof, there is only a nest. = On the balcony, there is only snow. = *seulement de la neige*: only snow. *de la neige* is some snow, with *de la* for feminine *neige*. = *nid* is a nest. Look at the last word. = *sur le toit* is on the roof. Look at the first words.
+@talk
+Qu’est-ce que je fais maintenant, inspecteur ? = What do I do now, Inspector? = *je fais* is the *je* form of *faire*. Malik asks you for an order. = Descends au sous-sol, et cherche une clé ! = Go down to the basement, and look for a key! = *descends* keeps its s, but *cherche* loses it: *chercher* is an -er verb. = descends au … · cherche …
+Excusez-moi, monsieur, est-ce que nous pouvons monter sur le toit ? = Excuse me, sir, can we go up on the roof? = *monsieur* shows a polite question to an adult. *pouvons* is the *nous* form of *pouvoir*. = Non, ne montez pas ! C’est dangereux. = No, don’t go up! It’s dangerous. = *ne montez pas* is the *vous* order with *ne … pas* around it. = ne montez pas · c’est dangereux
+Qu’est-ce que Gaston fait sur le balcon ? = What is Gaston doing on the balcony? = *fait* is the *il* form of *faire*. *sur le balcon* is on the balcony. = Il dort. Ne parle pas fort ! = He is sleeping. Don’t talk loudly! = *ne parle pas* has no s: *parler* is an -er verb. = il dort · ne parle pas …
+On va au garage ? = Shall we go to the garage? = *on va* is a common way to say we are going. The rising voice makes it a question. = Oui, allons au garage ! Ferme la porte, s’il te plaît. = Yes, let’s go to the garage! Close the door, please. = *allons* is the *nous* order. *s’il te plaît* is the *tu* way to say please. = allons au … · ferme …
+@model
+Solid = Descends au sous-sol : il n’y a rien. Ne monte pas sur le toit ! Montons au grenier, mais la porte est fermée à clé. Cherchons la clé ! = Go down to the basement: there is nothing. Don’t go up on the roof! Let’s go up to the attic, but the door is locked. Let’s look for the key!
+@gap
+___ au grenier, Gaston ! = Monte / Montes / Monter = A *tu* order from an -er verb drops its s: *monte*. = *montes* keeps the s, but orders drop it with -er verbs. = *monter* is the whole verb, not an order.
+Ne ___ pas sur le toit, Zoé ! = monte / montes / montons = *ne … pas* wraps around the *tu* order, and an -er verb drops its s: *monte*. = *montes* is a statement. An order drops the s. = *montons* is for *nous*, but you are talking to Zoé.
+___ au sous-sol, mes amis ! = Descendez / Descends / Descendre = *mes amis* is several people, so the *vous* order: *descendez*. = *descends* is the *tu* order, for one friend. = *descendre* is the whole verb, not an order.
+Hier, nous ___ sur le balcon. = sommes sortis / sortons / allons sortir = *Hier* is over, so *sommes* plus the done form. = *sortons* is now. *Hier* needs the past. = *allons sortir* looks ahead. *Hier* looks back.
+@lie
+Tu monte au grenier ! = Monte au grenier ! = Tu montes au grenier. = *tu* with a statement needs *montes*. Without *tu*, the order is *monte*. = This one is true French: an order drops the s. = This one is true French: *tu montes* keeps the s.
+Ne montez au toit pas ! = Ne montez pas sur le toit ! = Ne monte pas sur le toit ! = *ne … pas* wraps around the verb: *ne montez pas*. = This one is true French: *ne … pas* around *montez*. = This one is true French: *ne monte pas* for one friend.
+Hier, nous sommes monté au grenier. = Hier, nous sommes montés au grenier. = Hier, Zoé est montée au grenier. = With *nous* the done form takes an s: *montés*. = This one is true French: *montés* matches *nous*. = This one is true French: *montée* has an e for Zoé.
+@speak Qu’est-ce que tu fais pour aider à la maison ? = Je range ma chambre et je sors la poubelle le lundi. Le vendredi, je passe l’aspirateur. = I tidy my room and I take out the garbage on Mondays. On Fridays, I vacuum. = 30
+@around a garbage can = C’est un truc pour mettre les déchets. Il est dans la cuisine ou dehors. = It is a thing for putting garbage in. It is in the kitchen or outside.
+@lex
+truc | noun, m | thing, gadget | An everyday word for something you cannot name. Say truck, with the French r at the end of your throat. | truc trucs | C’est un truc pour ouvrir. = It is a thing for opening. ; Un drôle de truc = a funny thing
+mettre | verb | to put | To put something somewhere, or to put on clothes. Say metr. | mets:put mis:put mettre:to_put | Je mets le livre sur le lit. = I put the book on the bed. ; Mets la clé ici ! = Put the key here!
+maintenant | adverb | now | Right at this moment. Say mant-nahn, with both parts through the nose. | maintenant | Je range maintenant. = I am tidying now. ; Maintenant, c’est à toi. = Now it is your turn.
+réparer | verb | to repair | To fix something that is broken. Say ray-pa-ray. | répare:repairs réparé:repaired avons_réparé:we_repaired réparer:to_repair | Sam répare le toit. = Sam repairs the roof. ; Nous avons réparé le vélo. = We repaired the bike.
+s’il te plaît | phrase | please (to a friend) | The friend version of s’il vous plaît. Use it with someone you call tu. Say seel tuh play. | s’il_te_plaît | Ferme la porte, s’il te plaît. = Close the door, please. ; Ouvre la fenêtre, s’il te plaît. = Open the window, please.
+@add
+chercher | cherchons:we_look_for
+descendre | descendez:go_down descendons:let’s_go_down descendu:gone_down est_descendu:went_down
+monter | montes:you_go_up montez:go_up montons:let’s_go_up montés:gone_up
+ouvrir | ouvrez:open
+sortir | sortons:we_go_out
+vide | vides:empty
+courir | cours:run

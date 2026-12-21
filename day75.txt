@@ -1,0 +1,17 @@
+@test
+@title Test: the hidden room
+@intro Twenty rounds on everything from Days 6 to 9. Get 16 right and the attic door opens. Then record your answer, rewrite your guide to your room, and finish with a pair talk.
+@prompt Rewrite your guide to your room in about 60 words: say what is in it, where things are, what you did there, and what you are going to do there.
+@end La carte est dans une boîte au grenier, et M. Gagnon savait où était la clé ! = The map is in a box in the attic, and Mr. Gagnon knew where the key was! = *savait* and *était* are the imperfect: he knew all along. *où était la clé* is where the key was.
+@after Gaston finds the map first and tries to eat it. Malik rescues it just in time.
+@next a postcard arrives from Québec. Who sent it?
+@speak Décris ta chambre : où sont les choses ? = Dans ma chambre, il y a un lit, une étagère et un bureau. Le lit est à côté de la fenêtre. Hier, j’ai rangé ma chambre, et demain, je vais passer l’aspirateur. = In my room, there is a bed, a shelf and a desk. The bed is next to the window. Yesterday, I tidied my room, and tomorrow, I am going to vacuum. = 30
+@rubric I said where things are (sur, devant, à côté de …) / I used 2 tenses (now and yesterday or tomorrow) / I kept talking for the whole 30 seconds
+@aim 60
+@pair Malik asks about your home = Où est ta chambre dans la maison ? / Qu’est-ce qu’il y a dans ta chambre ? / Qu’est-ce que tu fais pour aider à la maison ? / Est-ce que tu connais bien tes voisins ? / Qu’est-ce que tu as rangé hier ? / Est-ce que tu sais passer l’aspirateur ?
+@lex
+M. | abbreviation | Mr. | Short for monsieur, written before a family name: M. Gagnon. Say it as muh-SYUH. | M. | M. Gagnon est le concierge. = Mr. Gagnon is the concierge. ; Bonjour, M. Roy ! = Hello, Mr. Roy!
+décrire | verb | to describe | To say what something is like. Say day-kreer. | décris:describe décrire:to_describe | Décris ta chambre ! = Describe your room! ; Je décris mon voisin. = I describe my neighbour.
+chose | noun, f | thing | A thing, when you do not say which one. Say shohz. | chose choses | Une chose importante = an important thing ; Où sont les choses ? = Where are the things?
+@add
+savoir | savait:knew

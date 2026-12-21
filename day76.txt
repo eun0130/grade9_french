@@ -1,0 +1,89 @@
+@title A postcard from Québec
+@intro Inspector Roy is travelling in Québec, and he sends postcards to Mme Tremblay’s hotel in Québec City. You, Malik and Gaston fly there to meet them. Learn five travel words, then see what happens to the first card.
+@end Le voleur ne prend pas les lettres : il veut seulement les cartes postales ! = The thief doesn’t take the letters: he only wants the postcards! = *ne … pas* wraps around *prend*, and *seulement* means only. The letter is still on the table, so he wanted the card.
+@after Gaston stares at the empty table and quietly hides one wing behind his back.
+@next what makes the hotel so noisy at night?
+@pins 190,40 300,140 200,326 300,222 88,230
+@tool Review: The imperfect = The imperfect paints a scene or a habit: how things were, or what used to happen. Take *nous* in the present, drop -ons, and add -ais, -ais, -ait, -ions, -iez, -aient. *nous allons* gives *nous allions*. Only *être* is odd: *j’étais*, *il était*. Watch for *avant*, *toujours*, *chaque été*.
+Le vol était long, et il faisait chaud. = The flight was long, and it was hot. = *était* and *faisait* paint the scene. Neither one is a single event.
+Avant, je prenais toujours le train. = Before, I always used to take the train. = *prenais* comes from *nous prenons*. *avant* and *toujours* point to a habit.
+Chaque été, nous allions à Montréal. = Every summer, we used to go to Montréal. = *allions* comes from *nous allons*. The ending -ions sounds like ee-ohn.
+Vous aviez un petit bagage jaune. = You had a small yellow bag. = *aviez* is for *vous*. It sounds like ah-vyay.
+Gaston dormait pendant que Léa lisait. = Gaston was sleeping while Léa was reading. = Two things going on at once: both verbs take the imperfect.
+@word vol | un | m | flight, theft | voler | to fly, to steal | Flight and theft | Vol means a flight, and it also means a theft. The verb voler can mean to fly or to steal. A picture or a sentence tells you which. Say vol, like doll with a v. | a flight
+Le vol pour Québec était plus long que le vol pour Montréal. = The flight to Québec was longer than the flight to Montréal. = *plus … que* compares the two flights. *était* paints the scene.
+Est-ce que notre vol arrive à midi ? = Does our flight arrive at noon? = *est-ce que* turns the words into a question. *midi* is noon.
+Avant, Gaston *volait* chaque automne vers le sud. = Before, Gaston used to fly south every autumn. = *chaque automne* shows a habit, so *volait*. Here *voler* means to fly, because Gaston is a goose.
+Hier, Gaston *a volé* jusqu’à la fenêtre de l’hôtel. = Yesterday, Gaston flew up to the window of the hotel. = One finished trip: helper *a* plus *volé*. *jusqu’à* means as far as.
+@clue Roy voyage au Québec : il envoie des cartes postales à l’hôtel. = Roy is travelling in Québec: he sends postcards to the hotel. = Roy is travelling in Québec: he sends postcards to the school. = Roy stays at home: he sends postcards to the hotel. = *il envoie des cartes postales* is he sends postcards, and *à l’hôtel* is to the hotel. = *l’école* is the school. Check the last words. = *reste à la maison* means stays at home. Look at the start of the sentence.
+@word escale | une | f | stopover | attendre | to wait | A short stop | An escale is a short stop on a trip, at an airport or a port. Say es-kal. | a stopover
+L’escale à Montréal est plus courte que le vol. = The stopover in Montréal is shorter than the flight. = *courte* has an e, because *escale* is feminine. *plus … que* compares the two.
+Combien de temps dure l’escale ? = How long does the stopover last? = *combien de temps* is how much time. *dure* is *durer*, and its final e is silent.
+Avant, nous *attendions* toujours une heure pendant l’escale. = Before, we always waited an hour during the stopover. = *attendions* comes from *nous attendons*. *avant* and *toujours* make it a habit.
+Hier, Malik *a attendu* son bagage pendant l’escale. = Yesterday, Malik waited for his bag during the stopover. = French says *attendre* with no word for for. The done form *attendu* sounds like ah-tahn-dew.
+@clue La première carte arrive à l’hôtel avant nous. = The first postcard arrives at the hotel before us. = The first postcard arrives at the hotel after us. = The first letter arrives at the hotel before us. = *avant nous* means before us. The card travelled faster than the travellers. = *après* is after. Look at the last word. = *lettre* is a letter. What does the sentence say arrives?
+@word bagage | un | m | bag, piece of luggage | porter | to carry | Cousin of baggage | English baggage is a cousin of bagage. In French a bagage is one bag, so you can say un bagage and deux bagages. Say ba-gazh, with the zh of measure. | a bag
+Mon bagage est plus lourd que ton bagage. = My bag is heavier than your bag. = *lourd* has no e, because *bagage* is masculine. The d at the end is silent.
+Il n’y a pas de bagage sous mon siège. = There’s no bag under my seat. = After *pas*, *un bagage* turns into *de bagage*. *sous* means under.
+Avant, Roy *portait* toujours un petit bagage jaune. = Before, Roy always used to carry a small yellow bag. = *toujours* shows a habit, so *portait*. The ending sounds like eh.
+Hier, Malik *a porté* le bagage de Gaston. = Yesterday, Malik carried Gaston’s bag. = One finished act: *a porté*. *de Gaston* is French for Gaston’s.
+@clue Sur la carte, il y a une photo d’un grand château. = On the card, there’s a photo of a big castle. = On the card, there’s a photo of a big bridge. = On the table, there’s a photo of a big castle. = *une photo d’un grand château* is a photo of a big castle. Roy likes old buildings. = *pont* is a bridge. Look at the last words. = *table* is the table. Where is the photo in the sentence?
+@word hublot | un | m | porthole, plane window | regarder | to look | A round window | A hublot is the small round window of a plane or a ship. Say ew-bloh: the h is silent, and the first sound is the French u. | a plane window
+Le hublot est petit et rond. = The window is small and round. = *petit* and *rond* have no e, because *hublot* is masculine. Their last letters are silent.
+Pourquoi est-ce que le hublot est froid ? = Why is the window cold? = *pourquoi* opens the question. *froid* has no e for masculine *hublot*, and its d is silent.
+Quand j’étais petit, je *regardais* toujours par le hublot. = When I was little, I always used to look out of the window. = *quand j’étais petit* sets a habit, so *regardais*. *par* means through.
+Hier, Gaston *a regardé* les nuages par le hublot. = Yesterday, Gaston looked at the clouds through the window. = One afternoon, one finished look: *a regardé*. *nuages* is clouds.
+@clue Ce soir, la carte n’est plus sur la table, mais la lettre est encore là. = Tonight, the card is no longer on the table, but the letter is still there. = Tonight, the card is still on the table, but the letter is no longer there. = Tonight, the letter is no longer on the table, but the card is still there. = *n’est plus* is no longer, and *encore* is still. The card went away; the letter stayed. = Check *plus* and *encore*. Which one is still there? = Check the two nouns. Which one is gone?
+@word ceinture | une | f | seatbelt, belt | attacher | to fasten | A belt on a plane | A ceinture is a belt. On a plane or in a car it is the seatbelt that keeps you safe. Say san-tewr, with san through the nose and the French u. | a seatbelt
+La ceinture de Gaston est plus petite que ma ceinture. = Gaston’s seatbelt is smaller than mine. = *petite* has an e, because *ceinture* is feminine. *ma* goes with it too.
+Ta ceinture n’est pas attachée ! = Your seatbelt isn’t fastened! = *attachée* gets an e, like an adjective. It agrees with feminine *ceinture*.
+Avant, Gaston n’*attachait* jamais sa ceinture. = Before, Gaston never used to fasten his seatbelt. = *ne … jamais* wraps around *attachait*. The imperfect fits a habit.
+Hier, Malik *a attaché* sa ceinture très vite. = Yesterday, Malik fastened his seatbelt very fast. = *sa* goes with feminine *ceinture*, even though Malik is a boy. *a attaché* is one finished act.
+@clue Mme Tremblay dit : la carte était sur la table à six heures. = Mme Tremblay says: the card was on the table at six o’clock. = Mme Tremblay says: the card was on the table at eight o’clock. = Mme Tremblay says: the letter was on the table at six o’clock. = *était* paints the scene: at six, the card was still there. = *huit* is eight. Check the hour. = *lettre* is a letter. What does she say was on the table?
+@talk
+Comment était ton vol pour Québec ? = How was your flight to Québec? = *était* is the imperfect of *être*, good for describing how something was. = Il était long, mais j’ai regardé par le hublot. = It was long, but I looked out of the window. = *il était* describes, *j’ai regardé* is one finished act. = il était … · j’ai regardé …
+Qu’est-ce que tu faisais pendant l’escale ? = What were you doing during the stopover? = *faisais* is the imperfect of *faire*, for something going on. = Je lisais et j’attendais mon bagage. = I was reading and waiting for my bag. = Both verbs describe what was going on, so both are imperfect. = je lisais … · j’attendais …
+@model
+Solid = Hier, nous avons pris l’avion pour Québec. Le vol était long, mais Malik regardait par le hublot. Pendant l’escale, j’attendais mon bagage. Gaston n’attachait jamais sa ceinture ! = Yesterday, we took the plane to Québec. The flight was long, but Malik was looking out of the window. During the stopover, I was waiting for my bag. Gaston never fastened his seatbelt!
+@gap
+Avant, Roy ___ toujours un petit bagage. = portait / porte / portera = *avant* and *toujours* paint a habit, so the imperfect *portait*. = *porte* is for now. *Avant* looks back. = *portera* is for later. *Avant* looks back.
+Quand j’étais petit, nous ___ chaque été à Montréal. = allions / allons / sommes allés = *quand j’étais petit* sets a habit, so *allions*. = *allons* is for now. The sentence looks back. = *sommes allés* is one finished trip, but *chaque été* is a habit.
+Hier soir, Malik ___ le bagage de Gaston jusqu’à l’hôtel. = a porté / portera / porte = *Hier soir* is over and it was one act: *a porté*. = *portera* is for later. *Hier soir* is over. = *porte* is for now. *Hier soir* is over.
+Il n’y a pas ___ vol ce soir. = de / un / du = After *pas*, *un vol* turns into *de vol*. = *un* is the usual word, but not after *pas*. = *du* means some, and a flight can be counted.
+@lie
+Quand j’étais petit, je regardait par le hublot. = Quand j’étais petit, je regardais par le hublot. = Avant, Gaston volait vers le sud. = With *je*, the imperfect ends in -ais, not -ait. = This one is true French: *je regardais*. = This one is true French: *volait* goes with *Gaston*.
+Le hublot est petite et rond. = Le hublot est petit et rond. = La ceinture est petite et rouge. = *hublot* is masculine, so the adjective has no e: *petit*. = This one is true French: *petit* goes with *hublot*. = This one is true French: *petite* goes with *ceinture*.
+Il n’y a pas un vol ce soir. = Il n’y a pas de vol ce soir. = Il y a un vol ce soir. = After *pas*, *un vol* turns into *de vol*. = This one is true French: *pas de vol*. = This one is true French: *un vol* without *pas*.
+@read listen = The flight to Québec
+Hier, nous avons pris l’avion pour Québec. = Yesterday, we took the plane to Québec.
+Le vol était long, et il y avait une escale à Montréal. = The flight was long, and there was a stopover in Montréal.
+Malik avait le siège près du hublot. = Malik had the seat by the window.
+Il regardait les nuages et il parlait de Roy. = He was looking at the clouds and talking about Roy.
+Gaston dormait sous mon siège. = Gaston was sleeping under my seat.
+Quand nous sommes arrivés à l’hôtel, Mme Tremblay nous attendait. = When we arrived at the hotel, Mme Tremblay was waiting for us.
+Elle avait une carte postale de Roy pour nous. = She had a postcard from Roy for us.
+C’était une belle photo, avec un grand château. = It was a beautiful photo, with a big castle.
+@rq Where was the stopover? = In Montréal = In Québec = In Vancouver = *une escale à Montréal* says it: the flight stopped in Montréal. = Québec is where the flight ends. Look for the word *escale*. = The text names no such city. Read the second line again.
+@rq Who had the seat next to the window? = Malik = Gaston = Mme Tremblay = *Malik avait le siège près du hublot*. = Gaston slept under a seat. Listen for *hublot*. = Mme Tremblay waits at the hotel. She is not on the plane.
+@rq What did Mme Tremblay have for them at the hotel? = A postcard from Roy = A letter from Roy = A bag for Gaston = *Elle avait une carte postale de Roy pour nous.* = A letter is a *lettre*. Listen for the second word of the phrase. = Nobody talks about a bag at the hotel. Listen to the last lines.
+@sound Liaison = The last letter of a French word is often silent. Before a word that starts with a vowel sound, it can wake up and link. The s of *nous* sounds like z in *nous avons*, and the n of *un* is heard in *un avion*. This link is called liaison.
+Nous avons un avion. = We have a plane.
+Vous êtes en avance. = You are early.
+Ils attendent un autre vol. = They are waiting for another flight.
+@lex
+attacher | verb | to fasten, to attach | You fasten a seatbelt or a necklace, and you tie up a dog. Say a-ta-shay. | attache:fasten,_fastens attachait:used_to_fasten attaché:fastened attachée:fastened attacher:to_fasten | Il attache sa ceinture. = He fastens his seatbelt. ; Elle a attaché le chien. = She tied up the dog.
+jusqu’à | preposition | as far as, up to, until | It becomes jusqu’au before le. Say zhews-ka. | jusqu’à | Il va jusqu’à la gare. = He goes as far as the station. ; Roy dort jusqu’à midi. = Roy sleeps until noon.
+sud | noun, m | south | The opposite of nord. Say sewd, with the French u and a clear d. | sud | Les oies vont vers le sud. = The geese go south. ; Il fait chaud dans le sud. = It’s hot in the south.
+vers | preposition | toward, around | Used for a direction (vers le sud) and for a time (vers midi). Say vair. | vers | Gaston vole vers le sud. = Gaston flies south. ; Roy arrive vers midi. = Roy arrives around noon.
+carte postale | noun, f | postcard | A card with a photo on one side, sent by mail. Postale has an e, because carte is feminine. Say kart pos-tal. | carte_postale cartes_postales | Une carte postale de Roy = a postcard from Roy ; Il envoie deux cartes postales. = He sends two postcards.
+Malik | name | Malik | A boy’s name. Say mah-leek. | Malik | Malik est mon ami. = Malik is my friend. ; Malik regarde par le hublot. = Malik looks out of the window.
+Mme Tremblay | name | Mrs Tremblay | Mme is short for madame, a woman’s title. Mme Tremblay owns the hotel in Québec City. Say mah-dam trahn-blay. | Mme_Tremblay | Mme Tremblay a une carte. = Mrs Tremblay has a card. ; Où est Mme Tremblay ? = Where is Mrs Tremblay?
+Québec | name | Québec | Both a big province and its capital city, on the Saint-Laurent river. Say kay-bek. | Québec | Nous allons à Québec. = We are going to Québec City. ; Roy voyage au Québec. = Roy is travelling in Québec.
+@add
+aller | allés:gone
+avoir | aviez:had
+attendre | attendions:were_waiting attendait:was_waiting attendais:was_waiting attendent:wait
+faire | faisais:were_doing
+lire | lisais:was_reading
+parler | parlait:was_talking
+regarder | regardais:used_to_look

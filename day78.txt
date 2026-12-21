@@ -1,0 +1,87 @@
+@title Around the world
+@intro Roy’s postcards come from all over the world, and another one is missing. Learn six words about maps and places, then see how French says in or to a place: à, en, au or aux.
+@end Roy envoie des cartes de partout, mais le voleur reste dans l’hôtel ! = Roy sends cards from everywhere, but the thief stays in the hotel! = *de partout* means from everywhere. *reste* is *rester*, and its final e is silent.
+@after Gaston studies the big map very seriously, but he holds it upside down.
+@next where did Gaston go all day?
+@pins 230,390 345,48 250,70 340,196 66,396 60,148
+@tool à, en, au, aux = To say in or to a place, French picks a small word. Cities take *à*: *à Québec*. Feminine places, and names that start with a vowel, take *en*: *en France*, *en Ontario*. Masculine places take *au*: *au Canada*. Plural places take *aux*: *aux États-Unis*. A few places break the rules, like *au Mexique*.
+Nous sommes à Québec ce soir. = We’re in Québec City tonight. = Cities take *à*. *ce soir* means tonight.
+Léa habite toujours en Colombie-Britannique. = Léa still lives in British Columbia. = *Colombie-Britannique* is feminine, so it takes *en*. *habiter* needs no word for in.
+Roy voyage au Canada et au Québec. = Roy is travelling in Canada and in Québec. = *Canada* and *Québec* are masculine, so both take *au*.
+Sam va aux États-Unis en avion. = Sam is going to the United States by plane. = *aux* goes with plural names. In *aux États-Unis*, the x sounds like z.
+Malik va au Mexique, mais Sam va à Terre-Neuve. = Malik is going to Mexico, but Sam is going to Newfoundland. = *Mexique* ends in e but is masculine, so *au*. Islands often take *à*, like *à l’Île-du-Prince-Édouard*.
+@word frontière | une | f | border | passer | to cross, to pass | A line between countries | A frontière is the border between two countries. Say frohn-tyair, with the first part through the nose. | a border
+La frontière entre le Canada et les États-Unis est très longue. = The border between Canada and the United States is very long. = *entre* means between. *longue* has an e, because *frontière* is feminine.
+Gaston n’a pas de passeport pour passer la frontière. = Gaston doesn’t have a passport to cross the border. = *pas de passeport*: *un* drops out after *pas*. *pour* plus a whole verb means to.
+Chaque été, nous *passions* la frontière en voiture. = Every summer, we used to cross the border by car. = *chaque été* shows a habit, so *passions*. It comes from *nous passons*.
+Hier, Roy *a passé* la frontière à midi. = Yesterday, Roy crossed the border at noon. = One finished crossing: helper *a* plus *passé*. *à midi* is at noon.
+@clue Les cartes de Roy viennent de beaucoup de pays. = Roy’s cards come from many countries. = Roy’s cards come from only one country. = Roy’s letters come from many countries. = *beaucoup de pays* is many countries. *viennent* is the *ils* form of *venir*. = *un seul pays* is only one country. Look at the end. = *lettres* are letters. What does the sentence say comes from many countries?
+@word continent | un | m | continent | découvrir | to discover | Same word as English | Continent is the same word as in English. Say kohn-tee-nahn, with the first and last parts through the nose. | a continent
+Un continent est plus grand qu’un pays. = A continent is bigger than a country. = *plus … que* becomes *qu’* before a vowel sound: *qu’un pays*.
+Combien de continents est-ce qu’il y a ? = How many continents are there? = *combien de* means how many. *est-ce qu’il y a* turns *il y a* into a question.
+Quand j’étais petit, je *découvrais* les continents sur une carte. = When I was little, I used to discover the continents on a map. = *quand j’étais petit* sets a habit, so *découvrais*. With *je*, the ending sounds like eh.
+Hier, Zoé *a découvert* tous les continents sur la carte. = Yesterday, Zoé discovered all the continents on the map. = One finished moment: *a découvert*. The done form *découvert* has no e, and its t is silent.
+@clue Le voleur prend seulement les cartes avec de belles photos. = The thief takes only the cards with beautiful photos. = The thief takes only the cards with long messages. = The thief takes only the letters with beautiful photos. = *seulement* is only, and *belles photos* is beautiful photos: he likes pictures. = *longs messages* would be long messages. Look at the end of the sentence. = *les lettres* are the letters, and he never takes those. Look at the noun after *seulement*.
+@word drapeau | un | m | flag | dessiner | to draw | From drap, cloth | A drapeau is a flag. It comes from drap, a piece of cloth. Say dra-poh. | a flag | drapeaux
+Le drapeau du Canada est rouge et blanc. = The flag of Canada is red and white. = *du Canada* is of Canada. *blanc* has no e, because *drapeau* is masculine.
+Il n’y a pas de drapeau devant l’hôtel. = There’s no flag in front of the hotel. = *pas de drapeau*: *un* drops out. *devant* means in front of.
+Chaque lundi, Zoé *dessinait* un nouveau drapeau. = Every Monday, Zoé used to draw a new flag. = *chaque lundi* shows a habit, so *dessinait*. *nouveau* has no e, because *drapeau* is masculine.
+Hier, Sam *a dessiné* le drapeau de la Colombie-Britannique. = Yesterday, Sam drew the flag of British Columbia. = One finished drawing: *a dessiné*. *de la* is of the, before a feminine place.
+@clue Une carte avec un drapeau n’est plus sur la table. = A card with a flag is no longer on the table. = A card with a flag is still on the table. = A letter with a flag is no longer on the table. = *n’est plus* is no longer: this card has gone too. = *encore* would be still. Look at the sandwich around *est*. = *lettre* is a letter. Look at the first noun.
+@word capitale | une | f | capital city | visiter | to visit | The main city | A capitale is the main city of a country or a province. It is not the money word capital. Say ka-pee-tal. | a capital city
+Ottawa est la capitale du Canada. = Ottawa is the capital of Canada. = *la capitale* is feminine. *du Canada* is of Canada.
+Est-ce que Québec est la capitale du Québec ? = Is Québec City the capital of Québec? = Yes: Québec City is the capital of the province of Québec. *est-ce que* turns the words into a question.
+Chaque année, Roy *visitait* une nouvelle capitale. = Every year, Roy used to visit a new capital. = *chaque année* shows a habit, so *visitait*. *nouvelle* has an e, because *capitale* is feminine.
+Hier, nous *avons visité* la capitale du Québec. = Yesterday, we visited the capital of Québec. = One finished visit: *avons visité*. *du Québec* is of Québec.
+@clue La dernière carte vient de Québec, la capitale du Québec. = The last card comes from Québec City, the capital of Québec. = The last card comes from Ottawa, the capital of Canada. = The first card comes from Québec City, the capital of Québec. = *vient de* is comes from. This card is from the city where you are now. = *Ottawa* is a different city. Check the name after *de*. = *première* is first. Look at the second word.
+@word océan | un | m | ocean | traverser | to cross | A very big sea | An océan is a very big sea. Say oh-say-ahn, with the last sound through the nose. | an ocean
+L’océan est plus grand que le lac. = The ocean is bigger than the lake. = *grand* has no e, because *océan* is masculine. *l’* hides *le* before a vowel sound.
+Il n’y a pas d’océan en Alberta. = There’s no ocean in Alberta. = *pas d’océan* drops *un*. *en Alberta*: a name that starts with a vowel takes *en*.
+Avant, les voyageurs *traversaient* l’océan en bateau. = Before, travellers used to cross the ocean by boat. = *avant* shows a habit, so *traversaient*. The letters -ent at the end are silent.
+Hier, l’avion de Roy *a traversé* l’océan. = Yesterday, Roy’s plane crossed the ocean. = One finished crossing: *a traversé*. The last é sounds like ay.
+@clue Le voleur ne quitte pas l’hôtel : les cartes sont encore là. = The thief doesn’t leave the hotel: the cards are still there. = The thief leaves the hotel: the cards are still there. = The thief doesn’t leave the hotel: the letters are still there. = *ne … pas* wraps around *quitte*: he stays. *encore là* is still there. = Look for the sandwich around *quitte*. Is it there? = *lettres* are letters. Look at the second noun.
+@word falaise | une | f | cliff | grimper | to climb | A wall of rock | A falaise is a high wall of rock, often next to the sea. Say fa-lez, with the last part like the e of bed. | a cliff
+La falaise est plus haute que l’hôtel. = The cliff is taller than the hotel. = *haute* has an e, because *falaise* is feminine. The h is silent.
+Gaston n’aime pas la falaise : il a peur ! = Gaston doesn’t like the cliff: he’s afraid! = *ne … pas* wraps around *aime*. *avoir peur* means to be afraid.
+Chaque été, Roy *grimpait* sur une falaise. = Every summer, Roy used to climb a cliff. = *chaque été* shows a habit, so *grimpait*. French says *sur*, on, for a cliff.
+Hier, Malik *a grimpé* sur la falaise avec Gaston. = Yesterday, Malik climbed the cliff with Gaston. = One finished climb: *a grimpé*. *avec* means with.
+@clue La carte avec la falaise n’est plus à l’hôtel. = The card with the cliff is no longer at the hotel. = The card with the cliff is still at the hotel. = The card with the ocean is no longer at the hotel. = *n’est plus* is no longer. The cliff card is gone too. = *encore* would be still. Look at the sandwich around *est*. = *océan* is the ocean. Look at the noun after *avec*.
+@talk
+Où est-ce que vous habitez, madame ? = Where do you live, ma’am? = *vous* is the polite word for one adult you don’t know well. = J’habite à Vancouver, en Colombie-Britannique. = I live in Vancouver, in British Columbia. = *à* goes with the city, *en* with the feminine province. = j’habite à … · en …
+Tu voyages souvent au Canada ? = Do you often travel in Canada? = With friends, *tu* works. The voice going up makes it a question. = Oui, je vais souvent en Alberta et au Manitoba. = Yes, I often go to Alberta and Manitoba. = *en Alberta* starts with a vowel. *au Manitoba* is masculine. = en … · au …
+Qui va aux États-Unis cet été ? = Who is going to the United States this summer? = *cet* goes with masculine *été*, which starts with a vowel sound. = Sam va aux États-Unis, et Léa va en France. = Sam is going to the United States, and Léa is going to France. = *aux* is plural, and *France* is feminine, so *en*. = aux … · en …
+Est-ce que vous allez au Mexique ? = Are you going to Mexico? = *vous allez* is the polite form for one adult. = Non, je ne vais pas au Mexique, mais je vais à Terre-Neuve. = No, I’m not going to Mexico, but I’m going to Newfoundland. = *au Mexique* despite the e, and *à Terre-Neuve* because it is an island. = je ne vais pas au … · à …
+@model
+Solid = Hier, Roy a passé la frontière et il a visité la capitale du Canada. Avant, il habitait en France, mais maintenant il habite à Vancouver. Un jour, nous allons voyager aux États-Unis ensemble ! = Yesterday, Roy crossed the border and visited the capital of Canada. Before, he lived in France, but now he lives in Vancouver. One day, we are going to travel to the United States together!
+@gap
+Léa habite ___ Colombie-Britannique. = en / au / à = *Colombie-Britannique* is feminine, so *en*. = *au* goes with masculine places. This one is feminine. = *à* goes with cities. This is a province.
+Roy voyage ___ Canada. = au / en / aux = *Canada* is masculine, so *au*. = *en* goes with feminine places or vowels. *Canada* starts with a consonant. = *aux* is for plural places. *Canada* is one place.
+Sam va ___ États-Unis. = aux / au / en = *États-Unis* is plural, so *aux*. = *au* is singular masculine. Here the name is plural. = *en* goes with feminine places. This name is plural.
+Chaque été, Roy ___ sur une falaise. = grimpait / grimpe / grimpera = *chaque été* shows a habit in the past, so *grimpait*. = *grimpe* is for now. The sentence looks back. = *grimpera* is for later. The sentence looks back.
+@lie
+Je vais à Canada. = Je vais au Canada. = Je vais à Québec. = *Canada* is masculine, so it takes *au*, not *à*. = This one is true French: *au Canada*. = This one is true French: *à* goes with a city.
+Zoé habite au Colombie-Britannique. = Zoé habite en Colombie-Britannique. = Mon cousin habite en Alberta. = *Colombie-Britannique* is feminine, so it takes *en*. = This one is true French: *en Colombie-Britannique*. = This one is true French: *en* goes with *Alberta*.
+Sam va au États-Unis. = Sam va aux États-Unis. = Léa va en France. = *États-Unis* is plural, so it takes *aux*. = This one is true French: *aux États-Unis*. = This one is true French: *en France*.
+@speak Où est-ce que tu habites, et où est-ce que tu voudrais voyager ? = J’habite à Vancouver, en Colombie-Britannique. Je voudrais voyager en France, au Mexique et aux États-Unis. = I live in Vancouver, in British Columbia. I would like to travel to France, Mexico and the United States. = 30
+@around a flag = C’est un truc rouge et blanc qui montre un pays. = It’s a thing, red and white, that shows a country.
+@lex
+Canada | name | Canada | Masculine in French, so it takes au: au Canada. Say ka-na-da. | Canada | Roy habite au Canada. = Roy lives in Canada. ; Le drapeau du Canada est rouge et blanc. = The flag of Canada is red and white.
+France | name | France | Feminine, so it takes en: en France. Say frahns, with the first part through the nose. | France | Léa va en France. = Léa is going to France. ; Ils vont en France en avion. = They are going to France by plane.
+Colombie-Britannique | name | British Columbia | Feminine, so it takes en: en Colombie-Britannique. Say ko-lohm-bee bree-ta-neek, with lohm through the nose. | Colombie-Britannique | Nous habitons en Colombie-Britannique. = We live in British Columbia. ; Vancouver est en Colombie-Britannique. = Vancouver is in British Columbia.
+Ontario | name | Ontario | It starts with a vowel, so it takes en: en Ontario. Say ohn-ta-ree-oh, with ohn through the nose. | Ontario | Ottawa est en Ontario. = Ottawa is in Ontario. ; Léa voyage en Ontario. = Léa is travelling in Ontario.
+Alberta | name | Alberta | It starts with a vowel, so it takes en: en Alberta. Say al-bair-ta. | Alberta | Je vais en Alberta. = I’m going to Alberta. ; Sam habite en Alberta. = Sam lives in Alberta.
+Manitoba | name | Manitoba | Masculine, so it takes au: au Manitoba. Say ma-nee-to-ba. | Manitoba | Mon ami habite au Manitoba. = My friend lives in Manitoba. ; Il fait froid au Manitoba. = It’s cold in Manitoba.
+États-Unis | name | United States | Plural, so it takes aux: aux États-Unis. Say ay-ta zew-nee. | États-Unis | Ils habitent aux États-Unis. = They live in the United States. ; Le Canada est près des États-Unis. = Canada is near the United States.
+Mexique | name | Mexico | It ends in e but is masculine: au Mexique. Say mek-seek. | Mexique | Malik va au Mexique. = Malik is going to Mexico. ; Il fait chaud au Mexique. = It’s hot in Mexico.
+Terre-Neuve | name | Newfoundland | An island, so it takes à: à Terre-Neuve. Say tair-nuhv. | Terre-Neuve | Sam va à Terre-Neuve. = Sam is going to Newfoundland. ; Roy voyage à Terre-Neuve. = Roy is travelling in Newfoundland.
+Île-du-Prince-Édouard | name | Prince Edward Island | An island, so it takes à l’: à l’Île-du-Prince-Édouard. Say eel dew prans ay-doo-ar, with prans through the nose. | Île-du-Prince-Édouard | Nous allons à l’Île-du-Prince-Édouard. = We are going to Prince Edward Island. ; Roy aime l’Île-du-Prince-Édouard. = Roy likes Prince Edward Island.
+Vancouver | name | Vancouver | A city, so it takes à: à Vancouver. Say van-koo-vair. | Vancouver | J’habite à Vancouver. = I live in Vancouver. ; Vancouver est près de l’océan. = Vancouver is near the ocean.
+Ottawa | name | Ottawa | The capital of Canada. A city, so it takes à: à Ottawa. Say o-ta-wa. | Ottawa | Roy est à Ottawa. = Roy is in Ottawa. ; Ottawa est la capitale du Canada. = Ottawa is the capital of Canada.
+aux | preposition | to the, in the (plural) | It is à plus les. Before a vowel sound the x sounds like z: aux États-Unis. Say oh. | aux | Elle donne le pain aux oies. = She gives the bread to the geese. ; Sam va aux États-Unis. = Sam is going to the United States.
+maintenant | adverb | now | Say mint-nahn, with both parts through the nose. | maintenant | Maintenant, nous allons à Québec. = Now, we are going to Québec City. ; Il est maintenant midi. = It’s now noon.
+truc | noun, m | thing, gadget | A friendly word for something whose name you don’t know or don’t remember. Say trewk, with the French u. | truc trucs | C’est un truc rouge. = It’s a red thing. ; Un truc pour ouvrir la boîte = a gadget to open the box
+@add
+habiter | habitez:live habitent:live habitons:live
+découvrir | découvrais:used_to_discover
+passer | passions:used_to_cross passons:cross
+grimper | grimpera:will_climb

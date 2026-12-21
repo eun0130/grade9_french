@@ -1,0 +1,77 @@
+@title Fear and courage
+@intro Night falls after the storm. By flashlight, you read the old notebook with Malik and Gaston. Someone wrote about fear, courage and a very special collection. Learn five words, then tell your own story out loud.
+@prompt Say out loud what you were afraid of when you were small, and one day when you found your courage.
+@end Le carnet parle d’un cauchemar, de courage et d’une médaille ! = The notebook talks about a nightmare, courage and a medal! = *parler de* is to talk about. *de* becomes *d’* before *un* and *une*.
+@after Gaston reads the nightmare page aloud, and then checks under the bed for monsters.
+@next whose rings and portraits are these? Time to clean everything up.
+@pins 88,46 322,50 320,196 90,262 200,296
+@tool Signal words and fear = Some little words tell you which past to use. *d’habitude* means usually, so use the imperfect. *tout à coup* means suddenly, and *un jour* means one day: use the passé composé. Fear changes meaning too: *j’avais peur* is I was afraid (a state), and *j’ai eu peur* is I got scared (a moment).
+D’habitude, j’avais peur du tonnerre. = Usually, I was afraid of thunder. = *d’habitude* signals a habit, so imperfect: *avais*. *peur du tonnerre* is afraid of thunder.
+Tout à coup, le tonnerre a grondé, et j’ai eu peur. = Suddenly, the thunder rumbled, and I got scared. = *tout à coup* signals a sudden event. *j’ai eu peur* is the moment of fear.
+Un jour, Zoé a eu peur d’un cauchemar. = One day, Zoé got scared by a nightmare. = *un jour* points to one moment: *a eu peur*. *d’un* is of a.
+Avant, Max avait peur du noir. = Before, Max was afraid of the dark. = *avait peur* is a state that lasted. *avant* looks back at how things were.
+Un soir, Gaston a eu peur de son ombre. = One evening, Gaston got scared of his shadow. = *un soir* is one moment, so *a eu peur*. *ombre* is shadow.
+@word cauchemar | un | m | nightmare | faire | to make, to have | Say kosh-mar | A cauchemar is a very bad dream. French says faire un cauchemar, to make a nightmare. Say kosh-mar, with the r at the end. | a nightmare
+Ce cauchemar est plus long que l’orage. = This nightmare is longer than the storm. = *ce* goes with masculine *cauchemar*. *plus long que* is longer than.
+Est-ce que tu fais souvent des cauchemars ? = Do you often have nightmares? = *faire un cauchemar* is to have a nightmare. *souvent* sits after the verb.
+D’habitude, Zoé *faisait* un cauchemar après l’orage. = Usually, Zoé had a nightmare after the storm. = *d’habitude* signals the imperfect: *faisait*. *après l’orage* is after the storm.
+Cette nuit, Zoé *a fait* un cauchemar : elle a crié. = Last night, Zoé had a nightmare: she shouted. = *cette nuit* is one night, so passé composé: *a fait*. *crié* is the done form of *crier*.
+@clue Dans le carnet, un enfant parle de ses cauchemars. = In the notebook, a child talks about his nightmares. = In the notebook, a child talks about his friends. = In the notebook, a child talks about his games. = *ses cauchemars* means his nightmares. The notebook is about fear. = *amis* are friends. What does the child write about? = *jeux* are games. What does the child write about?
+@word courage | le | m | courage | trouver | to find | Courage, same as English | Courage is the same word as in English, but French says it a bit differently. Say koo-razh, with the zh like the s in treasure. | -
+Zoé a beaucoup de courage pour une petite fille. = Zoé has a lot of courage for a little girl. = *beaucoup de courage*: *de* stays the same after *beaucoup*. *petite* has an e for *fille*.
+Gaston n’a pas de courage dans le noir. = Gaston has no courage in the dark. = *pas de courage*: no article after *pas*. *dans le noir* is in the dark.
+Dans le noir, Zoé *trouvait* du courage avec Max. = In the dark, Zoé used to find courage with Max. = *trouvait* shows a habit. *du courage* is some courage, with *du* for masculine *courage*.
+Un jour, Zoé *a trouvé* le courage de parler. = One day, Zoé found the courage to speak. = *un jour* signals one moment: *a trouvé*. *de parler* is to speak.
+@clue Un jour, l’enfant a trouvé le courage de sortir dans l’orage. = One day, the child found the courage to go out in the storm. = One day, the child lost the courage to go out in the storm. = One day, the child found the courage to stay in during the storm. = *a trouvé le courage* shows the moment he was brave. *sortir* is to go out. = *perdre* is to lose. What did he find? = *sortir* is to go out, not to stay in.
+@word timbre | un | m | stamp | coller | to stick | A stamp, not a timber | A timbre is a postage stamp. Don’t think of timber: it is a little square for a letter. Say tam-bruh, with the first part through your nose. | a stamp
+Ce timbre est petit, mais il est très vieux. = This stamp is small, but it is very old. = *vieux* has no e for masculine *timbre*. *mais* means but.
+Est-ce qu’il y a un timbre sur la lettre ? = Is there a stamp on the letter? = *est-ce qu’il y a* asks if it exists. *sur la lettre* is on the letter.
+D’habitude, Sam *collait* un timbre sur chaque lettre. = Usually, Sam stuck a stamp on every letter. = *d’habitude* and *chaque* show a habit, so imperfect: *collait*.
+Hier, Léa *a collé* un timbre sur la lettre. = Yesterday, Léa stuck a stamp on the letter. = *hier* is one moment: *a collé*. The done form ends in -é and sounds like ay.
+@clue Dans le carnet, il y a un vieux timbre du Canada. = In the notebook, there is an old stamp from Canada. = In the notebook, there is a new stamp from Canada. = In the notebook, there is an old stamp from France. = *vieux timbre du Canada* says old, and from Canada. = *nouveau* is new. What does *vieux* say? = *du Canada* is from Canada. Which country does the stamp come from?
+@word collection | une | f | collection | commencer | to start | Collection, same as English | A collection is a group of things you keep. In French it is feminine: une collection. Say ko-lek-syohn, with the last part through your nose. | a collection
+La collection est grande et très belle. = The collection is big and very beautiful. = *grande* and *belle* have an e, because *collection* is feminine.
+Est-ce que tu as une collection de billes ? = Do you have a collection of marbles? = *une collection de billes*: French uses *de* for of. *as* is the *tu* form of *avoir*.
+Chaque année, Léa *commençait* une nouvelle collection. = Every year, Léa used to start a new collection. = *chaque année* shows a habit, so imperfect: *commençait*. The ç keeps the c soft before a.
+Un jour, Sam *a commencé* une collection de timbres. = One day, Sam started a collection of stamps. = *un jour* signals a moment: *a commencé*. *commencé* sounds like ko-mahn-say.
+@clue L’enfant avait une collection de timbres et de billes. = The child had a collection of stamps and marbles. = The child had a collection of stamps and cards. = Malik has a collection of stamps and marbles. = *avait* describes what the child owned: stamps and marbles. *de timbres et de billes* is of stamps and of marbles. = *billes* are marbles, not cards. What was in the collection? = The sentence says *l’enfant*, not Malik.
+@word lampe de poche | une | f | flashlight | allumer | to turn on, to light | Lamp for a pocket | A lampe de poche is a flashlight: literally a lamp of the pocket. Say lahmp duh posh. | a flashlight | lampes de poche
+Ma lampe de poche est jaune et très petite. = My flashlight is yellow and very small. = *lampe de poche* is feminine, because *lampe* is. *jaune* ends in e and *petite* has an e.
+Il n’y a pas de lampe de poche dans le sac. = There’s no flashlight in the bag. = *pas de lampe de poche*: no article after *pas*. *dans le sac* is in the bag.
+D’habitude, j’*allumais* ma lampe de poche dans le noir. = Usually, I turned on my flashlight in the dark. = *d’habitude* signals a habit: *allumais*. The ending of *j’allumais* sounds like eh.
+Tout à coup, Malik *a allumé* la lampe de poche. = Suddenly, Malik turned on the flashlight. = *tout à coup* signals one sudden event: *a allumé*.
+@clue La nuit, l’enfant lisait avec une lampe de poche. = At night, the child read with a flashlight. = At night, the child read with a candle. = In the daytime, the child read with a flashlight. = *lisait avec une lampe de poche* shows the child read secretly at night. *la nuit* is at night. = *bougie* is a candle. What did he read with? = *le jour* is in the day. When did he read?
+@talk
+Madame, est-ce que vous aviez peur du noir quand vous étiez petite ? = Madam, were you afraid of the dark when you were little? = *vous* is the polite word for one adult. *aviez* and *étiez* are imperfect for *vous*. = Oui, d’habitude, j’avais peur, mais un jour, j’ai trouvé du courage. = Yes, usually I was afraid, but one day, I found courage. = *d’habitude* and *un jour* are today’s signal words. = d’habitude … · un jour …
+Qu’est-ce que tu faisais quand tu avais un cauchemar ? = What did you do when you had a nightmare? = *tu faisais* asks about a habit, so imperfect. = D’habitude, j’allumais ma lampe de poche. = Usually, I turned on my flashlight. = *j’allumais* is *allumer* with the ending for *je*. = d’habitude, j’allumais …
+Qu’est-ce que Zoé a fait hier soir ? = What did Zoé do last night? = *a fait* is one finished event: *hier soir*. = Tout à coup, elle a eu peur, et elle a allumé la lampe de poche. = Suddenly she got scared, and she turned on the flashlight. = *tout à coup* signals the passé composé. *a eu peur* is a moment. = tout à coup … · elle a eu peur …
+Est-ce que tu as une collection ? = Do you have a collection? = *as* is the *tu* form of *avoir*. = Oui, un jour, j’ai commencé une collection de timbres. = Yes, one day, I started a collection of stamps. = *un jour* signals a moment, so *j’ai commencé*. = un jour, j’ai commencé …
+@model
+Solid = D’habitude, j’avais peur du noir, alors j’allumais ma lampe de poche. Un jour, j’ai fait un cauchemar. Tout à coup, j’ai trouvé du courage, et j’ai ouvert la porte. Demain, je vais montrer ma collection de timbres à Malik. = Usually, I was afraid of the dark, so I turned on my flashlight. One day, I had a nightmare. Suddenly, I found courage, and I opened the door. Tomorrow, I am going to show my stamp collection to Malik.
+@gap
+D’habitude, j’___ peur du noir. = avais / ai eu / aurai = *d’habitude* signals a habit: imperfect *avais*. = *ai eu* is one moment, but *d’habitude* means usually. = *aurai* is the future. The sentence is past.
+Tout à coup, Zoé ___ peur. = a eu / avait / aura = *tout à coup* signals a sudden moment: *a eu peur*. = *avait* is a state that lasts. *tout à coup* is sudden. = *aura* is the future.
+Un jour, Sam ___ une collection de timbres. = a commencé / commençait / commence = *un jour* signals one moment: *a commencé*. = *commençait* is a habit, but *un jour* is one day. = *commence* is now. *un jour* here is in the past.
+Dans le noir, Zoé ___ du courage avec Max. = trouvait / a trouvé / trouvera = *trouvait* is a habit: she found it every time. = *a trouvé* is one moment, but the sentence shows a habit. = *trouvera* is for later.
+@lie
+D’habitude, j’ai eu peur du noir. = D’habitude, j’avais peur du noir. = Un jour, j’ai eu peur du noir. = *d’habitude* needs the imperfect: *avais peur*, not *ai eu peur*. = This one is true French: *d’habitude* with *avais*. = This one is true French: *un jour* with *ai eu peur*.
+Tout à coup, Max avait peur du tonnerre. = Tout à coup, Max a eu peur du tonnerre. = Avant, Max avait peur du tonnerre. = *tout à coup* is sudden, so use *a eu peur*, not *avait*. = This one is true French: *tout à coup* with *a eu peur*. = This one is true French: *avant* with *avait peur*.
+Zoé a une lampe de poche petit. = Zoé a une petite lampe de poche. = Zoé a une lampe de poche jaune. = *lampe* is feminine, so *petite* with an e, before *lampe*. = This one is true French: *petite* before the noun. = This one is true French: *jaune* after the noun.
+@speak Est-ce que tu avais peur quand tu étais petit ? = Oui, d’habitude, j’avais peur du noir, alors j’allumais ma lampe de poche. Un jour, j’ai fait un cauchemar, et j’ai eu très peur. Tout à coup, mon père est arrivé. Maintenant, j’ai du courage, mais je garde ma lampe de poche. = Yes, usually I was afraid of the dark, so I turned on my flashlight. One day, I had a nightmare, and I got very scared. Suddenly, my father arrived. Now I have courage, but I keep my flashlight. = 45
+@around a stamp = C’est un petit truc pour une lettre. Ça ressemble à un petit papier avec une image. = It’s a little thing for a letter. It looks like a small piece of paper with a picture.
+@lex
+tout à coup | phrase | suddenly | A signal word for one sudden event: use the passé composé after it. Say too ta koo. | tout_à_coup | Tout à coup, Max a couru. = Suddenly, Max ran. ; Tout à coup, il pleut. = Suddenly, it is raining.
+d’habitude | phrase | usually | A signal word for a habit: use the imperfect after it. Say da-bee-tewd. | d’habitude | D’habitude, il dormait bien. = Usually, he slept well. ; D’habitude, Max dormait ici. = Usually, Max slept here.
+Canada | proper noun | Canada | Our country. Say kah-nah-dah, with the stress at the end. | Canada | Nous allons au Canada. = We are going to Canada. ; Un timbre du Canada = a stamp from Canada
+ressembler | verb | to look like | Always with à: ça ressemble à means it looks like. Say ruh-sahn-blay, with the ahn sounds through your nose. | ressemble:look_like,_looks_like ressembler:to_look_like | Ça ressemble à un chat. = It looks like a cat. ; Ce timbre ressemble à une image. = This stamp looks like a picture.
+truc | noun, m | thing, gadget | A friendly word for something whose name you don’t know: c’est un truc pour … Say truk. | truc trucs | C’est un truc pour écrire. = It’s a thing for writing. ; Ce truc est lourd. = This thing is heavy.
+papier | noun, m | paper | Say pa-pyay. | papier papiers | Un petit papier = a small piece of paper ; Le papier est blanc. = The paper is white.
+image | noun, f | picture, image | Same word as English. Say ee-mazh. | image images | Il y a une image sur le timbre. = There is a picture on the stamp. ; Cette image est belle. = This picture is beautiful.
+ombre | noun, f | shadow | Say ohm-bruh, with the first part through your nose. | ombre ombres | L’ombre est grande. = The shadow is big. ; Gaston a peur de son ombre. = Gaston is afraid of his shadow.
+maintenant | adverb | now | Say mahnt-nahn, with both ahn sounds through your nose. | maintenant | Maintenant, j’ai du courage. = Now I have courage. ; Il dort maintenant. = He is sleeping now.
+@add
+avoir | aviez:had
+être | étiez:were
+allumer | allumais:used_to_turn_on
+coller | collait:used_to_stick
+jeu | jeux:games

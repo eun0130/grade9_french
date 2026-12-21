@@ -1,0 +1,14 @@
+@test
+@title Test: the memory box
+@intro Twenty rounds on everything from Days 16 to 19. Get 16 right and the old box will tell you whose it is. Then record your voice and rewrite your memory-box text.
+@prompt Write about your own memory box: what it looked like, what you used to do with it, one thing that happened, and what you will keep.
+@end La boîte est à Roy : sur la photo, il est petit, avec un cerf-volant et une médaille ! = The box is Roy’s: in the photo, he is little, with a kite and a medal! = *est à Roy* says who owns it. *il est petit* here means he is a child, and the photo was in the box all along.
+@after At the very bottom of the box, one last paper: a letter from Roy. “Thank you for finding my box, Inspector!”
+@next a film night is coming to school, and there is a mystery on the screen.
+@speak Qu’est-ce qu’il y avait dans ta boîte de souvenirs ? = Quand j’étais petit, j’avais une boîte dans ma propre chambre. Il y avait un cerf-volant, des billes et un vieux toutou. D’habitude, je regardais ma boîte le soir. Un jour, j’ai trouvé une photo ancienne de ma grand-mère dans la boîte. Maintenant, je garde cette boîte. = When I was little, I had a box in my own room. There was a kite, marbles and an old teddy bear. Usually, I looked at my box in the evening. One day, I found an old photo of my grandmother in the box. Now, I keep this box. = 45
+@rubric I used the imperfect for the scene and the passé composé for one event / I used a signal word (d’habitude, tout à coup, un jour) / I put propre, ancien or cher in the right place
+@aim 80
+@pair You and a partner show each other your memory boxes. Ask in turn, then answer the two surprise questions. = Qu’est-ce qu’il y avait dans ta boîte ? / Est-ce que tu avais un toutou quand tu étais petit ? / Qu’est-ce que tu faisais d’habitude avec ta boîte ? / Est-ce que tu avais peur du noir ? / Qu’est-ce que tu as trouvé un jour dans une vieille boîte ? / Quel est ton plus cher souvenir ?
+@lex
+@add
+aimer | aimais:used_to_like

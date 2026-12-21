@@ -1,0 +1,15 @@
+@test
+@title Test: who is Malik?
+@intro Twenty rounds on everything from Days 2 to 4. Get 16 right and the mystery of Malik and the missing lock is solved. Then speak for 30 seconds and write your introduction again, longer.
+@prompt Rewrite your introduction in about 60 words: add your family or a friend, what you did yesterday and what you will do tomorrow.
+@end Malik n’est pas un suspect : c’est le neveu de Roy, et Gaston a avalé le cadenas ! = Malik isn’t a suspect: he’s Roy’s nephew, and Gaston swallowed the lock! = *le neveu de Roy* is Roy’s nephew: French has no ’s. *a avalé* is helper *a* plus *avalé*, so *avoir* once more.
+@after Gaston hiccups, and something goes clink.
+@next Roy writes that he hid an old map in his building. Where could it be?
+@speak Comment tu t’appelles, et qu’est-ce que tu aimes ? = Je m’appelle Alex et j’ai quinze ans. J’habite à Vancouver, j’adore le soccer, mais je déteste les maths. Hier, j’ai mangé un casse-croûte. = My name is Alex and I am fifteen. I live in Vancouver, I love soccer, but I hate math. Yesterday, I ate a snack. = 30
+@rubric I said my name and my age / I said one thing I like and one thing I don’t / I used hier or demain
+@aim 60
+@lex
+neveu | noun, m | nephew | The son of your brother or sister. Say nuh-vuh. | neveu neveux | Malik est le neveu de Roy. = Malik is Roy’s nephew. ; Mon neveu a six ans. = My nephew is six.
+suspect | noun, m | suspect | Same word as English, but the c and t are silent at the end. Say sews-peh. | suspect suspects | Il n’y a pas de suspect. = There is no suspect. ; Le suspect est grand. = The suspect is tall.
+avaler | verb | to swallow | To send food down your throat. Say a-va-lay. | avalé:swallowed avaler:to_swallow | Gaston a avalé le pain. = Gaston swallowed the bread. ; Il va avaler ça. = He is going to swallow that.
+@add

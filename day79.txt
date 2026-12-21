@@ -1,0 +1,55 @@
+@title Gaston went there
+@intro Gaston spends the whole day on a trip, and another postcard disappears at the hotel. Learn three trip words and the tiny word y, then write your own trip review.
+@prompt Write a short review of a trip: where you went (use à, en or au), what it was like, what you did, and use y once to say there.
+@end Gaston n’y était pas : le voleur est quelqu’un d’autre ! = Gaston wasn’t there: the thief is someone else! = *y* stands for *à l’hôtel*. *quelqu’un d’autre* is someone else.
+@after Gaston comes back from the hike with a wet beak and a perfect alibi.
+@next who is the postcard thief?
+@pins 80,128 340,150 300,360
+@tool y = *y* means there. It replaces *à* or *en* plus a place, and it goes right before the verb: *Léa y va*. In the passé composé it goes before the helper: *il y est allé*. For no, wrap *ne … pas* around both: *je n’y vais pas*. Do not mix it up with *il y a*.
+Léa va à Québec, et Sam y va aussi. = Léa is going to Québec City, and Sam is going there too. = *y* stands for *à Québec*. It sits right before *va*.
+Oui, j’y vais demain avec Malik. = Yes, I’m going there tomorrow with Malik. = *j’* and *y* run together, like zhee. *y* stands for the place we just talked about.
+Gaston y est allé hier. = Gaston went there yesterday. = In the passé composé, *y* goes before the helper *est*. *allé* has no e for Gaston.
+Nous n’y allons pas aujourd’hui. = We’re not going there today. = *ne … pas* wraps around *y* and the verb: *n’y allons pas*.
+Max aime le parc : il y court chaque jour. = Max likes the park: he runs there every day. = *y* stands for *au parc*. It comes right before *court*.
+@word grotte | une | f | cave | explorer | to explore | A cave in the rock | A grotte is a cave: a big hole in the rock. Say grot, with the o of hot. | a cave
+La grotte est plus froide que la chambre. = The cave is colder than the room. = *froide* has an e, because *grotte* is feminine. *plus … que* compares the two.
+Gaston va à la grotte, mais je n’y vais pas. = Gaston is going to the cave, but I’m not going there. = *n’y vais pas*: *y* stands for *à la grotte* and sits before *vais*.
+Chaque été, Roy *explorait* une petite grotte avec Malik. = Every summer, Roy used to explore a small cave with Malik. = *chaque été* shows a habit, so *explorait*. *petite* has an e for feminine *grotte*.
+Hier, Gaston *a exploré* la grotte avec nous. = Yesterday, Gaston explored the cave with us. = One finished visit: *a exploré*. The last é sounds like ay.
+@clue Gaston est allé à la grotte avec nous : il y est resté deux heures. = Gaston went to the cave with us: he stayed there two hours. = Gaston went to the cave with us: he stayed there ten hours. = Gaston went to the waterfall with us: he stayed there two hours. = *il y est resté* is he stayed there: *y* is the cave. *deux heures* is two hours. = *dix* is ten. Look at the number. = *la chute* is the waterfall. Look at the place after *à*.
+@word chute | une | f | waterfall, fall | admirer | to admire | Waterfall in Canadian French | In Canadian French, une chute is a waterfall. It also means a fall, like a fall on the ice. Say shewt, with the French u. | a waterfall
+La chute est belle, mais l’eau est très froide. = The waterfall is beautiful, but the water is very cold. = *belle* has an e, because *chute* is feminine. *l’eau* is feminine too, so *froide*.
+Il n’y a pas de pont près de la chute. = There’s no bridge near the waterfall. = *pas de pont*: *un* drops out. *près de* means near.
+Chaque été, Léa *admirait* la chute avec sa famille. = Every summer, Léa used to admire the waterfall with her family. = *chaque été* shows a habit, so *admirait*. *sa* goes with feminine *famille*.
+Hier, nous *avons admiré* la chute pendant une heure. = Yesterday, we admired the waterfall for an hour. = One finished moment: *avons admiré*. *pendant une heure* means for an hour.
+@clue Pendant ce temps, une autre carte n’est plus à l’hôtel. = Meanwhile, another card is no longer at the hotel. = Meanwhile, another card is still at the hotel. = Meanwhile, another letter is no longer at the hotel. = *pendant ce temps* is meanwhile. *n’est plus* is no longer: another card has vanished. = *encore* would be still. Look at the sandwich around *est*. = *lettre* is a letter. Look at the noun after *autre*.
+@word randonnée | une | f | hike | commencer | to start | A long walk outdoors | A randonnée is a long walk in nature. Faire une randonnée means to go for a hike. Say rahn-doh-nay, with rahn through the nose. | a hike
+La randonnée est plus longue que la visite de la grotte. = The hike is longer than the visit to the cave. = *longue* has an e, because *randonnée* is feminine. *de la grotte* is of the cave.
+Il n’y a pas de randonnée demain. = There’s no hike tomorrow. = *une randonnée* shrinks to *de randonnée* after *pas*. *demain* is tomorrow.
+Chaque samedi, la randonnée *commençait* à huit heures. = Every Saturday, the hike used to start at eight o’clock. = *chaque samedi* shows a habit, so *commençait*. The ç keeps the c soft before a.
+Hier, la randonnée *a commencé* sous la pluie. = Yesterday, the hike started in the rain. = One finished start: *a commencé*. *sous la pluie* means in the rain.
+@clue Pendant la randonnée, nous sommes tous partis, mais quelqu’un est resté à l’hôtel. = During the hike, we all left, but someone stayed at the hotel. = During the hike, we all left, but someone stayed at home. = During the hike, we all stayed at the hotel. = *nous sommes tous partis* is we all left. *quelqu’un est resté* is someone stayed. = *à la maison* would be at home. Look at the end. = *tous restés* would mean everyone stayed. Look at the first verb.
+@talk
+Tu vas à la chute demain ? = Are you going to the waterfall tomorrow? = *à la chute* is the place that *y* will stand for in the answer. = Oui, j’y vais avec Malik et Gaston. = Yes, I’m going there with Malik and Gaston. = *y* replaces *à la chute* and sits right before *vais*. = oui, j’y vais …
+Est-ce que Gaston est allé à la grotte ? = Did Gaston go to the cave? = *est allé* has no e, because Gaston is a he. = Oui, il y est allé hier, mais je n’y suis pas allé. = Yes, he went there yesterday, but I didn’t go there. = *y* goes before the helper *est* or *suis*. A girl would say *allée*. = il y est allé · je n’y suis pas allé
+@model
+Solid = Hier, nous sommes allés à la chute avec Malik. Il y avait beaucoup de monde, mais la randonnée était belle. Nous avons admiré la chute, et nous y sommes restés une heure. Je voudrais y aller encore une fois en été. = Yesterday, we went to the waterfall with Malik. There were a lot of people, but the hike was beautiful. We admired the waterfall, and we stayed there for an hour. I would like to go there again in summer.
+@gap
+Tu vas à la grotte ? Oui, j’___ vais demain. = y / la / le = *y* means there and replaces *à la grotte*. = *la* would mean her or it. Here we need there. = *le* would mean him or it. Here we need there.
+Gaston ___ est allé hier. = y / à / la = *y* goes right before the helper *est*. = *à* needs a place after it. Here the place is already known. = *la* would stand for a person or a thing, not a place.
+Chaque samedi, la randonnée ___ à huit heures. = commençait / commence / a commencé = *chaque samedi* is a habit, so *commençait*. = *commence* is for now. The sentence looks back. = *a commencé* is one event. *chaque samedi* is a habit.
+Il n’y a pas ___ randonnée demain. = de / une / la = After *pas*, *une randonnée* turns into *de randonnée*. = *une* is the usual word, but not after *pas*. = *la* points at one hike. *pas* turns the article into *de*.
+@lie
+Gaston est allé y. = Gaston y est allé. = Je n’y vais pas. = *y* goes before the verb or the helper, not after it. = This one is true French: *y est allé*. = This one is true French: *n’y vais pas*.
+La chute est beau. = La chute est belle. = La grotte est froide. = *chute* is feminine, so *beau* becomes *belle*. = This one is true French: *belle* goes with *chute*. = This one is true French: *froide* goes with *grotte*.
+Il n’y a pas une randonnée demain. = Il n’y a pas de randonnée demain. = Il y a une randonnée demain. = After *pas*, *une randonnée* turns into *de randonnée*. = This one is true French: *pas de randonnée*. = This one is true French: *il y a une randonnée*, with no *pas*.
+@aim 36
+@check uses y (there) before a verb = \by (suis|es|est|sommes|etes|sont|vais|vas|va|allons|allez|vont|etais|etions|avons|ai|restons|reste|aller)\b = Hier, je suis allé à la grotte avec Gaston.
+@check uses the passé composé (helper + done form) = \b(suis|sommes|es|est|ai|as|avons|avez|ont|a) \w+(e|es|i|is|u|us|it|ert)\b = Je vais à la chute demain avec Malik.
+@check uses the imperfect (était, avait …) = \b(etais|etait|etions|etaient|avais|avait|avaient|faisait|faisais)\b = Hier, nous sommes allés à la chute.
+@rubric I used y once to say there / I used both the imperfect and the passé composé / I said where I went with à, en or au
+@lex
+y | pronoun | there | It replaces à, en or au plus a place, and it sits before the verb. Do not mix it up with il y a. Say ee. | y | J’y vais demain. = I’m going there tomorrow. ; Nous y sommes restés. = We stayed there.
+@add
+@lex
+explorer | verb | to explore | To go and look at a new place. Same idea as English. Say ex-plo-ray. | explore:explores explorait:used_to_explore exploré:explored explorer:to_explore | Roy explore la grotte. = Roy explores the cave. ; Nous avons exploré la ville. = We explored the city.

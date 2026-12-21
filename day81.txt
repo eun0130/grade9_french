@@ -1,0 +1,86 @@
+@title The old box
+@intro Back home, you, Malik and Gaston find an old box in a dusty corner. Marbles, a teddy bear, a notebook, a kite: whose box is it? Learn five words and start your inspector’s list.
+@prompt Write about the old box: what it looked like, what was inside, and what happened when you opened it.
+@end La boîte n’est pas à Malik ! = The box isn’t Malik’s! = *être à* tells who owns something: *n’est pas à Malik* is not Malik’s. *ne … pas* wraps around *est*.
+@after Gaston sneezes so hard that three marbles roll across the floor.
+@next what interrupts the search? Dark clouds are coming.
+@pins 180,196 278,412 344,288 64,318 322,60
+@tool Review: Background and event = Two past tenses work as a team. The imperfect paints the background: how things were, what was going on, a habit. The passé composé tells one finished event: the thing that happened. *Il y avait de la poussière* sets the scene, and *Malik a ouvert la boîte* moves the story forward.
+Il y avait de la poussière, et la boîte était vieille. = There was dust, and the box was old. = Imperfect: the background. *était* and *il y avait* describe, and nothing happens yet.
+Malik a ouvert la boîte. = Malik opened the box. = Passé composé: one finished event. Helper *a* plus *ouvert*.
+Il faisait beau, et Zoé a trouvé un toutou. = It was nice out, and Zoé found a teddy bear. = The weather is the background: *faisait*. Finding is the event: *a trouvé*.
+Chaque été, Sam jouait avec des billes. = Every summer, Sam used to play with marbles. = *chaque été* shows a habit, so imperfect: *jouait*. Not one single event.
+Hier, Léa a trouvé un carnet. = Yesterday, Léa found a notebook. = *hier* points to one finished moment, so passé composé: *a trouvé*.
+@word poussière | la | f | dust | souffler | to blow | A push of air | Poussière is dust, and you almost always say la poussière. Say poo-syair. Picture a big push of air that lifts the dust. | -
+La poussière est grise sur la vieille boîte. = The dust is grey on the old box. = *grise* has an e for feminine *poussière*, and *vieille* has an e for *boîte*. Both words are feminine.
+Il n’y a pas de poussière dans la cuisine. = There’s no dust in the kitchen. = After *pas*, *de la poussière* shrinks to *de poussière*. *cuisine* is the kitchen.
+Malik *soufflait* sur la boîte, et la poussière volait partout. = Malik was blowing on the box, and dust was flying everywhere. = Imperfect: two things going on at once, a scene. *soufflait* ends with the eh sound.
+Gaston *a soufflé* sur la boîte : quelle poussière ! = Gaston blew on the box: what dust! = Passé composé: one puff, finished. *quelle* is feminine because *poussière* is.
+@clue La boîte est très vieille : il y a beaucoup de poussière. = The box is very old: there is a lot of dust. = The box is brand new: there is a lot of dust. = The box is very old: there is no dust. = *très vieille* and *beaucoup de poussière* both say the box stayed untouched for years. = *très vieille* is very old. Is it new? = *beaucoup de* means a lot of. Does the sentence say there is none?
+@word bille | une | f | marble | rouler | to roll | Say beey | Bille sounds like bee-y: the double l makes a y sound. Picture a bee pushing a tiny marble along the floor. | a marble
+Cette bille bleue est plus petite qu’un ballon. = This blue marble is smaller than a ball. = *plus petite que* becomes *qu’* before *un*. *petite* has an e for feminine *bille*.
+Est-ce qu’il y a une bille sous la table ? = Is there a marble under the table? = *est-ce qu’il y a* asks if something exists. *sous* means under.
+Dans la boîte, les billes *roulaient* et faisaient du bruit. = In the box, the marbles were rolling and making noise. = Imperfect for a scene in progress. *roulaient* and *faisaient* both end in -aient, and the ending sounds like eh.
+Une bille *a roulé* sous la table. = A marble rolled under the table. = One event: *a roulé*. It sounds like roo-lay.
+@clue Il y a des billes dans la boîte : un enfant jouait avec elles. = There are marbles in the box: a child used to play with them. = There are marbles in the box: a cat used to play with them. = There are no marbles in the box: a child used to play with them. = *des billes* are marbles, and a child played with them. *jouait* is a habit in the past. = *chat* is a cat. Who plays with marbles? = *il y a des* means there are some. Look again at the start.
+@word toutou | un | m | teddy bear, stuffed toy | serrer | to hold tight | Too-too, a soft friend | In Canada a toutou is a stuffed toy, often a teddy bear. Say too-too, like a little train. Picture a soft toy that goes too-too. | a teddy bear
+Le toutou est brun et très vieux. = The teddy bear is brown and very old. = *vieux* has no e for masculine *toutou*. The feminine would be *vieille*.
+Est-ce que ce toutou est à toi ? = Is this teddy bear yours? = *est à toi* says who owns it. *ce* goes with masculine *toutou*.
+Chaque soir, Zoé *serrait* son toutou dans ses bras. = Every evening, Zoé used to hold her teddy bear in her arms. = *chaque soir* is a habit, so imperfect. *bras* ends in a silent s.
+Malik *a serré* le vieux toutou dans ses bras. = Malik hugged the old teddy bear. = One moment: *a serré*. *vieux* sits before *toutou*, and you will see why on Day 19.
+@clue Le toutou est très vieux : ce n’est pas le toutou de Zoé. = The teddy bear is very old: it isn’t Zoé’s teddy bear. = The teddy bear is very old: it is Zoé’s teddy bear. = The teddy bear is very small: it isn’t Zoé’s teddy bear. = *ce n’est pas le toutou de Zoé* rules her out. The owner is not the child next door. = *ce n’est pas* is it isn’t. Look at the sandwich. = *très vieux* says very old. What is the adjective?
+@word carnet | un | m | notebook | ouvrir | to open | A silent t | Carnet is a small notebook for notes and drawings. Say kar-neh, and leave the t silent. | a notebook
+Le carnet est vieux, mais il est encore joli. = The notebook is old, but it is still pretty. = *joli* has no e for masculine *carnet*. *encore* here means still.
+Il n’y a pas de nom sur le carnet. = There’s no name on the notebook. = *pas de nom*: *un nom* turns into *de nom*. *sur le carnet* is on the notebook.
+Chaque matin, Léa *ouvrait* son carnet et lisait la page. = Every morning, Léa used to open her notebook and read the page. = A daily habit: *ouvrait* and *lisait*. Both end with the eh sound.
+Gaston *a ouvert* le carnet avec son bec. = Gaston opened the notebook with his beak. = *ouvert* is the done form of *ouvrir*, and helper *a* comes before it.
+@clue Dans le carnet, il y a un dessin, mais il n’y a pas de nom. = In the notebook, there is a drawing, but there is no name. = In the notebook, there is a name, but there is no drawing. = In the notebook, there is a drawing and a name. = *mais il n’y a pas de nom* says there is no name. The owner stays a secret. = *mais* means but: the two halves are opposites. = *il n’y a pas de nom* says there is no name. Check again.
+@word cerf-volant | un | m | kite | voler | to fly | A flying deer | Cerf-volant is literally a flying deer: a cerf is a stag, and volant means flying. Say sair-vo-lahn, with the last part through your nose. | a kite | cerfs-volants
+Le cerf-volant est rouge et plus grand que le toutou. = The kite is red and bigger than the teddy bear. = *grand* has no e for masculine *cerf-volant*. The plural is *cerfs-volants*, with an s on both parts.
+Il n’y a pas de vent, alors pas de cerf-volant. = There’s no wind, so no kite. = *pas de vent*: no article after *pas*. *alors* means so.
+Chaque printemps, un cerf-volant *volait* dans le ciel du parc. = Every spring, a kite used to fly in the sky above the park. = A habit, so imperfect. *voler* can also mean to steal, but here it means to fly.
+Le vent a soufflé, et le cerf-volant *a volé* vers l’arbre. = The wind blew, and the kite flew toward the tree. = One event: *a volé*. *vers* means toward.
+@clue Malik regarde le cerf-volant : ce n’est pas sa boîte. = Malik looks at the kite: it isn’t his box. = Malik looks at the kite: it is his box. = Malik looks at the kite: it isn’t his kite. = *sa boîte* is his box, because *boîte* is feminine. Malik says it isn’t his. = *ce n’est pas* is it isn’t. What does Malik say? = *sa boîte* is his box. Is it the kite he talks about?
+@talk
+Qu’est-ce que tu as trouvé dans la boîte ? = What did you find in the box? = *as trouvé* is passé composé: finding is one event. = J’ai trouvé des billes, un toutou, un carnet et un cerf-volant. = I found marbles, a teddy bear, a notebook and a kite. = After *j’ai*, the done form is *trouvé*. *des* means some. = j’ai trouvé … · un toutou …
+Comment était la boîte ? = What was the box like? = *était* describes how things were, so imperfect. = Elle était vieille, et il y avait de la poussière. = It was old, and there was dust. = *vieille* has an e for feminine *boîte*. *il y avait* is the background. = elle était … · il y avait …
+@model
+Solid = Il y avait de la poussière sur la vieille boîte. Malik a soufflé, puis il a ouvert la boîte. Dans la boîte, il y avait des billes, un toutou, un carnet et un cerf-volant. Demain, nous allons chercher le nom. = There was dust on the old box. Malik blew, then he opened the box. In the box, there were marbles, a teddy bear, a notebook and a kite. Tomorrow, we are going to look for the name.
+@gap
+La boîte ___ vieille, et il y avait de la poussière. = était / a été / sera = *était* is imperfect: it describes how the box was. = *a été* is for a finished event, not for a description. = *sera* looks ahead. The sentence is about the past.
+Hier, Malik ___ le carnet. = a ouvert / ouvre / ouvrir = *hier* is over, so helper *a* plus the done form *ouvert*. = *ouvre* is now, but *hier* is yesterday. = *ouvrir* is the whole verb: it cannot follow *Malik* alone.
+Le soleil ___, et Gaston a trouvé une bille. = brillait / brille / brillera = *brillait* sets the background, and *a trouvé* is the event. = *brille* is now, but *a trouvé* is past. = *brillera* is for later. The sentence is in the past.
+Dans la boîte, les billes ___ et faisaient du bruit. = roulaient / rouleront / roule = *roulaient* matches *faisaient*: two actions in progress. = *rouleront* is the future, but *faisaient* is past. = *roule* has one s too few for *les billes*, and it is present.
+@lie
+La boîte a été vieille, avec de la poussière partout. = La boîte était vieille, avec de la poussière partout. = Malik a ouvert la boîte hier. = A description needs the imperfect: *était*, not *a été*. = This one is true French: *était vieille* describes the box. = This one is true French: *a ouvert* with *hier*.
+Le cerf-volant est rouge et petite. = Le cerf-volant est rouge et petit. = La bille est rouge et petite. = *petit* has no e, because *cerf-volant* is masculine. = This one is true French: *petit* agrees with *cerf-volant*. = This one is true French: *petite* agrees with *bille*.
+Il n’y avait pas des billes dans la boîte. = Il n’y avait pas de billes dans la boîte. = Il y avait des billes dans la boîte. = After *ne … pas*, *des billes* turns into *de billes*. = This one is true French: *pas de billes*. = This one is true French: there are *des billes*, with no *pas*.
+@read listen = The old box
+Samedi, j’étais à la maison avec Malik et Gaston. = On Saturday, I was at home with Malik and Gaston.
+Il pleuvait, alors nous cherchions un jeu. = It was raining, so we were looking for a game.
+Dans un coin sombre, Gaston a trouvé une vieille boîte. = In a dark corner, Gaston found an old box.
+Il y avait beaucoup de poussière sur la boîte, et Gaston a toussé. = There was a lot of dust on the box, and Gaston coughed.
+Malik a soufflé sur la poussière, puis il a ouvert la boîte. = Malik blew on the dust, then he opened the box.
+Dans la boîte, il y avait des billes, un toutou, un carnet et un cerf-volant. = In the box, there were marbles, a teddy bear, a notebook and a kite.
+Le carnet n’avait pas de nom. Malik a dit : ce n’est pas ma boîte. = The notebook had no name. Malik said: it isn’t my box.
+À qui est cette boîte ? Gaston ne sait pas, mais nous allons chercher. = Whose box is it? Gaston doesn’t know, but we are going to look.
+@rq Where did Gaston find the box? = In a dark corner = In the garden = Under a bed = He says *Dans un coin sombre*: a dark corner. = *jardin* is not in the text. Listen to the third sentence. = *lit* is not in the text. Listen to the third sentence.
+@rq What did Malik do before he opened the box? = He blew on the dust = He knocked on the lid = He washed the box = *Malik a soufflé sur la poussière, puis il a ouvert la boîte*: he blew first, then opened. = No one knocks in the story. Listen for the verb before *puis*. = No one washes the box. Listen for the verb before *puis*.
+@rq What did the notebook not have? = A name = Pages = A cover = *Le carnet n’avait pas de nom*: no name. = The text never talks about pages. Listen for *pas de*. = The text never talks about a cover. Listen for *pas de*.
+@sound é and è = French has two kinds of e with an accent. *é* sounds like ay in day, but short and steady, with no glide at the end. *è* and *ê* sound like eh in bed. In Québec the imperfect ending *-ais* is eh, and the done form ending *-é* is ay.
+Léa a préféré l’été. = Léa preferred the summer.
+Ma mère est très fière. = My mother is very proud.
+Zoé a été à la fête de Léa. = Zoé was at Léa’s party.
+@lex
+rouler | verb | to roll | A ball, a marble or a car can roll. Say roo-lay. | roule:roll,_rolls roulaient:were_rolling rouleront:will_roll roulé:rolled rouler:to_roll | La bille roule. = The marble rolls. ; Elle a roulé sous la table. = It rolled under the table.
+serrer | verb | to hold tight, to squeeze | In Canada you hold a toutou tight in a hug: serrer dans ses bras. Say seh-ray. | serre:hold_tight,_holds_tight serrait:used_to_hold_tight serré:held_tight serrer:to_hold_tight | Zoé serre son toutou. = Zoé holds her teddy bear tight. ; Il a serré sa main. = He squeezed her hand.
+pleuvoir | verb | to rain | It only has an il form: il pleut, il pleuvait. Say pluh-vwar. | pleuvait:was_raining pleuvoir:to_rain | Il pleuvait hier. = It was raining yesterday. ; Il pleuvait sur la ville. = It was raining over the city.
+tousser | verb | to cough | Say too-say. Dust makes a goose cough. | tousse:coughs toussé:coughed tousser:to_cough | Gaston tousse. = Gaston coughs. ; Il a beaucoup toussé. = He coughed a lot.
+sombre | adjective | dark | Said of a place with little light. The same form for masculine and feminine. Say sohm-bruh, with the first part through your nose. | sombre sombres | Un coin sombre = a dark corner ; La cuisine est sombre. = The kitchen is dark.
+brun | adjective | brown | A masculine form: the feminine is brune. Say bruhn, through your nose. | brun brune | Un toutou brun = a brown teddy bear ; Une bille brune = a brown marble
+partout | adverb | everywhere | One word that means everywhere. Say par-too. | partout | Il y a de la poussière partout. = There is dust everywhere. ; Max cherche partout. = Max looks everywhere.
+vers | preposition | toward | Shows the direction you move in. Say vair. | vers | Il court vers l’arbre. = He runs toward the tree. ; Max va vers Zoé. = Max goes toward Zoé.
+@add
+faire | faisaient:were_doing
+savoir | sait:knows
+briller | brillera:will_shine

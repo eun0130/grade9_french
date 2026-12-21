@@ -1,0 +1,68 @@
+@title The missing lock
+@intro Sam opens his locker and finds that his padlock has vanished. Malik was in the hallway, so everyone looks at him. Learn five hallway words, review the past tense, and speak about what happened yesterday.
+@end Le cadenas de Sam a disparu, et Malik est resté devant les casiers. = Sam’s lock has disappeared, and Malik stayed in front of the lockers. = *a disparu* uses *avoir*, but *est resté* uses *être*. *de Sam* is Sam’s: French has no ’s.
+@after Gaston burps quietly and looks at the ceiling.
+@next the inspector’s toolbox is full of gadgets, and nobody can say what they are called.
+@pins 60,330 330,26 335,176 150,98 320,350
+@tool Review: the past with avoir or être = To say what happened, French uses a helper plus a done form. Most verbs take *avoir*: *j’ai fermé*, *il a perdu*. A small group takes *être*: *aller, arriver, entrer, partir, sortir, rester*. With *être* the done form agrees like an adjective: *elle est arrivée*, *ils sont partis*. With *avoir* nothing changes.
+Sam a ouvert son casier, mais le cadenas a disparu. = Sam opened his locker, but the lock has disappeared. = *a ouvert* and *a disparu* both use *avoir*, so nothing agrees.
+Léa est arrivée en retard, et elle n’a pas entendu la sonnerie. = Léa arrived late, and she didn’t hear the bell. = *est arrivée* has an extra e for Léa. *n’a pas entendu* uses *avoir*, so it doesn’t agree.
+Les élèves sont sortis dans le couloir. = The students went out into the hallway. = *sont sortis* uses *être*, so the done form takes an s for the plural *élèves*.
+Nous avons attendu Malik, mais il est parti. = We waited for Malik, but he left. = *avons attendu* uses *avoir*. *est parti* uses *être*, with no extra letter for a boy.
+Les filles sont restées à la cafétéria, mais Sam est resté au gymnase. = The girls stayed in the cafeteria, but Sam stayed in the gym. = *restées* takes e and s for several girls. *resté* takes nothing for Sam.
+@word couloir | un | m | hallway | traverser | to cross, to walk through | A long lane | A couloir is the long corridor between classrooms. Say koo-lwar. | a hallway
+Le couloir est long, vide et très froid. = The hallway is long, empty and very cold. = *long* and *froid* have no e, because *couloir* is masculine. *vide* is the same for both.
+Il n’y a pas d’élève dans le couloir. = There isn’t a student in the hallway. = *un élève* turns into *d’élève* after *ne … pas*, and *d’* is used before a vowel sound.
+Léa *traverse* le couloir avec son sac. = Léa walks through the hallway with her bag. = *traverser* is to cross or to go through. *avec son sac* is with her bag.
+Hier, Malik *a traversé* le couloir très vite. = Yesterday, Malik walked through the hallway very fast. = Helper *a* plus *traversé*, which ends with the sound ay. *vite* is fast.
+@clue Dans le couloir, Malik est resté devant les casiers. = In the hallway, Malik stayed in front of the lockers. = In the hallway, Sam stayed in front of the lockers. = In the cafeteria, Malik stayed in front of the lockers. = *est resté* is stayed, and *devant* is in front of. So Malik was close to the lockers. = Look at the name. Who stayed? = Look at the place. *couloir* is the hallway.
+@word sonnerie | une | f | bell, ring | entendre | to hear | The ring of a bell | A sonnerie is the bell that tells you class begins or ends. It comes from sonner, to ring. Say so-nuh-ree. | a bell
+La sonnerie est plus forte que ma voix. = The bell is louder than my voice. = *forte* has an e, because *sonnerie* is feminine. *plus … que* is more … than.
+Pourquoi est-ce que la sonnerie ne sonne pas ? = Why isn’t the bell ringing? = *ne … pas* wraps around *sonne*. *pourquoi* starts the question.
+Sam *entend* la sonnerie dans le couloir. = Sam hears the bell in the hallway. = *entend* ends in a silent d. *dans le couloir* is in the hallway.
+Hier, nous *avons entendu* la sonnerie à midi. = Yesterday, we heard the bell at noon. = *avons entendu* is helper *avons* plus *entendu*. *à midi* is at noon.
+@clue À la sonnerie, tous les élèves sont partis en classe. = At the bell, all the students left for class. = At the bell, all the students arrived in class. = At lunch, all the students left for class. = *sont partis* is left, with an s for plural students. *en classe* is to class. = *arrivés* would be arrived. Look at the verb. = *sonnerie* is the bell, not lunch. Look at the start.
+@word bulletin | un | m | report card | recevoir | to receive, to get | Not just news | In English a bulletin is a short news report. In French it is also your school report card. Say bewl-tan, with the last part through the nose. | a report card
+Mon bulletin est meilleur que le bulletin de Sam. = My report card is better than Sam’s. = *meilleur* means better and goes with a noun: it has no e for masculine *bulletin*.
+Quand est-ce que tu reçois ton bulletin ? = When do you get your report card? = *quand est-ce que* asks when. *ton* goes with masculine *bulletin*.
+Léa *reçoit* son bulletin en janvier. = Léa gets her report card in January. = The cedilla keeps the c soft before o or u: *reçoit*, *reçu*. *en janvier* is in January.
+Hier, Sam *a reçu* son bulletin à l’école. = Yesterday, Sam got his report card at school. = *a reçu* is helper *a* plus *reçu*, which sounds like ruh-sew.
+@clue Malik a un bulletin de Montréal, mais il n’a pas de cadenas. = Malik has a report card from Montréal, but he has no lock. = Malik has a report card from Montréal, and he has a lock. = Malik has a letter from Montréal, but he has no lock. = *de Montréal* is from Montréal. *n’a pas de cadenas* is has no lock: a point in Malik’s favour. = *mais* shows a contrast. Check the second half. = Look at the first noun. *bulletin* is a report card.
+@word cadenas | un | m | padlock | fermer | to close, to lock | A silent s | A cadenas is a padlock. It ends in a silent s, and the plural looks exactly the same. Say kad-na. | a padlock | cadenas
+Le cadenas est petit, rond et très lourd. = The padlock is small, round and very heavy. = *petit*, *rond* and *lourd* have no e: *cadenas* is masculine, and the s is silent.
+Je n’ai pas de cadenas dans mon sac. = I don’t have a padlock in my bag. = After *ne … pas*, *un cadenas* shrinks to *de cadenas*. *mon sac* is my bag.
+Sam *ferme* son casier avec un cadenas. = Sam closes his locker with a padlock. = *ferme* ends in a silent e. *avec un cadenas* is with a padlock.
+Hier soir, Sam *a fermé* son casier avec un cadenas. = Last night, Sam closed his locker with a padlock. = Helper *a* plus *fermé*, with the sound ay at the end. *hier soir* is last night.
+@clue Le cadenas de Sam n’est plus sur le casier. = Sam’s lock is no longer on the locker. = Sam’s lock is still on the locker. = Sam’s bag is no longer on the locker. = *ne … plus* is no longer. So the lock is gone from the locker. = *encore* would be still. Look at the sandwich around *est*. = Look at the thing that is missing. *cadenas* is a lock.
+@word casse-croûte | un | m | snack | acheter | to buy | Break the crust | Literally it means break-crust, and it is a quick snack. In Québec, a casse-croûte can also be a small snack bar. Say kass-kroot. | a snack | casse-croûte
+Mon casse-croûte est plus gros que ton casse-croûte. = My snack is bigger than your snack. = *plus … que* compares two snacks. *gros* has no e for masculine *casse-croûte*.
+Est-ce que tu as un casse-croûte pour Gaston ? = Do you have a snack for Gaston? = *est-ce que* turns the words into a question. *pour* is for.
+Léa *achète* un casse-croûte à la cafétéria. = Léa buys a snack in the cafeteria. = *achète* has an accent and sounds like ah-shet.
+Hier, nous *avons acheté* trois casse-croûte pour Gaston. = Yesterday, we bought three snacks for Gaston. = *casse-croûte* has the same form in the plural, so *trois casse-croûte* gets no s.
+@clue Gaston a mangé trois casse-croûte, mais il n’a pas faim. = Gaston ate three snacks, but he isn’t hungry. = Gaston ate three snacks, and he is very hungry. = Gaston ate three apples, but he isn’t hungry. = *n’a pas faim* is not hungry. Three snacks and no hunger: where did the food go? = *mais* shows a contrast, so he can’t be hungry. = *casse-croûte* is a snack, not an apple.
+@talk
+Où est ton cadenas, Sam ? = Where is your lock, Sam? = *ton* goes with masculine *cadenas*. *où est* starts the question. = Mon cadenas a disparu, et je n’ai pas fermé mon casier. = My lock has disappeared, and I didn’t close my locker. = *a disparu* is helper plus done form. *n’ai pas fermé* wraps around *ai*. = mon cadenas a disparu · je n’ai pas …
+Qu’est-ce que tu as entendu dans le couloir ? = What did you hear in the hallway? = *as entendu* is helper *as* plus the done form. = J’ai entendu la sonnerie, puis Malik est parti. = I heard the bell, then Malik left. = *est parti* uses *être*, and Malik is a boy, so no extra letter. = j’ai entendu … · est parti
+Tu as reçu ton bulletin ? = Did you get your report card? = Without *est-ce que*, a rising voice makes the question. = Oui, je l’ai reçu hier, et il est bon. = Yes, I got it yesterday, and it is good. = *l’* stands for *le bulletin*, and it goes before the helper. = je l’ai reçu · il est …
+Qui a mangé les casse-croûte ? = Who ate the snacks? = *les casse-croûte* is plural, but the word doesn’t change. = Gaston a mangé trois casse-croûte ! = Gaston ate three snacks! = *a mangé* is helper *a* plus *mangé*. = Gaston a mangé …
+@model
+Solid = Hier, Sam a fermé son casier, mais le cadenas a disparu. Léa est arrivée en retard, et elle a entendu la sonnerie. Gaston a mangé trois casse-croûte. Malik est resté devant les casiers. = Yesterday, Sam closed his locker, but the lock has disappeared. Léa arrived late, and she heard the bell. Gaston ate three snacks. Malik stayed in front of the lockers.
+@gap
+Léa ___ en retard, et elle n’a pas entendu la sonnerie. = est arrivée / a arrivé / est arrivé = *arriver* uses *être*, and Léa is a girl, so the extra e. = *a arrivé* uses the wrong helper: *arriver* is an *être* verb. = *est arrivé* has no e, but Léa is a girl.
+Les élèves ___ dans le couloir. = sont sortis / sont sorti / ont sortis = *sortir* uses *être*, and several students take an s. = *sont sorti* forgets the plural s. = *ont* is the wrong helper here: *sortir* uses *être*.
+Sam a ___ son casier avec un cadenas. = fermé / fermée / ferme = After helper *a*, you use *fermé* with no agreement. = *fermée* has an e, but *avoir* never agrees with the subject. = *ferme* is now. The helper *a* needs the done form.
+Hier, nous avons ___ trois casse-croûte. = acheté / achète / acheter = After *avons*, you need the done form *acheté*. = *achète* is now. *avons* needs a done form. = *acheter* is the whole verb. After *avons* you need the done form.
+@lie
+Léa a arrivé en retard. = Léa est arrivée en retard. = Léa a mangé tard. = *arriver* uses *être*, so *a arrivé* is wrong. = This one is true French: *est arrivée*, with an e for Léa. = This one is true French: *manger* uses *avoir*.
+Les filles sont restés à la cafétéria. = Les filles sont restées à la cafétéria. = Les garçons sont restés au gymnase. = With *sont*, the done form must agree: girls need *restées*. = This one is true French: *restées* has e and s. = This one is true French: *restés* for boys.
+Hier, Sam a reçoit son bulletin. = Hier, Sam a reçu son bulletin. = Aujourd’hui, Sam reçoit son bulletin. = After helper *a*, you need the done form *reçu*, not *reçoit*. = This one is true French: *a reçu*. = This one is true French: *reçoit* goes with *aujourd’hui*.
+@speak Qu’est-ce que tu as fait hier ? = Hier, j’ai mangé un sandwich à la cafétéria, et j’ai fini mes devoirs. = Yesterday, I ate a sandwich in the cafeteria, and I finished my homework. = 30
+@culture In Canada, some students learn in French immersion, where children whose first language is not French study many subjects in French. Others go to francophone schools, where French is the first language of the whole school. In British Columbia, the Conseil scolaire francophone de la Colombie-Britannique runs French first-language schools.
+@source Conseil scolaire francophone de la Colombie-Britannique
+@cognate bizarre = strange = pretty = lazy
+@cognate timide = shy = tired = clever
+@cognate numéros = numbers = names = rooms
+@lex
+@add
+rester | restée:stayed restées:stayed
+sortir | sorti:gone_out

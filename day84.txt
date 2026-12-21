@@ -1,0 +1,74 @@
+@title My own clean room
+@intro Time to tidy up! You wipe the treasures of the old box one by one: a ring, a locket, a portrait, a pocket mirror and an empty frame. Learn five words, and see why some adjectives change meaning when they change place.
+@prompt Write your own memory-box text: what was in your box, what it looked like, what you used to do with it, and one thing that happened.
+@end Dans le médaillon, il y a un petit portrait d’enfant ! = In the locket, there is a small portrait of a child! = *petit* comes before *portrait*, as most short adjectives do. *d’enfant* is of a child, with no article.
+@after Gaston puts the ring around his neck and calls it his very own necklace.
+@next is it finally time? The twenty-round test will tell whose box this is.
+@pins 66,296 320,296 290,50 190,296 90,60
+@tool Where the adjective goes = A few adjectives change meaning with their place. Before the noun, *propre* is own, *ancien* is former, and *cher* is dear. After the noun, they mean clean, ancient and expensive. Compare *ma propre chambre* with *ma chambre propre*, *mon ancien ami* with *une maison ancienne*, and *mon cher ami* with *un livre cher*.
+Je range ma propre chambre, et ma chambre est propre. = I tidy my own room, and my room is clean. = *propre* before the noun is own, and after it is clean. Same word, two jobs.
+Mon ancien professeur habite dans une maison ancienne. = My former teacher lives in an old house. = *ancien* before the noun means former. After the noun it means very old, ancient.
+Mon cher ami a acheté un livre cher. = My dear friend bought an expensive book. = *cher* before the noun is dear. After the noun it is expensive. Feminine: *chère*.
+Chère Léa, ma propre chambre est très propre. = Dear Léa, my own room is very clean. = *chère* before the name means dear: it starts a letter. *propre* before *chambre* is own, and *propre* after *est* is clean.
+Gaston adore sa propre boîte, mais la boîte n’est pas propre. = Gaston loves his own box, but the box isn’t clean. = *sa propre boîte* is his own. *n’est pas propre* is not clean.
+@word bague | une | f | ring | porter | to wear | A bag with a ring | A bague is a ring for your finger. Say bag, like bag in English, but make it shorter: bahg. Picture a ring hanging from a bag. | a ring
+Cette bague ancienne est un bijou cher, et elle est belle. = This ancient ring is an expensive jewel, and it is beautiful. = *ancienne* after *bague* means ancient, and *cher* after *bijou* is expensive. *bijou* is masculine, so no e.
+Est-ce que Léa porte sa propre bague ? = Does Léa wear her own ring? = *sa propre bague* is her own ring. *sa* goes with feminine *bague*.
+Ma chère grand-mère *portait* toujours cette bague. = My dear grandmother always used to wear this ring. = *chère* before *grand-mère* means dear. *toujours* shows the habit: *portait*.
+Hier, Léa *a porté* la bague ancienne de sa mère. = Yesterday, Léa wore her mother’s ancient ring. = *bague ancienne* means ancient. *a porté* is one finished event.
+@clue La bague ancienne est trop grande pour un enfant. = The ancient ring is too big for a child. = The ancient ring is too small for a child. = The new ring is too big for a child. = *trop grande* is too big: the ring belongs to an adult, maybe a mother. = *petite* is small. Is the ring too small? = *ancienne* is ancient. Which word says new?
+@word médaillon | un | m | locket | cacher | to hide | A little medal | A médaillon is a small locket that opens. It looks like medal, and it is a little round piece of jewellery. Say may-dye-yohn, with the last part through your nose. | a locket
+Le médaillon est petit, rond et très lourd. = The locket is small, round and very heavy. = *petit* and *lourd* have no e, because *médaillon* is masculine.
+Est-ce que ce médaillon est à ta chère grand-mère ? = Is this locket your dear grandmother’s? = *chère* before *grand-mère* means dear. *être à* says who owns it.
+Mon ancien professeur *cachait* son médaillon dans un livre. = My former teacher used to hide his locket in a book. = *ancien* before the noun is former. *cachait* is a habit in the past.
+Malik *a caché* le médaillon dans sa poche. = Malik hid the locket in his pocket. = One action: *a caché*. *poche* is a pocket, and *sa* goes with feminine *poche*.
+@clue Le médaillon est fermé : Malik veut l’ouvrir. = The locket is closed: Malik wants to open it. = The locket is closed: Malik wants to close it. = The locket is open: Malik wants to open it. = *fermé* is closed, and *veut l’ouvrir* is wants to open it. *l’* stands for *le médaillon*. = *fermer* is to close. What does Malik want to do? = *ouvert* is open. Is the locket open?
+@word portrait | un | m | portrait | dessiner | to draw | Portrait, same as English | A portrait is a picture of one person, often just the face. The t at the end is silent. Say por-tray. | a portrait
+Le portrait est plus grand que le miroir de poche. = The portrait is bigger than the pocket mirror. = *plus grand que* is bigger than. *grand* has no e for masculine *portrait*.
+Qui est sur ce portrait ancien ? = Who is in this ancient portrait? = *ce* goes with masculine *portrait*. *ancien* after the noun means ancient.
+Mon ami *dessinait* un portrait chaque samedi. = My friend used to draw a portrait every Saturday. = *chaque samedi* is a habit, so imperfect: *dessinait*.
+Léa *a dessiné* un portrait de Gaston. = Léa drew a portrait of Gaston. = *a dessiné* is one finished drawing. *de Gaston* is of Gaston.
+@clue Le portrait est ancien : la dame porte une longue robe. = The portrait is ancient: the lady is wearing a long dress. = The portrait is new: the lady is wearing a long dress. = The portrait is ancient: the lady is wearing a short dress. = *ancien* says the portrait is old. *longue robe* is a long dress, with *longue* before *robe*. = *nouveau* is new. What does *ancien* say? = *longue* is long. Is the dress short?
+@word miroir de poche | un | m | pocket mirror | utiliser | to use | A mirror for your pocket | A miroir de poche is a small mirror that fits in your pocket. Say meer-war duh posh. | a pocket mirror | miroirs de poche
+Ce miroir de poche est propre, mais il est ancien. = This pocket mirror is clean, but it is ancient. = *propre* after *est* means clean. *ancien* has no e for masculine *miroir*.
+Il n’y a pas de miroir de poche dans mon propre sac. = There’s no pocket mirror in my own bag. = *mon propre sac* is my own bag. *pas de miroir*: no article after *pas*.
+Ma mère *utilisait* un miroir de poche chaque matin. = My mother used to use a pocket mirror every morning. = *chaque matin* shows a habit: *utilisait*.
+Hier, Gaston *a utilisé* mon miroir de poche. = Yesterday, Gaston used my pocket mirror. = One event: *a utilisé*. *mon* goes with masculine *miroir*.
+@clue Quelqu’un a nettoyé le miroir de poche : il est propre. = Someone cleaned the pocket mirror: it is clean. = Someone broke the pocket mirror: it is clean. = Someone cleaned the pocket mirror: it is dirty. = *propre* after *est* is clean. *a nettoyé* says someone cleaned it. = *a cassé* is broke. What did someone do? = *sale* is dirty. Check the end: *propre*.
+@word cadre | un | m | frame | choisir | to choose | Cadre, like a square | A cadre is a frame for a picture. Think of a square around a photo. Say kah-druh. | a frame
+Le cadre est jaune, et il est un peu vieux. = The frame is yellow, and it is a bit old. = *vieux* has no e for masculine *cadre*. *un peu* is a bit.
+Est-ce que ce cadre est cher ? = Is this frame expensive? = *cher* after *est* means expensive. *ce* goes with masculine *cadre*.
+Chaque année, ma mère *choisissait* un nouveau cadre. = Every year, my mother used to choose a new frame. = *nouveau* comes before *cadre*. *choisissait* is a habit: *choisir* adds -iss- here.
+Léa *a choisi* un cadre bleu pour la photo. = Léa chose a blue frame for the photo. = One decision: *a choisi*. *bleu* comes after *cadre*, as colours do.
+@clue Le cadre est vide, mais le médaillon n’est pas vide. = The frame is empty, but the locket isn’t empty. = The frame is empty, and the locket is empty too. = The frame is full, but the locket is empty. = *vide* is empty. *mais … pas vide* says the locket has something inside. = *mais* shows a contrast, so they are not both empty. = *vide* is empty, not full.
+@talk
+Est-ce que ta chambre est propre ? = Is your room clean? = *propre* after the noun (or after *est*) means clean. = Oui, ma chambre est propre, et j’ai ma propre lampe de poche. = Yes, my room is clean, and I have my own flashlight. = *ma propre lampe* is my own lamp: *propre* before the noun. = ma chambre est propre · ma propre …
+Qu’est-ce que ton cher ami a acheté ? = What did your dear friend buy? = *cher* before *ami* means dear. *a acheté* is passé composé. = Mon cher ami a acheté un livre cher. = My dear friend bought an expensive book. = *cher* after *livre* means expensive. = mon cher ami … · un livre cher
+@model
+Solid = Quand j’étais petit, j’avais une boîte dans ma propre chambre. Il y avait un cerf-volant, une bille bleue et mon ancien toutou. D’habitude, je regardais ma boîte le soir. Un jour, j’ai trouvé un cher souvenir : un portrait ancien de ma grand-mère. Maintenant, je garde cette boîte. = When I was little, I had a box in my own room. There was a kite, a blue marble and my former teddy bear. Usually, I looked at my box in the evening. One day, I found a dear memory: an ancient portrait of my grandmother. Now, I keep this box.
+@gap
+Ma chambre est propre, et j’ai ma ___ lampe de poche. = propre / propres / grand = *ma propre lampe* means my own lamp: *propre* before the noun. = *propres* is plural. *lampe* is singular. = *grand* has no e, so it can’t go with feminine *lampe*.
+Cette maison ___ est très belle. = ancienne / ancien / anciens = *maison* is feminine, so *ancienne*, and after the noun it means old. = *ancien* has no e: it would go with a masculine word. = *anciens* is plural and masculine.
+Mon ___ ami a acheté un livre cher. = cher / chère / chers = *mon cher ami*: *cher* before the noun means dear. = *chère* is feminine, but *ami* is masculine. = *chers* is plural, but *ami* is one person.
+Léa porte la bague ___ de sa mère. = ancienne / ancien / anciennes = *bague* is feminine, so *ancienne*. = *ancien* has no e: it is masculine. = *anciennes* is plural, but *bague* is one ring.
+@lie
+Mon chambre propre est petite. = Ma chambre propre est petite. = Mon cher ami est petit. = *chambre* is feminine, so *ma*, not *mon*. = This one is true French: *ma* goes with *chambre*. = This one is true French: *mon* goes with masculine *ami*.
+Une maison ancien est belle. = Une maison ancienne est belle. = Mon ancien professeur est gentil. = *maison* is feminine, so *ancienne* with an e. = This one is true French: *ancienne* agrees with *maison*. = This one is true French: *ancien* before *professeur* means former.
+Ma cher amie est gentille. = Ma chère amie est gentille. = Mon cher ami est gentil. = *amie* is feminine, so *chère* with an e, and *ma*. = This one is true French: *chère amie* is dear friend, feminine. = This one is true French: *cher ami* is dear friend, masculine.
+@aim 48
+@check I used the imperfect (-ais, -ait) = \b(?!mais\b|jamais\b|francais\b|fait\b)\w+(ais|ait|aient)\b = Je regarde ma boîte maintenant.
+@check I used the passé composé (j’ai + done form) = j.ai \w+ = Je trouve un portrait.
+@check I used propre, ancien or cher = (propre|ancien|ancienne|cher|chere)\b = Ma boîte est jolie.
+@rubric I described the scene with the imperfect / I told one event with the passé composé / I put propre, ancien or cher in the right place
+@lex
+ancien | adjective | former, ancient | Before the noun it means former: mon ancien professeur. After the noun it means very old, ancient: une maison ancienne. Say ahn-syen, with both parts through your nose. | ancien ancienne anciens anciennes | Mon ancien professeur est gentil. = My former teacher is kind. ; Une maison ancienne = an ancient house
+dame | noun, f | lady | A polite word for a woman. Say dahm. | dame dames | La dame porte une robe. = The lady is wearing a dress. ; Cette dame est gentille. = This lady is kind.
+quelqu’un | pronoun | someone | Say kel-kuhn, with the last sound through your nose. | quelqu’un | Quelqu’un est dans la cuisine. = Someone is in the kitchen. ; Quelqu’un a ouvert la boîte. = Someone opened the box.
+ranger | verb | to tidy up | Put things back where they belong. Say rahn-zhay. | range:tidy,_tidies ranger:to_tidy | Je range ma chambre. = I tidy my room. ; Léa range les billes. = Léa tidies the marbles.
+casser | verb | to break | Say kah-say. | casse:break cassé:broke casser:to_break | Il a cassé le cadre. = He broke the frame. ; Ne casse pas la bague ! = Don’t break the ring!
+poche | noun, f | pocket | Say posh. | poche poches | Il y a une bille dans ma poche. = There is a marble in my pocket. ; Sa poche est vide. = His pocket is empty.
+bijou | noun, m | jewel | A ring or a locket is a bijou. The plural is bijoux. Say bee-zhoo. | bijou bijoux | La bague est un bijou. = The ring is a jewel. ; Les bijoux sont dans la boîte. = The jewels are in the box.
+@add
+propre | propres:clean,_own
+cher | chers:dear
+regarder | regardais:used_to_look_at

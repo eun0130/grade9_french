@@ -1,0 +1,99 @@
+@title The noisy hotel
+@intro At night, Mme Tremblay’s hotel is anything but quiet: steps on the stairs, a door that clicks. Learn six hotel words, then read about the first night and follow the noise.
+@end Le voleur marche doucement, mais Gaston ronfle fort ! = The thief walks softly, but Gaston snores loudly! = *doucement* comes from *douce*, the feminine of *doux*, plus -ment. *fort* here means loudly, and nobody could sneak around making that noise.
+@after Gaston wakes up, very proud: nobody in the hotel snores like him.
+@next where in the world do all these postcards come from?
+@pins 56,332 340,254 340,172 56,172 56,254 200,402
+@tool Adverbs in -ment = Many French adverbs end in -ment, like English -ly. Start with the feminine adjective and add -ment: *lente* gives *lentement*, *douce* gives *doucement*. If the masculine adjective ends in a vowel, add -ment to it: *vrai* gives *vraiment*, *poli* gives *poliment*. The adverb usually follows the verb.
+Roy parle lentement à Gaston. = Roy speaks slowly to Gaston. = *lente* is the feminine of *lent*, so *lentement*. The adverb sits right after the verb.
+Gaston marche doucement dans l’escalier. = Gaston walks softly on the stairs. = *douce* gives *doucement*. French has no -ly, but -ment does the same job.
+Malik répond poliment à Mme Tremblay. = Malik answers Mme Tremblay politely. = *poli* ends in a vowel, so -ment goes straight onto it: *poliment*.
+Heureusement, la réception est encore ouverte. = Luckily, the front desk is still open. = *heureuse* gives *heureusement*. At the start of a sentence it means luckily.
+Zoé est vraiment fatiguée ce soir. = Zoé is really tired tonight. = *vrai* ends in a vowel, so *vraiment*. Here it sits before the adjective *fatiguée*.
+@word réception | une | f | front desk, reception | ouvrir | to open | Reception, the front desk | A réception is the front desk of a hotel, where you give your name and get your key. Say ray-sep-syohn, with the last part through the nose. | a front desk
+La réception de l’hôtel est petite, mais très jolie. = The hotel’s front desk is small, but very pretty. = *petite* and *jolie* have an e, because *réception* is feminine. *de l’hôtel* is the hotel’s.
+Est-ce que la réception est ouverte le soir ? = Is the front desk open in the evening? = *ouverte* has an e for feminine *réception*. *le soir* means in the evening, every evening.
+Avant, la réception *ouvrait* à sept heures. = Before, the front desk used to open at seven. = *avant* looks back at a habit, so *ouvrait*. The ending sounds like eh.
+Ce matin, Mme Tremblay *a ouvert* la réception très tôt. = This morning, Mme Tremblay opened the front desk very early. = One finished act: *a ouvert*. The done form *ouvert* has no e, and its t is silent.
+@clue La carte de Roy n’est plus à la réception. = Roy’s card is no longer at the front desk. = Roy’s card is still at the front desk. = Roy’s letter is no longer at the front desk. = *n’est plus* is no longer, so the card has gone. = *encore* would be still. Look at the sandwich around *est*. = *lettre* is a letter. What is missing in the sentence?
+@word séjour | un | m | stay | durer | to last | A stay somewhere | A séjour is a stay in a place, for example some days in a hotel. Say say-zhoor. | a stay
+Notre séjour est plus court que le séjour de Roy. = Our stay is shorter than Roy’s stay. = *court* has no e, because *séjour* is masculine. The t is silent.
+Combien de jours dure votre séjour ? = How many days does your stay last? = *votre* is the *vous* word for your: Mme Tremblay speaks politely to a guest.
+Chaque été, notre séjour *durait* deux semaines. = Every summer, our stay used to last two weeks. = *chaque été* shows a habit, so *durait*. The ending sounds like eh.
+Le séjour de Roy *a duré* un mois. = Roy’s stay lasted a month. = One finished stay: *a duré*. French says *a duré un mois*, with no word for for.
+@clue Notre séjour à l’hôtel dure cinq jours. = Our stay at the hotel lasts five days. = Our stay at the hotel lasts three days. = Our stay at the hotel lasts ten days. = *cinq jours* is five days. *dure* is *durer*. = *trois* is three. Look at the number. = *dix* is ten. Look at the number.
+@word oreiller | un | m | pillow | prendre | to take | Think of the ear | An oreiller is a pillow. The word comes from oreille, the ear, because you rest your ear on it. Say oh-ray-yay. | a pillow
+Mon oreiller est plus doux que l’oreiller de Malik. = My pillow is softer than Malik’s pillow. = *doux* has no e, because *oreiller* is masculine. *de Malik* is Malik’s.
+Il n’y a pas d’oreiller sur le lit de Gaston. = There’s no pillow on Gaston’s bed. = *un oreiller* shrinks to *d’oreiller* after *pas*, because it starts with a vowel sound.
+Chaque soir, Gaston *prenait* l’oreiller de Léa. = Every evening, Gaston used to take Léa’s pillow. = *chaque soir* shows a habit, so *prenait*. It comes from *nous prenons*.
+Hier soir, Malik *a pris* un autre oreiller. = Last night, Malik took another pillow. = One finished act: *a pris*. The t of *pris* is silent.
+@clue Dans l’escalier, il y a de petites traces. = On the stairs, there are little tracks. = On the stairs, there are big tracks. = In the room, there are little tracks. = *de petites traces* is little tracks: the thief is small. = *grandes* would be big. Look at the adjective. = *chambre* would be the room. Look at the place.
+@word couverture | une | f | blanket | chercher | to look for | A cover for sleeping | A couverture is a blanket. It comes from couvrir, to cover. Say koo-ver-tewr, with the French u at the end. | a blanket
+La couverture est plus chaude que mon chandail. = The blanket is warmer than my sweater. = *chaude* has an e, because *couverture* is feminine. *plus … que* compares the two.
+Est-ce que tu as besoin d’une couverture ? = Do you need a blanket? = *avoir besoin de* means to need. *de* plus *une* becomes *d’une*.
+Chaque nuit, Gaston *cherchait* ma couverture. = Every night, Gaston used to look for my blanket. = *chaque nuit* shows a habit, so *cherchait*. French says look for in one word.
+Hier, Léa *a cherché* sa couverture partout. = Yesterday, Léa looked for her blanket everywhere. = One finished search: *a cherché*. *sa* goes with feminine *couverture*.
+@clue Gaston dort sous sa couverture, et il ronfle fort. = Gaston sleeps under his blanket, and he snores loudly. = Gaston sleeps under his blanket, and he walks softly. = Malik sleeps under his blanket, and he snores loudly. = *il ronfle fort* is he snores loudly. Gaston is busy and noisy. = *marche doucement* is walks softly. Look at the verb after *et*. = Check the name at the start. Who sleeps?
+@word étage | un | m | floor, storey | monter | to go up | A floor of a building | An étage is one floor of a building, like the third floor of a hotel. Say ay-tazh, with ay as in day and zh as in measure. | a floor
+Notre étage est plus calme que le premier étage. = Our floor is calmer than the first floor. = *calme* ends in e for both genders. *premier* has no e, because *étage* is masculine.
+Est-ce que ta chambre est au deuxième étage ? = Is your room on the second floor? = *au* is *à* plus *le*, and *étage* is masculine. French says *au deuxième étage* for on the second floor.
+Chaque soir, Malik *montait* au troisième étage. = Every evening, Malik used to go up to the third floor. = *chaque soir* shows a habit, so *montait*. *montait* comes from *nous montons*, and the imperfect shows no agreement.
+Hier, Léa *est montée* au troisième étage. = Yesterday, Léa went up to the third floor. = *monter* here takes *être*, so *montée* has an e for Léa.
+@clue Quelqu’un monte au troisième étage pendant la nuit. = Someone goes up to the third floor during the night. = Someone goes up to the second floor during the night. = Someone goes up to the third floor during the day. = *quelqu’un* is someone, and *la nuit* is the night. = *deuxième* is second. Look at the floor. = *le jour* would be the day. Look at the end of the sentence.
+@word fleuve | un | m | big river | traverser | to cross | A river to the sea | A fleuve is a big river that flows to the sea. The Saint-Laurent is a fleuve. A smaller river is une rivière. Say fluhv. | a big river
+Le fleuve Saint-Laurent est plus grand que la rivière. = The Saint-Laurent is bigger than the river. = *grand* has no e, because *fleuve* is masculine. *plus … que* compares the two.
+Il n’y a pas de pont sur le fleuve ici. = There’s no bridge over the river here. = *pas de pont*: the article drops out. *sur* means on or over.
+Avant, un traversier *traversait* le fleuve chaque heure. = Before, a ferry used to cross the river every hour. = *avant* and *chaque heure* show a habit, so *traversait*.
+Hier, nous *avons traversé* le fleuve en traversier. = Yesterday, we crossed the river by ferry. = One finished crossing: *avons traversé*. *en traversier* is by ferry.
+@clue Le voleur connaît bien l’hôtel : il marche sans bruit. = The thief knows the hotel well: he walks without noise. = The thief doesn’t know the hotel: he walks without noise. = The thief knows the hotel well: he walks with a lot of noise. = *connaît bien* is knows well, and *sans bruit* is without noise. = *ne … pas* would mean doesn’t. Look for it. = *avec beaucoup de bruit* is the opposite of *sans bruit*.
+@talk
+Comment est-ce que tu dors à l’hôtel ? = How do you sleep at the hotel? = *dors* is the *tu* form of *dormir*. The final s is silent. = Je dors tranquillement, mais Gaston ronfle fort. = I sleep peacefully, but Gaston snores loudly. = *tranquillement* is *tranquille* plus -ment, with the ll sounding like a plain l. = je dors … · Gaston ronfle …
+Où est ta chambre ? = Where is your room? = *ta* goes with feminine *chambre*. = Ma chambre est au troisième étage, près de l’escalier. = My room is on the third floor, near the stairs. = *au troisième étage* is on the third floor. *près de* means near. = ma chambre est … · près de …
+@model
+Solid = Hier soir, Gaston ronflait très fort, mais heureusement, Malik dormait tranquillement. Le matin, la réception était vide. Mme Tremblay a cherché la carte de Roy partout, mais elle ne l’a pas trouvée. = Last night, Gaston was snoring very loudly, but luckily, Malik was sleeping peacefully. In the morning, the front desk was empty. Mme Tremblay looked for Roy’s card everywhere, but she didn’t find it.
+@gap
+Léa parle ___ : elle ne veut pas réveiller Gaston. = doucement / doux / douce = After the verb we need the adverb: *douce* plus -ment gives *doucement*. = *doux* is an adjective for masculine words, not for a verb. = *douce* is an adjective for feminine words. The adverb needs -ment.
+Malik répond ___ à Mme Tremblay. = poliment / poli / polie = *poli* ends in a vowel, so we add -ment straight on: *poliment*. = *poli* describes a person. Here we need a word for how he answers. = *polie* is the feminine adjective. After a verb we need -ment.
+Notre chambre est au troisième ___. = étage / réception / couverture = *étage* is a floor, and *au* fits a masculine word. = *réception* is feminine, so it would need *à la*. = *couverture* is feminine and it is not a place in the building.
+Il est ___ fatigué après le voyage. = vraiment / vrai / vraie = *vrai* plus -ment gives *vraiment*, a word for really. = *vrai* means true. It can’t tell how tired he is. = *vraie* is the feminine adjective, and it is not a word for really.
+@lie
+Roy parle lent à Gaston. = Roy parle lentement à Gaston. = Malik répond poliment. = After a verb we need an adverb: *lent* is an adjective, *lentement* is the adverb. = This one is true French: *lentement* follows *parle*. = This one is true French: *poliment* follows *répond*.
+La fleuve est grand. = Le fleuve est grand. = La couverture est chaude. = *fleuve* is masculine, so it takes *le*. = This one is true French: *le fleuve*. = This one is true French: *la couverture est chaude*.
+Il y a un oreiller sur la lit. = Il y a un oreiller sur le lit. = Il y a une couverture sur le lit. = *lit* is masculine, so it takes *le*. = This one is true French: *sur le lit*. = This one is true French: *une couverture sur le lit*.
+@read read = The first night
+À dix heures, la réception ferme, et tout est calme. = At ten o’clock, the front desk closes, and everything is calm.
+Malik dort au troisième étage, et Gaston dort près de moi. = Malik sleeps on the third floor, and Gaston sleeps near me.
+Soudain, j’entends un petit bruit dans l’escalier, devant ma chambre. = Suddenly, I hear a little noise on the stairs, in front of my room.
+Quelqu’un marche doucement et ouvre une porte lentement. = Someone walks softly and opens a door slowly.
+Gaston ronfle très fort : ce n’est donc pas lui ! = Gaston snores very loudly: so it isn’t him!
+Le matin, la carte de Roy n’est plus à la réception. = In the morning, Roy’s card is no longer at the front desk.
+Mme Tremblay est vraiment surprise : elle ferme toujours la porte à clé. = Mme Tremblay is really surprised: she always locks the door.
+Elle cherche partout, mais elle ne trouve rien. = She looks everywhere, but she finds nothing.
+Heureusement, notre séjour près du fleuve dure encore quatre jours. = Luckily, our stay near the river lasts four more days.
+Nous allons chercher le voleur rapidement. = We are going to look for the thief quickly.
+@rq When does the front desk close? = At ten o’clock = At nine o’clock = At midnight = *À dix heures, la réception ferme.* = Nine o’clock is not in the text. Read the first line again. = *minuit* would be midnight. Look at the first line.
+@rq How do we know the noise on the stairs is not Gaston? = He snores very loudly = He is in the other hotel = He is at the front desk = *Gaston ronfle très fort : ce n’est donc pas lui !* = The text never sends Gaston to another hotel. Read line 5 again. = Gaston sleeps near the narrator. Look for his name.
+@rq What is missing in the morning? = Roy’s postcard = Mme Tremblay’s key = Roy’s letter = *la carte de Roy n’est plus à la réception* means the card is gone. = The text says the door is locked with a key. The key is not missing. = The text says *carte*, not *lettre*. Read line 6 again.
+@culture French is spoken on five continents. The Organisation internationale de la Francophonie brings together many countries and governments that share the French language.
+@source Organisation internationale de la Francophonie
+@cognate calme = calm = cold = late
+@cognate réception = front desk = restaurant = bedroom
+@cognate surprise = surprised = tired = angry
+@lex
+doucement | adverb | softly, gently | From douce, the feminine of doux, plus ment. Say doos-mahn, with the last part through the nose. | doucement | Il marche doucement. = He walks softly. ; Parle doucement, Gaston ! = Speak softly, Gaston!
+heureusement | adverb | luckily, fortunately | From heureuse plus ment. It often starts the sentence. Say uh-ruhz-mahn. | heureusement | Heureusement, il y a du pain. = Luckily, there is bread. ; Heureusement, Roy est là. = Luckily, Roy is here.
+poli | adjective | polite | The feminine is polie. Say po-lee. | poli polie | Malik est toujours poli. = Malik is always polite. ; Zoé est polie avec Mme Tremblay. = Zoé is polite with Mrs Tremblay.
+poliment | adverb | politely | Poli ends in a vowel, so ment goes straight on. Say po-lee-mahn. | poliment | Il répond poliment. = He answers politely. ; Elle parle poliment à Roy. = She speaks politely to Roy.
+tranquille | adjective | calm, quiet | Say trahn-keel. The ll sounds like a plain l. | tranquille | Le lac est tranquille. = The lake is calm. ; Une nuit tranquille = a quiet night
+tranquillement | adverb | peacefully, quietly | Tranquille plus ment. Say trahn-keel-mahn. | tranquillement | Il dort tranquillement. = He sleeps peacefully. ; Elle marche tranquillement. = She walks calmly.
+rapidement | adverb | quickly | Rapide plus ment. Say ra-peed-mahn. | rapidement | Il mange rapidement. = He eats quickly. ; Léa répond rapidement. = Léa answers quickly.
+lui | pronoun | him | After c’est or ne … pas it points at a person: ce n’est pas lui. Say lwee. | lui | C’est lui, le voleur ! = It’s him, the thief! ; Ce n’est pas elle, c’est lui. = It isn’t her, it’s him.
+partout | adverb | everywhere | Say par-too. | partout | Max cherche partout. = Max looks everywhere. ; Il y a des plumes partout. = There are feathers everywhere.
+Saint-Laurent | name | Saint Lawrence | The big river in Québec, a fleuve that flows to the sea. Say san-lo-rahn, with san and rahn through the nose. | Saint-Laurent | Le fleuve Saint-Laurent est grand. = The Saint Lawrence River is big. ; Québec est sur le Saint-Laurent. = Québec City is on the Saint Lawrence.
+@add
+chercher | cherchait:used_to_look_for
+connaître | connaît:knows
+prendre | prenait:used_to_take
+ronfler | ronflait:was_snoring
+trouver | trouvée:found
+monter | montons:go_up
