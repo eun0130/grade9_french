@@ -7,7 +7,8 @@
 <title>Notes</title>
 <meta name="claude:search" content="Personal study notes. The course map of a phone-sized French course told as a detective story: open a day, see what is finished, and read what comes in the next weeks.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Gabarito:wght@700&family=Noto+Sans&display=swap">
-<link rel="stylesheet" href="app.css?v=bfa7e09f">
+<link rel="stylesheet" href="app.css?v=89db32f0">
+<style>.gr{grid-template-columns:repeat(3,1fr)}.gr a{min-height:48px;border-radius:12px;border:2px solid var(--line);font-weight:700;display:grid;place-content:center;color:inherit;text-decoration:none}</style>
 </head>
 <body>
 <section class="poster"><div class="in"><h2>Where is Gaston?</h2><p>A runaway school goose, thirteen weeks of French. Thirty minutes a day, Monday to Thursday, and a test on Friday.</p></div></section>
@@ -16,7 +17,7 @@
 <div id="days"></div>
 <p class="mut sm" style="margin-top:24px">Your progress is saved in this browser only. Voices are computer-made.</p>
 </main>
-<script src="course.js?v=c0898458"></script>
+<script src="course.js?v=1a86b1ee"></script>
 <script>
 {
 const C=COURSE,DS=C.days,done=n=>{try{return(JSON.parse(localStorage.getItem("bcf9-day"+n+"-v2"))||{}).done||{}}catch(e){return{}}};
@@ -25,7 +26,7 @@ if(!C.grades.some(x=>x.g===g))g=first?first.g:C.grades[C.grades.length-1].g;
 const HERO={9:["Where is Gaston?","A runaway school goose, thirteen weeks of French. Thirty minutes a day, Monday to Thursday, and a test on Friday."],10:["Inspector You","A retired inspector, a new student from Montréal and a goose with a bad habit. Thirty minutes a day, Monday to Thursday, and a test on Friday."]};
 function draw(){const G=C.grades.find(x=>x.g===g),ds=DS.filter(d=>d.g===g),now=ds.findIndex(d=>!done(d.n).play),wk=now<0?(ds.length?ds[ds.length-1].week:1):ds[now].week,hero=HERO[g]||[G.story,""];
 document.querySelector(".poster h2").textContent=hero[0];document.querySelector(".poster p").textContent=hero[1];
-document.getElementById("gs").innerHTML=C.grades.map(x=>`<button data-grade="${x.g}" aria-pressed="${x.g===g}">Grade ${x.g}</button>`).join("");
+document.getElementById("gs").innerHTML=C.grades.map(x=>`<button data-grade="${x.g}" aria-pressed="${x.g===g}">Grade ${x.g}</button>`).join("")+'<a href="essay/">Essay</a>';
 document.getElementById("days").innerHTML=G.weeks.filter(w=>ds.some(d=>d.week===w.w)).map(w=>`<details class="wkd" ${w.w===wk?"open":""}><summary><span><b>${w.title}</b><span class="mut sm">${w.blurb}</span></span></summary><div class="days">${ds.filter(d=>d.week===w.w).map(d=>{const i=ds.indexOf(d),ok=!!done(d.n).play;return `<a href="day${d.n}.html" class="${ok?"done":i===now?"now":""}"><span class="n">${ok?"✓":d.k}</span><span><b>${d.title}</b><span class="mut sm" ${d.kind==="lesson"?'lang="fr"':""}>${d.sub}</span></span></a>`}).join("")}</div></details>`).join("")}
 document.getElementById("gs").addEventListener("click",e=>{const b=e.target.closest("[data-grade]");if(!b)return;g=+b.dataset.grade;try{localStorage.setItem("bcf-grade",g)}catch(x){}draw()});
 draw();
