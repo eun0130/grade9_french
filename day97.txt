@@ -1,0 +1,83 @@
+@title A card for you
+@intro The sixth package has your name on it, and there is a card inside with just one word. Learn three words, say who gives what to me, to you and to us, and read the whole scene.
+@prompt Write a greeting card to a friend: say thank you for something, invite your friend, and say what you will do together.
+@end Sur la carte, il y a un seul mot : « Pardon » ! = On the card, there is just one word: “Sorry”! = *un seul mot* is just one word. *pardon* is what you say when you are sorry, so this person feels bad about something.
+@after Gaston studies the card for a long time. He is holding it upside down.
+@next Léa’s family is giving a supper for everybody. Who will be the perfect guest?
+@pins 90,232 200,30 332,212
+@tool Me, te, nous, vous: me, you, us = French puts the small word for me or you right before the verb: *Léa m’invite* is Léa invites me. Use *me* for me, *te* for you (a friend), *nous* for us, *vous* for you (polite, or several people). Before a vowel sound, *me* and *te* shrink to *m’* and *t’*. They also mean to me, to you: *Sam me donne un cadeau*.
+Léa me donne une carte. = Léa gives me a card. = *me* goes before *donne* and already means to me, so there is no *à*.
+Je t’invite à la fête samedi. = I’m inviting you to the party on Saturday. = *te* becomes *t’* before the vowel of *invite*. Use it with a friend.
+Malik nous attend devant la porte. = Malik is waiting for us in front of the door. = The verb follows Malik, who is waiting: *attend*. *nous* is only us here.
+Est-ce que je peux vous aider, madame ? = Can I help you, ma’am? = With two verbs, *vous* goes before the whole verb *aider*. *vous* is polite for one adult.
+Gaston ne m’écoute pas en classe ! = Gaston doesn’t listen to me in class! = *ne* first, then *m’*, then the verb, then *pas*. *écouter* needs no word for to.
+@word emballage | un | m | wrapping | déchirer | to tear | A ball hides in emballage | Look inside: em-ball-age. Picture yourself wrapping a ball, which is never easy. Say ahn-ba-lazh, with the start through your nose. | -
+L’emballage est vert, avec de petites étoiles jaunes. = The wrapping is green, with little yellow stars. = *vert* has no e for masculine *emballage*. Before *petites*, *des* becomes *de*.
+Est-ce que tu gardes l’emballage de tes cadeaux ? = Do you keep the wrapping from your gifts? = *garder* is to keep. *tes* is your for several things that belong to a friend.
+Ce matin, Gaston *a déchiré* l’emballage avec son bec. = This morning, Gaston tore the wrapping with his beak. = *a déchiré* is one finished action. *son* goes with masculine *bec*.
+Samedi, Zoé *déchirera* vite l’emballage de son cadeau. = On Saturday, Zoé will quickly tear the wrapping off her gift. = *déchirer* plus *-a* gives *déchirera*. *vite* sits right after the verb.
+@clue Sous l’emballage, il y a une carte, et elle est pour moi. = Under the wrapping, there is a card, and it is for me. = Under the wrapping, there is a scarf, and it is for me. = Under the wrapping, there is a card, and it is for Malik. = *elle* is the card: for a feminine thing, it is *elle*. = *foulard* is a scarf. What is under the paper? = *moi* is me. Who is the card for?
+@word carte de souhaits | une | f | greeting card | signer | to sign | A card full of wishes | Souhaits are wishes, so this is a card of wishes. In Canada it is a common name for a birthday or holiday card. Say kart duh soo-eh. | a greeting card | cartes de souhaits
+Ta carte de souhaits est plus drôle que ma carte. = Your greeting card is funnier than my card. = *plus drôle que* is funnier than. *carte* is feminine, so *ta* and *ma*.
+Il n’y a pas de carte de souhaits dans l’enveloppe. = There is no greeting card in the envelope. = *une* becomes *de* after *pas*. The other *de* belongs to the name of the card.
+Hier, toute la classe *a signé* une carte de souhaits. = Yesterday, the whole class signed a greeting card. = *la classe* is many people but one group, so *a signé*, not *ont signé*.
+Demain, nous *signerons* une carte de souhaits pour le facteur. = Tomorrow, we will sign a greeting card for the mail carrier. = *signer* plus *-ons* gives *signerons*. The s at the end is silent.
+@clue Dans la carte de souhaits, quelqu’un me demande pardon. = In the greeting card, someone says sorry to me. = In the greeting card, someone says thank you to me. = In the greeting card, someone says sorry to Gaston. = *demander pardon* is to say sorry. *me* comes before the verb and means to me. = *merci* would be thank you. Look at the last word. = *me* is a small word for me. Who gets the apology?
+@word étiquette | une | f | label, tag | coller | to stick | Not good manners today | English took etiquette, good manners, from this French word. But the everyday meaning in French is a label or a tag. Say ay-tee-ket. | a label
+L’étiquette est petite, mais mon nom est facile à lire. = The label is small, but my name is easy to read. = *petite* has an e for *étiquette*. *facile à lire* is easy to read.
+Est-ce qu’il y a un prix sur l’étiquette ? = Is there a price on the tag? = *prix* is price, with a silent x. A price tag is an *étiquette* too.
+Hier, Sam *a collé* une étiquette sur son cahier. = Yesterday, Sam stuck a label on his notebook. = *coller* is to stick or to glue. *a collé* is one finished action.
+La semaine prochaine, Malik *collera* une étiquette sur chaque boîte. = Next week, Malik will stick a label on every box. = *coller* plus *-a* gives *collera*. *chaque* goes with one thing: *chaque boîte*.
+@clue Sur l’étiquette, l’écriture est petite, comme sur les cinq autres colis. = On the label, the writing is small, like on the five other packages. = On the label, the writing is big, like on the five other packages. = On the label, the writing is small, like on the two other packages. = *comme* is like. The same hand probably wrote all six labels. = *grande* is big. Which word comes after *est*? = *deux* is two. How many other packages are there?
+@talk
+Qui t’envoie ce colis ? = Who is sending you this package? = *t’* is you, the person who gets the package. It sits right before *envoie*. = Je ne sais pas, mais cette personne me connaît bien. = I don’t know, but this person knows me well. = *connaître* is to know a person. *me* goes before *connaît*. = je ne sais pas … · … me connaît bien
+Est-ce que vous nous invitez à souper, madame ? = Are you inviting us to supper, ma’am? = *vous* does the action, and *nous*, right before the verb, is us. = Oui, avec plaisir : je vous invite samedi soir. = Yes, with pleasure: I’m inviting you on Saturday evening. = She talks to several people, so *vous*. Link it: voo-zan-veet. = oui, avec plaisir … · je vous invite …
+@model
+Solid = Chère Léa, joyeux anniversaire ! Je te remercie pour ton aide. Hier, tu as partagé ton casse-croûte avec moi à la récréation. Samedi, je t’invite chez moi, et nous mangerons un gros gâteau. À samedi ! = Dear Léa, happy birthday! I thank you for your help. Yesterday, you shared your snack with me at recess. On Saturday, I’m inviting you to my place, and we will eat a big cake. See you Saturday!
+@gap
+Je suis triste, mais Léa ___ écoute toujours. = m’ / me / moi = *me* becomes *m’* before the vowel of *écoute*. = Right word, wrong shape: look at the first letter of *écoute*. = *moi* goes after a word like *avec* or *pour*, not right before the verb.
+Monsieur, est-ce que je peux ___ aider ? = vous / tu / nous = *monsieur* asks for the polite *vous*, right before *aider*. = *tu* only does the action. It cannot be the person who gets help. = *nous* is us, but you are offering help to the man.
+Sam a une surprise pour toi et moi : il va ___ donner un cadeau. = nous / me / vous = You and me together make us: *nous*. = *me* is only me. The surprise is for two people. = *vous* is you. The speaker gets a gift too.
+Demain, Zoé ___ une étiquette sur le colis. = collera / a collé / coller = *demain* looks ahead, so *collera*. = *a collé* is already done, but *demain* is tomorrow. = *coller* is the whole verb: it cannot follow *Zoé* alone.
+@lie
+Léa invite me à la fête. = Léa m’invite à la fête. = Léa ne m’invite pas à la fête. = The small word goes before the verb: *Léa m’invite*. = This one is true French: *m’* before the vowel of *invite*. = This one is true French: *ne*, then *m’*, then the verb, then *pas*.
+Je te vais attendre dehors. = Je vais t’attendre dehors. = Je t’attends dehors. = With two verbs, the small word goes before the whole verb: *je vais t’attendre*. = This one is true French: *t’* before *attendre*. = This one is true French: only one verb, so *t’* goes before *attends*.
+Hier, Zoé déchirera l’emballage. = Hier, Zoé a déchiré l’emballage. = Demain, Zoé déchirera l’emballage. = *hier* is over, so it needs *a déchiré*, not the future. = This one is true French: *hier* with *a déchiré*. = This one is true French: *demain* with *déchirera*.
+@read read = A card with one word
+Ce matin, le facteur m’apporte un colis, et mes amis sont très curieux. = This morning, the mail carrier brings me a package, and my friends are very curious.
+Sur l’étiquette, je lis mon nom. L’écriture est petite, comme sur les autres colis. = On the label, I read my name. The writing is small, like on the other packages.
+« Est-ce que tu vas l’ouvrir ? » demande Zoé. = “Are you going to open it?” asks Zoé.
+Je coupe le ruban vert, et Gaston déchire l’emballage avec son bec. Il est très fier ! = I cut the green ribbon, and Gaston tears the wrapping with his beak. He is very proud!
+Dans l’enveloppe, il y a une carte de souhaits avec un oiseau rouge. = In the envelope, there is a greeting card with a red bird.
+À l’intérieur, il y a un seul mot : « Pardon ». La carte est anonyme. = Inside, there is just one word: “Sorry”. The card is anonymous.
+« Quelqu’un te demande pardon, dit Malik. Mais pourquoi ? » = “Someone is saying sorry to you,” says Malik. “But why?”
+Je ne sais pas. Cette personne nous connaît bien, et elle choisit bien ses cadeaux. = I don’t know. This person knows us well, and chooses gifts well.
+Malik nous parle d’une vieille tradition : avant, au Québec, les enfants recevaient souvent des cadeaux le premier janvier, pas à Noël. = Malik tells us about an old tradition: in the past, in Québec, children often received gifts on January 1, not at Christmas.
+Sam est content, parce qu’il adore les cadeaux toute l’année ! = Sam is happy, because he loves gifts all year!
+Je garde la carte dans mon carnet. Demain, je comparerai l’écriture avec d’autres lettres. = I keep the card in my notebook. Tomorrow, I will compare the writing with other letters.
+@rq What is the writing on the label like? = Small, like on the other packages = Big, like on the other packages = Small, but different from the other packages = *L’écriture est petite, comme sur les autres colis*: small, and the same as before. = *petite* is small. Read the second line again. = *comme* means like, so nothing is different. Read the second line again.
+@rq What does the card say? = Just one word: sorry = Just one word: thank you = A long message with a signature = *il y a un seul mot : « Pardon »*, and *anonyme* means there is no name. = *merci* would be thank you. Look at the word inside « ». = *un seul mot* is just one word. How long is the message?
+@rq When did children in Québec often get their gifts in the past? = On January 1 = At Christmas = On their birthday = Malik says *le premier janvier, pas à Noël*. = *pas à Noël* rules Christmas out. Look at the date before it. = No birthday is mentioned. Look for a date in Malik’s story.
+@culture In Québec, New Year’s Day was once the big day for gifts. The presents, called étrennes, were given to children on January 1. During the 20th century, the custom slowly moved to Christmas.
+@source Bibliothèque et Archives nationales du Québec (BAnQ), “De coutume en culture”
+@cognate enveloppe = envelope = elevator = development
+@cognate anonyme = with no name = unanimous = annoying
+@cognate content = happy = what is inside = a contest
+@lex
+me | pronoun | me, to me | It goes right before the verb and becomes m’ before a vowel sound. Say muh. | me m’:me,_to_me | Il me regarde. = He is looking at me. ; Elle m’attend. = She is waiting for me.
+te | pronoun | you, to you | For one friend. It goes right before the verb and becomes t’ before a vowel sound. Say tuh. | te t’:you,_to_you | Je te donne ma pomme. = I give you my apple. ; Il t’écoute. = He is listening to you.
+enveloppe | noun, f | envelope | Like English, but with two p’s. Say ahn-vlup, with the start through your nose. | enveloppe enveloppes:envelopes | L’enveloppe est blanche. = The envelope is white. ; Il y a un timbre sur l’enveloppe. = There is a stamp on the envelope.
+anonyme | adjective | anonymous | With no name on it. The same form for masculine and feminine. Say a-no-neem. | anonyme anonymes:anonymous | Une lettre anonyme = an anonymous letter ; Le message est anonyme. = The message is anonymous.
+content | adjective | happy, pleased | A friendly word for happy. The feminine is contente. Say kohn-tahn, both parts through your nose. | content contente:happy contents:happy | Sam est content de son cadeau. = Sam is happy with his gift. ; Zoé est contente. = Zoé is happy.
+remercier | verb | to thank | Merci hides inside. You thank someone pour something. Say ruh-mair-syay. | remercie:thank,_thanks remercier:to_thank | Je te remercie ! = I thank you! ; Il veut remercier son ami. = He wants to thank his friend.
+plaisir | noun, m | pleasure | Avec plaisir is a warm way to say yes. Say play-zeer. | plaisir | Avec plaisir ! = With pleasure! ; C’est un plaisir. = It’s a pleasure.
+joyeux | adjective | happy, merry | You say it for a birthday or for Christmas. Say zhwa-yuh. | joyeux joyeuse:merry,_joyful | Joyeux Noël ! = Merry Christmas! ; Joyeux anniversaire, Sam ! = Happy birthday, Sam!
+comparer | verb | to compare | To look at two things and see what is the same. Say kohn-pa-ray, with the start through your nose. | compare:compare,_compares comparerai:will_compare comparer:to_compare | Je compare les deux photos. = I compare the two photos. ; Il va comparer les prix. = He is going to compare the prices.
+intérieur | noun, m | inside | À l’intérieur means inside. It is the opposite of extérieur. Say an-tay-ryur, with the start through your nose. | intérieur | Il fait chaud à l’intérieur. = It’s warm inside. ; L’intérieur de la boîte est rouge. = The inside of the box is red.
+@add
+garder | gardes:keep
+signer | signerons:will_sign
+coller | collera:will_stick
+inviter | invitez:invite
+autre | autres:other
+recevoir | recevaient:used_to_receive

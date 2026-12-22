@@ -1,0 +1,73 @@
+@title The chef has just left
+@intro It is ten past six in the morning. The school kitchen smells wonderful, the pot is still hot, and the chef is already gone. Learn six words, say what has just happened, and write your own restaurant scene.
+@prompt Write a short restaurant scene with a server and a customer: a polite order, how much, and something that has just happened. Start each turn with Serveur or Client.
+@end Le chef vient de partir, mais la vieille recette est encore ici ! = The chef has just left, but the old recipe is still here! = *vient de partir* is has just left. *encore* here means still: the chef forgot something important.
+@after Gaston has just washed the ladle. He used his tongue.
+@next can you catch the secret chef? The twenty-round test will tell.
+@pins 72,34 212,216 72,328 336,214 210,34 344,34
+@tool Just now: venir de + whole verb = To say that something has just happened, take the present of *venir*, then *de*, then a whole verb: *je viens de manger* is I have just eaten. Use *d’* before a vowel sound: *elle vient d’arriver*. The verb after *de* never changes. Before a place, the same words still mean come from: *je viens de Montréal*.
+Je viens de goûter la soupe. = I have just tasted the soup. = *viens* is present, but the tasting is over. English needs has or have just.
+Le chef vient de partir. = The chef has just left. = Two verbs: *vient* changes with the person, and *partir* stays whole.
+Nous venons d’allumer le four. = We have just turned on the oven. = *de* becomes *d’* before *allumer*, which starts with a vowel sound.
+Les élèves viennent de manger, et le bol est vide. = The students have just eaten, and the bowl is empty. = *viennent* goes with *les élèves*. *manger* has no ending to change.
+Tu viens de casser ma tasse bleue ! = You have just broken my blue cup! = *tu viens*, with an s. This happened a moment ago.
+@sense venir = to have just (venir de + whole verb) = Venir de before a whole verb says that something happened a moment ago: Il vient de partir. Before a place, it still means to come from.
+@word recette | une | f | recipe | suivre | to follow | What a chef received | Recette and receipt are cousins: think of a recipe that you received from another cook. Say ruh-set. | a recipe
+Cette recette est plus facile que l’autre. = This recipe is easier than the other one. = *plus facile que* is easier than. *facile* keeps the same form for masculine and feminine.
+Est-ce que tu viens de trouver la recette ? = Have you just found the recipe? = *est-ce que* goes first, and *venir de* doesn’t change: *tu viens de trouver*.
+Malik *suit* la recette et ajoute une tasse de farine. = Malik follows the recipe and adds a cup of flour. = *suit* comes from *suivre*, and the t is silent. French follows a recipe too.
+J’*ai suivi* la recette, et le gâteau était parfait. = I followed the recipe, and the cake was perfect. = *ai suivi* is what I did, and *était* says how the cake was.
+@clue C’est la vieille recette d’une grand-mère. = It’s a grandmother’s old recipe. = It’s a grandmother’s new recipe. = It’s a teacher’s old recipe. = *vieille* is old, for a feminine noun. The chef cooks from a family recipe! = *nouvelle* is new. What does *vieille* say? = A teacher is *un professeur*. Whose recipe is it?
+@word casserole | une | f | pot, saucepan | remplir | to fill | Not a casserole! | In French, a casserole is the pot, not the food you bake in a dish. Say kass-rol: the e in the middle is silent. | a pot
+La casserole est lourde, parce qu’il y a beaucoup de soupe. = The pot is heavy, because there is a lot of soup. = *lourde* has an e, so you hear the d. *beaucoup de* gives the amount.
+Il n’y a plus de soupe dans la casserole. = There is no more soup in the pot. = *ne … plus de* is no more. After *plus*, it is only *de*.
+Je *remplis* la casserole d’eau froide. = I’m filling the pot with cold water. = French fills a pot of water: *remplir … de*, where English says with.
+Quelqu’un *a rempli* la casserole avant six heures. = Someone filled the pot before six o’clock. = *a rempli* is finished. *avant six heures* gives the time limit.
+@clue La casserole est encore chaude : le chef vient de partir. = The pot is still hot: the chef has just left. = The pot is already cold: the chef has just left. = The pot is still hot: the chef has just arrived. = *vient de partir* is has just left. You missed the chef by a minute! = *froide* is cold. What does *chaude* mean? = *arriver* is to arrive. What does *partir* mean?
+@word four | un | m | oven | allumer | to turn on, to light | Not the number four | A four is hot, and it bakes bread. The number four is quatre. Say foor, with a French r. | an oven
+Le four de l’école est plus grand que mon casier ! = The school’s oven is bigger than my locker! = *plus grand que* is bigger than. *grand* has no e for masculine *four*.
+Est-ce que tu viens d’allumer le four ? = Have you just turned on the oven? = *d’* before *allumer*. French lights an oven: the same verb as for a lamp.
+Mon père *allume* le four avant le souper. = My father turns on the oven before supper. = *allume* can be a habit, as here. In Canada, *le souper* is the evening meal.
+Hier, Malik *a allumé* le four, mais il a oublié le gâteau. = Yesterday, Malik turned on the oven, but he forgot the cake. = Two finished actions, two helpers: *a allumé* and *a oublié*.
+@clue Le four est éteint, mais il est encore chaud. = The oven is off, but it’s still hot. = The oven is on, and it’s still hot. = The oven is off, and it’s already cold. = *éteint* is off. A hot oven that is off: the chef was here a moment ago. = *allumé* is on. What does *éteint* mean? = *froid* is cold. What does *encore chaud* mean?
+@word goût | un | m | taste | reconnaître | to recognize | Taste with a hat | The hat on the u hides an old s, as in gusto and disgust. The t is silent: say goo. | a taste
+Cette soupe a bon goût, mais elle est trop chaude. = This soup tastes good, but it’s too hot. = *avoir bon goût* is to taste good. French has a good taste where English uses a verb.
+Je n’aime pas le goût des oignons. = I don’t like the taste of onions. = *des* here is *de* and *les* together: of onions in general.
+Je *reconnais* le goût du poivre dans ce plat. = I recognize the taste of pepper in this dish. = *reconnais* ends in a silent s. *du poivre* here is of pepper.
+Ce matin, Malik *a reconnu* le goût du fricot. = This morning, Malik recognized the taste of fricot. = *reconnu* is the done form of *reconnaître*. Remember the stew from the cookbook.
+@clue Cette soupe a le même goût que le fricot de mardi. = This soup has the same taste as Tuesday’s fricot. = This soup has the same colour as Tuesday’s fricot. = This soup doesn’t have the same taste as Tuesday’s fricot. = *le même … que* is the same … as. So the same person is cooking every morning. = Colour is *couleur*. What do you do with *goût*? = There is no *ne … pas* here. Are the two tastes the same?
+@word épice | une | f | spice | sentir | to smell, to feel | Spice with an é | Épice and spice were the same word long ago. The é often hides an old s: étudier and study work the same way. Say ay-peess. | a spice
+Cette épice est jaune, et elle sent très bon. = This spice is yellow, and it smells very good. = *sentir bon* is to smell good: *bon* doesn’t change after *sent*, even for a feminine noun.
+Est-ce que le chef vient d’ajouter une épice ? = Has the chef just added a spice? = *vient d’ajouter*: *d’* before the vowel. It happened a moment ago.
+Je *sens* les épices dans le couloir. = I smell the spices in the hallway. = English often says can smell, but French just uses the present: *je sens*.
+Gaston *a senti* l’épice, et il a toussé trois fois. = Gaston smelled the spice, and he coughed three times. = *senti* is the done form of *sentir*. *trois fois* is three times.
+@clue Le chef a laissé ses épices ici : il va revenir demain. = The chef left his spices here: he’s going to come back tomorrow. = The chef took his spices with him: he’s going to come back tomorrow. = The chef left his onions here: he’s going to come back tomorrow. = *a laissé* is left behind, and *va revenir* is going to come back. Be there tomorrow! = *a pris* is took. What does *a laissé* mean? = Onions are *oignons*. What did the chef leave?
+@word louche | une | f | ladle | utiliser | to use | A big spoon for soup | A louche is a ladle, the big spoon that serves soup. Say loosh. | a ladle
+La louche est plus grande que la cuillère. = The ladle is bigger than the spoon. = *grande* agrees with *louche*. *cuillère* is feminine too.
+Où est la louche ? Gaston vient de la cacher ! = Where is the ladle? Gaston has just hidden it! = *la* before *cacher* stands for the ladle. It goes right before the whole verb.
+J’*utilise* une louche pour servir la soupe. = I use a ladle to serve the soup. = *pour* plus a whole verb says what it is for: to serve.
+Ce matin, le chef *a utilisé* cette louche. = This morning, the chef used this ladle. = *cette* goes with feminine *louche*. *a utilisé* is a finished action.
+@clue La louche est propre : quelqu’un vient de la laver. = The ladle is clean: someone has just washed it. = The ladle is dirty: someone has just used it. = The ladle is clean: someone is going to wash it. = *vient de la laver* is has just washed it. A very tidy chef! = *sale* is dirty. What does *propre* mean? = *va la laver* is going to wash it. What does *vient de* mean?
+@talk
+Est-ce que le chef est encore dans la cuisine ? = Is the chef still in the kitchen? = *encore* is still here. = Non, il vient de partir, mais la casserole est encore chaude. = No, he has just left, but the pot is still hot. = *il vient de partir* is he has just left. = non, il vient de … · … est encore …
+Qu’est-ce que vous venez de faire, monsieur ? = What have you just done, sir? = *vous venez de* plus *faire*. *vous* and *monsieur* are polite. = Je viens d’allumer le four pour le pain. = I have just turned on the oven for the bread. = *d’* before *allumer*. The whole verb doesn’t change. = je viens de … · pour le …
+@model
+Solid = Serveur : Bonjour ! Le chef vient de préparer la soupe. Client : Est-ce que je peux avoir un bol de soupe, s’il vous plaît ? Serveur : Bien sûr. Vous voulez du pain ? Client : Oui, j’en veux un peu. Cette soupe a bon goût ! Serveur : Vite ! Une oie a mangé la recette ! = Server: Hello! The chef has just made the soup. Customer: Can I have a bowl of soup, please? Server: Of course. Do you want some bread? Customer: Yes, I want a little. This soup tastes good! Server: Quick! A goose has eaten the recipe!
+@gap
+Le train vient ___ partir. = de / à / pour = *venir de* plus a whole verb: has just left. = *à* points to a place you go to. Which small word goes with *venir* here? = *pour* is in order to. Has just needs another small word.
+Nous ___ de finir le gâteau. = venons / venez / viennent = *nous venons*. = *venez* goes with *vous*. = *viennent* goes with *ils* or *elles*.
+Léa vient de ___ la recette. = trouver / trouvé / trouve = After *vient de*, use the whole verb: *trouver*. = *trouvé* goes with a helper: *a trouvé*. = *trouve* is finds. After *de* the verb doesn’t change.
+Hier, Malik ___ la casserole d’eau. = a rempli / remplit / vient de remplir = *hier* gives a past day, so passé composé: *a rempli*. = *remplit* is now, but *hier* is yesterday. = *vient de remplir* is a moment ago, not yesterday.
+@lie
+Je viens de mangé. = Je viens de manger. = J’ai mangé. = After *viens de*, use the whole verb: *manger*, with -er. = This one is true French: *viens de* plus *manger*. = This one is true French: the helper *ai* plus the done form.
+Elle vient de arriver à l’école. = Elle vient d’arriver à l’école. = Elle est arrivée à l’école. = *de* loses its e before *arriver*: *d’arriver*. = This one is true French: *d’arriver*, has just arrived. = This one is true French: the passé composé with *est*.
+La casserole est lourd. = La casserole est lourde. = Le plat est lourd. = *casserole* is feminine, so *lourde*. = This one is true French: *lourde* agrees with *casserole*. = This one is true French: *lourd* agrees with masculine *plat*.
+@aim 48
+@check I said what has just happened (venir de + whole verb) = \b(viens|vient|venons|venez|viennent) d(e |.)(la |le |l.|les )?\w+(er|ir|re)\b = Je viens de Montréal.
+@check My customer orders politely (je voudrais, est-ce que je peux, pouvez-vous) = (je voudrais|est.ce que je peux|pouvez.vous|s.il vous plait) = Donne la soupe !
+@check I used en, or an amount with de = (\b(j.|n.|y |tu |il |elle |on |nous |vous |ils |elles )en \w|\b(beaucoup|un peu|assez|trop|tasses?|bols?) d(e |.)) = Je veux la soupe.
+@rubric I wrote at least four turns / I used venir de + whole verb and one past event / My customer is polite: je voudrais, s’il vous plaît
+@lex
+mardi | noun, m | Tuesday | The day after Monday. French days have no capital letter. Say mar-dee. | mardi | Mardi, j’ai fait de la soupe. = On Tuesday, I made soup. ; Le cours est mardi. = The class is on Tuesday.
+@add
+suivre | suit:follows

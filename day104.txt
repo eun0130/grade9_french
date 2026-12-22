@@ -1,0 +1,60 @@
+@title I wrote it, I saw it
+@intro Ten empty drafts, a few crumbs and one photo of a goose in a bathtub. Learn three words, put the small words in the past, then write two emails: one polite, one friendly.
+@prompt Write two short emails. The first goes to an adult at school: use vous, and say what you read or wrote. The second goes to a friend: use tu and one small word in the past (je l’ai lu, je lui ai écrit). Look ahead once.
+@end À minuit, Gaston dormait dans la baignoire de Malik ! = At midnight, Gaston was sleeping in Malik’s bathtub! = *dormait* is what was going on at midnight. Malik has a photo, so Gaston is off the list.
+@after Gaston would like an apology, in writing, with a polite greeting and no typos.
+@next one last night, one warm keyboard. Who writes at midnight?
+@pins 88,226 204,408 318,60
+@tool The small word in the past = In the passé composé, the small word stands before the helper *avoir*: *je l’ai lu*, *je lui ai écrit*. To say no, *ne* comes first and *pas* follows the helper: *je ne l’ai pas vu*. When you read, you may see an extra e, as in *je l’ai vue*: there, *l’* stands for a feminine word. For now, just recognize it.
+Le message était court, et je l’ai lu deux fois. = The message was short, and I read it twice. = English puts it after the verb. French puts *l’* before the helper: *l’ai lu*.
+Malik était triste, alors je lui ai écrit. = Malik was sad, so I wrote to him. = *lui* stands before *ai*. The done form *écrit* comes last.
+Mes parents ont téléphoné, et je leur ai répondu. = My parents phoned, and I answered them. = *leur* before *ai*, still with no s. *répondre à* gives *leur*.
+Gaston ? Je ne l’ai pas vu à minuit. = Gaston? I didn’t see him at midnight. = *ne*, then *l’ai*, then *pas*, then *vu*. The *pas* comes before the done form.
+La photo de Gaston ? Je l’ai vue hier. = The photo of Gaston? I saw it yesterday. = Just for your eyes: *vue* has an e because *photo* is feminine. It sounds the same as *vu*.
+@word brouillon | un | m | rough draft | effacer | to delete, to erase | A text in the fog | A brouillon is your first try, before the clean copy. It starts like brouillard, fog: your ideas are not clear yet. Say broo-yohn, with the end through your nose. | a rough draft
+Ce brouillon est moins poli que mon courriel. = This draft is less polite than my email. = *moins poli que* is less polite than. *poli* has no e for masculine *brouillon*.
+Ton brouillon ? Non, je ne l’ai pas lu. = Your draft? No, I haven’t read it. = Today’s tool with a no: *ne l’ai pas lu*. *l’* stands for the draft.
+Hier, Sam *a effacé* son brouillon par erreur. = Yesterday, Sam deleted his draft by mistake. = *par erreur* is by mistake. *effacer* works on paper and on a screen.
+Demain, j’*effacerai* le vieux brouillon. = Tomorrow, I will delete the old draft. = *effacer* plus *-ai*. *vieux* stands before *brouillon*.
+@clue Dans l’ordinateur, il y a dix brouillons sans un seul mot. = On the computer, there are ten drafts without a single word. = On the computer, there are two drafts without a single word. = On the computer, there are ten drafts, each with a single word. = *sans un seul mot* is without a single word. Ten drafts, and nobody who can spell. = *dix* is ten. Two would be *deux*. = *sans* means without. Is there even one word?
+@word miette | une | f | crumb | ramasser | to pick up | A mini bit of cookie | Miette begins like mini: it is a mini bit of bread or cookie. Say myet. | a crumb
+Cette miette est plus petite qu’une bille. = This crumb is smaller than a marble. = *petite* agrees with feminine *miette*. *qu’une* is than a.
+Il n’y a pas de miettes sous la table. = There are no crumbs under the table. = *des miettes* turns into *de miettes* after *pas*.
+Hier, Léa *a ramassé* les miettes avec un balai. = Yesterday, Léa picked up the crumbs with a broom. = *ramasser* is to pick up from the ground. *ramassé* sounds like *ramasser*.
+Après le souper, Zoé *ramassera* les miettes. = After supper, Zoé will pick up the crumbs. = A promise for later, so the future: *ramassera*. *le souper* is the evening meal.
+@clue Il y a des miettes sur le clavier, mais il n’y a pas de plumes. = There are crumbs on the keyboard, but there are no feathers. = There are feathers on the keyboard, but there are no crumbs. = There are crumbs on the chair, but there are no feathers. = *pas de plumes* is no feathers. Gaston leaves feathers everywhere he goes. = Which one follows *pas de*, crumbs or feathers? = *clavier* is the thing you type on. Is it a chair?
+@word coupable | un | m | culprit, guilty person | trouver | to find | Culpable, like culprit | English has culpable, which means guilty. A coupable is the one who did it. For a girl, say une coupable. Say koo-pah-bluh. | a culprit
+Le coupable est plus rapide que nous. = The culprit is faster than us. = After *que*, *nous* does not change: *plus rapide que nous*. *rapide* works for everyone.
+Est-ce que tu connais le coupable ? = Do you know the culprit? = *connaître* is for knowing a person. *savoir* is for facts.
+À la fin du film, l’inspecteur *a trouvé* le coupable. = At the end of the film, the inspector found the culprit. = *à la fin du film* is at the end of the film. *du* is *de* plus *le*.
+Demain, nous *trouverons* le coupable. = Tomorrow, we will find the culprit. = A forecast with *demain*: the whole verb *trouver* grows into *trouverons*.
+@clue Gaston n’est pas le coupable : à minuit, il dormait chez Malik. = Gaston is not the culprit: at midnight, he was sleeping at Malik’s place. = Gaston is not the culprit: at midnight, he was eating at Malik’s place. = Gaston is the culprit: at midnight, he was not at Malik’s place. = *il dormait chez Malik* is his alibi, and Malik has a photo. = *dormait* comes from *dormir*. What was Gaston doing? = *n’est pas* says he isn’t. Read the first half again.
+@talk
+Est-ce que vous avez répondu à la directrice ? = Did you answer the principal? = *vous* to an adult or to several people. *répondre* needs *à*. = Oui, je lui ai répondu ce matin. = Yes, I answered her this morning. = *à la directrice* turns into *lui*, before the helper *ai*. = oui, je lui ai … · ce matin
+Est-ce que tu as lu le brouillon de Sam ? = Have you read Sam’s draft? = *as lu* is the passé composé of *lire*. = Non, je ne l’ai pas encore lu. = No, I haven’t read it yet. = *pas encore* is not yet, and it sits between *ai* and *lu*. = non, je ne l’ai pas …
+@model
+Solid = Bonjour madame, j’ai reçu votre courriel. Je l’ai lu hier soir, et j’ai corrigé mon texte. Vous trouverez mon nouveau brouillon en pièce jointe. Merci beaucoup. Cordialement, Sam. Salut Malik ! J’ai écrit à la directrice, et elle est très gentille. Le message de minuit ? Je ne l’ai pas effacé. Demain, nous chercherons le coupable chez Léa. À demain ! Sam = Hello madam, I received your email. I read it last night, and I corrected my text. You will find my new draft attached. Thank you very much. Best regards, Sam. Hi Malik! I wrote to the principal, and she is very kind. The midnight message? I didn’t delete it. Tomorrow, we will look for the culprit at Léa’s place. See you tomorrow! Sam
+@gap
+Le message ? Je ___ lu ce matin. = l’ai / ai le / lui ai = *l’* stands before the helper: *je l’ai lu*. = *le* can’t come after the helper. It moves to the front. = *lui* is to him or to her. Here you read the message itself: it.
+Malik était triste, alors je ___ écrit. = lui ai / ai lui / leur ai = To him comes before the helper: *lui ai écrit*. = *lui* can’t stand between the helper and *écrit*. = *leur* is to them. Malik is one person.
+Le brouillon ? Sam ne ___ lu. = l’a pas / pas l’a / a pas l’ = First *l’a*, then *pas*, then *lu*: *ne l’a pas lu*. = *pas* comes after the helper, not before it. = *l’* moves in front of the helper. It can’t stand after *pas*.
+Demain, nous ___ les miettes sous la table. = ramasserons / avons ramassé / ramasser = *demain* looks ahead: *ramasserons*. = *avons ramassé* is finished, but *demain* is tomorrow. = *ramasser* is the whole verb. *nous* needs an ending.
+@lie
+J’ai lui écrit hier soir. = Je lui ai écrit hier soir. = Je vais lui écrire ce soir. = *lui* must stand before the helper: *je lui ai écrit*. = This one is true French: *lui*, helper, done form. = This one is true French: with *vais*, *lui* stands before the whole verb.
+Je ne l’ai vu pas à minuit. = Je ne l’ai pas vu à minuit. = Je l’ai vu à midi. = *pas* comes right after the helper, before *vu*. = This one is true French: *ne l’ai pas vu*. = This one is true French: a yes sentence, with *l’* before *ai*.
+Il y a une petit miette sur la table. = Il y a une petite miette sur la table. = Il y a un petit brouillon sur la table. = *miette* is feminine, so *petite* with an e. = This one is true French: *petite* matches *miette*. = This one is true French: *brouillon* is masculine.
+@aim 60
+@check I used vous or votre in the polite email = \b(vous|votre|vos)\b = Salut Malik, tu viens demain ?
+@check I put a small word before the helper in the past = \b(l['’]|lui |leur )(ai|as|a|avons|avez|ont) \w+ = J’ai lu le message, et je vais lui parler.
+@check I looked ahead with the simple future = \b(?!vrai\b)\w+(rai|ras|ra|rons|rez|ront)\b = Je cherche le coupable ce soir.
+@rubric I wrote one polite email with vous and one friendly email with tu / I put l’, lui or leur before the helper in the past / I opened and closed each email with a greeting
+@lex
+effacer | verb | to delete, to erase | For a text on a screen or a drawing on paper. Say eh-fah-say. | efface:delete,_deletes effacé:deleted effacerai:will_delete effacer:to_delete | J’efface le message. = I delete the message. ; Il a effacé son nom. = He erased his name.
+baignoire | noun, f | bathtub | The place for a long bath. Say beh-nywahr. | baignoire baignoires | La baignoire est vide. = The bathtub is empty. ; Gaston aime cette baignoire. = Gaston likes this bathtub.
+texte | noun, m | text, piece of writing | Something you write for school or for a book. A text message is a texto. Say text. | texte textes | Mon texte est court. = My text is short. ; Elle a corrigé le texte. = She corrected the text.
+cordialement | adverb | best regards | A polite way to close an email to an adult. Say kor-dyahl-mahn, with the end through your nose. | cordialement | Merci, monsieur. Cordialement, Léa. = Thank you, sir. Best regards, Léa. ; Cordialement, Sam = Best regards, Sam
+@add
+trouver | trouverez:will_find trouverons:will_find
+ramasser | ramassera:will_pick_up ramasserons:will_pick_up
+voir | vue:seen
+téléphoner | téléphoné:phoned

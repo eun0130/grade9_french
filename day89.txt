@@ -1,0 +1,70 @@
+@title Bravo or boo?
+@intro The film is over, and everyone has an opinion. Is it a comedy, a masterpiece or a turnip? Learn five words for film fans, say what you liked and what you didn’t, then write a short film script. And listen: the stranger makes a noise.
+@prompt Write a short film script. Set the scene in one or two sentences, give two characters their lines, and let them say what they thought of a film.
+@end Dans chaque scène, on entend un bruit de clés ! = In every scene, you can hear the sound of keys! = *on entend* is you hear, or people hear. *un bruit de clés* is a sound of keys, with *de* and no article.
+@after Gaston gives the film five stars, and gives himself six.
+@next who is the stranger? The test will turn on the lights.
+@pins 72,46 200,46 330,46 84,258 306,262
+@tool Say what you thought = To say you liked a film, use *ça m’a plu*. If not, say *ça ne m’a pas plu*. Learn them whole. For details, use *j’ai trouvé* + thing + adjective: *j’ai trouvé le film drôle*. If a film lets you down, *je suis déçu*, or *déçue* for a girl. To send friends to it, say *je recommande ce film*.
+Ça m’a plu : les acteurs étaient très drôles. = I liked it: the actors were very funny. = The French turns it around: it pleased me. The thing you like is the subject, *ça*.
+Ça ne m’a pas plu : le film était trop long. = I didn’t like it: the film was too long. = *ne* comes right after *ça*, and *pas* comes just before *plu*.
+J’ai trouvé la fin triste, mais belle. = I found the ending sad, but beautiful. = The adjective matches the thing: *belle*, because *fin* is feminine.
+Léa est déçue : le dragon était trop gentil. = Léa is disappointed: the dragon was too nice. = *déçue* has an e for Léa. A boy writes *déçu*, and both sound the same.
+Je recommande ce film à tous mes amis. = I recommend this film to all my friends. = *recommander* has one c and two m’s, as in English.
+@word critique | une | f | review | publier | to publish | Good or bad | Une critique is a review, and it can be very kind. Un critique is a person who writes reviews. Say kree-teek. | a review
+Cette critique est courte, mais très gentille. = This review is short, but very kind. = *courte* and *gentille* are feminine, because *critique* is.
+Est-ce que tu lis les critiques avant un film ? = Do you read reviews before a film? = French says *les critiques*, with an article, for reviews in general.
+Avant, le journal *publiait* une critique chaque vendredi. = Before, the newspaper used to publish a review every Friday. = *chaque vendredi* is a habit, so imperfect: *publiait*.
+Hier, Léa *a publié* une critique dans le journal de l’école. = Yesterday, Léa published a review in the school newspaper. = *hier* is one moment: *a publié*. *le journal de l’école* is the newspaper of the school.
+@clue La critique parle d’un bruit bizarre dans toutes les scènes. = The review talks about a strange noise in all the scenes. = The review talks about a strange light in all the scenes. = The review talks about a strange noise in the last scene. = *un bruit bizarre* is a strange noise. Somebody has good ears! = *bruit* is noise. Do you see it or hear it? = *toutes les scènes* is all the scenes. Is it only at the end?
+@word comédie | une | f | comedy | rire | to laugh | An accent and an -ie | It is comedy with a French accent on the e. Many French nouns in -ie match English words in -y. Say ko-may-dee. | a comedy
+Cette comédie est plus drôle que mon émission préférée. = This comedy is funnier than my favourite show. = *plus drôle que* is funnier than. *préférée* has an e because *émission* is feminine.
+Je ne trouve pas cette comédie très drôle. = I don’t find this comedy very funny. = Today’s tool in the present: *trouver* + thing + adjective. *ne … pas* wraps around *trouve*.
+Tout le monde *riait* pendant la comédie, sauf Max. = Everybody was laughing during the comedy, except Max. = *tout le monde* takes the *il* form: *riait*, one person’s verb for a crowd.
+Mon père *a ri* pendant toute la comédie. = My father laughed during the whole comedy. = *ri* is the short done form of *rire*. *toute la comédie* is the whole comedy.
+@clue C’est une comédie, mais Léa n’a pas ri : elle écoutait un bruit de métal. = It’s a comedy, but Léa didn’t laugh: she was listening to a sound of metal. = It’s a comedy, and Léa laughed: she was listening to a sound of metal. = It’s a comedy, but Léa didn’t laugh: she was listening to a sound of water. = *un bruit de métal* is a sound of metal. What do people carry that sounds like that? = *n’a pas ri* is didn’t laugh. Look at the *ne … pas*. = *métal* looks like its English twin. Is it water?
+@word intrigue | une | f | plot | comprendre | to understand | What happens | L’intrigue is the plot: what happens, and why. A good one intrigues you. Say an-treeg, with the start through your nose. | a plot
+L’intrigue est simple, mais la fin est une surprise. = The plot is simple, but the ending is a surprise. = *l’* hides the gender. *une intrigue* shows it is feminine.
+Est-ce que tu as trouvé l’intrigue trop lente ? = Did you find the plot too slow? = *trouver* + thing + adjective. *lente* has an e for feminine *intrigue*.
+D’abord, je ne *comprenais* pas l’intrigue. = At first, I didn’t understand the plot. = It lasted for a while, a state, so imperfect: *comprenais*.
+Enfin, à la dernière scène, j’*ai compris* l’intrigue. = Finally, in the last scene, I understood the plot. = One moment when it became clear: *ai compris*. Its last s is silent.
+@clue L’inconnu ne change pas l’intrigue : il passe derrière les acteurs, et il sort. = The stranger doesn’t change the plot: he walks past behind the actors, and he goes out. = The stranger changes the plot: he walks past behind the actors, and he goes out. = The stranger doesn’t change the plot: he walks past in front of the actors, and he goes out. = *ne change pas* is doesn’t change. He is just passing through. = *ne … pas* wraps around *change*. Does the story change because of him? = *derrière* is behind. Where does he pass?
+@word navet | un | m | flop, very bad film | détester | to hate | A turnip on the screen | A navet is a turnip, the vegetable. When people talk about films, it is a very bad one. Say nah-vay. | a flop
+Ce film est un navet : j’ai dormi pendant une heure. = This film is a flop: I slept for an hour. = *un navet* is everyday French for a bad film. *pendant une heure* is for an hour.
+Le film de Sam n’est pas un navet : ça m’a plu ! = Sam’s film isn’t a flop: I liked it! = After *n’est pas*, *un* stays *un*. It doesn’t turn into *de* after *être*.
+Mon frère *détestait* les navets, mais il allait toujours au cinéma. = My brother hated bad films, but he always went to the movies. = Feelings and habits in the past: imperfect *détestait* and *allait*.
+Toute la classe *a détesté* ce navet. = The whole class hated this flop. = One film, one reaction: *a détesté*. *la classe* is one group, so *a*.
+@clue Un élève a dit : « Ce n’est pas un navet, et l’inconnu joue bien ! » = One student said, “It isn’t a flop, and the stranger acts well!” = One student said, “It’s a flop, but the stranger acts well!” = One student said, “It isn’t a flop, but the stranger acts badly!” = *joue bien* is acts well. Maybe he always wanted to do this! = *ce n’est pas un navet*: does the student hate the film? = *bien* is well, and *mal* is badly. Which one do you read?
+@word chef-d’œuvre | un | m | masterpiece | créer | to create | A silent f | A chef-d’œuvre is a truly great piece of work. The f of chef is silent here: say sheh-duh-vruh. | a masterpiece | chefs-d’œuvre
+Pour Zoé, ce film est un vrai chef-d’œuvre. = For Zoé, this film is a real masterpiece. = *vrai* comes before the noun here and means real. The plural is *chefs-d’œuvre*.
+Ce n’est pas un chef-d’œuvre, mais je recommande ce film. = It isn’t a masterpiece, but I recommend this film. = *je recommande* is from today’s tool. *mais* softens the bad news.
+Sam *créait* son chef-d’œuvre quand Gaston a mangé le scénario. = Sam was creating his masterpiece when Gaston ate the script. = *créait* is in progress, and *a mangé* breaks in.
+Enfin, Sam *a créé* un petit chef-d’œuvre de dix minutes. = Finally, Sam created a little ten-minute masterpiece. = *créé* has two é’s in a row: one from *créer*, and one for the done form.
+@clue Sur un papier, quelqu’un a écrit : « Merci, Sam, c’est un chef-d’œuvre ! » = On a piece of paper, someone wrote, “Thank you, Sam, it’s a masterpiece!” = On a piece of paper, someone wrote, “Thank you, Sam, but it’s a flop!” = On the screen, someone wrote, “Thank you, Sam, it’s a masterpiece!” = *merci* is thank you. Somebody is happy with the film, but there is no name on the paper. = *chef-d’œuvre* is the opposite of *navet*. Is the message kind? = *un papier* is a piece of paper. Where is the message?
+@talk
+Alors, comment était le film ? = So, how was the film? = *alors* opens a friendly question. *était* asks for a description. = Ça m’a plu ! J’ai trouvé l’intrigue très drôle. = I liked it! I found the plot very funny. = *ça m’a plu* gives your opinion, and *j’ai trouvé* gives the reason. = ça m’a … · j’ai trouvé …
+Est-ce que tu recommandes cette comédie ? = Do you recommend this comedy? = *recommandes* has an s for *tu*, and you don’t hear it. = Non, ça ne m’a pas plu : la fin était trop longue. = No, I didn’t like it: the ending was too long. = *trop longue* is too long, feminine because of *fin*. = ça ne m’a pas … · … était trop …
+@model
+Solid = Un cinéma, la nuit. Léa et Sam regardent un film. Tout à coup, le héros sort de l’écran ! Le héros : « Comment était mon film ? » Léa : « Ça m’a plu ! J’ai trouvé l’histoire drôle. » Sam : « Ça ne m’a pas plu. J’ai trouvé l’intrigue trop lente. » Le héros : « Je suis déçu ! » = A cinema, at night. Léa and Sam are watching a film. Suddenly, the hero comes out of the screen! The hero: “How was my film?” Léa: “I liked it! I found the story funny.” Sam: “I didn’t like it. I found the plot too slow.” The hero: “I’m disappointed!”
+@gap
+Quelle belle comédie : ça m’a ___ ! = plu / plaire / plaît = *ça m’a plu* is I liked it: helper *a* plus the done form *plu*. = That is the whole verb, to please. After *a* you need the done form. = That is the present, as in *s’il te plaît*. After *a* you need the done form.
+J’ai trouvé l’intrigue trop ___. = longue / long / longues = *intrigue* is feminine and singular, so *longue*. = *long* is masculine. Think of *une intrigue*. = *longues* is plural, but there is one plot.
+Léa est ___ : la fin était trop courte. = déçue / déçu / déçus = Léa is a girl, so *déçue* with an e. = *déçu* is for a boy. The sentence is about Léa. = *déçus* is for several people. Léa is alone.
+Sam ___ son chef-d’œuvre quand Gaston a mangé le scénario. = créait / crée / créera = *créait* was in progress when Gaston broke in. = *crée* is present, but *a mangé* is past. = *créera* is the future, but *a mangé* is past.
+@lie
+Ça m’a ne pas plu. = Ça ne m’a pas plu. = Ça m’a beaucoup plu. = *ne* goes right after *ça*, and *pas* just before *plu*: *ça ne m’a pas plu*. = This one is true French: *ne* comes early, and *pas* comes before *plu*. = This one is true French: *beaucoup* goes before *plu*.
+J’ai trouvé la comédie court et drôle. = J’ai trouvé la comédie courte et drôle. = J’ai trouvé le film court et drôle. = The adjective matches *comédie*, a feminine word: *courte*. = This one is true French: *courte* goes with *la comédie*. = This one is true French: *court* goes with *le film*.
+Hier, j’ai recommande ce film à Léa. = Hier, j’ai recommandé ce film à Léa. = Aujourd’hui, je recommande ce film à Léa. = After *j’ai*, the done form needs its accent: *recommandé*. = This one is true French: *j’ai recommandé*. = This one is true French: in the present, *je recommande* has no accent.
+@aim 48
+@check I said if I liked the film (ça m’a plu / ça ne m’a pas plu) = ca (m.a|ne m.a pas) (\w+ )?plu\b = J’aime beaucoup ce film.
+@check I said what I found with j’ai trouvé = j.ai trouve \w+ = Je trouve le film très drôle.
+@check I gave lines to two characters (name, then a colon) = \w\s?:[\s\S]*\w\s?: = Léa : « Merci ! »
+@rubric I set the scene, and my two characters both speak / I used ça m’a plu or ça ne m’a pas plu / My adjective after j’ai trouvé matches the thing
+@lex
+ça m’a plu | phrase | I liked it | Word for word: it pleased me. The negative is ça ne m’a pas plu. The verb is plaire, the same as in s’il te plaît. Say sah mah plew. | ça_m’a_plu:I_liked_it ça_ne_m’a_pas_plu:I_didn’t_like_it ça_m’a_beaucoup_plu:I_liked_it_a_lot plu:pleased | Ça m’a plu, merci ! = I liked it, thank you! ; Ça ne m’a pas plu : c’était trop long. = I didn’t like it: it was too long.
+déçu | adjective | disappointed | You hoped for more. Add an e for a girl: déçue. The two sound the same. Say day-sew. | déçu déçue:disappointed déçus:disappointed déçues:disappointed | Il est déçu de sa note. = He is disappointed with his mark. ; Léa n’est pas déçue. = Léa isn’t disappointed.
+recommander | verb | to recommend | To tell friends that something is good. Say ruh-ko-mahn-day, with the ahn through your nose. | recommande:recommend,_recommends recommandes:recommend recommandé:recommended recommander:to_recommend | Je recommande ce livre. = I recommend this book. ; Elle a recommandé ce café. = She recommended this café.
+métal | noun, m | metal | Like English, with an accent. The plural is métaux. Say may-tal. | métal | La clé est en métal. = The key is made of metal. ; Cette boîte en métal est lourde. = This metal box is heavy.
+@add
+comprendre | comprenais:understood
+regarder | regardent:watch

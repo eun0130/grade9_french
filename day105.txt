@@ -1,0 +1,14 @@
+@test
+@title Test: who writes at midnight?
+@intro Twenty rounds on everything from Days 36 to 39. Get 16 right and you will catch the midnight writer in the act. Then speak for sixty seconds and rewrite your two emails.
+@prompt Rewrite your two emails, longer. In the polite one, greet an adult with vous, say what you read and what you wrote, and close politely. In the friendly one, tell your friend about the midnight messages, give one piece of advice, and say what you will do next week.
+@end C’est Max : la nuit, il dort sur le clavier chaud ! = It’s Max: at night, he sleeps on the warm keyboard! = *la nuit* is at night. *clavier* is masculine, so *chaud* has no e. One dog, one nose, one key: forty times the same letter.
+@after Everybody says sorry to Gaston. Max sends his own apology at midnight: forty times the letter z.
+@next someone takes the bathroom for an hour every morning, and there is a very long line at the door.
+@speak À qui est-ce que tu écris souvent, et qu’est-ce que tu lui dis ? = J’écris souvent à mon amie Léa. Après l’école, je lui envoie des textos. Hier, elle était triste, alors je lui ai écrit un long courriel avec une blague. Elle l’a lu tout de suite, et elle a ri. Quand j’écris à la directrice, je lui dis « vous », et j’ajoute une salutation polie. Ce soir, je corrigerai mon brouillon. Demain, j’écrirai une lettre à ma grand-mère, parce qu’elle n’a pas d’ordinateur. = I often write to my friend Léa. After school, I send her text messages. Yesterday, she was sad, so I wrote her a long email with a joke. She read it right away, and she laughed. When I write to the principal, I say “vous” to her, and I add a polite greeting. This evening, I will correct my draft. Tomorrow, I will write a letter to my grandmother, because she doesn’t have a computer. = 60
+@rubric I used lui or leur at least twice / I put the small word before the helper in the past (je l’ai lu, je lui ai écrit) / I used vous for an adult and tu for a friend
+@aim 100
+@pair You are the inspector, and your partner uses the family computer. Ask about messages and the night of the mystery, then change roles. = À qui est-ce que tu envoies des textos ? / Est-ce que tu leur réponds tout de suite ? / Où est-ce que tu étais à minuit ? / Est-ce que tu as changé ton mot de passe ? / Qu’est-ce que tu dis à un ami après une dispute ? / Quel conseil est-ce que tu me donnes pour trouver le coupable ?
+@lex
+@add
+donner | donnes:give

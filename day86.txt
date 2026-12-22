@@ -1,0 +1,83 @@
+@title Film night
+@intro Film night at school! Sam shows his first film, a treasure hunt in an attic. Malik is the hero, Gaston is the dragon, and somebody else is on the screen too. Learn five film words, then tell a story in order.
+@prompt Tell the story of a film you like: the characters, the set, the problem and the solution. Use d’abord, ensuite, puis and enfin.
+@compare w1 w4
+@end Il y a un inconnu derrière le héros dans toutes les scènes ! = There is a stranger behind the hero in all the scenes! = *toutes les scènes* is all the scenes: *toutes* is feminine plural, like *scènes*. *un inconnu* is a person nobody knows.
+@after Gaston stands up to bow in front of the screen, and nobody sees the last five minutes.
+@next what happened on the day of the filming? The actors talk.
+@pins 70,280 200,30 206,84 90,84 330,284
+@tool Review: A story in order = A good story has characters (*les personnages*), a set (*le décor*), a problem (*un problème*) and a solution (*une solution*). Four small words put it in order: *d’abord* is first, *ensuite* and *puis* both mean then, and *enfin* is finally. Put them at the start of the sentence, and everybody can follow you.
+D’abord, Sam a présenté les personnages. = First, Sam introduced the characters. = *d’abord* opens the story. *personnages* are the people in a story, and *personnes* are people in real life.
+Ensuite, nous avons vu le décor : un vieux grenier. = Next, we saw the set: an old attic. = *ensuite* moves one step forward. *vieux* comes before *grenier*.
+Puis, un problème est arrivé : le trésor a disparu. = Then a problem came up: the treasure disappeared. = *puis* is a short word for then. A problem can arrive in French: *un problème est arrivé*.
+Enfin, le héros a trouvé la solution. = Finally, the hero found the solution. = *enfin* closes the list. It comes from *en* and *fin*, the end.
+D’abord, Max dormait, puis il a vu le dragon. = At first, Max was sleeping, then he saw the dragon. = *dormait* paints the background, and *a vu* is the event after *puis*.
+@word film | un | m | film, movie | tourner | to shoot (a film) | Turn a film | In French you turn a film: tourner un film is to shoot a film. Picture an old camera with a handle that you turn. Say feelm. | a film
+Ce film est plus court que mon émission, mais il est plus drôle. = This film is shorter than my show, but it is funnier. = *plus court que* is shorter than. French uses *plus* where English adds -er.
+Est-ce que tu as aimé le film de Sam ? = Did you like Sam’s film? = *le film de Sam* is the film of Sam. French has no ’s.
+Chaque été, Sam *tournait* un petit film avec ses amis. = Every summer, Sam used to shoot a little film with his friends. = *chaque été* shows a habit, so imperfect: *tournait*.
+Cette année, Sam *a tourné* un film dans notre immeuble. = This year, Sam shot a film in our building. = One finished project: *a tourné*. *immeuble* is an apartment building.
+@clue Sam connaît tout le monde dans son film, sauf une personne. = Sam knows everybody in his film, except one person. = Sam knows nobody in his film, except one person. = Sam knows everybody in his class, except one person. = *tout le monde* is everybody, and *sauf* is except. So who is that person? = *tout le monde* is literally all the world. Is that nobody? = *dans son film* says where. Is it about the class?
+@word écran | un | m | screen | installer | to set up, to put up | You are looking at one | An écran is any screen: at the cinema, on a computer, on a phone. Say ay-krahn, with the end through your nose. | a screen
+L’écran est blanc et beaucoup plus grand que la télé. = The screen is white and much bigger than the TV. = *beaucoup plus grand* is much bigger. *l’* replaces *le* before the vowel é.
+Je ne vois pas bien l’écran : Gaston est devant moi. = I can’t see the screen well: Gaston is in front of me. = English says I can’t see, and French simply says *je ne vois pas*.
+Sam *installait* l’écran quand Gaston est arrivé. = Sam was putting up the screen when Gaston arrived. = *installait* is in progress, and *est arrivé* breaks in. *arriver* uses *être*.
+Hier, Sam et Léa *ont installé* l’écran dans le gymnase. = Yesterday, Sam and Léa put up the screen in the gym. = Two people, so *ont*. The done form *installé* stays the same with *avoir*.
+@clue Dans un coin de l’écran, je vois quelqu’un derrière Malik. = In a corner of the screen, I see someone behind Malik. = In a corner of the screen, I see someone in front of Malik. = In the middle of the screen, I see someone behind Malik. = *derrière* is behind. Someone is hiding at the back. = *devant* is in front of. Which word do you see here? = *un coin* is a corner. Is it the middle?
+@word héros | un | m | hero | sauver | to save, to rescue | The h that says no | The h is silent, but it blocks the short l’: say le héros, never l’héros. The s is silent too. Say ay-roh. A girl or a woman is une héroïne. | a hero
+Le héros du film porte une tuque rouge. = The hero of the film wears a red tuque. = *le* stays whole before *héros*. *du* is *de* plus *le*: of the.
+Est-ce que le héros a peur du dragon ? = Is the hero afraid of the dragon? = *avoir peur de* is to be afraid of. *de* plus *le* makes *du*.
+Dans ses rêves, Malik *sauvait* toujours la reine. = In his dreams, Malik always saved the queen. = *toujours* shows it happened again and again, so imperfect: *sauvait*.
+À la fin du film, le héros *a sauvé* la reine. = At the end of the film, the hero rescued the queen. = One big moment: *a sauvé*. *à la fin de* is at the end of.
+@clue L’inconnu est toujours derrière le héros, jamais devant. = The stranger is always behind the hero, never in front. = The stranger is sometimes behind the hero, sometimes in front. = The stranger is always behind the queen, never in front. = *toujours* is always, and *jamais* is never. He stays at the back. = *toujours* is always. Does he change places? = *le héros* is the hero. Who stands in front of the stranger?
+@word décor | un | m | set, scenery | fabriquer | to make, to build | The place behind the actors | In a film or a play, le décor is the set: the walls, doors and trees you see behind the actors. Say day-kor, and let the r be heard. | a set
+Le décor est simple : une porte, un escalier et une lampe. = The set is simple: a door, a staircase and a lamp. = *simple* looks the same for masculine and feminine. French leaves a space before the colon.
+Ce n’est pas de la neige dans le décor, c’est du papier. = That isn’t snow in the set, it’s paper. = After *ce n’est pas*, *de la* stays whole. With *il n’y a pas*, it would shrink to *de*.
+Léa *fabriquait* le décor quand Max a mangé un arbre en papier. = Léa was making the set when Max ate a paper tree. = *fabriquait* is in progress, and *a mangé* interrupts. *en papier* is made of paper.
+Sam et Zoé *ont fabriqué* le décor avec des boîtes. = Sam and Zoé made the set with boxes. = A finished job: *ont fabriqué*. It looks like fabric, but *fabriquer* is to make anything at all.
+@clue Le décor change souvent, mais l’inconnu est dans chaque scène. = The set changes often, but the stranger is in every scene. = The set changes often, but the stranger is in only one scene. = The set never changes, but the stranger is in every scene. = *chaque scène* is every scene. A new place, and the same stranger! = *chaque* is every. Is he there only once? = *souvent* is often. Does the set stay the same?
+@word solution | une | f | solution | trouver | to find | Same spelling, new music | Solution is spelled as in English, but the end is syohn, through your nose. It is feminine, like question and collection. | a solution
+Dans ce film, la solution est simple, mais très drôle. = In this film, the solution is simple, but very funny. = *drôle* already ends in e, so it doesn’t change for feminine *solution*.
+Est-ce qu’il y a toujours une solution à la fin ? = Is there always a solution at the end? = *est-ce qu’il y a* asks is there. *à la fin* is at the end.
+Dans les vieux films, le héros *trouvait* toujours la solution. = In old films, the hero always found the solution. = It was true in film after film, so imperfect: *trouvait*.
+Enfin, la reine *a trouvé* la solution dans un vieux livre. = Finally, the queen found the solution in an old book. = *enfin* introduces the last event of the story, so passé composé: *a trouvé*.
+@clue Le film est fini, mais Sam n’a pas de solution : qui est l’inconnu ? = The film is over, but Sam has no solution: who is the stranger? = The film is over, and Sam has a solution: he knows the stranger. = The film is starting, but Sam has no solution: who is the stranger? = *n’a pas de solution* is has no solution. Even Sam doesn’t know who it is! = *n’a pas de* says he has none. Does Sam know? = *fini* is finished. Is the film only starting?
+@talk
+Qui est le héros du film ? = Who is the hero of the film? = *qui est* asks who is. *le* stays whole before *héros*, so *du* works too. = C’est Malik : d’abord, il cherche un trésor, puis il trouve un dragon ! = It’s Malik: first, he looks for a treasure, then he finds a dragon! = To tell a film’s story, the present works well. *d’abord* and *puis* keep the order. = c’est … · d’abord … · puis …
+Comment est-ce que l’histoire finit ? = How does the story end? = *comment* is how. *finit* is the *il* form of *finir*. = Enfin, le héros donne un sandwich au dragon : quelle bonne solution ! = Finally, the hero gives a sandwich to the dragon: what a good solution! = *au* is *à* plus *le*. *quelle* is feminine, because *solution* is. = enfin, le héros … · quelle bonne …
+@model
+Solid = D’abord, j’ai vu le décor : un vieux grenier. Ensuite, le héros a perdu un trésor. Puis, un dragon est arrivé, et tout le monde avait peur. Enfin, le héros a trouvé la solution. Demain, je vais regarder le film encore une fois. = First, I saw the set: an old attic. Next, the hero lost a treasure. Then a dragon arrived, and everybody was afraid. Finally, the hero found the solution. Tomorrow, I am going to watch the film one more time.
+@gap
+___, Sam a présenté les personnages. Ensuite, nous avons vu le décor. = D’abord / Enfin / Demain = *d’abord* is first, and *ensuite* brings the next step. = *enfin* closes a story, but here *ensuite* comes after it. = *demain* is tomorrow, but *a présenté* is past.
+Le héros a cherché longtemps. ___, il a trouvé la solution, et c’était la fin. = Enfin / D’abord / Jamais = *enfin* is finally: the last event of the story. = *d’abord* is first, but this is the last event. = *jamais* is never, and it needs *ne* before the verb.
+Léa ___ le décor quand Max a mangé un arbre en papier. = fabriquait / fabrique / fabriquera = *fabriquait* was in progress when Max broke in. = *fabrique* is present, but *a mangé* is past. = *fabriquera* is the future, and the tree is already eaten.
+___ héros du film porte une tuque rouge. = Le / L’ / La = *le* stays whole: the h of *héros* blocks *l’*. = *l’* works with *l’hiver* or *l’hôtel*, but not with *héros*. = *la* is feminine, and *héros* is masculine.
+@lie
+Puis, un problème a arrivé. = Puis, un problème est arrivé. = Enfin, le héros a trouvé la solution. = *arriver* takes *être*: *est arrivé*, not *a arrivé*. = This one is true French: *est arrivé*, with *être*. = This one is true French: *trouver* takes *avoir*.
+L’héros a sauvé la reine. = Le héros a sauvé la reine. = L’écran est blanc et grand. = The h of *héros* blocks the short form, so *le héros*. = This one is true French: *le* stays whole before *héros*. = This one is true French: *écran* starts with a vowel, so *l’écran*.
+Ensuite, Sam a installer l’écran. = Ensuite, Sam a installé l’écran. = Ensuite, Sam va installer l’écran. = After the helper *a*, use the done form *installé*. The two sound the same, so watch the spelling. = This one is true French: *a installé*. = This one is true French: after *va*, use the whole verb *installer*.
+@read listen = Film night
+Hier soir, c’était la soirée cinéma dans le gymnase de l’école. = Last night was film night in the school gym.
+D’abord, Sam a installé un grand écran, et Léa a éteint la lumière. = First, Sam put up a big screen, and Léa turned off the light.
+Ensuite, le film a commencé : dans un vieux grenier, un héros cherchait un trésor. = Next, the film began: in an old attic, a hero was looking for a treasure.
+Le héros, c’était Malik, et Gaston jouait le dragon. = The hero was Malik, and Gaston played the dragon.
+Puis, un problème est arrivé : le dragon a volé le trésor, et la reine a crié. = Then a problem came up: the dragon stole the treasure, and the queen screamed.
+Enfin, le héros a trouvé une solution : il a donné un sandwich au dragon ! = Finally, the hero found a solution: he gave the dragon a sandwich!
+Tout le monde a beaucoup ri, mais moi, je regardais un coin de l’écran. = Everybody laughed a lot, but I was looking at a corner of the screen.
+Derrière Malik, il y avait un inconnu, grand et calme, dans toutes les scènes. = Behind Malik, there was a stranger, tall and calm, in all the scenes.
+@rq Where was film night? = In the school gym = In an old attic = At Malik’s house = The text opens with *dans le gymnase de l’école*: in the school gym. = The attic is the place in the film. Where is the screen? = Malik’s house is not in the text. Listen to the first sentence.
+@rq How did the hero solve the problem? = He gave the dragon a sandwich = He locked the dragon in the attic = He gave the dragon the treasure = After *enfin* comes the solution: *il a donné un sandwich au dragon*. = Nobody locks a door in the text. Listen after *enfin*. = The dragon stole the treasure: that was the problem. Listen after *enfin*.
+@rq Who was behind Malik in all the scenes? = A stranger = The queen = Sam = The last sentence says *Derrière Malik, il y avait un inconnu*: there was a stranger. = The queen only screams in the story. Listen to the last sentence. = Sam put up the screen. Listen to the last sentence.
+@sound an, on, in = These vowels go through your nose, and you don’t pronounce the n. The letters an and en sound like ahn, as in *écran*. The letters on sound like ohn, as in *solution*. The letters in are a short, bright sound, as at the end of *enfin*. In *une*, the n comes back, because a vowel follows it.
+Cet écran blanc est trop grand. = This white screen is too big.
+Ton crayon est sur le balcon. = Your pencil is on the balcony.
+Enfin, l’inconnu prend le train. = Finally, the stranger takes the train.
+@lex
+enfin | adverb | finally, at last | The last step of a story or a list. Say ahn-fan, with both parts through your nose. | enfin | Enfin, le train arrive ! = At last, the train is coming! ; Enfin, il a trouvé la clé. = Finally, he found the key.
+inconnu | noun, m | stranger | A person nobody knows. For a girl or a woman, add an e: une inconnue. Say an-ko-new, with the first part through your nose. | inconnu inconnus:strangers inconnue:stranger | Un inconnu est devant la porte. = A stranger is in front of the door. ; Je ne connais pas cet inconnu. = I don’t know this stranger.
+sauver | verb | to save, to rescue | What heroes do. It is not for saving money. Say soh-vay. | sauve:save,_saves sauvait:used_to_save sauvé:saved sauver:to_save | Il sauve le chat. = He saves the cat. ; Elle a sauvé son ami. = She saved her friend.
+soirée | noun, f | evening, party | The whole evening, or an event in the evening. Say swah-ray. | soirée soirées:evenings | La soirée était longue. = The evening was long. ; Quelle belle soirée ! = What a lovely evening!
+cinéma | noun, m | cinema, the movies | The place where you watch films, and also the art of making them. Say see-nay-mah. | cinéma cinémas:cinemas | Nous allons au cinéma. = We are going to the movies. ; Le cinéma est près de l’école. = The cinema is near the school.
+@add
+aimer | aimé:liked
+fabriquer | fabriquera:will_make

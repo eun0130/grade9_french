@@ -1,0 +1,69 @@
+@title The shadow in the trailer
+@intro Sam made a trailer for his film, and now the whole class is watching it. Find a seat, take some popcorn and look closely at the dark shape at the back. Learn five words, then talk about a film for forty-five seconds.
+@prompt Say out loud which film you saw, what happened in it, how the actors played and what you liked.
+@end La silhouette avait un long objet dans la main ! = The silhouette had a long object in its hand! = French says *dans la main*, in the hand, where English says in its hand. *long* comes before *objet*.
+@after Gaston checks his own shadow on the wall, just in case.
+@next is Sam’s film a masterpiece or a flop? The reviews are here.
+@pins 200,34 168,268 78,300 326,316 322,82
+@tool Review: The past before the past = When a story has two past moments, the earlier one takes the pluperfect: *avait* or *était* plus the done form. English says had done. The later moment is in the passé composé, often after *quand*. In *Quand Léa est arrivée, le film avait déjà commencé*, the film came first. Today, just recognize it.
+Quand Léa est arrivée, le film avait déjà commencé. = When Léa arrived, the film had already started. = First the film started, then Léa arrived. *avait commencé* is the earlier past.
+Quand Sam a allumé la lumière, l’inconnu était déjà parti. = When Sam turned on the light, the stranger had already left. = *partir* takes *être*, so the earlier past is *était parti*.
+Quand nous sommes entrés, Max avait mangé tout le maïs soufflé. = When we came in, Max had eaten all the popcorn. = Two pasts: Max ate first, and we came in too late.
+Quand Malik a ouvert le scénario, Gaston avait mangé la dernière page. = When Malik opened the script, Gaston had eaten the last page. = *a ouvert* is the later moment. *avait mangé* happened before it.
+Quand Sam a arrêté la bande-annonce, Léa avait déjà vu la silhouette. = When Sam stopped the trailer, Léa had already seen the silhouette. = *avait vu* comes first in time, even if it comes second in the sentence.
+@word bande-annonce | une | f | trailer (for a film) | montrer | to show | A strip that announces | A bande is a strip, like a strip of film, and an annonce is an announcement: the trailer announces the film. Say bahnd a-nohns. | a film trailer | bandes-annonces
+La bande-annonce est beaucoup plus courte que le film. = The trailer is much shorter than the film. = *courte* has an e for feminine *bande-annonce*. *beaucoup plus* is much more.
+Est-ce que tu as déjà vu la bande-annonce ? = Have you already seen the trailer? = *déjà* goes between *as* and *vu*, as in the Day 22 tool.
+Sam *montrait* la bande-annonce quand Léa a crié. = Sam was showing the trailer when Léa screamed. = *montrait* is in progress, and *a crié* breaks in.
+Lundi, Sam *a montré* la bande-annonce à toute la classe. = On Monday, Sam showed the trailer to the whole class. = *lundi* alone is one Monday, so one event. *toute la classe* is the whole class.
+@clue Dans la bande-annonce, on voit l’inconnu pendant deux secondes. = In the trailer, you see the stranger for two seconds. = In the trailer, you see the stranger for two minutes. = In the trailer, you see the hero for two seconds. = *deux secondes* is two seconds. You have to look fast! = *secondes* are seconds. Is it that long? = *l’inconnu* is the stranger. Who flashes by?
+@word sous-titre | un | m | subtitle | lire | to read | Under the picture | Sous is under and titre is title: subtitles sit under the picture. Say soo-tee-truh. | a subtitle | sous-titres
+Les sous-titres sont en français et en anglais. = The subtitles are in French and in English. = Only *titre* takes the plural s. *en* goes before the name of a language.
+Je ne lis pas les sous-titres, j’écoute les voix. = I don’t read the subtitles, I listen to the voices. = *écouter* already means to listen to, so there is no extra word before *les voix*.
+Avant, ma grand-mère *lisait* tous les sous-titres. = Before, my grandmother used to read all the subtitles. = *avant* looks back at a habit, so imperfect: *lisait*.
+Zoé *a lu* le premier sous-titre, puis elle a dormi. = Zoé read the first subtitle, then she slept. = Two events in a row, joined by *puis*. *lu* is the done form of *lire*.
+@clue Quand l’inconnu arrive, il n’y a pas de sous-titre : il ne parle pas. = When the stranger arrives, there is no subtitle: he doesn’t speak. = When the stranger arrives, there is a subtitle: he speaks. = When the dragon arrives, there is no subtitle: he doesn’t speak. = *il ne parle pas* is he doesn’t speak, so there is nothing to write under the picture. = *il n’y a pas de* is there is no. Does he speak? = *l’inconnu* is the stranger. Is it about Gaston the dragon?
+@word fauteuil | un | m | armchair, theatre seat | chercher | to look for | A chair with arms | A fauteuil is a soft chair with arms, at home or at the cinema. Say foh-tuh-y, with a little y at the end. | an armchair
+Ce fauteuil est plus grand que ma chaise. = This armchair is bigger than my chair. = *ce* goes with masculine *fauteuil*, and *ma* with feminine *chaise*.
+Est-ce que ce fauteuil est libre ? = Is this seat free? = Learn it whole for the cinema: *libre* means that nobody is sitting there.
+Nous *cherchions* un fauteuil quand le film a commencé. = We were looking for a seat when the film began. = *cherchions* is in progress. *chercher* already includes the English word for.
+Dans le noir, Zoé *a cherché* son fauteuil avec une lampe de poche. = In the dark, Zoé looked for her seat with a flashlight. = One event: *a cherché*. *dans le noir* is in the dark.
+@clue Après le film, un fauteuil était vide, mais encore chaud. = After the film, one seat was empty, but still warm. = After the film, one seat was empty and already cold. = Before the film, one seat was empty, but still warm. = *encore chaud* is still warm: somebody left just a moment ago. = *chaud* is warm. Was the person gone for long? = *après* is after. When was the seat empty?
+@word maïs soufflé | le | m | popcorn | préparer | to make, to prepare | Puffed-up corn | In Canada, popcorn is le maïs soufflé: maïs is corn, and soufflé means puffed up. The two dots split the word: mah-eess soo-flay. | - | maïs soufflé
+Le maïs soufflé est chaud et très léger. = The popcorn is hot and very light. = *léger* means light in weight. *maïs soufflé* is masculine, so *léger* has no extra e.
+Il n’y a plus de maïs soufflé : Max a tout mangé ! = There’s no more popcorn: Max ate it all! = *ne … plus de* is no more. *tout* slips in between *a* and *mangé*.
+Le samedi, mon père *préparait* du maïs soufflé pour toute la famille. = On Saturdays, my father used to make popcorn for the whole family. = *le samedi* is every Saturday, a habit: *préparait*. *du* is some.
+Hier soir, Léa *a préparé* du maïs soufflé pour la soirée cinéma. = Last night, Léa made popcorn for film night. = *hier soir* is one evening: *a préparé*. English leaves out some, but French keeps *du*.
+@clue Il y avait du maïs soufflé partout, mais ce matin, le sol est propre. = There was popcorn everywhere, but this morning, the floor is clean. = There was popcorn everywhere, and this morning, the floor is dirty. = There was water everywhere, but this morning, the floor is clean. = *propre* is clean. Somebody worked while everyone was asleep! = *propre* is the opposite of *sale*. What does the floor look like? = *maïs soufflé* is popcorn. What was on the floor?
+@word silhouette | une | f | silhouette, dark shape | suivre | to follow | A man’s name | A silhouette is a dark outline, with no face. The word comes from the name of a French minister, Étienne de Silhouette. Say see-lwet. | a silhouette
+La silhouette est plus grande que Malik. = The silhouette is taller than Malik. = *grande* for a person or a shape means tall. The e matches feminine *silhouette*.
+Est-ce que tu reconnais cette silhouette ? = Do you recognize this silhouette? = *reconnais* is the *tu* form of *reconnaître*. *cette* goes with a feminine word.
+Dans chaque scène, une silhouette *suivait* le héros. = In every scene, a silhouette was following the hero. = It goes on in scene after scene, so imperfect: *suivait*.
+Gaston *a suivi* la silhouette jusqu’à l’escalier. = Gaston followed the silhouette as far as the stairs. = One chase, finished: *a suivi*. *jusqu’à* is as far as.
+@clue La silhouette porte un long objet, mais ce n’est pas une guitare. = The silhouette is carrying a long object, but it isn’t a guitar. = The silhouette is carrying a long object, and it is a guitar. = The silhouette is carrying a round object, but it isn’t a guitar. = *ce n’est pas une guitare* rules out music. What else is long? = *ce n’est pas* is it isn’t. Is it a guitar? = *long* is long. What shape is the object?
+@talk
+Madame, est-ce que vous avez déjà vu la bande-annonce ? = Madam, have you already seen the trailer? = *vous* is polite for one adult. *déjà* sits after *avez*. = Oui, et j’ai vu une silhouette derrière le héros. = Yes, and I saw a silhouette behind the hero. = *j’ai vu* is one event. *derrière* is behind. = oui, et j’ai vu …
+Est-ce que ce fauteuil est libre ? = Is this seat free? = A useful question at the cinema or on a train. = Oui, il est libre, et il y a encore du maïs soufflé ! = Yes, it’s free, and there is still some popcorn! = *il* stands for masculine *fauteuil*. *encore* is still. = oui, il est … · il y a encore …
+Quel film est-ce que tu as vu samedi ? = Which film did you see on Saturday? = *quel* goes with masculine *film*. = J’ai vu un film drôle avec des sous-titres en français. = I saw a funny film with subtitles in French. = *drôle* comes after *film*. *en français* is in French. = j’ai vu un film … · avec des …
+Comment était la fin du film ? = What was the end of the film like? = *comment était* asks for a description, so the imperfect. = La fin était triste, mais les acteurs ont bien joué. = The ending was sad, but the actors played well. = *était* describes, and *ont bien joué* judges the finished work. = la fin était … · les acteurs ont …
+@model
+Solid = Samedi soir, j’ai regardé un film avec ma sœur. Nous avions deux fauteuils et beaucoup de maïs soufflé. L’histoire était drôle, et le héros a bien joué. Tout à coup, j’ai vu une silhouette derrière une porte. Demain, je vais regarder la bande-annonce encore une fois. = On Saturday evening, I watched a film with my sister. We had two seats and a lot of popcorn. The story was funny, and the hero played well. Suddenly, I saw a silhouette behind a door. Tomorrow, I am going to watch the trailer one more time.
+@gap
+Quand Léa ___, tout le monde regardait déjà le film. = est arrivée / arrivera / arriver = *est arrivée* is the later moment: the others were already watching. = *arrivera* is the future, but *regardait* is past. = *arriver* is the whole verb: it cannot follow *Léa* alone.
+Sam montrait la bande-annonce quand Léa ___. = a crié / criera / crie = *a crié* is the sudden event while the trailer was going on. = *criera* is the future, but *montrait* is past. = *crie* is present, but *montrait* is past.
+Avant, ma grand-mère ___ tous les sous-titres. = lisait / lira / lit = *lisait* shows an old habit, after *avant*. = *lira* is the future, but *avant* looks back. = *lit* is present, but *avant* talks about how things used to be.
+Il n’y a plus ___ maïs soufflé. = de / du / le = After *ne … plus*, *du* turns into *de*. = *du* works without a negative: *il y a du maïs soufflé*. = *le* is the. After *il n’y a plus*, use *de*.
+@lie
+Quand le film a commencé, Léa cherche son fauteuil. = Quand le film a commencé, Léa cherchait son fauteuil. = Quand le film commence, Léa cherche son fauteuil. = *a commencé* is past, so Léa’s part must be past too: *cherchait*. = This one is true French: both halves are in the past. = This one is true French: both halves are in the present, as in a habit.
+La silhouette est grand et mystérieuse. = La silhouette est grande et mystérieuse. = Le fauteuil est grand et rouge. = *silhouette* is feminine, so *grande* with an e. = This one is true French: both adjectives are feminine. = This one is true French: *fauteuil* is masculine, so *grand*.
+Zoé a lu tout les sous-titres. = Zoé a lu tous les sous-titres. = Zoé a lu toutes les répliques. = *sous-titres* is masculine plural, so *tous les*. = This one is true French: *tous* for a masculine plural. = This one is true French: *toutes* for a feminine plural.
+@speak Parle d’un film : quelle est l’histoire, et comment c’était ? = Samedi, j’ai vu un film avec mes amis. Le héros cherchait un trésor dans un vieux château. D’abord, il avait peur du dragon. Ensuite, il a trouvé une clé derrière un portrait. Enfin, il a ouvert le coffre, mais le coffre était vide ! Les acteurs ont bien joué, et j’ai vraiment aimé la fin. = On Saturday, I saw a film with my friends. The hero was looking for a treasure in an old castle. At first, he was afraid of the dragon. Next, he found a key behind a portrait. Finally, he opened the chest, but the chest was empty! The actors played well, and I really liked the ending. = 45
+@around popcorn = C’est un truc blanc et très léger. On mange ça au cinéma, dans un grand sac. = It’s a thing, white and very light. People eat it at the movies, out of a big bag.
+@around a subtitle = C’est une phrase sous l’image. On lit ça quand on ne comprend pas la langue du film. = It’s a sentence under the picture. You read it when you don’t understand the language of the film.
+@lex
+seconde | noun, f | second | Sixty of them make a minute. The c sounds like a g: say suh-gohnd. | seconde secondes:seconds | La scène dure dix secondes. = The scene lasts ten seconds. ; Il a attendu une seconde. = He waited a second.
+@add
+suivre | suivait:was_following
+entrer | entrés:come_in
+crier | criera:will_shout
+lire | lira:will_read

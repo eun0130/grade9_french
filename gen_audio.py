@@ -47,6 +47,8 @@ def day_jobs(E):
     for q in E.get('AROUND', []): add(q[1])
     for q in E.get('PAIR', {}).get('q', []): add(q[0], M)
     for c in E.get('COG', []): add(c[0])
+    for x in E.get('EXAM', []):  # midterm part 1: both texts, line by line
+        for l in x['READ']['lines']: add(l[0])
     for t in E.get('TABLE', []):
         for f in t[2]: add(f)
     for q in E.get('DIAG', []):

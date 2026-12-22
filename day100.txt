@@ -1,0 +1,20 @@
+@part2
+@title Midterm, part 2: who sends the gifts?
+@intro Twenty rounds of grammar and sentences from Weeks 1 to 7. You need 32 out of 40 for both parts together. Then record your answer, write a short gift guide, and find out who has been saying sorry all week.
+@prompt Write a gift guide for a friend in about 60 words: how to choose a gift, how to wrap it, what to write on the card, and how to say thank you.
+@end C’est Noah qui envoie les cadeaux : il demande pardon pour les cartes postales ! = It’s Noah who is sending the gifts: he is saying sorry for the postcards! = *c’est Noah qui* puts the spotlight on him: it is Noah who. *demander pardon pour* is to say sorry for something. Case closed!
+@after Noah gives you his best stamp. Gaston forgives him too, in exchange for half a sandwich.
+@next strange messages arrive at midnight, and they are only letters, never a word.
+@model
+Solid = Un bon cadeau n’est pas toujours cher. D’abord, pense à ton ami : qu’est-ce qu’il aime ? Ensuite, choisis un bel emballage et ajoute un ruban. Sur la carte, écris un petit mot, et n’oublie pas ta signature. L’année dernière, j’ai oublié mon nom, et mon ami a cherché longtemps ! Et si quelqu’un t’offre un cadeau, tu écriras un remerciement. = A good gift is not always expensive. First, think of your friend: what does he like? Then, choose a nice wrapping and add a ribbon. On the card, write a short note, and don’t forget your signature. Last year, I forgot my name, and my friend searched for a long time! And if someone gives you a gift, you will write a thank-you.
+@speak Parle d’un cadeau : qu’est-ce que tu as reçu, et qu’est-ce que tu as fait après ? = L’année dernière, j’ai reçu un colis de ma grand-mère. L’emballage était rouge, avec un long ruban. Dans la boîte, il y avait un foulard en laine et une carte de souhaits. Le foulard est très chaud, et je le porte souvent en hiver. Le lendemain, j’ai écrit un remerciement. Cette année, je choisirai un bouquet pour ma grand-mère. = Last year, I received a package from my grandmother. The wrapping was red, with a long ribbon. In the box, there was a wool scarf and a greeting card. The scarf is very warm, and I often wear it in winter. The next day, I wrote a thank-you. This year, I will choose a bouquet for my grandmother. = 45
+@rubric I said what I received and how it looked / I used a little word (le, la, les, me, te, y or en) before a verb / I used the past and the future
+@aim 60
+@check I used the simple future (-rai, -ras, -ra …) = \b(?!vrai\b|bras\b|gras\b)\w+(rai|ras|ra|ront|erons|irons|erez|irez)\b = Je choisis un cadeau et un ruban.
+@check I said how to thank someone (merci, remerciement, remercier) = \b(merci|remerci\w+)\b = Ton cadeau est dans la boîte.
+@real Watch ten minutes of a show in French and write one sentence about it. Show your midterm text to your teacher.
+@lex
+@add
+écrire | écriras:will_write
+choisir | choisirai:will_choose
+beau | bel:beautiful

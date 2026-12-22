@@ -1,0 +1,102 @@
+@title Who gets the message?
+@intro At Léa’s house, the family computer never sleeps. Learn six words for messages, choose between le and lui, and help Zoé write to the principal politely.
+@prompt Write about a message you sent: who got it, what it said, and whether you made a typo.
+@end À minuit, l’ordinateur est allumé, et il n’a pas de mot de passe ! = At midnight, the computer is on, and it has no password! = *allumé* is on, for a lamp or a computer. With no password, anyone in the house could write.
+@after Gaston suggests a very safe password: gaston.
+@next who left cookies near the keyboard? Someone has to tell the truth.
+@pins 72,54 326,54 200,92 330,206 80,230 80,392
+@tool With à or without? = Some verbs go straight to the person, with no *à*: *regarder*, *écouter*, *attendre*, *chercher*. With them, use *le*, *la*, *l’* or *les*. Other verbs need *à*: *parler à*, *répondre à*, *téléphoner à*, *demander à*. With them, use *lui* or *leur*. English can fool you: it says listen to and wait for, but French adds nothing there.
+Voilà Léa : je l’attends devant l’école. = There’s Léa: I’m waiting for her in front of the school. = *attendre* already means to wait for. No extra word, so *l’*, not *lui*.
+Léa est malade, alors tu lui téléphones. = Léa is sick, so you phone her. = In French you phone *à* Léa, so it is *lui*, even if English has no to.
+Nos amis chantent, et nous les écoutons. = Our friends are singing, and we are listening to them. = *écouter* means to listen to, all in one word. So them is *les*, not *leur*.
+Les élèves posent des questions, et il leur répond. = The students ask questions, and he answers them. = *répondre à* needs *à*, so them is *leur* here.
+Malik est nouveau : je lui demande son adresse. = Malik is new: I ask him for his address. = You ask *à* a person, so *lui*. The thing you want, *son adresse*, comes with no word for for.
+@word texto | un | m | text message | envoyer | to send | Text with an o | A texto is a text message: the English word text with an o at the end. Say tex-toh. | a text message
+Un texto est plus court qu’un courriel. = A text message is shorter than an email. = *que* becomes *qu’* before *un*. *court* means short in length.
+Est-ce que tu leur réponds par texto ? = Do you answer them by text? = *répondre à* gives *leur*, today’s tool. *par texto* is by text.
+Hier, Malik *a envoyé* un texto à sa mère. = Yesterday, Malik sent a text message to his mother. = *à sa mère* tells who gets the text. *envoyé* is the done form of *envoyer*.
+Ce soir, je lui *enverrai* un texto. = This evening, I will send him a text message. = A rule-breaker: the future of *envoyer* is not built on the whole verb. You need *enverrai*, with two r.
+@clue À minuit, Léa n’envoie pas de textos : son téléphone est dans la cuisine. = At midnight, Léa doesn’t send text messages: her phone is in the kitchen. = At midnight, Léa doesn’t send text messages: her phone is in her room. = At noon, Léa doesn’t send text messages: her phone is in the kitchen. = Her phone spends the night in the kitchen, far from Léa. She looks innocent. = *la cuisine* is the kitchen. Is that where Léa sleeps? = *minuit* is midnight. Noon would be *midi*.
+@word mot de passe | un | m | password | changer | to change | A word to pass | It is literally a word of pass: say the word and you may pass. English builds it the same way. Say moh duh pahss. | a password | mots de passe
+Mon mot de passe est plus long que ton nom. = My password is longer than your name. = *long* agrees with *mot*, the main word, and *mot* is masculine.
+Est-ce que Zoé connaît ton mot de passe ? = Does Zoé know your password? = *connaître* is to know a person, a place or a thing like this one.
+Hier soir, Sam *a changé* son mot de passe. = Last night, Sam changed his password. = *changé* is one finished event. In the plural, only *mot* takes an s: *mots de passe*.
+La semaine prochaine, je *changerai* mon mot de passe. = Next week, I will change my password. = *changer* plus *-ai*. The ending of *changerai* sounds like ay.
+@clue L’ordinateur de la famille n’a pas de mot de passe. = The family computer has no password. = The family computer has a very long password. = The school computer has no password. = *n’a pas de mot de passe*: anyone in the house can use it. = *n’a pas de* means it has none. Can it be long? = *de la famille* is the family’s. Whose computer is it?
+@word ordinateur | un | m | computer | allumer | to turn on | It puts things in order | Think of order: an ordinateur puts information in order. Say or-dee-nah-tur. | a computer
+L’ordinateur est vieux, mais il est encore rapide. = The computer is old, but it is still fast. = *vieux* is the masculine form. *rapide* ends in e for everybody.
+Il n’y a pas d’ordinateur dans ma chambre. = There’s no computer in my room. = *de* becomes *d’* before the o of *ordinateur*.
+Ce matin, Zoé *a allumé* l’ordinateur pour dessiner. = This morning, Zoé turned on the computer to draw. = The verb for lamps works for computers too: *allumer*. *pour dessiner* gives the reason.
+Demain, nous *allumerons* l’ordinateur de l’école. = Tomorrow, we will turn on the school computer. = With *nous*, the future ends in -ons: the whole verb *allumer* grows into *allumerons*.
+@clue La nuit, l’ordinateur reste allumé, et il est chaud. = At night, the computer stays on, and it is warm. = At night, the computer stays on, but it is cold. = At night, the computer is off, but it is warm. = *reste allumé* is stays on. Nobody turns it off before bed, so it is ready at midnight. = *chaud* is warm. Which word tells you how it feels? = *allumé* is on. Does anyone turn it off?
+@word pièce jointe | une | f | attachment | ouvrir | to open | A joined piece | It is literally a joined piece: a photo or a text that travels with your email. Say pyess zhwant, with the an through your nose. | an attachment | pièces jointes
+La pièce jointe est une photo de Gaston. = The attachment is a photo of Gaston. = The second word ends in e because the first one is feminine. The plural takes two s: *pièces jointes*.
+Est-ce qu’il y a une pièce jointe dans ton courriel ? = Is there an attachment in your email? = A good question before you press send. *est-ce qu’il y a* is is there.
+Malik *a ouvert* la pièce jointe sur son téléphone. = Malik opened the attachment on his phone. = *ouvert* is the done form of *ouvrir*. It ends in -ert, not in -i.
+Ce soir, j’*ouvrirai* la pièce jointe avec Sam. = This evening, I will open the attachment with Sam. = *ouvrir* plus *-ai*. *je* loses its e before a vowel: *j’ouvrirai*.
+@clue Il n’y a pas de pièce jointe : seulement une longue ligne de lettres. = There is no attachment: only a long line of letters. = There is an attachment, and also a long line of letters. = There is no attachment: only a long line of numbers. = *seulement* is only. The sender did not add a photo or a text. = *pas de pièce jointe* means there is none. = *lettres* are letters. Are there any numbers in the message?
+@word faute de frappe | une | f | typo | corriger | to correct | A slip of the fingers | Faute is a mistake, and frappe is the hitting of the keys. Together they make a typo. Say foht duh frahp. | a typo | fautes de frappe
+La faute de frappe dans ce texto est très drôle. = The typo in this text message is very funny. = The first word is the main one, and it is feminine: *la faute de frappe*.
+Il n’y a pas de faute de frappe dans ton courriel. = There’s no typo in your email. = The first *de* follows *pas*. The second *de* belongs to the name *faute de frappe*.
+Hier, Léa *a corrigé* trois fautes de frappe. = Yesterday, Léa corrected three typos. = In the plural, only the first word takes an s: *fautes de frappe*.
+Demain, Zoé *corrigera* cette faute de frappe. = Tomorrow, Zoé will correct this typo. = *cette* goes with feminine *faute de frappe*. *corrigera* is the whole verb plus *-a*.
+@clue Ce n’est pas une faute de frappe : il y a trop de lettres. = It isn’t a typo: there are too many letters. = It is just a typo: there are too many letters. = It isn’t a typo: one letter is missing. = *trop de lettres* is too many letters. Forty times the same one is no slip. = *ce n’est pas* is it isn’t. Read the first words again. = *trop de* means too many. Is something missing?
+@word blague | une | f | joke | raconter | to tell | It rhymes with bague | Blague rhymes with bague, a ring. Picture a ring that tells jokes. Say blahg. | a joke
+La blague de Malik est plus drôle que mon histoire. = Malik’s joke is funnier than my story. = *plus drôle que* is funnier than. *drôle* is the same for masculine and feminine.
+Est-ce que tu comprends la blague de Sam ? = Do you understand Sam’s joke? = French has no ’s here: you say the joke of Sam, *la blague de Sam*.
+Hier, Sam *a raconté* une blague à la directrice. = Yesterday, Sam told a joke to the principal. = You tell a joke with *raconter*, like a story. *à la directrice* says who hears it.
+Vendredi, je leur *raconterai* une blague. = On Friday, I will tell them a joke. = *raconter à* gives *leur*. *vendredi* alone means this Friday.
+@clue Sam aime les blagues, mais à minuit, il dormait chez son cousin. = Sam likes jokes, but at midnight, he was sleeping at his cousin’s place. = Sam likes jokes, but at midnight, he was playing at his cousin’s place. = Sam doesn’t like jokes, and at midnight, he was sleeping at his cousin’s place. = *il dormait* is he was sleeping. A sleeping boy in another house writes no emails. = *dormait* comes from *dormir*. Was he playing? = *Sam aime* has no *ne … pas*. Does he like jokes?
+@talk
+Est-ce que tu attends Zoé ? = Are you waiting for Zoé? = *attendre* already has the for inside: *tu attends Zoé*. = Oui, je l’attends devant la bibliothèque. = Yes, I’m waiting for her in front of the library. = Direct verb, so *la*, and *la* loses its a before *attends*. = oui, je l’… · devant …
+Monsieur Gagnon, est-ce que vous téléphonez aux parents de Léa ? = Mr. Gagnon, are you phoning Léa’s parents? = *vous* for an adult you respect. *à* plus *les* makes *aux*. = Oui, je leur téléphone ce soir. = Yes, I’m phoning them this evening. = *téléphoner à* gives *leur*, to them. = oui, je leur … · ce soir
+@model
+Solid = Hier, j’ai envoyé un texto à Sam, mais il ne répond pas. Je l’attends devant l’école. Ce soir, je lui téléphonerai. Chez Léa, l’ordinateur reste allumé toute la nuit, et il n’a pas de mot de passe. = Yesterday, I sent a text message to Sam, but he isn’t answering. I’m waiting for him in front of the school. This evening, I will phone him. At Léa’s house, the computer stays on all night, and it has no password.
+@gap
+Où est Malik ? Je ___ cherche dans le couloir. = le / lui / leur = *chercher* goes straight to the person: *le*. = *lui* means to him. In French, you look for someone with no *à*. = *leur* is to them. Malik is one person, and *chercher* takes no *à*.
+Mes amis sont en vacances, et je ___ téléphone le soir. = leur / les / lui = You phone *à* your friends: *leur*. = *les* is for verbs with no *à*, like *écouter*. = *lui* is one person. *mes amis* are more than one.
+Les photos sont belles : nous ___ regardons ensemble. = les / leur / la = *regarder* takes no *à*, and *photos* is plural: *les*. = *leur* is to them. In French, you look at photos with no *à*. = *la* is for one photo. Here there are several.
+Hier, Léa ___ trois fautes de frappe. = a corrigé / corrigera / corriger = *hier* is finished: helper *a* plus *corrigé*. = *corrigera* is for later, but *hier* is yesterday. = *corriger* is the whole verb. After *Léa* it needs a form.
+@lie
+Je lui regarde dans le miroir. = Je le regarde dans le miroir. = Je lui parle dans le couloir. = *regarder* takes no *à*, so *le*, not *lui*. = This one is true French: *le regarde*, straight to the person. = This one is true French: *parler à* gives *lui*.
+J’écoute à mes amis. = J’écoute mes amis. = Je parle à mes amis. = English listens to friends, but *écouter* takes no *à*. = This one is true French: *écouter* already has the to inside. = This one is true French: *parler* does need *à*.
+Une pièce jointe est arrivé. = Une pièce jointe est arrivée. = Un courriel est arrivé. = *pièce jointe* is feminine, and *arriver* uses *être*: *arrivée* with an e. = This one is true French: *arrivée* agrees with *pièce jointe*. = This one is true French: *courriel* is masculine, so no e.
+@read read = Zoé writes to the principal
+Hier, nous avons regardé l’ordinateur de la famille de Léa : il reste allumé toute la nuit, et il n’a pas de mot de passe. = Yesterday, we looked at Léa’s family’s computer: it stays on all night, and it has no password.
+Zoé était là aussi, parce qu’elle voulait envoyer un courriel à la directrice. = Zoé was there too, because she wanted to send an email to the principal.
+Elle a commencé comme ça : « Salut ! Ça va ? » = She started like this: “Hi! How are you doing?”
+Malik a ri, puis il a donné une petite leçon. = Malik laughed, then he gave a little lesson.
+Quand on écrit à une amie, on lui dit « tu », et on commence avec « Salut ». = When you write to a friend, you say “tu” to her, and you start with “Hi”.
+Quand on écrit à un adulte de l’école, on lui dit « vous », et on commence avec « Bonjour madame » ou « Bonjour monsieur ». = When you write to an adult at school, you say “vous” to him or her, and you start with “Hello madam” or “Hello sir”.
+À la fin, on ajoute « Merci beaucoup » et son nom. = At the end, you add “Thank you very much” and your name.
+Au Canada, on utilise le mot « courriel », mais en France, beaucoup de gens disent « mail ». = In Canada, people use the word “courriel”, but in France, many people say “mail”.
+Zoé a écrit un nouveau message, et Léa a corrigé deux fautes de frappe. = Zoé wrote a new message, and Léa corrected two typos.
+Sa question était très sérieuse : « Est-ce que Gaston peut venir à mon anniversaire ? » = Her question was very serious: “Can Gaston come to my birthday?”
+La directrice est gentille, et elle a répondu tout de suite : « Oui, mais il doit laisser mon chapeau tranquille ! » = The principal is kind, and she answered right away: “Yes, but he must leave my hat alone!”
+Le soir, toute la famille est allée au lit. = In the evening, the whole family went to bed.
+Mais à minuit, un autre courriel est parti de la maison, avec cinquante fois la même lettre. = But at midnight, another email left the house, with the same letter fifty times.
+@rq Why did Malik laugh? = Zoé wrote to the principal as if to a friend = Zoé made two typos = Zoé told him a joke = She started with *« Salut ! Ça va ? »*, and *Salut* is for friends. = The typos come later, and Léa corrects them. What did Zoé write first? = There is no joke in the text. Look at her first message.
+@rq How do you begin an email to an adult at school? = With “Bonjour madame” or “Bonjour monsieur” = With “Salut” and the first name = With your own name = The text says *on commence avec « Bonjour madame » ou « Bonjour monsieur »*. = *Salut* is for a friend. Read the sentence about *un adulte*. = Your name comes *à la fin*, at the end.
+@rq What happened at midnight? = Another strange email left the house = The principal answered Zoé = The computer turned off = *un autre courriel est parti de la maison*, with the same letter fifty times. = She answered *tout de suite*, right away, not at midnight. = It stays on all night: *il reste allumé*. Read the last sentence.
+@culture The word courriel comes from courrier électronique, electronic mail. It is the usual word in Canadian French, and in 2003 France made it the official word there too, although many people in France still say mail.
+@source Office québécois de la langue française; Journal officiel de la République française, 20 June 2003
+@cognate gentille = kind = gentle = genteel, very formal
+@cognate adulte = a grown-up = a teacher = a neighbour
+@cognate leçon = a lesson = a lease = a licence
+@lex
+ligne | noun, f | line | A line on a page, or a row of letters. Say leen-yuh. | ligne lignes | La ligne est longue. = The line is long. ; Il y a dix lignes. = There are ten lines.
+malade | adjective | sick | The same form for a boy and a girl. Say mah-lahd. | malade malades | Léa est malade. = Léa is sick. ; Il était malade hier. = He was sick yesterday.
+leçon | noun, f | lesson | Like English, with a soft ç that sounds like s. Say luh-sohn, with the end through your nose. | leçon leçons | La leçon est courte. = The lesson is short. ; J’aime cette leçon. = I like this lesson.
+gens | noun, m, plural | people | Always plural. For one person, say une personne. Say zhahn, through your nose. | gens | Ces gens sont gentils. = These people are kind. ; Beaucoup de gens aiment ce film. = Many people like this film.
+mail | noun, m | email (in France) | An English word used in France for an email. In Canada, say courriel. Say it like the English mail. | mail mails | En France, il écrit un mail. = In France, he writes an email. ; Un mail et un courriel : c’est la même chose. = A mail and a courriel: it’s the same thing.
+@add
+envoyer | enverrai:will_send
+dire | disent:say,_tell
+chanter | chantent:sing
+poser | posent:ask
+ouvrir | ouvrirai:will_open
+corriger | corrigera:will_correct
+raconter | raconterai:will_tell
+regarder | regardons:look_at
+répondre | répondu:answered
+aimer | aiment:like

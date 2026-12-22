@@ -3,6 +3,8 @@ import glob, hashlib, json, os, random, re, subprocess, sys, unicodedata
 from build_lex import ipa, P, NAMES, L, G, B, errs, FIX
 P.update({'zoé': ['zo.e', ''], 'max': ['maks', ''], 'sur': ['syʁ', ''], 'quelqu’un': ['kɛl.kœ̃', ''], 'gentil': ['ʒɑ̃.ti', '']})
 P.update({'oie': ['wa', ''], 'oies': ['wa', ''], 'd’oie': ['dwa', '']})
+for a, b in dict(épice='e.pis', épices='e.pis', louche='luʃ', louches='luʃ', fricot='fʁi.ko', fricots='fʁi.ko', acadien='a.ka.djɛ̃', acadiens='a.ka.djɛ̃', acadienne='a.ka.djɛn', acadiennes='a.ka.djɛn',
+                 brunswick='bʁœn.swik', miette='mjɛt', miettes='mjɛt', navet='na.vɛ', navets='na.vɛ', ruban='ʁy.bɑ̃', rubans='ʁy.bɑ̃').items(): P.setdefault(a, [b, ''])
 FIX.append((r'\bsis (?=[pm])', 'si '))
 FIX += [(r'(?<!\S)ɛ([lnmst])(?=[aeiouyɔɑœøɛ])', r'\1'), (r'(?<!\S)de(?=[aeiouyɔɑœøɛ])', 'd'), (r'kɛl\.kœ̃\.n‿', 'kɛl.kœ̃ '), (r'\bdis (?=[bdfɡklmnpʁstʃvʒ])', 'di ')]  # l’/n’ read as letter names; no link after quelqu’un
 P.update({'aile': ['ɛl', ''], 'ailes': ['ɛl', ''], 'bec': ['bɛk', ''], 'pie': ['pi', ''], 'résolvait': ['ʁe.zɔl.vɛ', ''], 'résolvaient': ['ʁe.zɔl.vɛ', '']})
@@ -140,6 +142,10 @@ GRADES = [dict(g=9, first=1, last=65, final=65, story='Where is Gaston?', weeks=
     ('Week 2: my home', 'Where is Roy’s map? Describe rooms and say where things are.', 'Where is Roy’s map?'),
     ('Week 3: trips and places', 'Who took the postcards? Tell what happened on a trip.', 'Who took the postcards?'),
     ('Week 4: memories', 'Whose is the memory box? Say how things used to be.', 'Whose is the memory box?'),
+    ('Week 5: films and stories', 'Who is the stranger in the film? Tell a story in order and say what you thought.', 'Who is the stranger in the film?'),
+    ('Week 6: food and meals', 'Who is the secret chef? Say how much, order politely, and use en.', 'Who is the secret chef?'),
+    ('Week 7: people and gifts', 'Who sends the gifts? It, them, me and you, then the midterm.', 'Who sends the gifts?'),
+    ('Week 8: friends and messages', 'Who writes at midnight? To him, to her, to them.', 'Who writes at midnight?'),
     ])]
 
 # ---- Grade 10 helpers -------------------------------------------------------------------------------------------------------
@@ -150,10 +156,15 @@ LN = 0
 def gr(n): return next((x for x in GRADES if x['first'] <= n <= x['last']), None)
 fold = lambda t: re.sub(r'[\u0300-\u036f]', '', unicodedata.normalize('NFD', t.lower().replace('œ', 'oe')))  # same as app.js fold()
 wc = lambda t: len([x for x in t.split() if re.search(r'\w', x)])
-READ_RANGE = lambda mode, week: (75, 85) if mode == 'both' else ((62, 72) if week < 4 else (90, 100)) if mode == 'listen' else ((90, 120) if week < 4 else (130, 150))
+# word range of a @read text: weeks 1 to 3, week 4, weeks 5 to 7, week 8 (design 3 and 11.3)
+READ_RANGE = lambda mode, week: (75, 85) if mode == 'both' else (((62, 72) if week < 4 else (90, 100) if week == 4 else (95, 110) if week < 8 else (125, 140)) if mode == 'listen'
+                                                              else ((90, 120) if week < 4 else (130, 150) if week == 4 else (140, 175) if week < 8 else (185, 225)))
+TABLEN = 'Come back to this card when you need it.'   # from Day 86 on, the look-only card says this
 TN = dict(pres='présent', pc='passé composé', imp='imparfait', fut='futur simple')
-KINDS = dict(lesson=(10, 3), test=(20, 16), final=(30, 24), diag=(30, None))
-core10 = lambda n: ['pres', 'pc'] if (n - 66) // 5 < 2 else ['imp', 'pc']
+KINDS = dict(lesson=(10, 3), test=(20, 16), final=(30, 24), diag=(30, None), part1=(20, None), part2=(20, None))
+TESTS = ('test', 'final', 'part1', 'part2')   # days that read the week's lesson days
+# tenses of the two verb lines: weeks 1-2 present + passé composé, 3-5 imperfect + pc, 6 present + pc, 7-8 pc + simple future
+core10 = lambda n: [['pres', 'pc'], ['pres', 'pc'], ['imp', 'pc'], ['imp', 'pc'], ['imp', 'pc'], ['pres', 'pc'], ['pc', 'fut'], ['pc', 'fut']][min((n - 66) // 5, 7)]
 def spread(nw, core):
     """LINES (10) and SAY (8) for a Grade 10 day from its word count: spread over all words and both sentence kinds, no fixed indexes"""
     if not nw: return [], []
@@ -161,16 +172,50 @@ def spread(nw, core):
     Pk = [O[j * len(O) // 18] for j in range(18)] if len(O) >= 18 else [O[j % len(O)] for j in range(18)]
     row = lambda p: [p[0], 'ex', p[1] // 2] if p[1] % 2 == 0 else [p[0], 't', core[p[1] // 2]]
     return [row(Pk[i]) for i in (0, 2, 3, 5, 6, 8, 9, 11, 12, 14)], [row(Pk[i]) for i in (1, 4, 7, 10, 13, 15, 16, 17)]
+# ONE plural rule for every grade: -s/-x/-z stay, -eau/-au/-eu take x, -al takes -aux, the rest takes s (carnavals, chandails, trous), plus the usual exceptions
+PLX = {'cheval': 'chevaux', 'journal': 'journaux', 'œil': 'yeux', 'travail': 'travaux', 'vitrail': 'vitraux', 'corail': 'coraux', 'émail': 'émaux', 'soupirail': 'soupiraux'}
+PL_X = {'bijou', 'caillou', 'chou', 'genou', 'hibou', 'joujou', 'pou'}   # -ou nouns that take x
+PL_S = {'bal', 'carnaval', 'chacal', 'festival', 'récital', 'régal', 'bleu', 'pneu', 'landau'}   # -al nouns that take s, and -eu/-au nouns that take s
+def pl_word(x):
+    if x in PLX: return PLX[x]
+    if x in PL_X: return x + 'x'
+    if x in PL_S: return x + 's'
+    if x.endswith(('s', 'x', 'z')): return x
+    if x.endswith('al'): return x[:-2] + 'aux'
+    return x + 'x' if re.search(r'(?:eau|au|eu)$', x) else x + 's'
+EN_PL = dict(tooth='teeth', foot='feet', child='children', man='men', woman='women', person='people', mouse='mice', knife='knives', leaf='leaves', wolf='wolves', half='halves', shelf='shelves', life='lives', wife='wives', loaf='loaves', thief='thieves')
+def en_pl(x):
+    """English plural of a gloss (its last word): city -> cities, knife -> knives, tooth -> teeth, church -> churches, the rest takes s"""
+    if ' of ' in x: a, _, b = x.partition(' of '); return en_pl(a) + ' of ' + b   # piece of advice -> pieces of advice
+    h, _, t = x.rpartition(' '); h = h + ' ' if h else ''
+    if t in EN_PL: return h + EN_PL[t]
+    if re.search(r'[^aeiou]y$', t): return h + t[:-1] + 'ies'
+    return h + t + ('es' if t.endswith(('ch', 'sh', 's', 'x', 'z')) else 's')
+def pl_form(w):
+    """plural of a noun or phrase: grand-mère -> grand-mères; carte de souhaits -> cartes de souhaits; pièce jointe -> pièces jointes; the word itself when it has no separate plural"""
+    last = lambda x: x[:x.rfind('-') + 1] + pl_word(x[x.rfind('-') + 1:])
+    ws = w.split(' ')
+    if len(ws) > 1 and any(x in ('de', 'd’', 'à') or x.startswith('d’') for x in ws[1:]): ws[0] = last(ws[0])
+    else: ws = [last(x) for x in ws]
+    return ' '.join(ws)
+def reg_plural(w, p):
+    """the sound of a new plural form: that of the singular (-x and -s are silent), cheval and journal explicit"""
+    P.setdefault('chevaux', ['ʃə.vo', '']); P.setdefault('journaux', ['ʒuʁ.no', ''])
+    a, b = re.split(r'[ -]', w), re.split(r'[ -]', p)
+    if len(a) == len(b):
+        for x, y in zip(a, b):
+            if x != y and y not in P and x in P: P[y] = list(P[x])
 def plural(w, art, g, given):
-    """Grade 10 plural field: the given one, else word + s; '' when the word is always plural or the plural sounds and looks the same"""
-    p = given if given is not None else ('' if g == 'b' or w.endswith(('s', 'x', 'z')) else w + 's')
+    """Grade 10 plural field: the given one, else the plural rule; '' when the word is always plural or the plural sounds and looks the same"""
+    p = given if given is not None else ('' if g == 'b' else pl_form(w))
+    if p and given is None: reg_plural(w, p)
     return '' if p == w else p
 
 # ---- state --------------------------------------------------------------------------------------------------------------
 d1 = load('data.js'); d1['kind'] = 'lesson'
 days = {1: d1}
 LEX = [dict(e, d=1) for e in L]
-GL = dict(G)
+GL = dict(G); GL.setdefault('écoles', 'schools')
 SNAP = {1: (list(LEX), dict(GL))}   # dictionary after each day (the dictionary file is made from these)
 FD1 = {f: 1 for e in LEX for f in e['f']}  # first day a form is in the dictionary
 READS = {}   # (grade, week) -> [(day, folded text)]
@@ -180,7 +225,9 @@ def words_as_entries(D, n):
     """a finished day's words join the dictionary of the next days"""
     g = gr(n)
     for w in D['W']:
-        if g['g'] == 9: f = [w['w']] + ([w['w'] + 's'] if w['w'][-1] != 's' and w['a'] != 'des' else []); k = f'Day {n} word'
+        if g['g'] == 9:
+            p = pl_form(w['w']) if w['a'] != 'des' else w['w']; reg_plural(w['w'], p); k = f'Day {n} word'
+            f = [w['w']] + ([p] if p != w['w'] else [])
         else: f = [w['w']] + ([w['pl']] if w['pl'] else []) + w.get('xf', []); k = f"Grade {g['g']} Day {n - g['first'] + 1} word"
         LEX.append(dict(h=w['w'], k=k, en=w['en'], note=f"{w['trick'][0]}. {w['trick'][1]}", ipa=w['ipa'], f=f, x=[s[:3] for s in w['ex'][:2]], d=n, w=n))
 
@@ -219,15 +266,15 @@ def build(n):
     global LN, TIP1
     G = gr(n); g = G['g']; k = n - G['first'] + 1; week = (k - 1) // 5 + 1
     src = open(f'day{n}.txt', encoding='utf-8').read().split('\n')
-    flags = {m[1] for l in src if (m := re.match(r'@(diag|test|final)\s*$', l.strip()))}
-    kind = 'diag' if 'diag' in flags or G.get('diag') == n else 'final' if 'final' in flags or G.get('final') == n else 'test' if 'test' in flags or (g == 9 and k % 5 == 0) else 'lesson'
+    flags = {m[1] for l in src if (m := re.match(r'@(diag|test|final|part1|part2)\s*$', l.strip()))}
+    kind = 'diag' if 'diag' in flags or G.get('diag') == n else 'final' if 'final' in flags or G.get('final') == n else 'part1' if 'part1' in flags else 'part2' if 'part2' in flags else 'test' if 'test' in flags or (g == 9 and k % 5 == 0) else 'lesson'
     NEX = 5 if g == 9 else 2; CORE = core(n) if g == 9 else core10(n)
     D = dict(day=n, W=[], C={}, TALK=[], MODEL=[], GAP=[], LIE=[], CLW=[], ART={}, TIPM={}, B=B, LINES=LINES, SAY=SAY)
     if g == 9 and n > 20:
         sw = lambda a, at: [x if i != at else [x[0], 't', 'imp'] for i, x in enumerate(a)]
         D.update(core=CORE, LINES=swap(sw(LINES, 8), n), SAY=swap(sw(SAY, 5), n))
     elif g == 10: D.update(core=CORE, LINES=[], SAY=[])
-    sec = None; w = None; gl = {}; talks = []; extra = {}
+    sec = None; w = None; gl = {}; talks = []; extra = {}; exam = []
     def need(c, cnt, what):
         if len(c) != cnt: raise BErr(f'{what}: expected {cnt} fields separated by " = ", found {len(c)}')
     for LN, raw in enumerate(src, 1):
@@ -235,8 +282,28 @@ def build(n):
         if not s: continue
         if s[0] == '@':
             tag, _, rest = s[1:].partition(' ')
+            if kind == 'part2' and tag in ('word', 'gap', 'lie'): raise BErr('@part2 takes its words, gaps and lies from the week days: remove its own @word, @gap and @lie lines')
             if tag in ('title', 'intro', 'prompt', 'after', 'next'): D[tag] = rest
-            elif tag in ('diag', 'test', 'final'): pass
+            elif tag in ('diag', 'test', 'final', 'part1', 'part2'): pass
+            elif tag == 'compare':
+                c = rest.split(); ws = [int(m[1]) for x in c if (m := re.fullmatch(r'w(\d+)', x))]
+                if len(ws) != len(c) or not c: raise BErr('@compare: expected week numbers like "@compare w1 w4"')
+                D['CMP'] = []
+                for x in ws:   # the week's Friday @speak
+                    s = days.get(G['first'] - 1 + 5 * x, {}).get('SPEAK') if g == 10 else None
+                    if not s: raise BErr(f'@compare: week {x} has no Friday @speak (the Friday test of that week must be built before this day)')
+                    D['CMP'].append(dict(w=x, q=s[0][0], ipa_q=s[0][1], model=s[0][2], ipa_model=s[0][3], en=s[0][4]))
+            elif tag == 'real':
+                if not rest.strip(): raise BErr('@real: expected one real-life task in English')
+                D['REAL'] = rest.strip()
+            elif tag == 'sense':
+                c = rest.split(' = '); need(c, 3, '@sense (head = new meaning = explanation)')
+                if not all(x.strip() for x in c): raise BErr('@sense: an empty field')
+                h, mean, expl = (x.strip() for x in c); o = next((i for i, e in enumerate(LEX) if e['h'] == h), None)
+                if o is None: o = next((i for i, e in enumerate(LEX) if h in e['f']), None)
+                if o is None: raise BErr(f'@sense: {h!r} is not in the dictionary (use @lex for a new word)')
+                LEX[o] = dict(LEX[o], homo=LEX[o].get('homo', []) + [[h, mean, n, expl]]); print(f'day {n}: new meaning', h, '=', mean)
+                GL[h] = f"{GL.get(h, LEX[o]['h'])} / {mean.split(' (')[0]}"   # the gloss shows both meanings; a trailing (...) stays in the homo row only
             elif tag == 'pins': D['PINS'] = [[int(z) for z in y.split(',')] for y in rest.split()]
             elif tag == 'end': c = rest.split(' = '); need(c, 3, '@end'); a, b, c = c; D['END'] = [a, say(a), b]; D['TIPM'][a] = c
             elif tag == 'word':
@@ -246,6 +313,7 @@ def build(n):
                 if gen not in ('m', 'f', 'b'): raise BErr(f'@word {h}: gender must be m, f or b, not {gen!r}')
                 if g == 10 and (any(e['h'] == h for e in LEX) or any(x['w'] == h for x in D['W'])): raise BErr(f'@word {h}: already in the dictionary (use @add for new forms)')
                 w = dict(w=h, a=art, g=gen, ipa=say(h), v=v, en=en, ven=ven, trick=[t1, t2], ex=[], t={})
+                if g == 10 and n > 85 and '-' in h and len(p) == 9: raise BErr(f'@word {h}: a hyphenated word needs the plural as a 10th field')
                 if g == 10: w['pl'] = plural(h, art, gen, p[9] if len(p) == 10 else None)
                 try: D['C'][v] = conj(v)
                 except (AssertionError, KeyError, OSError): raise BErr(f'@word {h}: no conjugation table for the verb {v!r}')
@@ -259,14 +327,21 @@ def build(n):
             elif tag == 'read':
                 c = rest.split(' = ', 1)
                 if len(c) != 2 or c[0] not in ('listen', 'read', 'both'): raise BErr('@read: expected "@read listen|read|both = Title"')
-                D['READ'] = dict(mode=c[0], t=c[1], lines=[]); sec = 'read'
+                if kind == 'part1':   # the two exam texts: each @read keeps its own @rq lines
+                    if c[0] == 'both': raise BErr('@read both: a midterm part 1 has one @read listen and one @read read')
+                    exam.append(dict(READ=dict(mode=c[0], t=c[1], lines=[]), RQ=[]))
+                else: D['READ'] = dict(mode=c[0], t=c[1], lines=[])
+                sec = 'read'
             elif tag == 'sound':
                 c = rest.split(' = ', 1); need(c, 2, '@sound'); D['SOUND'] = dict(t=c[0], x=c[1], lines=[]); sec = 'sound'
             elif tag == 'rq':
                 c = rest.split(' = '); need(c, 7, '@rq')
                 for i, x in enumerate(c):
                     if not x.strip(): raise BErr(f'@rq: field {i + 1} is empty' + (' (the right answer)' if i == 1 else ''))
-                D.setdefault('RQ', []).append(c)
+                if kind == 'part1':
+                    if not exam: raise BErr('@rq before any @read')
+                    exam[-1]['RQ'].append(c)
+                else: D.setdefault('RQ', []).append(c)
             elif tag == 'speak':
                 c = rest.split(' = '); need(c, 4, '@speak')
                 if not c[3].strip().isdigit(): raise BErr('@speak: the last field must be the seconds')
@@ -303,7 +378,7 @@ def build(n):
                     if not fdays: raise BErr(f'@table: {v!r} is not in the dictionary yet')
                     D['TABLE'].append([v, min(fdays), t])
             else: sec = tag
-            if tag in ('rq', 'speak', 'around', 'aim', 'check', 'rubric', 'culture', 'source', 'cognate', 'pair', 'table', 'diag', 'test', 'final'): sec = None
+            if tag in ('rq', 'speak', 'around', 'aim', 'check', 'rubric', 'culture', 'source', 'cognate', 'pair', 'table', 'diag', 'test', 'final', 'part1', 'part2', 'compare', 'real', 'sense'): sec = None
             continue
         c = s.split(' = ')
         if sec == 'word':
@@ -321,7 +396,7 @@ def build(n):
             need(c, 5, '@gap line'); D['GAP'].append([c[0], c[1].split(' / '), c[2:]])
             if len(D['GAP'][-1][1]) != 3 or '___' not in c[0]: raise BErr('@gap: need ___ and 3 options separated by " / "')
         elif sec == 'lie': need(c, 6, '@lie line'); D['LIE'].append(c[:3] + [c[3:]])
-        elif sec in ('read', 'sound'): need(c, 2, f'@{sec} line (French = English)'); D[sec.upper()]['lines'].append([c[0], say(c[0]), c[1]])
+        elif sec in ('read', 'sound'): need(c, 2, f'@{sec} line (French = English)'); (exam[-1]['READ'] if sec == 'read' and kind == 'part1' else D[sec.upper()])['lines'].append([c[0], say(c[0]), c[1]])
         elif sec in ('lex', 'add'):
             p = s.split(' | ')
             if sec == 'lex' and len(p) != 6: raise BErr(f'@lex line: expected 6 fields separated by " | ", found {len(p)}')
@@ -354,12 +429,16 @@ def build(n):
         elif g == 10: raise BErr(f'line outside a section: {s[:50]!r}')
     LN = len(src)
     # ---- checks and assembly ------------------------------------------------------------------------------------------
+    if kind == 'part2' and (D['GAP'] or D['LIE'] or D['W']): raise BErr('@part2 takes its words, gaps and lies from the week days: remove its own @word, @gap and @lie lines')
     if kind == 'lesson' and not D['W']: raise BErr('a lesson day has no @word (use @test, @final or @diag for the other days)')
     for w in D['W']:
         if len(w['ex']) != NEX or len(w['t']) != len(CORE) or 'clue' not in w: raise BErr(f"word {w['w']}: needs {NEX} sentences, {len(CORE)} verb lines and a @clue (has {len(w['ex'])}, {len(w['t'])}, {'a clue' if 'clue' in w else 'no clue'})")
         GL[w['w']] = w['en'].split(',')[0]
-        if g == 9: GL[w['w'] + 's'] = GL[w['w']] if w['g'] == 'b' else GL[w['w']] + ('es' if GL[w['w']].endswith(('ch', 's')) else 's')
-        elif w['pl']: GL[w['pl']] = GL[w['w']] + ('es' if GL[w['w']].endswith(('ch', 's', 'x')) else 's')
+        if g == 9:
+            p = pl_form(w['w']) if w['a'] != 'des' else w['w']
+            if p != w['w']: GL[p] = GL[w['w']] if w['g'] == 'b' else en_pl(GL[w['w']])
+            if p != w['w'] + 's' and w['a'] != 'des': w['pl'] = p   # the app guesses word + s: say it when the plural is another form (manteaux)
+        elif w['pl']: GL[w['pl']] = en_pl(GL[w['w']])
     if g == 10 and D.get('PINS') and len(D['PINS']) != len(D['W']): raise BErr(f"@pins has {len(D['PINS'])} places for {len(D['W'])} words")
     if 'READ' in D:
         R = D['READ']; R['n'] = wc(' '.join(x[0] for x in R['lines'])); lo, hi = READ_RANGE(R['mode'], week)
@@ -367,6 +446,15 @@ def build(n):
         want = 5 if R['mode'] == 'both' else 3
         if len(D.get('RQ', [])) != want: raise BErr(f"@read {R['mode']} needs {want} @rq lines, found {len(D.get('RQ', []))}")
         READS.setdefault((g, week), []).append((n, fold(' '.join(x[0] for x in R['lines']))))
+    if kind == 'part1':
+        modes = sorted(e['READ']['mode'] for e in exam)
+        if modes != ['listen', 'read']: raise BErr('@part1 needs one @read listen and one @read read, found: ' + (', '.join(modes) or 'no @read'))
+        D['EXAM'] = sorted(exam, key=lambda e: e['READ']['mode'] != 'listen')   # the listening text first
+        for e in D['EXAM']:
+            R = e['READ']; R['n'] = wc(' '.join(x[0] for x in R['lines'])); lo, hi = READ_RANGE(R['mode'], week)
+            if not lo <= R['n'] <= hi: raise BErr(f"@read {R['mode']}: {R['n']} words, expected {lo} to {hi} in week {week}")
+            if len(e['RQ']) != 5: raise BErr(f"@read {R['mode']} needs 5 @rq lines, found {len(e['RQ'])}")
+    elif kind == 'part2' and ('READ' in D or 'RQ' in D): raise BErr('@part2 has no @read (only @part1 does)')
     if 'SOUND' in D and len(D['SOUND']['lines']) != 3: raise BErr(f"@sound needs 3 lines, found {len(D['SOUND']['lines'])}")
     mod = fold(' '.join(m[1] for m in D['MODEL']))
     for ln, c in extra.get('chk', []):
@@ -382,7 +470,7 @@ def build(n):
     if g == 10: D['NQ'], D['NEED'] = KINDS[kind]
     if g == 10 and kind == 'lesson': D['LINES'], D['SAY'] = spread(len(D['W']), CORE)
     if kind == 'diag': D['DIAG'] = make_diag()
-    if kind in ('test', 'final'):  # weekly test: everything from the week's lesson days
+    if kind in TESTS:  # weekly test (and the two midterm parts): everything from the week's lesson days
         D['test'] = 1; off = 0; D['days'] = [x for x in DAYS if x < n and x in days and gr(x) == G and (x - G['first']) // 5 == (k - 1) // 5 and days[x]['kind'] == 'lesson']; keep = {}
         D['ART'] = {0: 'a school', 1: 'a class', 3: 'homework, the whole pile', 4: 'a bus'} if g == 9 and n == 5 else {}
         for x in D['days']:
@@ -401,10 +489,20 @@ def build(n):
             D['prompt'] = D.get('prompt') or 'Write about your week: your family, your home and your food. Use yesterday, today and tomorrow.'
         else:
             D['LINES'], D['SAY'] = spread(len(D['W']), CORE)
-            D['RQS'] = [r + [x] for x in D['days'] for r in days[x].get('RQ', [])]
-            sc = D['SPEAK'][0][5] if D.get('SPEAK') else (30 if week < 4 else 45); D['REC'] = dict(prep=60, rec=30, play=30) if sc < 45 else dict(prep=30, rec=sc, play=sc)
-            D['prompt'] = D.get('prompt') or 'Rewrite your Thursday text, longer.'
+            if kind in ('test', 'final'): D['RQS'] = [r + [x] for x in D['days'] for r in days[x].get('RQ', [])]   # the midterm parts have their own questions
+            if kind != 'part1':   # part 1 has no recording and no writing
+                sc = D['SPEAK'][0][5] if D.get('SPEAK') else (30 if week < 4 else 45); D['REC'] = dict(prep=60, rec=30, play=30) if sc < 45 else dict(prep=30, rec=sc, play=sc)
+                D['prompt'] = D.get('prompt') or 'Rewrite your Thursday text, longer.'
+            if kind in ('part1', 'part2'):
+                D['MID'] = {'pair': n + 1 if kind == 'part1' else n - 1, 'pass': 32, 'of': 40}
+                before = [x for x in DAYS if G['first'] < x < n and x in days and gr(x) == G and days[x]['kind'] == 'lesson']
+                if kind == 'part1': D['XREV'] = [[w['w'], w['ipa'], w['en'], w['trick'], x] for x in before for w in days[x]['W']]   # every word of weeks 1 to 7
+                else:
+                    old = [x for x in before if x not in D['days']]   # lesson days of the weeks before this one
+                    D['XGAP'] = [[gp, x] for x in old for gp in days[x]['GAP']]; D['XLIE'] = [[l, x] for x in old for l in days[x]['LIE']]
+                    D['GAPD'] = [x for x in D['days'] for _ in days[x]['GAP']]; D['LIED'] = [x for x in D['days'] for _ in days[x]['LIE']]; D['WD'] = [x for x in D['days'] for _ in days[x]['W']]
         if kind == 'final': D['final'] = 1; D['XGAP'] = [gp for x in DAYS if G['first'] < x <= G['last'] - 5 and gr(x) == G and days[x]['kind'] == 'lesson' for gp in days[x]['GAP']]
+    if D.get('TABLE') and n > 85: D['TABLEN'] = TABLEN
     if n == 2:  # day 1 notes by sentence, for later reuse
         T1 = d1['TIP']; TIP1 = {}
         for i, x in enumerate(d1['W']):
@@ -419,7 +517,7 @@ def build(n):
         keep_f = [f for f in e['f'] if f not in seen or f in HOMO]; seen |= set(e['f'])
         if len(keep_f) < len(e['f']): print(f'day {n}: shared form', e['h'], sorted(set(e['f']) - set(keep_f))); LEX[i] = dict(e, f=keep_f)
     # every word of every sentence must be explained somewhere
-    pls = lambda w: (w['w'], w['w'] + 's') if g == 9 else (w['w'], w['pl'])
+    pls = lambda w: (w['w'], pl_form(w['w']) if w['a'] != 'des' else '') if g == 9 else (w['w'], w['pl'])
     forms = {f.lower() for e in LEX for f in e['f']} | {x for w in D['W'] for x in pls(w) if x}
     dup = [f for e in LEX for f in e['f']]; dup = {f for f in dup if dup.count(f) > 1 and f not in HOMO}
     for k in [k for k in GL if k != k.lower()]: GL.setdefault(k.lower(), GL[k])  # names in @lex: the app looks glosses up in lower case
@@ -427,7 +525,7 @@ def build(n):
     rx = re.compile('|'.join(re.escape(p) + r'(?!\w)' for p in phr) + r'|[^\W\d_]+’|[^\W\d_]+', re.I)
     tok = lambda t: {x.lower() for x in rx.findall(t.replace('*', ''))}
     fr_new = [x[0] for x in D.get('READ', {}).get('lines', [])] + [x[0] for x in D.get('SOUND', {}).get('lines', [])] + [x[0] for x in D.get('SPEAK', [])] + [x[2] for x in D.get('SPEAK', [])] + \
-             [x[1] for x in D.get('AROUND', [])] + [x[0] for x in D.get('PAIR', {}).get('q', [])] + [x[0] for x in D.get('COG', [])]
+             [x[1] for x in D.get('AROUND', [])] + [x[0] for x in D.get('PAIR', {}).get('q', [])] + [x[0] for x in D.get('COG', [])] + [l[0] for e in D.get('EXAM', []) for l in e['READ']['lines']]
     sents = list(D['TIPM']) + [m[1] for m in D['MODEL']] + [x[0] for e in LEX for x in e['x']] + [gp[0].replace('___', o) for gp in D['GAP'] for o in gp[1][:1]] + [x for l in D['LIE'] for x in l[1:3]] + fr_new
     notes = [q for t in D['TIPM'].values() for q in re.findall(r'\*(.+?)\*', t)]
     print(f'day {n}:', len(LEX), 'entries | unexplained', sorted({t for s in sents for t in tok(s)} - forms - NAMES), '| double', dup,
@@ -506,6 +604,8 @@ def course_sub(n, G, D):
     k = n - G['first'] + 1
     if D['kind'] == 'diag': return 'Thirty questions on Grade 9: what to review'
     if D['kind'] == 'final': return 'Final test: 30 rounds on the whole course'
+    if D['kind'] == 'part1': return 'Midterm, part 1: listening, reading, words'
+    if D['kind'] == 'part2': return 'Midterm, part 2: grammar and sentences'
     if D['kind'] == 'test':
         if G['g'] == 9: return f'Weekly test: 20 rounds on Days {n - 4} to {n - 1}'
         ds = [x - G['first'] + 1 for x in D['days']]

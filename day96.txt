@@ -1,0 +1,87 @@
+@title Five gifts, no name
+@intro Five packages reach the school on one morning, for Léa, Sam, Zoé, Malik and Gaston. Nobody signed them. Learn five gift words, practise the little words for it and them, and listen to the scene.
+@prompt Write about a mystery gift: what it looks like, who gets it, and what you will do to find the person who sent it.
+@end Les cadeaux viennent de la poste : il y a un timbre sur chaque colis ! = The gifts come from the post office: there is a stamp on every package! = *viennent de* is come from. *chaque* always goes with one thing, and *colis* looks the same for one or for many.
+@after Gaston eats his gift before anyone can take a picture of the evidence.
+@next a sixth package is coming, and the name on it is yours.
+@pins 196,380 200,212 200,34 66,34 330,150
+@tool Review: le, la, l’, les = To avoid saying *le colis* again and again, use *le* (masculine), *la* (feminine) or *les* (several) right before the verb. Before a vowel sound, *le* and *la* become *l’*. With *ne … pas*, the little word stays next to the verb: *je ne le vois pas*. With two verbs, it goes before the whole verb: *je vais l’ouvrir*.
+Le colis ? Malik l’ouvre dans la cuisine. = The package? Malik opens it in the kitchen. = *l’* stands for *le colis*. The *e* of *le* drops before the vowel of *ouvre*.
+Le foulard ? Léa le porte chaque jour. = The scarf? Léa wears it every day. = *le* stands for *le foulard* and goes before *porte*. English puts it after the verb.
+La boîte ? Zoé ne la trouve pas. = The box? Zoé can’t find it. = *ne* comes first, then *la*, then the verb, then *pas*. Nothing gets between *la* and *trouve*.
+Les fleurs ? Sam va les mettre dans l’eau. = The flowers? Sam is going to put them in water. = Two verbs: *les* goes before *mettre*, the action done to the flowers, not before *va*.
+Le ruban ? Je ne veux pas le couper. = The ribbon? I don’t want to cut it. = *ne … pas* wraps around *veux*, and *le* waits for the whole verb *couper*.
+@word ruban | un | m | ribbon | couper | to cut | Ruban ties the ribbon | Ruban and ribbon both start with r and have a b in the middle. Picture a red ribbon around a box. Say rew-bahn, with the end through your nose. | a ribbon
+Le ruban rouge est plus long que le ruban bleu. = The red ribbon is longer than the blue ribbon. = *plus long que* is longer than. Colours come after the noun: *ruban rouge*.
+Est-ce qu’il y a un ruban sur ta boîte ? = Is there a ribbon on your box? = *est-ce qu’il y a* asks if something is there. *ta* goes with feminine *boîte*.
+Ce matin, Malik *a coupé* le ruban avec un petit couteau. = This morning, Malik cut the ribbon with a small knife. = Helper *a* plus *coupé*. English cut never changes, but French shows the past clearly.
+Demain, Zoé *coupera* un long ruban pour son toutou. = Tomorrow, Zoé will cut a long ribbon for her teddy bear. = *couper* plus *-a* gives *coupera*: the simple future, with the whole verb inside.
+@clue Chaque colis a le même ruban vert. = Every package has the same green ribbon. = Every package has the same red ribbon. = Every package has the same green stamp. = *le même* is the same. One person probably wrapped all five gifts. = *rouge* is red. Which colour comes after *ruban*? = *timbre* is a stamp. What goes around a box?
+@word colis | un | m | package, parcel | recevoir | to receive | One colis, two colis | A colis is a parcel that comes in the mail. The s is silent and it never changes: un colis, cinq colis. Say ko-lee. | a package
+Ce colis est plus lourd que mon sac d’école. = This package is heavier than my school bag. = *lourd* has no e: *colis* is masculine. The s at the end does not make it plural.
+Est-ce qu’il y a quelque chose dans ce colis ? = Is there something in this package? = *quelque chose* is something. *ce* goes with a masculine noun that starts with a consonant.
+Ce matin, Sam *a reçu* un colis sans signature. = This morning, Sam received a package with no signature. = *reçu* is the done form of *recevoir*. The ç keeps the c soft before u.
+La semaine prochaine, Léa *recevra* un colis de son cousin. = Next week, Léa will receive a package from her cousin. = *recevoir* changes its middle in the future: *recevra*. *de son cousin* tells who it comes from.
+@clue Le facteur a apporté les cinq colis ce matin. = The mail carrier brought the five packages this morning. = The mail carrier brought the five letters this morning. = The mail carrier brought the five packages last night. = *facteur* is the person who brings the mail. So nobody at school saw the giver. = *lettres* are letters. What did he bring? = *hier soir* would be last night. Look at the last two words.
+@word collier | un | m | necklace | choisir | to choose | A collier sits near your collar | Collier looks like collar, and both go around the neck. A dog’s collar is also un collier. Say ko-lyay. | a necklace
+Le collier de Zoé est plus court que mon collier. = Zoé’s necklace is shorter than my necklace. = French has no ’s: *le collier de Zoé*. *court* is short, with a silent t.
+Est-ce que tu portes un collier aujourd’hui ? = Are you wearing a necklace today? = *porter* is to wear and also to carry. The s of *portes* is silent.
+Hier, Léa *a choisi* un collier bleu pour sa mère. = Yesterday, Léa chose a blue necklace for her mother. = *choisir* becomes *choisi* in the past: just drop the r. *sa* goes with *mère*, not with Léa.
+Demain, Zoé *choisira* un collier pour la fête. = Tomorrow, Zoé will choose a necklace for the party. = *demain* points ahead, and *choisir* plus *-a* gives *choisira*.
+@clue Quelqu’un a fabriqué ce collier avec des boutons. = Someone made this necklace with buttons. = Someone made this necklace with feathers. = Someone made this ring with buttons. = *a fabriqué* is made, by hand here. This gift did not come from a store. = *plumes* are feathers. What is the necklace made of? = *bague* is a ring. Which jewel is it?
+@word foulard | un | m | scarf | porter | to wear | Foulard, around your neck | A foulard goes around your neck when it is cold. The d is silent. Say foo-lar, with foo as in food. | a scarf
+Le foulard de Léa est en laine, et il est très chaud. = Léa’s scarf is made of wool, and it is very warm. = *en laine* tells what it is made of. *chaud* is hot or warm, with a silent d.
+Je ne trouve pas mon foulard dans mon casier. = I can’t find my scarf in my locker. = English says can’t find. French just says *je ne trouve pas*.
+Hier, Léa *a porté* son foulard pendant tout le match. = Yesterday, Léa wore her scarf during the whole game. = *a porté* is one finished time. *tout le match* is the whole game.
+Il fera froid demain, alors Sam *portera* un foulard. = It will be cold tomorrow, so Sam will wear a scarf. = Weather uses *faire*: *il fera froid*. Both verbs are in the simple future.
+@clue Le foulard est bleu : quelqu’un connaît la couleur préférée de Léa. = The scarf is blue: someone knows Léa’s favourite colour. = The scarf is red: someone knows Léa’s favourite colour. = The scarf is blue: someone knows Léa’s favourite song. = *connaît* is knows, for something familiar. The giver knows the group well. = *rouge* is red. Check the first half of the sentence. = *chanson* is a song. What does the person know about Léa?
+@word bouquet | un | m | bouquet, bunch of flowers | offrir | to give (as a gift) | English borrowed it | Bouquet is a French word that English borrowed. The t is silent. Say boo-keh, with boo as in food. | a bouquet
+Ce bouquet de fleurs jaunes est plus beau que l’autre. = This bouquet of yellow flowers is more beautiful than the other one. = *beau* goes with masculine *bouquet*, and *jaunes* takes an s for *fleurs*.
+Est-ce que le bouquet est encore dans l’eau ? = Is the bouquet still in the water? = *encore* is still here. In other sentences it can mean again.
+Samedi, Malik *a offert* un bouquet à sa grand-mère. = On Saturday, Malik gave his grandmother a bouquet. = *offrir* has a special done form: *offert*. The person who gets the gift comes after *à*.
+Samedi prochain, nous *offrirons* un bouquet à Léa. = Next Saturday, we will give Léa a bouquet. = *offrir* is to give a present. *offrir* plus *-ons* gives *offrirons*.
+@clue Avec le bouquet, il y a une carte, mais pas de signature. = With the bouquet, there is a card, but no signature. = With the bouquet, there is a letter, but no signature. = With the bouquet, there is a card, but no stamp. = After *pas de*, there is no article: *pas de signature*. The giver wants to stay secret. = *lettre* would be a letter. What comes with the flowers? = *timbre* is a stamp. What is missing on the card?
+@talk
+Où est ton colis ? Est-ce que tu vas l’ouvrir ? = Where is your package? Are you going to open it? = *l’* stands for *le colis* and goes before the whole verb *ouvrir*. = Oui, je vais l’ouvrir après le souper. = Yes, I’m going to open it after supper. = Say *l’ouvrir* as one word: loo-vreer. = je vais l’ouvrir …
+Est-ce que vous aimez ce foulard, madame ? = Do you like this scarf, ma’am? = *vous* is polite for one adult. *ce* goes with masculine *foulard*. = Oui, je le trouve très beau. = Yes, I think it’s very beautiful. = *je le trouve très beau* is I find it very beautiful: a common way to give an opinion. = je le trouve …
+@model
+Solid = Ce matin, j’ai reçu un colis sans signature. J’ai coupé le ruban, et j’ai trouvé un foulard bleu. Je le trouve très beau. Demain, je porterai mon foulard à l’école, et je chercherai un témoin. = This morning, I received a package with no signature. I cut the ribbon, and I found a blue scarf. I think it’s very beautiful. Tomorrow, I will wear my scarf to school, and I will look for a witness.
+@gap
+Le collier est joli, et Zoé ___ porte chaque jour. = le / la / les = *le* stands for *le collier*, masculine. = *la* is for a feminine thing, but *collier* is masculine. = *les* is for several things. There is only one necklace.
+Voici les fleurs. Sam va ___ mettre dans l’eau. = les / le / la = *les* stands for *les fleurs* and goes before the whole verb *mettre*. = *le* is for one masculine thing. How many flowers are there? = *la* is for one feminine thing. *les fleurs* is plural.
+Hier, Léa ___ un colis sans signature. = a reçu / recevra / recevoir = *hier* needs the past: helper *a* plus *reçu*. = *recevra* is the future, but *hier* is yesterday. = *recevoir* is the whole verb: it cannot follow *Léa* alone.
+Demain, nous ___ un bouquet à Léa. = offrirons / avons offert / offrir = *demain* looks ahead, so *offrirons*. = *avons offert* is already done, but *demain* is tomorrow. = *offrir* is the whole verb: *nous* needs an ending.
+@lie
+Le ruban ? Je coupe le. = Le ruban ? Je le coupe. = Le ruban ? Je ne le coupe pas. = *le* goes before the verb: *je le coupe*. English order does not work here. = This one is true French: *le* comes right before *coupe*. = This one is true French: *ne*, then *le*, then the verb, then *pas*.
+La boîte ? Zoé la ne trouve pas. = La boîte ? Zoé ne la trouve pas. = La boîte ? Zoé la trouve. = *ne* comes before *la*, so *Zoé ne la trouve pas*. = This one is true French: *la* stays next to the verb. = This one is true French: *la* stands for *la boîte*.
+Hier, Sam recevra un colis. = Hier, Sam a reçu un colis. = Demain, Sam recevra un colis. = *hier* is over, so the future *recevra* cannot be right. = This one is true French: *hier* with *a reçu*. = This one is true French: *demain* with *recevra*.
+@read listen = Five packages at school
+Ce matin, le facteur a apporté cinq colis à l’école. = This morning, the mail carrier brought five packages to the school.
+Sur chaque colis, il y avait un timbre, un ruban vert et le nom d’un ami. = On every package, there was a stamp, a green ribbon and a friend’s name.
+Léa a trouvé un foulard bleu, et elle le porte déjà. = Léa found a blue scarf, and she is already wearing it.
+Zoé a un collier, et elle ne veut pas l’enlever. = Zoé has a necklace, and she doesn’t want to take it off.
+Sam a reçu un bouquet de fleurs en papier. Il voulait les mettre dans l’eau, alors Léa a ri. = Sam received a bouquet of paper flowers. He wanted to put them in water, so Léa laughed.
+Malik a reçu un carnet rouge, et Gaston a mangé son cadeau : du pain ! = Malik received a red notebook, and Gaston ate his gift: bread!
+J’ai regardé les cinq cartes. L’écriture est très petite, et il n’y a pas de signature. = I looked at the five cards. The writing is very small, and there is no signature.
+Demain, je chercherai la personne qui envoie ces cadeaux. = Tomorrow, I will look for the person who is sending these gifts.
+@rq What was on every package? = A stamp, a green ribbon and a friend’s name = A stamp, a red ribbon and a photo = A green ribbon and the sender’s name = The text says *un timbre, un ruban vert et le nom d’un ami*: the friend who gets the gift. = *vert* is green, and no photo is mentioned. Listen to the second sentence. = Nobody knows the sender yet. Whose name is it? Listen for *d’un ami*.
+@rq What does Zoé not want to do? = Take off her necklace = Open her package = Show her necklace = *elle ne veut pas l’enlever*: *l’* is the necklace, and *enlever* is to take off. = Her package is already open. Listen for the verb after *ne veut pas*. = The verb after *ne veut pas* is *enlever*, not *montrer*. What does it mean?
+@rq Why did Léa laugh? = Sam wanted to put paper flowers in water = Gaston ate his gift = Sam wore the blue scarf = The flowers are *en papier*, and Sam *voulait les mettre dans l’eau*. = Gaston’s snack comes later. What happens just before *Léa a ri*? = The scarf is Léa’s. What happens just before *Léa a ri*?
+@sound u and ou = French has two sounds here. *ou*, as in *rouge*, is like oo in food. For *u*, as in *tu*, say ee, keep your tongue there and round your lips. Compare *rue* (street) with *roue* (wheel): the lips are round for both, but the tongue moves.
+Tu as vu tout le monde ? = Did you see everybody?
+Le ruban est sur le foulard rouge. = The ribbon is on the red scarf.
+Zoé court dans la rue avec sa tuque rouge. = Zoé runs in the street with her red tuque.
+@lex
+fleur | noun, f | flower | The plural is fleurs, and the s is silent. Say flur, with the r at the back of your throat. | fleur fleurs:flowers | Cette fleur est jaune. = This flower is yellow. ; Il y a des fleurs dans le jardin. = There are flowers in the garden.
+facteur | noun, m | mail carrier | The person who brings letters and packages. A woman is une factrice. Say fak-tur. | facteur facteurs:mail_carriers | Le facteur arrive à midi. = The mail carrier arrives at noon. ; Le facteur a une lettre. = The mail carrier has a letter.
+poste | noun, f | post office, mail | La poste is the mail service or the post office. The st is pronounced at the end. Say posst, with a short o. | poste | Je vais à la poste. = I’m going to the post office. ; La poste est près du parc. = The post office is near the park.
+quelque chose | phrase | something | Two words that work as one. Say kel-kuh shohz. | quelque_chose | Je cherche quelque chose. = I’m looking for something. ; Il y a quelque chose sous le lit. = There is something under the bed.
+bouton | noun, m | button | The small round thing that closes a shirt. You also press un bouton on a machine. Say boo-tohn, with the end through your nose. | bouton boutons:buttons | Il y a un bouton sur le tapis. = There is a button on the rug. ; Ma chemise a six boutons. = My shirt has six buttons.
+laine | noun, f | wool | It comes from sheep and it keeps you warm. En laine means made of wool. Say len. | laine | La laine est douce. = Wool is soft. ; J’ai une tuque en laine. = I have a wool tuque.
+écriture | noun, f | writing, handwriting | It belongs with écrire, to write. Say ay-kree-tewr. | écriture | Ton écriture est belle. = Your handwriting is beautiful. ; Cette écriture est petite. = This handwriting is small.
+roue | noun, f | wheel | A bike has two of them. Say roo, with the r at the back of your throat. | roue roues:wheels | La roue tourne vite. = The wheel turns fast. ; Un vélo a deux roues. = A bike has two wheels.
+@add
+cadeau | cadeaux:gifts
+chercher | chercherai:will_look_for
+offrir | offrirons:will_give
+vouloir | voulait:wanted

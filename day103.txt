@@ -1,0 +1,58 @@
+@title Tell me the truth
+@intro Sam says it was Gaston. Malik says it was not. The argument gets loud, and Zoé is hiding something behind her back. Learn three words, give orders like an inspector, then talk for sixty seconds.
+@prompt Say out loud what you do after an argument with a friend: what you say to him or her, one true story, and what you will do next time.
+@end Zoé a laissé des biscuits près du clavier, mais à minuit, elle dormait ! = Zoé left cookies near the keyboard, but at midnight, she was asleep! = *a laissé* is one event, and *dormait* is what was going on. Zoé told the truth.
+@after Gaston has some advice too: fewer questions, more cookies.
+@next where was Gaston at midnight? A photo has the answer.
+@pins 92,48 320,196 206,404
+@tool Orders with a small word = In an order, the small word comes after the verb, with a hyphen: *Écris-lui !* and *Regarde-le !* After the hyphen, *me* turns into *moi* and *te* into *toi*: *Dis-moi !* But when you say don’t, the small word goes back before the verb, and the hyphen is gone: *Ne me dis pas …* and *Ne lui écris pas !*
+Dis-moi la vérité ! = Tell me the truth! = The order comes first, then a hyphen, then *moi*, not *me*.
+Ne me dis pas ton secret ! = Don’t tell me your secret! = With *ne … pas*, *moi* turns back into *me* and stands before *dis*.
+Écris-lui ce soir ! = Write to him this evening! = *lui* stays *lui* after the hyphen. It can mean her too.
+Ne lui écris pas à minuit ! = Don’t write to him at midnight! = Same words, opposite order: *lui* moves back before *écris*, with no hyphen.
+Voilà Gaston : regarde-le bien ! = There’s Gaston: look at him closely! = *regarder* takes no *à*, so *le*. For *tu*, *regarde* has no s in an order.
+@word conseil | un | m | piece of advice | donner | to give | One counsel at a time | It looks like the English word counsel, which also means advice. In French you can count it: un conseil, deux conseils. Say kohn-say, with a little y at the end. | a piece of advice
+Ton conseil est plus utile que son excuse. = Your advice is more useful than his excuse. = *utile* is the same for masculine and feminine. *plus utile que* is more useful than.
+Est-ce que tu as un conseil pour moi ? = Do you have some advice for me? = English says some advice, but French counts it: *un conseil*. After *pour*, use *moi*.
+Hier, Léa *a donné* un bon conseil à Sam. = Yesterday, Léa gave Sam some good advice. = *bon* comes before *conseil*. French needs *à Sam*, even if English drops the to.
+Demain, je lui *donnerai* un conseil simple. = Tomorrow, I will give her some simple advice. = *lui* before *donnerai* tells who gets the advice: her, or him.
+@clue Le conseil de Roy est simple : ne regardez pas les mots, regardez le clavier. = Roy’s advice is simple: don’t look at the words, look at the keyboard. = Roy’s advice is simple: don’t look at the keyboard, look at the words. = Roy’s advice is simple: don’t look at the words, look at the window. = Two orders with *vous*: first a don’t, then a do. The answer is on the keyboard, not in the message. = Which one comes with *ne … pas*, the words or the keyboard? = *clavier* is from Day 36. Is it something you look through?
+@word excuse | une | f | excuse | inventer | to make up | Same word, French sound | It is the English word, but the s sounds like z and the u is the tight French u. Say ex-kewz. | an excuse
+Cette excuse est moins bonne que la vérité. = This excuse is not as good as the truth. = *moins bonne que* is literally less good than. *bonne* agrees with feminine *excuse*.
+Ne lui donne pas cette excuse ! = Don’t give him that excuse! = A don’t order, so *lui* stands before *donne*, with no hyphen.
+Hier, Sam *a inventé* une excuse pour ses devoirs. = Yesterday, Sam made up an excuse for his homework. = *inventer* works for machines, stories and excuses. *devoirs* is plural in French.
+Demain, Zoé *inventera* une autre excuse. = Tomorrow, Zoé will make up another excuse. = *une autre* is another. *inventera* is the whole verb plus *-a*.
+@clue Zoé n’a pas d’excuse : elle a laissé des biscuits près du clavier. = Zoé has no excuse: she left cookies near the keyboard. = Zoé has a good excuse: she left cookies near the keyboard. = Zoé has no excuse: she left cookies near the window. = *près du clavier* is near the keyboard. Leaving food there is messy, but it is not a crime. = *n’a pas d’excuse*: does she have one? = *clavier* is not a window. What did she leave the cookies next to?
+@word dispute | une | f | argument, quarrel | éviter | to avoid | Two loud friends | In English a dispute often sounds official. In French a dispute is an everyday quarrel, with loud voices. Say dees-pewt. | an argument
+La dispute entre Sam et Malik est plus longue que le film. = The argument between Sam and Malik is longer than the film. = *longue* is the feminine of *long*, and you can hear its g.
+Est-ce que tu leur parles après une dispute ? = Do you talk to them after an argument? = *parler à* gives *leur*. *après une dispute* is after an argument.
+Hier, Léa *a évité* une dispute avec sa sœur. = Yesterday, Léa avoided an argument with her sister. = *évité* has two é, and both sound like ay.
+La prochaine fois, nous *éviterons* la dispute. = Next time, we will avoid the argument. = *la prochaine fois* points ahead, so the future: *éviterons*.
+@clue Pendant la dispute, Sam accuse Gaston, mais Gaston ne dit rien. = During the argument, Sam accuses Gaston, but Gaston says nothing. = During the argument, Sam accuses Malik, but Gaston says nothing. = During the argument, Sam accuses Gaston, and Gaston says sorry. = *ne dit rien* is says nothing. Gaston is not very good at defending himself. = Who comes right after *accuse*? = *rien* means nothing. Does Gaston say a word?
+@talk
+Qui écrit à minuit ? Dis-moi la vérité ! = Who writes at midnight? Tell me the truth! = Today’s tool: *dis-moi*, with the hyphen. = Regarde-moi bien : ce n’est pas moi ! = Look at me closely: it isn’t me! = *regarde-moi* works like *dis-moi*. After *ce n’est pas*, use *moi* too. = regarde-moi … · ce n’est pas …
+Est-ce que je dois écrire à Sam après la dispute ? = Should I write to Sam after the argument? = *je dois* plus the whole verb asks what you should do. = Oui, écris-lui un petit texto ce soir. = Yes, write him a little text message this evening. = *à Sam* turns into *lui*, after the verb and the hyphen. = oui, écris-lui … · ce soir
+Madame, comment est-ce que nous pouvons parler à Zoé ? = Madam, how can we talk to Zoé? = *nous pouvons* is we can, from *pouvoir*. *madame* keeps it polite. = Parlez-lui doucement, et écoutez sa réponse. = Speak to her gently, and listen to her answer. = She answers several people, so *parlez* and *écoutez*, the *vous* orders. = parlez-lui … · écoutez …
+Est-ce que je peux inventer une excuse ? = Can I make up an excuse? = *je peux* asks for permission here. = Non, ne me donne pas d’excuse, s’il te plaît ! = No, don’t give me any excuses, please! = *me* stands before *donne* because of *ne … pas*. After *pas*, *une excuse* is *d’excuse*. = non, ne me donne pas …
+@model
+Solid = Zoé, dis-moi la vérité ! Hier, tu as laissé des biscuits près du clavier. Ne me donne pas d’excuse. Mon conseil est simple : ta mère est triste, alors écris-lui un petit mot. La prochaine fois, nous éviterons la dispute. = Zoé, tell me the truth! Yesterday, you left cookies near the keyboard. Don’t give me an excuse. My advice is simple: your mother is sad, so write her a little note. Next time, we will avoid the argument.
+@gap
+Dis-___ la vérité, s’il te plaît ! = moi / me / je = After the hyphen, me is *moi*: *dis-moi*. = *me* stands before a verb. After the hyphen it changes. = *je* is I, the one who acts. Here someone tells you something.
+Sam dort : ne ___ téléphone pas maintenant ! = lui / leur / le = One person, *téléphoner à*, and a don’t order: *lui* before the verb. = *leur* is for several people. Only Sam is asleep. = *le* is for verbs with no *à*. You phone *à* Sam.
+Tes parents attendent : écris-___ un texto ! = leur / lui / les = Two parents, and you write *à* them: *écris-leur*. = *lui* is one person. *tes parents* are two. = *les* has no to inside. You write *à* your parents.
+La prochaine fois, nous ___ la dispute. = éviterons / avons évité / éviter = *la prochaine fois* looks ahead: *éviterons*. = *avons évité* is finished, but next time has not come yet. = *éviter* is the whole verb. It needs an ending after *nous*.
+@lie
+Dis-me la vérité ! = Dis-moi la vérité ! = Ne me dis pas ton secret ! = After the hyphen, *me* must turn into *moi*. = This one is true French: *moi* after the hyphen. = This one is true French: with *ne … pas*, *me* is back before the verb.
+N’écris-lui pas ce soir ! = Ne lui écris pas ce soir ! = Écris-lui demain matin ! = In a don’t order, *lui* goes before the verb, with no hyphen. = This one is true French: *ne*, *lui*, verb, *pas*. = This one is true French: a do order, so *lui* comes after.
+C’est un bon excuse. = C’est une bonne excuse. = C’est un bon conseil. = *excuse* is feminine: *une bonne excuse*. = This one is true French: *une* and *bonne* both match *excuse*. = This one is true French: *conseil* is masculine.
+@speak Qu’est-ce que tu fais après une dispute avec un ami ? = D’abord, je reste calme, et je ne lui écris pas tout de suite. Ensuite, je lui téléphone, et j’écoute sa réponse. L’année dernière, j’ai eu une dispute avec mon cousin : il a perdu mon ballon, et il a inventé une excuse. Un jour, il a dit la vérité, et nous avons ri ensemble. Mon conseil est simple : dis la vérité à ton ami, et parle-lui doucement. La prochaine fois, nous éviterons la dispute. = First, I stay calm, and I don’t write to him right away. Then, I phone him, and I listen to his answer. Last year, I had an argument with my cousin: he lost my ball, and he made up an excuse. One day, he told the truth, and we laughed together. My advice is simple: tell your friend the truth, and speak to him gently. Next time, we will avoid the argument. = 60
+@around a keyboard = C’est un truc avec toutes les lettres, pour écrire à l’ordinateur. Ça ressemble à un petit piano. = It’s a thing with all the letters, for writing on the computer. It looks like a small piano.
+@lex
+vérité | noun, f | truth | What really happened. Say vay-ree-tay. | vérité vérités | Je dis la vérité. = I tell the truth. ; La vérité est simple. = The truth is simple.
+éviter | verb | to avoid | Stay away from something. Say ay-vee-tay. | évite:avoid,_avoids évité:avoided éviterons:will_avoid éviter:to_avoid | Il évite les questions. = He avoids the questions. ; Je veux éviter le bruit. = I want to avoid the noise.
+biscuit | noun, m | cookie | A sweet cookie, not the soft little bread that English calls a biscuit. The t is silent. Say bees-kwee. | biscuit biscuits | Ce biscuit est bon. = This cookie is good. ; Zoé mange un biscuit. = Zoé is eating a cookie.
+accuser | verb | to accuse | Say that someone did something wrong. The s sounds like z. Say ah-kew-zay. | accuse:accuse,_accuses accusé:accused accuser:to_accuse | Sam accuse Gaston. = Sam accuses Gaston. ; Je ne veux pas accuser Malik. = I don’t want to accuse Malik.
+@add
+donner | donnerai:will_give
+regarder | regardez:look_at
+écouter | écoutez:listen_to

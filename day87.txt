@@ -1,0 +1,95 @@
+@title Lights, camera!
+@intro How did Sam make his film? Today the actors tell you about the big day: forgotten lines, a chewed costume and a stranger nobody hired. Learn six words from the film world, and put your adverbs in the right place.
+@prompt Write about a day when you made a video or a play with friends: who played which role, how they played, and what went wrong.
+@end L’inconnu n’a pas dit un mot, mais il a très bien joué ! = The stranger didn’t say a word, but he acted very well! = *très bien* sits between the helper *a* and *joué*. *jouer* is to play, and also to act.
+@after Gaston asks for a bigger role, a softer costume and a sandwich in every scene.
+@next what is that dark shape in the trailer?
+@pins 326,38 72,36 84,156 78,348 206,176 200,36
+@tool Where the adverb goes = In the passé composé, most short adverbs, such as *bien*, *mal*, *déjà*, *souvent* and *trop*, go between the helper and the done form: *il a bien joué*. Most adverbs of manner in -ment come after the done form: *il a parlé lentement*. One exception to remember is *vraiment*, which goes before it: *il a vraiment aimé*.
+Malik a bien joué, mais Gaston a mal chanté. = Malik acted well, but Gaston sang badly. = *bien* and *mal* are short, so they slip in after *a*.
+Sam a parlé lentement aux acteurs. = Sam spoke slowly to the actors. = *lentement* tells how he spoke, and it comes after *parlé*.
+Zoé a vraiment aimé son rôle. = Zoé really loved her role. = *vraiment* ends in -ment, but it goes before *aimé*. That is the exception.
+Nous avons déjà vu ce film. = We have already seen this film. = *déjà* goes after the helper, just as already does in English.
+Max a trop mangé pendant le tournage. = Max ate too much during the filming. = English puts too much after the verb, and French puts *trop* before *mangé*.
+@word acteur | un | m | actor | jouer | to act, to play | From -teur to -trice | A man who acts is un acteur, and a woman is une actrice. Say ak-tur, with the lips rounded at the end. | an actor
+Gaston est un bon acteur, mais il mange son costume. = Gaston is a good actor, but he eats his costume. = *bon* describes a noun: *un bon acteur*. With a verb you need *bien*: *il joue bien*.
+Est-ce que cet acteur parle français ou anglais ? = Does this actor speak French or English? = *cet* replaces *ce* before a masculine word that starts with a vowel sound.
+Les acteurs *jouaient* une scène quand Max est entré. = The actors were playing a scene when Max came in. = *jouaient* is in progress, and *est entré* interrupts. *entrer* uses *être*.
+Les deux acteurs *ont joué* la scène rapidement. = The two actors played the scene quickly. = *rapidement* is a -ment word that tells how, so it comes after *joué*.
+@clue Sam a choisi quatre acteurs, mais je compte cinq personnages à l’écran. = Sam chose four actors, but I count five characters on the screen. = Sam chose four actors, but I count three characters on the screen. = Sam chose four films, but I count five characters on the screen. = *quatre* and *cinq* don’t match: there is one person too many! = *cinq* is five. Is somebody missing, or is there one more? = *acteurs* are actors. What did Sam choose?
+@word rôle | un | m | role, part | choisir | to choose | A long, closed o | The ô makes a long o, as in go, so rôle rhymes with drôle. Jouer un rôle is to play a part. Say rohl. | a role
+Le rôle du dragon est plus drôle que le rôle du héros. = The dragon’s part is funnier than the hero’s part. = *rôle* and *drôle* rhyme. *du* is *de* plus *le*, and it works before *héros* too.
+Est-ce que Max a vraiment un rôle dans le film ? = Does Max really have a part in the film? = In the present, *vraiment* comes right after the verb *a*.
+Avant chaque film, Sam *choisissait* les rôles avec ses amis. = Before every film, Sam used to choose the roles with his friends. = *avant chaque film* shows a habit. *choisir* adds -iss- in the imperfect.
+Zoé *a choisi* rapidement le rôle de la reine. = Zoé quickly chose the queen’s part. = *rapidement* comes after the done form *choisi*. English puts quickly before the verb.
+@clue Sam n’a pas donné de rôle à l’inconnu. = Sam didn’t give the stranger a role. = Sam gave the stranger a role. = Sam didn’t give Malik a role. = *n’a pas donné de rôle*: the stranger came into the film all by himself. = *ne … pas* wraps around *a*. Did Sam give one? = *l’inconnu* is the stranger. Does the sentence name Malik?
+@word caméra | une | f | film camera, video camera | tenir | to hold | Not for photos | A caméra makes films. For photos, the usual word is un appareil photo. Say kah-may-rah, with all three parts equally strong. | a film camera
+Cette caméra est petite, mais elle est très lourde. = This camera is small, but it is very heavy. = *petite* and *lourde* have an e for feminine *caméra*. *elle* means it here.
+L’inconnu ne regarde jamais la caméra. = The stranger never looks at the camera. = *ne … jamais* is never. *regarder* needs no extra word for at.
+Sam *tenait* la caméra quand l’orage a commencé. = Sam was holding the camera when the storm began. = *tenait* is in progress. *tenir* is to hold in your hands.
+Léa *a tenu* la caméra pendant la dernière scène. = Léa held the camera during the last scene. = One finished job: *a tenu*. *dernière* comes before *scène*, as last does in English.
+@clue Derrière la caméra, Sam n’a rien vu, mais l’écran montre tout. = Behind the camera, Sam saw nothing, but the screen shows everything. = Behind the camera, Sam saw everything, and the screen shows everything. = Behind the camera, Sam saw nothing, and the screen shows nothing. = *n’a rien vu* is saw nothing. Sam was busy with his actors. = *ne … rien* is nothing. Did Sam notice the stranger? = *tout* is everything. What does the screen show?
+@word scénario | un | m | script, screenplay | écrire | to write | The story on paper | Un scénario is the script of a film: who speaks, where, and what happens. Say say-nah-ryoh. | a script
+Le scénario est court : il a seulement dix pages. = The script is short: it has only ten pages. = *seulement* is only. In the present, it follows the verb *a*.
+Il n’y a pas d’inconnu dans le scénario de Sam. = There is no stranger in Sam’s script. = After *il n’y a pas*, *un* turns into *de*, or *d’* before a vowel.
+La nuit, Sam *écrivait* son scénario avec une lampe de poche. = At night, Sam used to write his script with a flashlight. = *la nuit* here means every night, a habit, so imperfect: *écrivait*.
+Sam *a écrit* lentement la dernière page du scénario. = Sam slowly wrote the last page of the script. = *lentement* comes after the done form *écrit*. English puts slowly before the verb.
+@clue Dans le scénario, la scène du grenier a seulement deux personnages. = In the script, the attic scene has only two characters. = In the script, the attic scene has only three characters. = In the script, the castle scene has only two characters. = *deux personnages*: but on the screen you can see three. = *deux* is two. How many people should be there? = *grenier* is the attic. Which scene is it?
+@word tournage | un | m | filming, shoot | durer | to last | From tourner | Tourner un film is to shoot a film, so le tournage is the filming. Say toor-nazh, with a soft zh at the end. | a film shoot
+Le tournage est plus long que le film. = The filming is longer than the film. = *plus long que* is longer than. Days of work for a few minutes on the screen!
+Est-ce que le tournage a déjà commencé ? = Has the filming already begun? = *déjà* sits between *a* and *commencé*.
+Chaque été, le tournage *durait* trois jours. = Every summer, the filming lasted three days. = *chaque été* shows a routine, so imperfect: *durait*. *durer* is to last.
+Le tournage *a duré* toute la journée dans notre immeuble. = The filming lasted the whole day in our building. = The whole shoot is one finished block of time: *a duré*. *toute la journée* is the whole day.
+@clue Pendant le tournage, l’inconnu a ouvert une porte fermée à clé. = During the filming, the stranger opened a locked door. = During the filming, the stranger closed an open door. = After the filming, the stranger opened a locked door. = *fermée à clé* is closed with a key, so locked. How did he open it? = *a ouvert* is opened. What did he do to the door? = *pendant* is during. When did it happen?
+@word réplique | une | f | line (in a film or a play) | oublier | to forget | It looks like reply | In a film or a play, une réplique is a line: what an actor says when it is his turn. Say ray-pleek. | a line in a film
+Cette réplique est trop longue pour Zoé. = This line is too long for Zoé. = *longue* is the feminine of *long*. Its u keeps the g hard, as in go.
+Est-ce que tu as bien appris tes répliques ? = Did you learn your lines well? = *bien* goes before *appris*, but English puts well at the end.
+Gaston *oubliait* toujours sa réplique. = Gaston always forgot his line. = *toujours* shows it happened every time, so imperfect: *oubliait*.
+Hier, Malik *a oublié* sa réplique devant la caméra. = Yesterday, Malik forgot his line in front of the camera. = *hier* points to one moment: *a oublié*. *devant* is in front of.
+@clue L’inconnu n’a pas de réplique : il ne dit jamais un mot. = The stranger has no line: he never says a word. = The stranger has a very short line: he says one word. = The hero has no line: he never says a word. = *jamais un mot* is never a word. We will not recognize his voice! = *n’a pas de* is has no. Does he have a short one? = *l’inconnu* is the stranger. Is it about the hero?
+@talk
+Est-ce que Malik a bien joué son rôle ? = Did Malik play his part well? = *bien* goes between *a* and *joué*. = Oui, il a très bien joué, mais il a oublié une réplique. = Yes, he acted very well, but he forgot one line. = *très bien* stays together before *joué*. = il a très bien … · il a oublié …
+Comment est-ce que Sam a parlé aux acteurs ? = How did Sam talk to the actors? = *comment* asks how, so the answer needs an adverb. = Il a parlé doucement, et tout le monde a bien écouté. = He spoke softly, and everybody listened well. = *doucement* comes after *parlé*, but short *bien* goes before *écouté*. = il a parlé … · tout le monde a bien …
+@model
+Solid = Samedi, nous avons tourné un film dans notre immeuble. Malik a bien joué le rôle du héros, mais Gaston a souvent oublié sa réplique. Sam a parlé doucement aux acteurs. J’ai vraiment aimé le tournage, et demain, je vais regarder le film. = On Saturday, we shot a film in our building. Malik played the hero’s part well, but Gaston often forgot his line. Sam spoke softly to the actors. I really liked the filming, and tomorrow, I am going to watch the film.
+@gap
+Malik a ___ joué son rôle. = bien / bon / bonne = *bien* describes how he played, so it goes with the verb. = *bon* describes a noun: *un bon acteur*. Here you need the word for well. = *bonne* describes a feminine noun, not a verb.
+Sam a parlé ___ aux acteurs. = lentement / lent / lente = *lentement* is slowly: it tells how he spoke. = *lent* is slow: it describes a person or a thing. How did he speak? = *lente* is the feminine of slow. After *parlé* you need slowly.
+Nous avons déjà ___ ce film. = vu / voir / voyons = Helper *avons*, short adverb *déjà*, then the done form *vu*. = *voir* is the whole verb. After *avons* you need the done form. = *voyons* is present, and *avons* is already there.
+Les acteurs ___ une scène quand Max est entré. = jouaient / jouent / joueront = *jouaient* was in progress when Max came in. = *jouent* is present, but *est entré* is past. = *joueront* is the future, but Max is already in the room.
+@lie
+Malik a joué bien son rôle. = Malik a bien joué son rôle. = Sam a parlé lentement aux acteurs. = *bien* is short, so it goes before *joué*: *a bien joué*. = This one is true French: *bien* sits after the helper. = This one is true French: *lentement* comes after *parlé*.
+Zoé a vraiment aimer son rôle. = Zoé a vraiment aimé son rôle. = Zoé va vraiment aimer son rôle. = After *a*, use the done form *aimé*, even with *vraiment* in between. = This one is true French: *a vraiment aimé*. = This one is true French: after *va*, the whole verb *aimer* is right.
+Cette caméra est petit et lourd. = Cette caméra est petite et lourde. = Ce scénario est court et drôle. = *caméra* is feminine, so *petite* and *lourde*. = This one is true French: both adjectives have the feminine e. = This one is true French: *scénario* is masculine, so *court* has no e.
+@read read = The big day
+Le samedi du tournage, tout le monde est arrivé très tôt avec un casse-croûte et un costume. = On the Saturday of the filming, everybody arrived very early with a snack and a costume.
+La journée a commencé par une répétition : Sam a lu le scénario, et les acteurs ont bien écouté. = The day began with a rehearsal: Sam read the script, and the actors listened well.
+Malik connaissait déjà toutes ses répliques, mais Gaston mangeait son costume de dragon dans un coin. = Malik already knew all his lines, but Gaston was eating his dragon costume in a corner.
+Zoé portait une robe verte et un chapeau en papier, et elle a vraiment aimé son rôle de reine. = Zoé was wearing a green dress and a paper hat, and she really loved her role as the queen.
+D’abord, nous avons tourné une scène au sous-sol, puis nous avons apporté la caméra au grenier. = First, we shot a scene in the basement, then we brought the camera to the attic.
+Quelle surprise : la porte du grenier était déjà ouverte, mais Sam n’avait pas la clé ! = What a surprise: the attic door was already open, but Sam didn’t have the key!
+Tout à coup, Max a couru devant la caméra, et le décor est tombé sur la tête du dragon. = Suddenly, Max ran in front of the camera, and the set fell on the dragon’s head.
+Sam n’a pas crié : il a parlé calmement, et nous avons réparé le décor ensemble. = Sam didn’t shout: he spoke calmly, and we repaired the set together.
+À six heures, la dernière scène était finie, et nous étions fatigués, mais très fiers. = At six o’clock, the last scene was finished, and we were tired, but very proud.
+@rq What was Gaston doing with his costume? = Eating it = Washing it = Drawing on it = *Gaston mangeait son costume de dragon dans un coin*: he was eating it. = Nobody washes anything in the text. Look at the verb after *Gaston*. = Nobody draws in the text. Look at the verb after *Gaston*.
+@rq What was strange about the attic door? = It was already open = It was too small for the camera = It fell on the dragon = *la porte du grenier était déjà ouverte, mais Sam n’avait pas la clé*: open, and Sam had no key. = The text says nothing about the size of the door. Read the *Quelle surprise* sentence. = The set fell on the dragon, not the door. Read the *Quelle surprise* sentence.
+@rq What did Sam do when the set fell? = He spoke calmly = He shouted at Max = He went home = *Sam n’a pas crié : il a parlé calmement*. Then everybody repaired the set. = *n’a pas crié* says he didn’t shout. = They repaired the set together and went on until six o’clock.
+@culture The National Film Board of Canada, called l’Office national du film in French, was created in 1939. It makes films in both French and English, and you can watch many of them for free on its website.
+@source National Film Board of Canada (Office national du film du Canada)
+@cognate journée = a day = a journey = a newspaper
+@cognate répétition = a rehearsal, a practice = a reply = a reputation
+@cognate costume = an outfit for a role = a custom, a tradition = a price
+@lex
+tenir | verb | to hold | To have something in your hand. Its done form is tenu. Say tuh-neer. | tiens:hold tient:holds tenait:was_holding tenu:held tenir:to_hold | Elle tient la main de Zoé. = She holds Zoé’s hand. ; Il a tenu la porte. = He held the door.
+répétition | noun, f | rehearsal, repetition | Actors repeat their lines at a rehearsal, so French uses the same word for both ideas. Say ray-pay-tee-syohn, with the end through your nose. | répétition répétitions:rehearsals | La répétition est à midi. = The rehearsal is at noon. ; Nous avons une répétition demain. = We have a rehearsal tomorrow.
+journée | noun, f | day | The whole day, from morning to evening, with everything you do in it. Say zhoor-nay. | journée journées:days | Quelle belle journée ! = What a beautiful day! ; La journée était longue. = The day was long.
+calmement | adverb | calmly | Calme plus -ment, like calm plus -ly in English. Say kal-muh-mahn, with the end through your nose. | calmement | Elle a répondu calmement. = She answered calmly. ; Il parle calmement. = He speaks calmly.
+actrice | noun, f | actress | The feminine of acteur. Say ak-treess. | actrice actrices:actresses | Cette actrice est drôle. = This actress is funny. ; Zoé est une bonne actrice. = Zoé is a good actress.
+@add
+connaître | connaissait:knew
+manger | mangeait:was_eating
+oublier | oubliait:used_to_forget
+finir | finie:finished
+fier | fiers:proud
+répondre | répondu:answered
+voir | voyons:see

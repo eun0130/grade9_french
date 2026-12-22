@@ -1,0 +1,80 @@
+@title Messages at midnight
+@intro A strange email arrives at midnight: no hello, no words, only letters. Everybody got one, and Gaston looks very pleased with himself. Learn three words, then two tiny words that do a big job: lui and leur.
+@prompt Write about the people you send messages to: what you write to him, to her or to them, and what you will write tomorrow.
+@end Quelqu’un utilise le clavier de Léa la nuit ! = Someone uses Léa’s keyboard at night! = *la nuit* with no extra word means at night. *quelqu’un* takes the same verb form as *il*.
+@after Gaston studies the forty letters and says it is the best poem he has ever read.
+@next who left the computer on all night? And who should get the answer?
+@pins 122,52 200,372 324,66
+@table dire lire écrire
+@tool lui and leur: to him, to her, to them = When you speak, write or give something *à* a person, one small word can replace *à* and the person. *lui* means to him or to her: one word for both. *leur* means to them. The small word stands before the verb: *je lui parle*. With two verbs, it stands before the whole verb: *je vais lui parler*.
+Léa écrit à Malik : elle lui écrit. = Léa writes to Malik: she writes to him. = *à Malik* turns into *lui*, and it jumps in front of *écrit*.
+Malik écrit à Zoé : il lui écrit aussi. = Malik writes to Zoé: he writes to her too. = Zoé is a girl, and it is still *lui*. Only the story tells you if it is him or her.
+Je leur dis bonjour chaque matin. = I say hello to them every morning. = *leur* is for two people or more. This *leur* never takes an s.
+Tu ne lui réponds pas ? = You aren’t answering him? = *ne … pas* wraps around the small word and the verb together: *ne lui réponds pas*.
+Ce soir, je vais leur lire une histoire. = This evening, I am going to read them a story. = Two verbs, so *leur* waits for the second one: *leur lire*.
+@word courriel | un | m | email | écrire | to write | Mail plus electronic | Courriel was made from courrier, mail, and électronique, electronic. It is the everyday word for an email in Canada. Say koo-ryel. | an email
+Ce courriel est plus court que ma lettre. = This email is shorter than my letter. = *plus court que* is shorter than. *court* has no e, because *courriel* is masculine.
+Est-ce que tu lui envoies un courriel ce soir ? = Are you sending him an email this evening? = Today’s tool: *lui* sits right before *envoies*. It could also mean her.
+Hier soir, Léa *a écrit* un courriel à ses amis. = Last night, Léa wrote an email to her friends. = *écrit* is the done form of *écrire*, and its t is silent. *à ses amis* tells who gets it.
+Demain, je leur *écrirai* un courriel. = Tomorrow, I will write them an email. = English drops the to in write them. French uses *leur*, to them, before *écrirai*.
+@clue Le courriel est arrivé à minuit : il n’y a pas de mots, seulement des lettres. = The email arrived at midnight: there are no words, only letters. = The email arrived at noon: there are no words, only letters. = The email arrived at midnight: there are no letters, only words. = *mots* are words, and *lettres* here are letters of the alphabet. *seulement* means only. = *midi* is noon. Which word comes after *arrivé à*? = What comes after *pas de*, and what comes after *seulement*? Don’t swap them.
+@word clavier | un | m | keyboard | taper | to type | Keys in a row | A piano has a clavier too: it is the row of keys. English borrowed the word for old keyboard instruments. Say klah-vyay. | a keyboard
+Le clavier est noir, et les lettres sont blanches. = The keyboard is black, and the letters are white. = *blanc* turns into *blanches* for *lettres*, which is feminine and plural.
+Gaston n’a pas de doigts pour taper sur un clavier. = Gaston has no fingers to type on a keyboard. = *pas de doigts*: no article after *pas*. *pour* plus the whole verb means in order to.
+Hier, Sam *a tapé* son nom sur le clavier. = Yesterday, Sam typed his name on the keyboard. = You type *sur* a keyboard, on it, as in English. *tapé* sounds just like *taper*.
+La semaine prochaine, Zoé *tapera* une histoire sur ce clavier. = Next week, Zoé will type a story on this keyboard. = The whole verb *taper* plus *-a* gives *tapera*. *ce* goes with masculine *clavier*.
+@clue Le matin, le clavier est encore chaud. = In the morning, the keyboard is still warm. = In the morning, the keyboard is already cold. = In the evening, the keyboard is still warm. = *encore chaud* is still warm, so someone was there not long ago. = *chaud* is warm. What would cold be? = *le matin* is in the morning. When does someone touch the keyboard?
+@word salutation | une | f | greeting | ajouter | to add | Salut is inside | Look inside salutation: you can see salut, hi. It is the polite line that opens or closes a message. Say sah-lew-tah-syohn, with the end through your nose. | a greeting
+Cette salutation est plus polie que « salut ». = This greeting is more polite than “hi”. = *polie* has an e for feminine *salutation*. *salut* is for friends, not for the principal.
+Il n’y a pas de salutation dans ce message. = There’s no greeting in this message. = *une salutation* turns into *de salutation* after *pas*.
+Sam *a ajouté* une salutation au début de son courriel. = Sam added a greeting at the beginning of his email. = *au début de* is at the beginning of. *ajouté* ends with the ay sound.
+Demain, Malik *ajoutera* une salutation à son message. = Tomorrow, Malik will add a greeting to his message. = You add something *à* something else. *ajoutera* is the whole verb plus *-a*.
+@clue Il n’y a pas de salutation, mais il y a quarante fois la même lettre. = There is no greeting, but the same letter is there forty times. = There is no greeting, but the same letter is there fourteen times. = There is a polite greeting, and the same letter is there forty times. = *quarante fois* is forty times, and *la même lettre* is the same letter. Who holds one key down that long? = *quarante* is 40, not 14. = *il n’y a pas de* means there is none. Is anyone being polite here?
+@talk
+Est-ce que tu écris à Malik ce soir ? = Are you writing to Malik this evening? = The question has *à Malik*, so your answer can use *lui*. = Oui, je lui écris un courriel. = Yes, I’m writing him an email. = *à Malik* became *lui*. No need to say his name twice. = oui, je lui … · un courriel …
+Qu’est-ce que vous dites à vos amis dans un courriel ? = What do you say to your friends in an email? = *vous dites* has no -ez: check the *dire* card. Here *vous* is several people. = Nous leur disons « salut », puis nous posons une question. = We say “hi” to them, then we ask a question. = *à vos amis* became *leur*. In French you put a question: *poser une question*. = nous leur … · puis nous …
+@model
+Solid = J’ai reçu un courriel bizarre à minuit. Il n’y a pas de salutation, et il n’y a pas de mots. Léa est mon amie, alors je vais lui poser une question. Demain, nous chercherons la réponse ensemble. = I received a strange email at midnight. There is no greeting, and there are no words. Léa is my friend, so I am going to ask her a question. Tomorrow, we will look for the answer together.
+@gap
+Léa est mon amie : je ___ écris chaque soir. = lui / leur / la = One person, and you write *à* Léa: *lui*. = *leur* is for two people or more. Léa is one. = *la* is her in *je la vois*. With *écrire à*, you need to her.
+Sam et Malik sont en retard : je ___ envoie un courriel. = leur / lui / les = Two people get the email: to them is *leur*. = *lui* is for one person. Count the friends. = *les* would mean you send the boys by email. You send something to them.
+Hier soir, Sam ___ une salutation à son message. = a ajouté / ajoutera / ajouter = *hier soir* is over: helper *a* plus *ajouté*. = *ajoutera* looks ahead, but *hier soir* is last night. = *ajouter* is the whole verb. After *Sam* it needs a form.
+Demain, nous ___ un courriel à la directrice. = écrirons / avons écrit / écrire = *demain* looks ahead, and *nous* takes *-ons*: *écrirons*. = *avons écrit* is already done, but *demain* is tomorrow. = *écrire* is the whole verb. It cannot follow *nous* alone.
+@lie
+Je la parle souvent au téléphone. = Je lui parle souvent au téléphone. = Je parle souvent à Zoé au téléphone. = You speak *à* someone, so to her is *lui*, not *la*. = This one is true French: *lui* stands before *parle*. = This one is true French: the full version, with *à Zoé*.
+Je leurs dis bonjour le matin. = Je leur dis bonjour le matin. = Je dis bonjour à mes amis le matin. = *leur* before a verb never takes an s, even for a hundred friends. = This one is true French: *leur* with no s. = This one is true French: *à mes amis* is what *leur* replaces.
+Vous disez toujours la même chose. = Vous dites toujours la même chose. = Nous disons toujours la même chose. = *dire* breaks the rule with *vous*: *vous dites*, with no -ez. = This one is true French: *vous dites*, like *vous faites*. = This one is true French: *nous disons* ends in *-ons*, as usual.
+@read listen = Messages at midnight
+Cette nuit, à minuit, mon téléphone a sonné. = Last night, at midnight, my phone rang.
+C’était un courriel de la famille de Léa, mais il n’y avait pas de salutation. = It was an email from Léa’s family, but there was no greeting.
+Il n’y avait pas un seul mot : seulement la même lettre, quarante fois ! = There was not a single word: only the same letter, forty times!
+Malik, Sam et M. Gagnon ont reçu le même message. = Malik, Sam and Mr. Gagnon received the same message.
+Ce matin, je téléphone à Léa et je lui pose une question : est-ce que tu écris à tes amis la nuit ? = This morning, I phone Léa and I ask her a question: do you write to your friends at night?
+Non, répond Léa, la nuit, je dors ! = No, answers Léa, at night, I sleep!
+Après l’école, nous parlons à ses parents et nous leur montrons le courriel. = After school, we talk to her parents and we show them the email.
+Ils lisent le message, mais ils ne comprennent rien. = They read the message, but they don’t understand anything.
+Dans le salon, je touche le clavier : il est encore chaud. = In the living room, I touch the keyboard: it is still warm.
+Sam pense à Gaston, parce que notre oie adore les téléphones. = Sam thinks of Gaston, because our goose loves phones.
+Moi, je cherche une preuve, et ce soir, je vais écrire à Malik et lui demander son avis. = As for me, I’m looking for proof, and this evening, I am going to write to Malik and ask him for his opinion.
+@rq What was strange about the email? = It had one letter, forty times = It had forty different words = It had a very polite greeting = *seulement la même lettre, quarante fois*: only the same letter, forty times. = There is not one word in it. What was there *quarante fois*? = Listen again to *il n’y avait pas de …* in the second sentence. Was anyone polite?
+@rq What do Léa’s parents say about the message? = They don’t understand it = They wrote it as a joke = They want to answer it = *ils ne comprennent rien*: they don’t understand anything. = Nobody admits anything. Listen for *ne … rien*. = No one talks about answering. Listen for what comes after *ils lisent*.
+@rq What do you notice in the living room? = The keyboard is still warm = The keyboard is broken = The phone is ringing = *je touche le clavier : il est encore chaud*: it is still warm. = Nothing is broken. Listen for the word after *encore*. = The phone rang at midnight, not in the living room. What do you touch there?
+@sound ch and qu = In French, *ch* is soft: it sounds like sh in shoe, not like the ch in cheese. *qu* is usually a plain k, with no w after it: *qui* sounds like key, and *quand* starts with the k of can.
+Qui cherche quarante chaises ? = Who is looking for forty chairs?
+Pourquoi est-ce que tu chantes chaque dimanche ? = Why do you sing every Sunday?
+Quand est-ce que le chat marche sur le quai ? = When does the cat walk on the platform?
+@sense lui = to him, to her = Before a verb, lui means to him or to her: je lui parle is I speak to him, or I speak to her. After avec or pour, it still means just him.
+@lex
+leur | pronoun | to them | It stands before a verb: je leur parle, I speak to them. It never takes an s there. Before a noun, leur means their. Say lur, with the French r. | leur | Je leur écris. = I write to them. ; Il leur dit bonjour. = He says hello to them.
+taper | verb | to type | You type on a keyboard: taper sur un clavier. It can also mean to hit. Say tah-pay. | tape:type,_types tapé:typed tapera:will_type taper:to_type | Je tape mon nom. = I type my name. ; Elle tape vite. = She types fast.
+téléphoner | verb | to phone | You phone to a person: téléphoner à. Say tay-lay-fo-nay. | téléphones:phone téléphonez:phone téléphonerai:will_phone téléphoner:to_phone | Je veux téléphoner à Léa. = I want to phone Léa. ; Nous allons téléphoner ce soir. = We are going to phone this evening.
+parent | noun, m | parent | Your mother or your father. The t is silent. Say pah-rahn, with the end through your nose. | parent parents | Mes parents sont là. = My parents are here. ; Ses parents sont gentils. = Her parents are kind.
+salon | noun, m | living room | The room with the sofa. Say sah-lohn, with the end through your nose. | salon salons | Le salon est grand. = The living room is big. ; Il dort dans le salon. = He sleeps in the living room.
+@add
+dire | disons:say,_tell
+lire | lisent:read
+écrire | écrirons:will_write
+ajouter | ajoutera:will_add
+parler | parlons:speak,_talk
+montrer | montrons:show
+comprendre | comprennent:understand

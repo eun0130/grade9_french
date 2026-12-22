@@ -1,0 +1,13 @@
+@test
+@title Test: the stranger in the film
+@intro Twenty rounds on everything from Days 21 to 24. Get 16 right and the stranger will step out of the shadows. Then record your voice and rewrite your script, longer.
+@prompt Rewrite your script, longer: set the scene, bring in a problem and a solution with d’abord, puis and enfin, and let your characters say what they thought.
+@end L’inconnu, c’est M. Gagnon, le concierge : quand il était petit, il rêvait d’être acteur ! = The stranger is Mr. Gagnon, the concierge: when he was little, he dreamed of being an actor! = *rêvait* is the imperfect: a dream that lasted for years. The long object was his broom, and the noise was his keys.
+@after Sam has already written a new role for him: the king. M. Gagnon will keep the broom.
+@next every morning, a pot of hot soup is waiting at the school cafeteria door.
+@speak Quel film est-ce que tu as vu, et comment c’était ? = Vendredi soir, j’ai vu une comédie au cinéma avec ma sœur. C’était l’histoire d’un chauffeur et de son chien. D’abord, le chien a disparu. Ensuite, le chauffeur a cherché partout. Enfin, il a trouvé le chien dans un énorme gâteau ! Ça m’a plu, et j’ai trouvé les acteurs très drôles. Je recommande ce film. = On Friday evening, I saw a comedy at the movies with my sister. It was the story of a driver and his dog. First, the dog disappeared. Next, the driver looked everywhere. Finally, he found the dog in an enormous cake! I liked it, and I found the actors very funny. I recommend this film. = 45
+@rubric I told the story in order (d’abord, ensuite, puis, enfin) / I used the imperfect for the scene and the passé composé for the events / I gave my opinion (ça m’a plu, j’ai trouvé …)
+@aim 80
+@lex
+@add
+rêver | rêvait:used_to_dream

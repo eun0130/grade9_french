@@ -1,0 +1,72 @@
+@title Grandma’s stew
+@intro This morning the soup is a stew, and it tastes like somebody’s grandmother made it. You, Malik and Gaston go through a cookbook to find it. Learn three words and one tiny helper that saves you from saying everything twice.
+@prompt Write about a soup or a stew that your family makes: what is in it, what isn’t in it, and how much of it you eat. Use en twice.
+@end La soupe du matin, c’est un fricot : un ragoût acadien ! = The morning soup is a fricot: an Acadian stew! = *c’est* repeats the subject after the comma, and it sounds very natural in French. *acadien* has no e: *ragoût* is masculine.
+@after Gaston counted the potatoes in his bowl. There were six. Now there are none.
+@next who is laughing so loudly in the kitchen?
+@pins 92,232 200,410 314,246
+@tool En: some, of it, of them = *en* stands for *du*, *de la* or *des* plus a noun: *Tu veux du pain ? Oui, j’en veux.* With a number or an amount, the noun goes away but the number stays: *J’en ai deux.* It sits right before the verb, before the helper in the past (*j’en ai mangé*), and before a whole verb (*je vais en acheter*). English often says nothing here, but French needs *en*.
+Tu veux du poulet ? Oui, j’en veux un peu. = Do you want some chicken? Yes, I want a little. = *en* replaces *du poulet*. The amount *un peu* stays at the end.
+Il y a des oignons ? Non, il n’y en a pas. = Are there any onions? No, there aren’t any. = In *il y a*, *en* slips in after *y*: *il y en a*, and *il n’y en a pas* for no.
+Des pommes de terre ? Nous en avons dix. = Potatoes? We have ten. = English can stop at ten. French needs *en* too: *nous en avons dix*, we have ten of them.
+La soupe était bonne : j’en ai bu deux tasses. = The soup was good: I drank two cups of it. = In the passé composé, *en* goes before the helper: *j’en ai bu*.
+Il n’y a plus de pain, alors je vais en acheter. = There is no more bread, so I’m going to buy some. = With *aller* plus a whole verb, *en* goes in the middle, right before *acheter*.
+@sense en = some, of it, of them = Before a verb, en stands for something you have already named, with du, de la, des, a number or an amount: J’en veux. J’en ai trois.
+@word poulet | le | m | chicken | manger | to eat | Not a pullet, but close | Poulet is chicken on your plate. English borrowed pullet, a young hen, from French. The t is silent: say poo-lay. | -
+Ce poulet est très bon, mais il est un peu trop chaud. = This chicken is very good, but it’s a bit too hot. = *ce* goes with masculine *poulet*. *un peu trop* is a bit too.
+Est-ce qu’il reste du poulet ? Oui, il en reste. = Is there any chicken left? Yes, there is some left. = *il reste* is there is … left. *en* replaces *du poulet*.
+J’adore le poulet, et j’en *mange* le dimanche. = I love chicken, and I eat some on Sundays. = *le poulet* with *adorer* is chicken in general. *en* means some of it. *le dimanche* is every Sunday.
+Le poulet était délicieux : Malik en *a mangé* beaucoup. = The chicken was delicious: Malik ate a lot of it. = *en* goes before *a mangé*, and *beaucoup* stays alone, without *de*.
+@clue Il y a du poulet dans le ragoût, et il y en a beaucoup. = There is chicken in the stew, and there is a lot of it. = There is chicken in the stew, but only a little. = There is fish in the stew, and there is a lot of it. = *il y en a beaucoup* is there is a lot of it: *en* is the chicken. = *un peu* is a little. Which word comes after *il y en a*? = Fish is *poisson*. What is in the stew?
+@word pomme de terre | une | f | potato | laver | to wash | An apple of the earth | Word for word, a pomme de terre is an apple of the earth: it grows under the ground. Say pum duh tair. | a potato | pommes de terre
+Cette pomme de terre est plus grosse qu’un œuf. = This potato is bigger than an egg. = *grosse* agrees with *pomme*, which is feminine. *que* becomes *qu’* before *un*.
+Combien de pommes de terre est-ce que tu as ? J’en ai six. = How many potatoes do you have? I have six. = *combien de* is how many. In the answer, *en* replaces the potatoes, and the number stays.
+J’ai cinq pommes de terre, et j’en *lave* trois. = I have five potatoes, and I’m washing three of them. = *en* plus a number: three of them. The s goes on *pommes*, not on the last word.
+Léa *a lavé* les pommes de terre dans l’eau froide. = Léa washed the potatoes in cold water. = *a lavé* is one finished job. *froide* has an e for *eau*, which is feminine.
+@clue Les pommes de terre viennent du jardin d’une grand-mère. = The potatoes come from a grandmother’s garden. = The potatoes come from a neighbour’s garden. = The onions come from a grandmother’s garden. = *viennent du jardin* is come from the garden. Somebody has a grandmother who grows food! = A neighbour is *un voisin*. Whose garden is it? = Onions are *oignons*. What are *pommes de terre*?
+@word oignon | un | m | onion | couper | to cut | A silent i | Oignon and onion are twins. The i is silent in French: say oh-nyohn, with the end through your nose. | an onion
+Cet oignon est petit, mais il est très fort. = This onion is small, but it is very strong. = *cet* before a vowel sound. *fort* means strong here, for a taste.
+Je n’aime pas les oignons, alors je n’en mange pas. = I don’t like onions, so I don’t eat any. = In a no sentence, *en* goes between *n’* and the verb: *je n’en mange pas*.
+Malik *coupe* deux oignons, et il pleure. = Malik is cutting two onions, and he is crying. = *pleure* is cries. It’s only the onion: Malik is fine.
+Il y avait trois oignons, et Léa en *a coupé* un. = There were three onions, and Léa cut one. = *en … un* is one of them. *en* comes before the helper *a*.
+@clue Des oignons ? Le chef en a mis quatre dans la soupe. = Onions? The chef put four of them in the soup. = Onions? The chef put forty of them in the soup. = Potatoes? The chef put four of them in the soup. = *en* is the onions, and *quatre* says how many. = *quarante* is forty. Which number do you see? = *en* stands for the thing in the question. What is it?
+@talk
+Est-ce que vous voulez encore du poulet, madame ? = Do you want some more chicken, madam? = *encore du* is some more. *vous* for one adult. = Oui, j’en veux un peu, merci. = Yes, I want a little, thank you. = *en* replaces *du poulet*. The amount goes to the end. = oui, j’en veux … · merci
+Combien d’oignons est-ce que tu as ? = How many onions do you have? = *combien de* turns into *combien d’* before *oignons*. = J’en ai trois, et je vais en couper deux. = I have three, and I’m going to cut two. = Two times *en*: before *ai*, and before the whole verb *couper*. = j’en ai … · je vais en couper …
+@model
+Solid = Dimanche, nous avons mangé du ragoût chez ma grand-mère. Il y avait du poulet, des oignons et des pommes de terre. J’en ai mangé deux bols ! Mon frère n’aime pas les oignons, alors il n’en mange pas. Demain, je vais en préparer avec ma mère. = On Sunday, we ate stew at my grandmother’s house. There was chicken, onions and potatoes. I ate two bowls of it! My brother doesn’t like onions, so he doesn’t eat any. Tomorrow, I’m going to make some with my mother.
+@gap
+Tu veux du poulet ? Oui, j’___ veux. = en / y / ai = *en* replaces *du poulet*: I want some. = *y* stands for a place, but the chicken is not a place. = *ai* is have. It cannot stand next to *veux*.
+Des oignons ? Nous ___ trois. = en avons / avons en / avons = *en* goes right before the verb: *nous en avons trois*. = The right words in the wrong order: *en* comes first. = Three what? Without the noun, French needs *en*.
+Nous n’avons plus de lait, alors je vais ___ acheter. = en / du / de = *en* stands for the milk, right before *acheter*. = *du* needs a noun after it: *du lait*. = *de* needs a noun after it. Which word stands alone for the milk?
+Cette soupe est bonne : j’___ deux tasses. = en ai bu / ai en bu / en bu = *en* comes before the helper: *j’en ai bu*. = The helper *ai* and *bu* stay together: *en* cannot sit between them. = The helper is missing: it is *ai* plus *bu*.
+@lie
+Des oignons ? J’ai trois. = Des oignons ? J’en ai trois. = J’ai trois oignons. = The noun is gone, so French needs *en*: *j’en ai trois*. = This one is true French: *en* stands for the onions. = This one is true French: the noun is there, so no *en*.
+Je ne mange en pas. = Je n’en mange pas. = J’en mange beaucoup. = *en* goes before the verb: *je n’en mange pas*. = This one is true French: *n’en* before the verb, *pas* after it. = This one is true French: *en* before *mange*.
+Nous avons lavé les pomme de terres. = Nous avons lavé les pommes de terre. = Nous avons lavé une pomme de terre. = The s goes on *pommes*, not on the last word. = This one is true French: *pommes* has the s. = This one is true French: only one potato, so no s.
+@read read = A stew in a cookbook
+Ce matin, la soupe devant la porte était différente : c’était un ragoût de poulet. = This morning, the soup in front of the door was different: it was a chicken stew.
+Malik en a mangé deux bols, et j’en ai mangé un. = Malik ate two bowls of it, and I ate one.
+Après l’école, nous sommes allés à la bibliothèque pour chercher ce ragoût dans un livre de cuisine. = After school, we went to the library to look for this stew in a cookbook.
+À la page quarante, nous avons trouvé une photo : c’était le fricot, un ragoût acadien. = On page forty, we found a photo: it was fricot, an Acadian stew.
+Beaucoup d’Acadiens habitent au Nouveau-Brunswick, près de l’océan, et le fricot y est très populaire. = Many Acadians live in New Brunswick, near the ocean, and fricot is very popular there.
+Dans un fricot, il y a souvent du poulet, des pommes de terre et des oignons. On peut aussi ajouter des carottes. = In a fricot, there is often chicken, potatoes and onions. You can also add carrots.
+Dans le livre, une grand-mère raconte : « J’en prépare quand il fait froid, et toute la famille en mange. » = In the book, a grandmother says: “I make some when it’s cold, and the whole family eats some.”
+Malik a une idée : le chef secret a peut-être une grand-mère acadienne. = Malik has an idea: maybe the secret chef has an Acadian grandmother.
+Moi, je pense qu’il a raison. Gaston n’écoute pas : son bol est vide, et il en veut encore. = I think he is right. Gaston isn’t listening: his bowl is empty, and he wants more.
+@rq Where did the friends find the name of the stew? = In a cookbook at the library = On a menu at the cafeteria = In a letter from a grandmother = They went *à la bibliothèque* and looked *dans un livre de cuisine*. = No menu is in the text. Where did they go after school? = The grandmother speaks inside something else. Look at the words before *une grand-mère raconte*.
+@rq When does the grandmother in the book make fricot? = When it’s cold = Every Sunday = When she has a party = She says *J’en prépare quand il fait froid*. = No day of the week is in her sentence. Look after *quand*. = No party is in the text. Look after *quand*.
+@rq What is Malik’s idea about the secret chef? = The chef may have an Acadian grandmother = The chef may live near the ocean = The chef may work at the library = *le chef secret a peut-être une grand-mère acadienne*: *peut-être* is maybe. = The ocean is about where many Acadians live, not about the chef. Look after *Malik a une idée*. = The library is only where the book is. Look after *Malik a une idée*.
+@culture Fricot is an Acadian stew, usually made with chicken, potatoes and onions, and often flavoured with a herb called summer savory. New Brunswick, home to many Acadians, is Canada’s only officially bilingual province.
+@source Tourism New Brunswick (Government of New Brunswick), Acadian chicken fricot; Office of the Commissioner of Official Languages for New Brunswick
+@cognate différente = different = difficult = distant
+@cognate populaire = popular = polite = peppery
+@cognate océan = ocean = onion = oven
+@lex
+ragoût | noun, m | stew | Meat and vegetables that cook slowly together. The t is silent. Say ra-goo. | ragoût ragoûts | Ce ragoût est délicieux. = This stew is delicious. ; J’ai mangé du ragoût. = I ate some stew.
+fricot | noun, m | fricot, Acadian stew | A stew from the Acadian families of eastern Canada, usually with chicken. The t is silent. Say free-koh. | fricot fricots | Le fricot est un ragoût. = Fricot is a stew. ; Nous mangeons du fricot. = We are eating fricot.
+acadien | adjective | Acadian | The Acadians are a French-speaking people of eastern Canada. The feminine is acadienne. Say ah-ka-dyen, with the end through your nose. | acadien acadienne acadiens:Acadians acadiennes | Un village acadien = an Acadian village ; Sa mère est acadienne. = Her mother is Acadian.
+Nouveau-Brunswick | proper noun, m | New Brunswick | A province in eastern Canada, by the ocean. In New Brunswick is au Nouveau-Brunswick. | Nouveau-Brunswick | Il habite au Nouveau-Brunswick. = He lives in New Brunswick. ; Le Nouveau-Brunswick est beau. = New Brunswick is beautiful.
+différent | adjective | different | Same meaning as in English. The feminine is différente, and then you hear the t. | différent différente différents différentes | Ce bol est différent. = This bowl is different. ; Cette soupe est différente. = This soup is different.
+populaire | adjective | popular | Liked by many people. The same form for masculine and feminine. Say paw-pew-lair. | populaire populaires | Ce jeu est populaire. = This game is popular. ; Une chanson populaire = a popular song
+@add

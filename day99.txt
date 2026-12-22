@@ -1,0 +1,45 @@
+@part1
+@title Midterm, part 1
+@intro Twenty rounds: listen to a night watch at Léa’s door, read a letter from Québec, and match words from Weeks 1 to 7. Take your time. Part 2 is tomorrow, and both parts make one score.
+@end Sur chaque carte, il y a la même petite écriture ! = On every card, there is the same small writing! = *la même* is the same, for a feminine thing: *écriture*. So one person sent all the gifts, and tomorrow you will know who.
+@after Gaston offers to guard the last basket of candy. The basket is now empty.
+@next midterm, part 2: grammar, sentences, and the name at last.
+@read listen = The night watch
+Hier soir, Gaston et moi, nous avons surveillé la porte de Léa. = Last night, Gaston and I watched Léa’s door.
+Il faisait très froid, alors je portais un foulard et deux chandails. = It was very cold, so I was wearing a scarf and two sweaters.
+Gaston avait faim, et il a mangé tous les bonbons du panier. = Gaston was hungry, and he ate all the candy in the basket.
+À neuf heures, nous avons entendu un petit bruit près de l’escalier. = At nine o’clock, we heard a little noise near the stairs.
+J’ai allumé ma lampe de poche, mais la personne est partie très vite. = I turned on my flashlight, but the person left very quickly.
+Dans la neige, il y avait de petites traces et un colis bleu. = In the snow, there were small tracks and a blue package.
+Le colis était pour le père de Léa. Il va l’ouvrir demain. = The package was for Léa’s father. He is going to open it tomorrow.
+Nous allons suivre les traces, et je prendrai ma loupe. = We are going to follow the tracks, and I will take my magnifying glass.
+@rq What was the speaker wearing? = A scarf and two sweaters = A scarf and two coats = Boots and two sweaters = *je portais un foulard et deux chandails*: *un foulard* is a scarf, and *chandails* are sweaters. = *manteau* is a coat. Which word comes after *deux*? = *bottes* are boots. Which word comes after *je portais*?
+@rq What did Gaston do because he was hungry? = He ate all the candy in the basket = He ate the bread in the kitchen = He went home for supper = *il a mangé tous les bonbons du panier*: *tous les bonbons* is all the candy. = There is no bread in this text. What was in the basket? = Gaston stayed with the speaker. Listen for the verb after *il a*.
+@rq When did they hear a noise? = At nine o’clock = At seven o’clock = At midnight = *À neuf heures, nous avons entendu un petit bruit*: *neuf* is nine. = *sept* is seven. Listen for the number before *heures*. = *minuit* is midnight. Listen for the number before *heures*.
+@rq What happened when the flashlight came on? = The person left very quickly = The person said hello = The person fell in the snow = *la personne est partie très vite*: *partir* is to leave, and *vite* is quickly. = Nobody says hello. Listen for the verb after *la personne est*. = *tomber* is to fall. Listen for the verb after *la personne est*.
+@rq Who is the blue package for? = Léa’s father = Léa’s mother = Gaston = *Le colis était pour le père de Léa*: *père* is father. = *mère* is mother. Listen for the word after *pour le*. = Gaston gets nothing here. Listen for the word after *pour le*.
+@read read = A letter from Mme Tremblay
+Bonjour, mes amis ! Je vous écris de mon hôtel, à Québec. = Hello, my friends! I’m writing to you from my hotel, in Québec City.
+Lundi matin, j’ai reçu un colis avec un ruban vert. = On Monday morning, I received a package with a green ribbon.
+Sur l’emballage, il y avait un timbre, mais pas d’adresse de retour. = On the wrapping, there was a stamp, but no return address.
+Dans la boîte, j’ai trouvé un petit cadre en bois et une carte de souhaits. = In the box, I found a small wooden frame and a greeting card.
+L’écriture était très petite, alors j’ai pris mes lunettes. = The writing was very small, so I got my glasses.
+Quelqu’un me demande pardon, mais je ne sais pas pourquoi. Je ne suis pas triste, je suis curieuse ! = Someone is saying sorry to me, but I don’t know why. I’m not sad, I’m curious!
+Le cadre est maintenant à la réception, et tous les voyageurs le regardent. = The frame is now at the front desk, and all the travellers look at it.
+Dans ma famille, nous avons une coutume : après un cadeau, on écrit toujours un remerciement. = In my family, we have a custom: after a gift, you always write a thank-you.
+Mais comment remercier une personne sans nom ? = But how do you thank a person with no name?
+Alors, j’ai une idée. Au printemps, je vous invite tous à l’hôtel. = So, I have an idea. In the spring, I’m inviting you all to the hotel.
+Je préparerai une grande soupe, et nous en mangerons ensemble. = I will make a big soup, and we will eat some together.
+Et si cette personne mystérieuse a du courage, elle viendra aussi. = And if this mysterious person has the courage, they will come too.
+@rq What was missing on the package? = A return address = A stamp = A ribbon = *il y avait un timbre, mais pas d’adresse de retour*: after *pas*, you read what is missing. = There was a stamp: *il y avait un timbre*. Read on after *mais*. = The ribbon was there, and it was green. Read the sentence with *mais*.
+@rq What did Mme Tremblay find in the box? = A wooden frame and a card = A wooden frame and a photo = A necklace and a card = *un petit cadre en bois et une carte de souhaits*: *en bois* is made of wood. = No photo is mentioned. What comes after *et* in that sentence? = *collier* is a necklace. Read the sentence that starts with *Dans la boîte*.
+@rq Why did she get her glasses? = The writing was very small = The front desk was dark = She wanted to see the stamp = *L’écriture était très petite, alors j’ai pris mes lunettes*: *alors* joins the reason and the action. = Nothing is dark in the letter. What comes just before *alors*? = The stamp comes earlier. What comes just before *alors j’ai pris*?
+@rq What is the custom in her family? = To write a thank-you after a gift = To open gifts together = To give soup to guests = *après un cadeau, on écrit toujours un remerciement*: *remerciement* is a thank-you. = Read the words after *une coutume*. Which verb do you see? = The soup is her plan for the spring. Read the words after *une coutume*.
+@rq When will the friends visit the hotel? = In the spring = In the summer = On Monday morning = *Au printemps, je vous invite tous à l’hôtel*: *printemps* is spring. = *été* is summer. Which season is in the letter? = *Lundi matin* is when the package came. Find the sentence with *je vous invite*.
+@lex
+neuf | number | nine | Before heures, the f sounds like v: neuv-ur. On its own, say nuhf. | neuf | Il est neuf heures. = It’s nine o’clock. ; J’ai neuf timbres. = I have nine stamps.
+@add
+porter | portais:was_wearing
+prendre | prendrai:will_take
+regarder | regardent:look_at
+préparer | préparerai:will_prepare

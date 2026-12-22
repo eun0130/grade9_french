@@ -1,0 +1,15 @@
+@test
+@title Test: the secret chef
+@intro Twenty rounds on everything from Days 26 to 29. Get 16 right and the secret chef takes off the apron. Then record your voice, rewrite your restaurant scene, and play it with a partner.
+@prompt Rewrite your restaurant scene from Day 29 in about 80 words: a reservation, a polite order, an allergy, how much, something that has just happened, and en once.
+@end Le chef secret, c’est Sam : il prépare le fricot de sa grand-mère acadienne ! = The secret chef is Sam: he makes his Acadian grandmother’s fricot! = *sa* agrees with *grand-mère*, not with Sam, so here it means his. He practises every morning and leaves at six.
+@after Sam laughs so loudly that the lid jumps off the pot. Gaston asks for a third bowl.
+@next who leaves a gift with no name for every friend?
+@speak Quel est ton plat préféré, et qu’est-ce que tu y mets ? = Mon plat préféré, c’est le ragoût de ma grand-mère. J’y mets du poulet, des pommes de terre, un oignon et un peu de poivre. J’adore les carottes, alors j’en mets beaucoup. Hier, j’ai suivi la recette, et le ragoût avait bon goût. Je viens de laver la casserole, et j’ai encore faim ! = My favourite dish is my grandmother’s stew. I put in chicken, potatoes, an onion and a little pepper. I love carrots, so I put in a lot of them. Yesterday, I followed the recipe, and the stew tasted good. I have just washed the pot, and I’m still hungry! = 45
+@rubric I said how much with de (un peu de, beaucoup de, une tasse de) / I used en at least once / I used the present and the passé composé
+@aim 80
+@pair You are in a restaurant. One of you is the server and asks the questions, and the other is the customer. Then change roles. The last two questions are surprises. = Est-ce que vous avez une réservation ? / Est-ce que vous avez des allergies ? / Qu’est-ce que vous voulez manger, et avec quels légumes ? / Il y a du pain chaud : est-ce que vous en voulez ? / Il n’y a plus de poulet : qu’est-ce que vous voulez manger maintenant ? / Une oie vient de manger votre dessert : qu’est-ce que vous dites au chef ?
+@lex
+@add
+dire | dites:say
+quel | quels:which

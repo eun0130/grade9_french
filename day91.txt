@@ -1,0 +1,83 @@
+@title Soup at the door
+@intro Every morning, a big bowl of hot soup is waiting outside the school cafeteria, and nobody knows who makes it. You, Malik and Gaston open a new case. Learn five kitchen words, and say how much of everything you need.
+@prompt Write about something you like to make: what goes in, how much of it (a cup of, a little, a lot of), and what you drink with it.
+@end La soupe est encore chaude : quelqu’un est parti à six heures ! = The soup is still hot: someone left at six o’clock! = *encore* here means still. *est parti* uses *être*, and *quelqu’un* takes the masculine form.
+@after Gaston tastes the evidence twice, just to be sure.
+@next what did Grandma put in the stew?
+@pins 100,34 326,246 90,238 208,214 288,58
+@tool Some, and how much = To say some, French uses *du*, *de la*, *de l’* or *des*: *du sel*, *de la farine*, *des œufs*. After *beaucoup*, *un peu*, *assez*, *trop* or *une tasse*, use only *de*, or *d’* before a vowel sound. So *de la farine* turns into *une tasse de farine*, and *des œufs* turns into *beaucoup d’œufs*.
+Je mets du beurre et de la farine dans le bol. = I put butter and flour in the bowl. = No amount here, so some: *du* with masculine *beurre*, *de la* with feminine *farine*. English often drops some.
+Il y a beaucoup de sel dans cette soupe. = There is a lot of salt in this soup. = *du sel* is some salt, but after *beaucoup* it is only *de*: *beaucoup de sel*.
+Nous avons assez d’œufs pour le gâteau. = We have enough eggs for the cake. = *assez* is enough. *de* loses its e before *œufs*, which starts with a vowel sound.
+Malik boit une tasse de chocolat chaud. = Malik is drinking a cup of hot chocolate. = A cup is an amount too, so *une tasse de*, with no *du* after it.
+Un peu de sel, c’est bien, mais trop de sel, c’est mauvais. = A little salt is good, but too much salt is bad. = *un peu de* is a little, and *trop de* is too much. The *de* stays the same in both.
+@table boire mettre
+@word farine | la | f | flour | mélanger | to mix | A farm in a bag | Farine is flour: farmers grow the wheat for it. Say fa-reen, with a soft r from the back of the mouth. | -
+La farine est blanche et plus légère que le sucre. = Flour is white and lighter than sugar. = To talk about flour in general, French keeps *la*. *blanche* and *légère* are the feminine forms.
+Est-ce qu’il y a assez de farine pour le pain ? = Is there enough flour for the bread? = *assez de farine*: only *de* after *assez*, never *de la*.
+Malik *mélange* une tasse de farine avec deux œufs. = Malik is mixing a cup of flour with two eggs. = *une tasse de farine* gives the amount. *mélange* can mean mixes or is mixing.
+Ce matin, nous *avons mélangé* la farine et le sucre. = This morning, we mixed the flour and the sugar. = *avons mélangé* is one finished job. *la* and *le* point to the flour and the sugar we had.
+@clue Il y a un peu de farine devant la porte de la cuisine. = There is a little flour in front of the kitchen door. = There is a lot of flour in front of the kitchen door. = There is a little salt in front of the kitchen door. = *un peu de* is a small amount. The mysterious chef was here! = *beaucoup de* is a lot of. How much does *un peu de* mean? = Salt is *sel*. What is the word after *un peu de*?
+@word beurre | le | m | butter | mettre | to put, to put on | Butter, French style | Beurre and butter start the same way and mean the same thing. Say burr, with a French r at the end. | -
+Le beurre de ma grand-mère est meilleur que le beurre du magasin. = My grandmother’s butter is better than the store’s butter. = *meilleur* is better for a thing. *du magasin* is of the store: here *du* does not mean some.
+Je ne mange pas de beurre le matin. = I don’t eat butter in the morning. = After *ne … pas*, *du beurre* turns into *de beurre*. *le matin* is in the morning.
+Je *mets* un peu de beurre sur mon pain. = I’m putting a little butter on my bread. = *je mets* ends in a silent -ts: say may. *un peu de* is a small amount.
+Hier, Zoé *a mis* trop de beurre dans les crêpes. = Yesterday, Zoé put too much butter in the crêpes. = *mis* is the done form of *mettre*, and the s is silent. *trop de* is too much.
+@clue Le chef met du beurre dans la soupe, mais pas de lait. = The chef puts butter in the soup, but no milk. = The chef puts butter and milk in the soup. = The chef puts milk in the soup, but no butter. = *mais pas de lait* is but no milk. *du* turns into *de* after *pas*. = Look at the end: what does *pas de* do to the milk? = *du beurre* comes first. Is there butter in the soup or not?
+@word œuf | un | m | egg | casser | to break | One f, two silent | One œuf: you hear the f. Two œufs: the f and the s are silent, so it sounds like uh with round lips. | an egg
+Cet œuf est plus gros que ma main ! = This egg is bigger than my hand! = *cet* is the masculine this before a vowel sound. *gros* is big and round.
+Est-ce que tu veux des œufs ou des crêpes ? = Do you want eggs or crêpes? = *des* is some, in the plural. The f of *œufs* is silent, and *des* links to it with a z sound.
+Malik *casse* trois œufs dans le bol. = Malik is breaking three eggs into the bowl. = A number goes right before the noun, with no *de*: *trois œufs*.
+Gaston *a cassé* beaucoup d’œufs ce matin. = Gaston broke a lot of eggs this morning. = *beaucoup d’œufs*: *d’* before the vowel sound. *a cassé* is finished, and the eggs are too.
+@clue Il n’y a pas d’œufs dans la soupe mystérieuse. = There are no eggs in the mysterious soup. = There are a lot of eggs in the mysterious soup. = There is no salt in the mysterious soup. = *pas d’œufs* is no eggs. After *pas*, *des* turns into *d’* here. = *n’* and *pas* say no. Are there any eggs? = *sel* is salt. What is the word after *pas d’*?
+@word tasse | une | f | cup | boire | to drink | Tea in a tasse | A tasse is a cup, for a drink or for measuring flour. Say tahss, with a clear s at the end. | a cup
+Ma tasse est bleue et plus petite que ton bol. = My cup is blue and smaller than your bowl. = *tasse* is feminine, so *bleue* and *petite* have an e. *bol* is masculine: *ton bol*.
+Est-ce que cette tasse est propre ? = Is this cup clean? = *cette* goes with feminine *tasse*. *propre* after *est* means clean.
+Chaque matin, Léa *boit* une tasse de lait chaud. = Every morning, Léa drinks a cup of hot milk. = *boit* sounds like bwah. *une tasse de lait* is an amount, so only *de*.
+Après le match, j’*ai bu* une grande tasse de chocolat chaud. = After the game, I drank a big cup of hot chocolate. = *bu* is the short done form of *boire*. *grande* has an e for *tasse*.
+@clue À six heures, quelqu’un a laissé une tasse à côté de la soupe. = At six o’clock, someone left a cup beside the soup. = At ten o’clock, someone left a cup beside the soup. = At six o’clock, someone left a spoon beside the soup. = *à six heures* gives the time, and *une tasse* is what stayed behind. = *dix* is ten. Which number do you see? = A spoon is *une cuillère*. What did the person leave?
+@word sel | le | m | salt | ajouter | to add | Salt without the t | Sel and salt are cousins: take salt, drop the t, change the a. Say sell. | -
+Le sel et le sucre sont blancs, mais le sucre est meilleur. = Salt and sugar are white, but sugar is better. = *blancs* has an s for two things. French says *le sel* for salt in general.
+Il n’y a pas assez de sel dans la soupe. = There isn’t enough salt in the soup. = *pas assez de* is not enough. Only *de* before *sel*, never *du*.
+Mon père *ajoute* toujours un peu de sel à la fin. = My father always adds a little salt at the end. = *toujours* goes right after the verb. *à la fin* is at the end.
+Hier, Gaston *a ajouté* trois tasses de sel ! = Yesterday, Gaston added three cups of salt! = *trois tasses de sel*: the amount is plural, but *de* never changes.
+@clue Le chef a mis un peu de sel, et la soupe est parfaite. = The chef put in a little salt, and the soup is perfect. = The chef put in a lot of salt, and the soup is perfect. = The chef put in a little salt, and the soup is bad. = *un peu de sel* is just enough. *parfaite* has an e for *soupe*. This chef has talent. = *beaucoup de* is a lot of. Which words come before *sel*? = *mauvaise* is bad. What does *parfaite* look like in English?
+@talk
+Qu’est-ce que tu mets dans la soupe ? = What do you put in the soup? = *tu mets* sounds like *je mets*: the end letters are silent. = Je mets du beurre, un peu de sel et beaucoup de carottes. = I put in butter, a little salt and a lot of carrots. = *du* means some, but after *un peu* and *beaucoup* it is *de*. = je mets … · un peu de … · beaucoup de …
+Qu’est-ce que vous buvez le matin, madame ? = What do you drink in the morning, madam? = *vous* for one adult. *boire* changes its sound here: *vous buvez*. = Je bois une tasse de lait chaud avec un peu de sucre. = I drink a cup of hot milk with a little sugar. = *une tasse de* and *un peu de* are both amounts, so *de*. = je bois une tasse de … · avec un peu de …
+@model
+Solid = Samedi, j’ai fait des crêpes avec ma mère. Nous avons mélangé deux tasses de farine, deux tasses de lait et trois œufs. J’ai mis un peu de sel et beaucoup de beurre. Maintenant, je mange ma crêpe, et je bois une tasse de chocolat chaud. = On Saturday, I made crêpes with my mother. We mixed two cups of flour, two cups of milk and three eggs. I put in a little salt and a lot of butter. Now I’m eating my crêpe, and I’m drinking a cup of hot chocolate.
+@gap
+Il y a beaucoup ___ sucre dans ce gâteau. = de / du / le = After *beaucoup*, use only *de*: *beaucoup de sucre*. = *du sucre* is some sugar, but *beaucoup* already gives the amount. = *le* is the. *beaucoup* needs a small link word.
+Nous n’avons pas assez ___ pour les crêpes. = d’œufs / des œufs / de œufs = *assez* takes *de*, and *de* becomes *d’* before the vowel sound: *d’œufs*. = *des* is some, but *assez* already gives the amount. = The right word, but *de* must lose its e before *œufs*.
+Je ___ une tasse de lait chaque matin. = bois / boit / boivent = *je bois*, with an s. = *boit* goes with *il* or *elle*. = *boivent* goes with *ils* or *elles*.
+Hier, Malik ___ du beurre dans la soupe. = a mis / met / a mettre = *hier* is over, so helper *a* plus the done form *mis*. = *met* is now, but *hier* is yesterday. = *mettre* is the whole verb. After *a* you need the done form.
+@lie
+Je mets beaucoup du sel dans la soupe. = Je mets beaucoup de sel dans la soupe. = Je mets du sel dans la soupe. = After *beaucoup*, *du sel* turns into *de sel*. = This one is true French: *beaucoup de*. = This one is true French: *du sel* is some salt, with no amount.
+Nous boivons une tasse de lait. = Nous buvons une tasse de lait. = Ils boivent une tasse de lait. = *boire* changes with *nous*: *nous buvons*, with a u. = This one is true French: *nous buvons* has a u. = This one is true French: *ils boivent* keeps the oi.
+La farine est blanc. = La farine est blanche. = Le sel est blanc. = *farine* is feminine, so *blanche*. = This one is true French: *blanche* agrees with *farine*. = This one is true French: *blanc* agrees with masculine *sel*.
+@read listen = Soup at the door
+Ce matin, j’étais devant la cafétéria avec Malik et Gaston. = This morning, I was in front of the cafeteria with Malik and Gaston.
+Devant la porte, il y avait un énorme bol de soupe chaude et des tasses. = In front of the door, there was a huge bowl of hot soup and some cups.
+Il n’y avait pas de message, mais il y avait un peu de farine sur le sol. = There was no message, but there was a little flour on the floor.
+J’ai bu une tasse de soupe : il y avait du beurre, un peu de sel et beaucoup de carottes. = I drank a cup of soup: there was butter, a little salt and a lot of carrots.
+C’était délicieux ! Malik a bu deux tasses, et Gaston a mangé trop de pain. = It was delicious! Malik drank two cups, and Gaston ate too much bread.
+Le chauffeur de l’autobus a vu quelqu’un partir à six heures, mais il faisait noir. = The bus driver saw someone leave at six o’clock, but it was dark.
+Demain, nous allons arriver très tôt, et Gaston va apporter sa propre tasse. = Tomorrow, we are going to arrive very early, and Gaston is going to bring his own cup.
+@rq What was on the floor? = A little flour = A lot of salt = A message = The speaker says *un peu de farine sur le sol*: a little flour on the floor. = Salt was in the soup, and only a little. Listen for the word before *sur le sol*. = *Il n’y avait pas de message* says there was none. Listen to the rest of that sentence.
+@rq How much soup did Malik drink? = Two cups = One cup = Three cups = *Malik a bu deux tasses*: two cups. = That is what the speaker drank. Listen for *Malik a bu*. = Nobody drank three. Listen for the number after *Malik a bu*.
+@rq What did the bus driver see? = Someone leaving at six o’clock = Someone leaving at ten o’clock = Gaston arriving at six o’clock = *Le chauffeur de l’autobus a vu quelqu’un partir à six heures*: someone was leaving at six. = *dix* is ten. Listen again for the number before *heures*. = Gaston was with the speaker. *partir* tells you if the person was coming or going.
+@sound The French r = The French *r* comes from the back of the mouth, close to the place where you say g. The tip of the tongue stays down and does not curl. It is a light scrape, and at the end of a word such as *beurre* it is very soft.
+Mon frère préfère le beurre. = My brother prefers butter.
+La farine est dans le tiroir. = The flour is in the drawer.
+Le serveur apporte trois verres d’eau. = The server is bringing three glasses of water.
+@lex
+chef | noun, m | chef | The person who runs a kitchen. In other jobs, a chef is a boss. Say shef. | chef chefs | Le chef est dans la cuisine. = The chef is in the kitchen. ; Un bon chef goûte tout. = A good chef tastes everything.
+bol | noun, m | bowl | Like bowl without the w. Say bol, with a short o. | bol bols | Un bol de soupe = a bowl of soup ; Mon bol est vide. = My bowl is empty.
+assez | adverb | enough | Before a noun, add de: assez de pain. The z is silent. Say ah-say. | assez | J’ai assez de pain. = I have enough bread. ; Ce n’est pas assez. = It isn’t enough.
+goûter | verb | to taste | The hat on the u is where an old s was: think of gusto. Say goo-tay. | goûte:taste,_tastes goûté:tasted goûter:to_taste | Je goûte la soupe. = I’m tasting the soup. ; Gaston a goûté le gâteau. = Gaston tasted the cake.
+@add
+boire | bois:drink_/_wood buvons:drink buvez:drink boivent:drink
+blanc | blancs:white
+mélanger | mélangé:mixed
+mauvais | mauvaise:bad
