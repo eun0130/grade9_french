@@ -1,0 +1,88 @@
+@title The line at the bathroom door
+@intro Every morning at Léa’s house, someone locks the bathroom from seven to eight, and the line at the door grows and grows. Learn five bathroom words, then the verbs you do to yourself: je me lève, je m’habille.
+@prompt Write about your morning: when you get up, when you wash, when you get dressed, and what you use.
+@compare w4 w8
+@end Chaque matin, de sept heures à huit heures, la porte de la salle de bain est fermée à clé ! = Every morning, from seven to eight, the bathroom door is locked! = *fermée à clé* is closed with a key: locked. *fermée* takes an e because *porte* is feminine.
+@after Gaston joins the line too. He doesn’t need the bathroom: he just likes lines.
+@next who locked the door? Watch the weekend closely.
+@pins 70,204 262,196 66,60 168,196 146,322
+@lex
+s’habiller | verb | to get dressed | Literally to dress yourself. The h is silent, so se loses its e: je m’habille. Say sah-bee-yay. | habille:get(s)_dressed habilles:get_dressed habillons:get_dressed habillez:get_dressed habillent:get_dressed habiller:to_get_dressed | Je m’habille vite. = I get dressed quickly. ; Nous nous habillons pour l’école. = We get dressed for school.
+@table se lever s’habiller
+@tablenote Learn this one: you will use it all week.
+@tool Verbs you do to yourself = Some verbs carry a small word that points back to the person: *je me lève* is I get up, literally I lift myself. The small word follows the person: *me*, *te*, *se*, *nous*, *vous*, *se*. Before a vowel or a silent h, *me*, *te* and *se* drop their e: *je m’habille*, *il s’habille*. English usually leaves it out: I wash, not I wash myself.
+Je me lève à sept heures. = I get up at seven o’clock. = *me* points back to *je*. Without it, *je lève* means I lift something else, like my hand.
+Tu te laves avec de l’eau chaude. = You wash with hot water. = *te* goes with *tu*. *Tu laves le chien* is for washing someone else.
+Le matin, Léa se brosse les dents. = In the morning, Léa brushes her teeth. = French says *les dents*, not *ses dents*: *se* already tells whose teeth they are.
+Nous nous habillons dans la chambre. = We get dressed in the bedroom. = Two *nous*: the first one does the action, the second one gets it.
+Sam s’habille vite pour l’école. = Sam gets dressed quickly for school. = Before the silent h of *habille*, *se* drops its e: *s’habille*.
+@word savon | un | m | soap | sentir | to smell | Soap’s old cousin | Savon and soap are cousins: they grew from the same very old word. Say sah-vohn, with the end through your nose. | a bar of soap
+Ce savon est plus doux que le savon de l’école. = This soap is softer than the soap at school. = *doux* is soft or gentle. *plus doux que* is softer than.
+Il n’y a pas de savon dans la douche. = There’s no soap in the shower. = *un savon* turns into *de savon* after *pas*.
+Le nouveau savon *sent* bon, comme une fleur. = The new soap smells good, like a flower. = *sentir bon* is to smell good. This *bon* never changes: *la fleur sent bon* too.
+Hier, Gaston *a senti* le savon, puis il l’a goûté ! = Yesterday, Gaston smelled the soap, then he tasted it! = *senti* is the done form of *sentir*. *l’* stands for the soap, before the helper.
+@clue À huit heures, le savon est encore sec. = At eight o’clock, the soap is still dry. = At eight o’clock, the soap is still wet. = At seven o’clock, the soap is still dry. = *encore sec* is still dry. An hour in the bathroom, and nobody used the soap. = *sec* is a new word today. Look it up: does it mean wet? = *huit* is eight. The door opens at eight, not at seven.
+@word dentifrice | du | m | toothpaste | acheter | to buy | Teeth and rubbing | Dent is tooth, and the end comes from an old Latin word for rubbing: you rub your teeth with it. Say dahn-tee-freess. | -
+Le dentifrice pour chiens est plus cher que notre dentifrice. = Toothpaste for dogs is more expensive than our toothpaste. = *plus cher que* is more expensive than. Yes, dog toothpaste exists.
+Est-ce qu’il y a du dentifrice dans la salle de bain ? = Is there any toothpaste in the bathroom? = You can’t count toothpaste, so *du*: some.
+Le samedi, Léa *achète* du dentifrice au magasin. = On Saturdays, Léa buys toothpaste at the store. = *le samedi* means every Saturday. In *achète*, the è sounds like the e of bed.
+Ce matin, le père de Léa *a acheté* du dentifrice pour toute la famille. = This morning, Léa’s father bought toothpaste for the whole family. = *acheté* has no accent on its first e. *toute la famille* is the whole family.
+@clue Le père de Léa attend devant la porte, avec son dentifrice. = Léa’s father is waiting in front of the door, with his toothpaste. = Léa’s father is waiting behind the door, with his toothpaste. = Léa’s father is waiting in front of the door, with his soap. = He is outside the door, so he is not the one inside. = *derrière* would be behind. Which word did you read? = Read the last word again: is it *savon*?
+@word brosse à dents | une | f | toothbrush | utiliser | to use | A brush for teeth | It is literally a brush for teeth, and dents keeps its s even for one brush. Say bross ah dahn. | a toothbrush | brosses à dents
+La brosse à dents de Max est plus grande que ma main. = Max’s toothbrush is bigger than my hand. = *grande* agrees with feminine *brosse*, the main word.
+Est-ce que tu as une brosse à dents pour Gaston ? = Do you have a toothbrush for Gaston? = A silly question: birds have no teeth.
+Le soir, j’*utilise* ma brosse à dents après le souper. = In the evening, I use my toothbrush after supper. = *utilise* is a cognate: it looks like utilize, and it means to use.
+Hier, Max *a utilisé* la brosse à dents de Léa ! = Yesterday, Max used Léa’s toothbrush! = *utilisé* sounds like *utiliser*. Poor Léa needs a new one.
+@clue Max attend aussi devant la porte, avec une brosse à dents. = Max is waiting in front of the door too, with a toothbrush. = Max is sleeping in front of the door, with a toothbrush. = Max is waiting in front of the door too, with a comb. = Max is in the line, so he is not inside. A dog can’t lock a door anyway. = *attend* comes from *attendre*. Is that sleeping? = A comb is *un peigne*. Is that what Max has?
+@word peigne | un | m | comb | perdre | to lose | The gn of canyon | In peigne, the gn sounds like the ny in canyon. Say pen-y, all in one beat. | a comb
+Le peigne de Léa est noir, et il est très petit. = Léa’s comb is black, and it is very small. = *noir* and *petit* have no e: *peigne* is masculine.
+Tu n’as pas de peigne dans ton sac ? = Don’t you have a comb in your bag? = *un peigne* turns into *de peigne* after *pas*.
+Chaque semaine, Sam *perd* son peigne à l’école. = Every week, Sam loses his comb at school. = The d of *perd* is silent: say pair.
+Hier, Léa *a perdu* son peigne dans le parc. = Yesterday, Léa lost her comb in the park. = *perdu* ends in -u, like *attendu* and *répondu*.
+@clue Sur le grand miroir, près du peigne, il y a des traces de doigts. = On the big mirror, near the comb, there are fingerprints. = On the big window, near the comb, there are fingerprints. = On the big mirror, near the soap, there are fingerprints. = *traces de doigts* are finger marks. Someone stands very close to the mirror. = *miroir* is from Grade 9. Is it a window? = Which word comes right after *près du*?
+@word pyjama | un | m | pyjamas | porter | to wear | One pyjama | English says pyjamas, always plural. French says un pyjama: just one. Say pee-zhah-mah. | a pair of pyjamas
+Mon pyjama est plus chaud que mon chandail. = My pyjamas are warmer than my sweater. = French is singular, *mon pyjama est*, where English says my pyjamas are.
+Est-ce que Gaston dort en pyjama ? = Does Gaston sleep in pyjamas? = *en pyjama* is in pyjamas, with no article.
+Le dimanche, Sam *porte* son pyjama jusqu’à midi. = On Sundays, Sam wears his pyjamas until noon. = *jusqu’à midi* is until noon. *le dimanche* means every Sunday.
+Hier soir, Max *a porté* le pyjama de Gaston. = Last night, Max wore Gaston’s pyjamas. = *a porté* is one finished event, last night.
+@clue Gaston porte un pyjama, et il dort dans le jardin jusqu’à neuf heures. = Gaston wears pyjamas, and he sleeps in the garden until nine o’clock. = Gaston wears pyjamas, and he sleeps in the garden until seven o’clock. = Gaston wears pyjamas, and he sleeps in the kitchen until nine o’clock. = From seven to eight, Gaston is asleep outside. He is off the list. = *neuf* is nine here. Is he up before the door closes? = *jardin* is outside the house. Is it the kitchen?
+@talk
+Qu’est-ce que tu fais à sept heures ? = What do you do at seven o’clock? = *à sept heures* is at seven. Your answer can use today’s tool. = Je me lève, puis je m’habille dans ma chambre. = I get up, then I get dressed in my room. = *me* before *lève*, but *m’* before *habille*: the h is silent. = je me lève … · je m’habille …
+Monsieur, où est le savon, s’il vous plaît ? = Sir, where is the soap, please? = *vous* is polite, for an adult such as Léa’s father. = Il est dans la douche, mais il est encore sec ! = It’s in the shower, but it’s still dry! = *il* stands for *le savon*, which is masculine. = il est dans … · encore sec
+@model
+Solid = Je me lève à sept heures, mais la porte de la salle de bain est fermée à clé. Alors, je me brosse les dents dans la cuisine. Ensuite, je m’habille dans ma chambre. Le savon ? Il est encore sec ! = I get up at seven o’clock, but the bathroom door is locked. So I brush my teeth in the kitchen. Then I get dressed in my room. The soap? It is still dry!
+@gap
+Le matin, je ___ lève à sept heures. = me / te / se = *je* goes with *me*: *je me lève*. = *te* goes with *tu*, not with *je*. = *se* goes with *il*, *elle*, *ils* or *elles*.
+Léa ___ habille dans sa chambre. = s’ / se / me = Before the silent h, *se* drops its e: *s’habille*. = *se* must lose its e before the h of *habille*. = *me* goes with *je*, not with Léa.
+Nous nous ___ dans la chambre. = habillons / habillez / habille = *nous* takes -ons: *nous nous habillons*. = The -ez ending is for *vous*. = *habille* goes with *je* or *il*. *nous* needs -ons.
+Hier, Max ___ la brosse à dents de Léa. = a utilisé / utilise / utiliser = *hier* points to one finished event: *a utilisé*. = *utilise* is now, but *hier* is yesterday. = *utiliser* is the whole verb. After *Max* it needs a form.
+@lie
+Je lève à sept heures. = Je me lève à sept heures. = Je lève la main en classe. = To get out of bed, French needs *me*: *je me lève*. = This one is true French: you lift yourself out of bed. = This one is true French: you lift your hand, not yourself, so no *me*.
+Il se habille vite. = Il s’habille vite. = Il se lave vite. = Before the silent h, *se* must drop its e: *s’habille*. = This one is true French: *s’* before *habille*. = This one is true French: *lave* starts with l, so *se* keeps its e.
+Je porte une pyjama bleue. = Je porte un pyjama bleu. = Je porte une chemise bleue. = *pyjama* is masculine: *un pyjama bleu*. = This one is true French: *un* and *bleu* match *pyjama*. = This one is true French: *chemise* is feminine, so *une* and *bleue*.
+@read listen = The line at the bathroom door
+Chez Léa, il y a un problème chaque matin. = At Léa’s house, there is a problem every morning.
+De sept heures à huit heures, la porte de la salle de bain est fermée à clé. = From seven to eight, the bathroom door is locked.
+Le père de Léa se lève tôt, mais il attend dans le couloir avec son dentifrice. = Léa’s father gets up early, but he waits in the hallway with his toothpaste.
+Léa se lève à sept heures, et elle attend aussi, en pyjama. = Léa gets up at seven, and she waits too, in her pyjamas.
+Max attend avec une brosse à dents, et Gaston dort encore dans le jardin. = Max waits with a toothbrush, and Gaston is still asleep in the garden.
+Derrière la porte, on n’entend pas d’eau. = Behind the door, you can’t hear any water.
+Vers huit heures, tout le monde mange dans la cuisine. = Around eight, everybody eats in the kitchen.
+Après le repas, la porte est ouverte, et la salle de bain est vide. = After the meal, the door is open, and the bathroom is empty.
+Sur le grand miroir, il y a des traces de doigts, mais le savon est encore sec. = On the big mirror, there are fingerprints, but the soap is still dry.
+Je prends des notes dans mon carnet : qui ferme cette porte à clé, et pourquoi ? = I take notes in my notebook: who locks this door, and why?
+@rq What does Léa’s father do before eight? = He waits in the hallway = He washes in the bathroom = He sleeps in the garden = *il attend dans le couloir avec son dentifrice*: he waits in the hallway with his toothpaste. = The bathroom is locked. Can he get in? = Someone else sleeps in the garden. Listen for *Gaston dort*.
+@rq What can’t you hear behind the door? = Water = A dog = Music = *on n’entend pas d’eau*: you can’t hear any water. = Max is in the hallway, not behind the door. = Nobody talks about music. Listen for what comes after *pas*.
+@rq What do you see after the meal? = Fingerprints on the mirror = A wet bar of soap = Someone in the bathroom = *il y a des traces de doigts* on the mirror. = The soap *est encore sec*. Dry or wet? = The bathroom *est vide*: empty.
+@sound The weak e = An e with no accent is often very short, and in everyday speech it can disappear: *samedi* sounds like sahm-dee, and *je me lève* like zhuhm-lev. When two weak e’s come together, as in *je me*, French drops only one of them.
+Samedi, je me lève tard. = On Saturday, I get up late.
+Mon petit frère se lève avant le soleil. = My little brother gets up before the sun.
+Ce matin, je me lave avec le savon de Léa. = This morning, I wash with Léa’s soap.
+@lex
+salle de bain | noun, f | bathroom | The room with the bath or the shower. In the plural, only salle takes an s. Say sahl duh ban, through your nose at the end. | salle_de_bain salles_de_bain | La salle de bain est petite. = The bathroom is small. ; Il y a deux salles de bain. = There are two bathrooms.
+se | pronoun | himself, herself, themselves | The small word for il, elle, on, ils and elles in verbs you do to yourself. Before a vowel or a silent h, it becomes s’. Say suh. | se s’ | Il se lève tôt. = He gets up early. ; Elle s’habille vite. = She gets dressed quickly.
+sec | adjective | dry | Not wet. The feminine is sèche, with an è. Say sek. | sec sèche secs sèches | Le savon est sec. = The soap is dry. ; La serviette est sèche. = The towel is dry.
+@add
+lever | levons:get_up levez:get_up lèvent:get_up
+laver | laves:wash
+sentir | sent:smells senti:smelled

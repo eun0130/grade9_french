@@ -1,0 +1,10 @@
+@test
+@title Test: who takes the bathroom?
+@intro Twenty rounds on everything from Days 41 to 44. Get 16 right and the bathroom door will finally open. Then speak for sixty seconds and rewrite your text about your day.
+@prompt Rewrite your text about your day, longer. Say when you get up, how you get ready, what you do at school and after school, how you have fun, and what you are going to do tomorrow. Use at least four verbs with se, and one sentence with ne … pas.
+@end C’est Zoé : chaque matin, elle répète ses tours de magie devant le grand miroir ! = It’s Zoé: every morning, she rehearses her magic tricks in front of the big mirror! = *répète* is a habit here, every morning. The glitter, the star towel and the magic word all belong to her act for Friday’s show.
+@after On Friday evening, Zoé makes Gaston disappear on stage. He comes back five minutes later, with a cookie, and the whole gym claps.
+@next why does Malik go to the nurse’s office every day? Is he really sick?
+@speak Qu’est-ce que tu fais le matin, avant l’école ? = D’abord, mon réveil sonne à six heures, mais je ne me lève pas tout de suite. Ensuite, je me lave, et je me brosse les dents pendant deux minutes. Je m’habille dans ma chambre : je mets un pantalon et un chandail. Je ne mets pas de maquillage, mais je choisis une coiffure simple. Après le repas, je me dépêche, parce que l’autobus arrive tôt. Demain, c’est samedi, alors je vais me reposer ! = First, my alarm clock rings at six o’clock, but I don’t get up right away. Then I wash, and I brush my teeth for two minutes. I get dressed in my room: I put on pants and a sweater. I don’t put on makeup, but I choose a simple hairstyle. After the meal, I hurry, because the bus comes early. Tomorrow is Saturday, so I am going to rest! = 60
+@rubric I used at least four verbs with se / I put ne … pas around the small word and the verb (je ne me lève pas) / I said what I do every day and what I am going to do tomorrow
+@aim 100

@@ -1,0 +1,80 @@
+@title Feathers on his sleeve
+@intro Gaston coughs in class, and everybody looks at Malik. Is Malik going to the nurse because Gaston is sick? Learn six words for colds and doctors, give advice with il faut and tu dois, then talk for sixty seconds.
+@prompt Say out loud what a friend with a cold must do and must not do, one time you were sick, and what you will bring your friend.
+@end Les plumes sur la manche de Malik sont trop petites pour Gaston ! = The feathers on Malik’s sleeve are too small for Gaston! = *trop petites* is too small. *petites* takes an e and an s, because *plumes* is feminine and plural.
+@after Gaston coughs once more, looks at the bread in your hand, and suddenly feels much better.
+@next a visit to the clinic. Is Gaston sick, or is it someone else?
+@pins 187,400 74,122 254,184 91,400 293,400 330,124
+@tool Advice: il faut, tu dois, il ne faut pas = To give advice, use *il faut* or a form of *devoir*, then a whole verb: *il faut dormir*, *tu dois boire de l’eau*. *il faut* is for everybody. *tu dois* talks to one friend, and *vous devez* to an adult or to several people. To say what someone must not do, wrap *ne … pas* around *faut*: *il ne faut pas crier*.
+Tu as un rhume : il faut dormir beaucoup. = You have a cold: you need to sleep a lot. = *il faut* never changes, and the verb after it stays whole: *dormir*.
+Tu tousses : tu dois boire de l’eau. = You’re coughing: you must drink water. = *tu dois* plus a whole verb. *dois* is from *devoir*.
+Il ne faut pas aller à l’école avec de la fièvre. = You mustn’t go to school with a fever. = *ne* before *faut*, *pas* after it. In French, *il ne faut pas* means must not, not don’t need to.
+Madame, vous devez rester au lit. = Madam, you must stay in bed. = *vous devez* is polite, for an adult. It ends in -ez, like most verbs with *vous*.
+Il ne faut pas prendre le médicament d’un ami. = You must not take a friend’s medicine. = A good rule: medicine is for one person only. *d’un ami* is of a friend.
+@word médicament | un | m | medicine, medication | prendre | to take | Not médecine | A médicament is the pill or the syrup you take. La médecine is the science that doctors study. Say may-dee-kah-mahn, with the end through your nose. | a medicine
+Le médicament de Sam est dans une petite boîte blanche. = Sam’s medicine is in a small white box. = *blanche* agrees with *boîte*. The medicine itself is masculine: *le médicament*.
+Est-ce que tu dois prendre un médicament ce soir ? = Do you have to take medicine this evening? = Today’s tool: *tu dois* plus the whole verb *prendre*.
+Le soir, Sam *prend* son médicament avec un verre d’eau. = In the evening, Sam takes his medicine with a glass of water. = *prendre* works for medicine, as in English. *un verre d’eau* is a glass of water.
+Ce matin, grand-mère *a pris* son médicament après le déjeuner. = This morning, Grandma took her medicine after breakfast. = *pris* is the done form of *prendre*. In Canada, *le déjeuner* is breakfast.
+@clue Malik ne prend pas de médicament : il n’est pas malade. = Malik doesn’t take any medicine: he isn’t sick. = Malik takes medicine: he is sick. = Malik doesn’t take any medicine: he isn’t sad. = *il n’est pas malade* is he isn’t sick. So why the nurse, every day? = Look for *ne … pas* around *prend*. = *malade* is sick. Sad would be *triste*.
+@word rhume | un | m | cold (the illness) | attraper | to catch | Catch a cold, French style | French and English both catch a cold: attraper un rhume. The h is silent. Say rewm, with the tight French u. | a cold
+Zoé a un plus gros rhume que moi. = Zoé has a worse cold than me. = French says a big cold, *un gros rhume*, where English says a bad one. After *que*, *moi* is me.
+Tu n’as pas de rhume, alors pourquoi est-ce que tu tousses ? = You don’t have a cold, so why are you coughing? = *un rhume* turns into *de rhume* after *pas*.
+En hiver, j’*attrape* souvent un rhume. = In winter, I often catch a cold. = *en hiver* is in winter. *souvent* comes right after the verb.
+La semaine dernière, Léa *a attrapé* un rhume au camp. = Last week, Léa caught a cold at camp. = *attrapé* sounds just like *attraper*. Only the spelling shows the past.
+@clue Tout le monde pense que Gaston a attrapé un rhume. = Everybody thinks that Gaston caught a cold. = Everybody thinks that Max caught a cold. = Nobody thinks that Gaston caught a cold. = *tout le monde pense* is everybody thinks. Everybody can be wrong. = Who comes after *pense que*: the dog or the goose? = *tout le monde* is everybody, not nobody.
+@word toux | une | f | cough | calmer | to calm, to soothe | Tousser, toux | Toux is the cough, and tousser is to cough. The x is silent, and the plural is the same word. Say too. | a cough | toux
+Ce soir, ta toux est plus forte que ce matin. = This evening, your cough is worse than this morning. = French says a strong cough, *forte*, where English says a bad one. *forte* agrees with *toux*.
+Est-ce que ta toux te réveille la nuit ? = Does your cough wake you up at night? = *te* stands before *réveille*: it wakes you. *la nuit* is at night.
+Le thé chaud et le miel *calment* ma toux. = Hot tea and honey soothe my cough. = Two things, so *calment*, with a silent -ent. *calmer* is to calm.
+Hier soir, ma mère *a calmé* la toux de Zoé avec du miel. = Last night, my mother soothed Zoé’s cough with honey. = *calmé* is one finished event. *du miel* is some honey.
+@clue La toux de Gaston s’arrête quand il voit du pain. = Gaston’s cough stops when he sees bread. = Gaston’s cough stops when he sees water. = Gaston’s cough starts when he sees bread. = *s’arrête* is stops. A sick goose does not get better that fast. = *pain* is bread. Water would be *eau*. = *s’arrête* means stops. Starts would be *commence*.
+@word mouchoir | un | m | tissue, handkerchief | prêter | to lend | For your nose | A mouchoir is what you use when you blow your nose. It can be paper or cloth. Say moo-shwahr. | a tissue
+Ce mouchoir est plus doux que le papier de l’école. = This tissue is softer than the paper at school. = *plus doux que* is softer than. *doux* is masculine, for *mouchoir*.
+Est-ce que tu as un mouchoir pour moi ? = Do you have a tissue for me? = After *pour*, me is *moi*. A useful question in a cold winter.
+Les élèves *prêtent* souvent des mouchoirs à Sam. = The students often lend tissues to Sam. = You lend something *à* someone: *prêter à*. The -ent of *prêtent* is silent.
+Ce matin, Malik m’*a prêté* un mouchoir. = This morning, Malik lent me a tissue. = *m’* stands before the helper *a*. English says lent me, French says me lent.
+@clue Malik a des mouchoirs dans son sac, mais il n’a pas de rhume. = Malik has tissues in his bag, but he doesn’t have a cold. = Malik has tissues in his bag, and he has a cold. = Malik has tissues in his pocket, but he doesn’t have a cold. = *il n’a pas de rhume* is he has no cold. So what are the tissues for? = *mais* and *pas de* say no cold. Read the end again. = *sac* is a bag. A pocket would be *poche*.
+@word ordonnance | une | f | prescription | apporter | to bring | Ordered by the doctor | The doctor writes what you need on an ordonnance, like an order for the pharmacy. Say or-doh-nahnss, with the an through your nose. | a prescription
+L’ordonnance du médecin est plus difficile à lire que mon cahier. = The doctor’s prescription is harder to read than my notebook. = *difficile à lire* is hard to read. *du médecin* is of the doctor.
+Tu n’as pas d’ordonnance ? Alors, tu ne peux pas avoir ce médicament. = You don’t have a prescription? Then you can’t get this medicine. = *une ordonnance* turns into *d’ordonnance* after *pas*.
+La mère de Sam *apporte* l’ordonnance à la pharmacie. = Sam’s mother brings the prescription to the pharmacy. = The ph of *pharmacie* sounds like f. *à la pharmacie* is to the pharmacy.
+Hier, Sam *a apporté* son ordonnance à l’infirmière. = Yesterday, Sam brought his prescription to the nurse. = *apporter* is to bring a thing. The person who gets it comes after *à*.
+@clue Malik n’a pas d’ordonnance, mais il apporte une boîte à l’infirmerie. = Malik doesn’t have a prescription, but he brings a box to the nurse’s office. = Malik doesn’t have a prescription, but he brings a bag to the nurse’s office. = Malik has a prescription, and he brings a box to the nurse’s office. = *une boîte* is a box. No medicine, no prescription: what is in that box? = *boîte* is a box. A bag would be *sac*. = Look for *pas d’* before *ordonnance*.
+@word médecin | un | m | doctor | consulter | to see, to consult | The person, not the science | A médecin is a doctor. La médecine is the science, and a médicament is what you take. People also say docteur. Say mayd-san, with the end through your nose. | a doctor
+Notre médecin est plus calme que le directeur. = Our doctor is calmer than the principal. = *calme* is the same for everybody. *plus calme que* is calmer than.
+Est-ce que tu connais un médecin qui parle français ? = Do you know a doctor who speaks French? = *connaître* is to know a person. *qui* links the doctor to what he does.
+Chaque année, Mme Tremblay *consulte* son médecin. = Every year, Mrs. Tremblay sees her doctor. = *consulter* is to see a doctor for advice. *chaque année* is every year.
+Hier, Zoé *a consulté* le médecin avec sa mère. = Yesterday, Zoé saw the doctor with her mother. = *consulté* is one finished event. English says saw the doctor, French says consulted.
+@clue Malik dit : « Je n’ai pas besoin d’un médecin. » = Malik says: “I don’t need a doctor.” = Malik says: “I need a doctor.” = Malik says: “I don’t need a nurse.” = *je n’ai pas besoin de* is I don’t need. So why the nurse? = Look for *n’ai pas* before *besoin*. = *médecin* is a doctor. A nurse is *infirmière*.
+@talk
+J’ai mal à la gorge. Qu’est-ce que je dois faire ? = My throat hurts. What should I do? = *je dois faire* asks for advice: what must I do? = Il faut boire du thé chaud, et tu dois parler moins. = You need to drink hot tea, and you must talk less. = Two pieces of advice: one with *il faut*, one with *tu dois*. = il faut … · et tu dois …
+Est-ce que je peux aller à l’école avec de la fièvre ? = Can I go to school with a fever? = *je peux* asks for permission. = Non, il ne faut pas : tu dois rester à la maison. = No, you mustn’t: you must stay home. = *il ne faut pas* says no, and *tu dois* says what to do instead. = non, il ne faut pas … · tu dois …
+Docteur, qu’est-ce que je dois faire pour ma toux ? = Doctor, what should I do about my cough? = *docteur* is how you speak to a doctor. = Vous devez dormir beaucoup, et il faut boire de l’eau. = You must sleep a lot, and you need to drink water. = The doctor says *vous* to an adult patient: *vous devez*. = vous devez … · et il faut …
+Est-ce que tu peux me prêter un mouchoir ? = Can you lend me a tissue? = *me* stands before the whole verb *prêter*. = Oui, bien sûr. Tu as attrapé un rhume ? = Yes, of course. Did you catch a cold? = *bien sûr* is of course. A question can be a plain sentence with a rising voice. = oui, bien sûr … · tu as attrapé …
+@model
+Solid = Gaston tousse, et tout le monde pense qu’il a un rhume. Mais il faut regarder les plumes : sur la manche de Malik, elles sont très petites et très douces. Il ne faut pas accuser Gaston. Demain, tu dois venir avec moi et Gaston. = Gaston is coughing, and everybody thinks he has a cold. But we need to look at the feathers: on Malik’s sleeve, they are very small and very soft. We mustn’t accuse Gaston. Tomorrow, you must come with Gaston and me.
+@gap
+Tu as de la fièvre : tu ___ rester au lit. = dois / faut / doit = With *tu*, *devoir* is *dois*. = *faut* only goes with *il*: *il faut*. = *doit* is for *il* or *elle*. Here it is *tu*.
+Il ne ___ pas prendre le médicament d’un ami. = faut / dois / falloir = *il ne faut pas* is must not, for everybody. = *dois* goes with *je* or *tu*, not with *il*. = *falloir* is the whole verb. After *il ne*, you need *faut*.
+Madame, vous ___ boire beaucoup d’eau. = devez / dois / faut = With *vous*, *devoir* is *devez*. = *dois* is for *je* and *tu*. The doctor says *vous* here. = *faut* only goes with *il*. Look at the word before the gap.
+Ce matin, Malik m’___ un mouchoir. = a prêté / prête / prêter = *ce matin* is over: helper *a* plus *prêté*. = *prête* is now, but this morning is already over. = *prêter* is the whole verb. After *Malik m’*, it needs a form.
+@lie
+Il faut de dormir beaucoup. = Il faut dormir beaucoup. = Tu dois dormir beaucoup. = Nothing comes between *il faut* and the whole verb. = This one is true French: *il faut dormir*. = This one is true French: *tu dois* plus a whole verb.
+Tu dois prends ton médicament. = Tu dois prendre ton médicament. = Tu prends ton médicament le soir. = After *tu dois*, the second verb stays whole: *prendre*. = This one is true French: *dois* plus *prendre*. = This one is true French: one verb, so *prends* is right.
+J’ai attrapé une rhume. = J’ai attrapé un rhume. = J’ai une toux. = *rhume* is masculine: *un rhume*. = This one is true French: *un* with *rhume*. = This one is true French: *toux* is feminine.
+@speak Ton ami a un gros rhume. Quels conseils est-ce que tu lui donnes ? = Mon ami Sam a un gros rhume, et il tousse beaucoup. D’abord, il faut rester à la maison et dormir. Tu dois boire de l’eau et du thé chaud avec du miel. Il ne faut pas aller au hockey avec de la fièvre, et il ne faut pas crier. Tu dois toujours avoir des mouchoirs dans ta poche. L’hiver dernier, j’ai attrapé un rhume, et j’ai dormi deux jours. Demain, je vais apporter de la soupe chez Sam. = My friend Sam has a bad cold, and he is coughing a lot. First, you need to stay home and sleep. You must drink water and hot tea with honey. You mustn’t go to hockey with a fever, and you mustn’t shout. You always need to have tissues in your pocket. Last winter, I caught a cold, and I slept for two days. Tomorrow, I am going to bring some soup to Sam’s place. = 60
+@around a tissue = C’est un petit papier très doux. On l’utilise pour le nez quand on a un rhume. = It’s a small, very soft paper. You use it for your nose when you have a cold.
+@lex
+manche | noun, f | sleeve | The part of a shirt or coat around your arm. Say mahnsh, through your nose. | manche manches | Il y a une tache sur ma manche. = There is a stain on my sleeve. ; Les manches sont longues. = The sleeves are long.
+prêter | verb | to lend | You lend something to someone: prêter à. Say preh-tay. | prêtent:lend prêtes:lend prêté:lent prêter:to_lend | Tu me prêtes ton crayon ? = Will you lend me your pencil? ; Il a prêté son livre. = He lent his book.
+consulter | verb | to see, to consult | You consult a doctor, or a book. Say kohn-sewl-tay, through your nose. | consulte:see,_sees consulté:saw,_seen consulter:to_consult | Je consulte le médecin. = I see the doctor. ; Elle a consulté un médecin. = She saw a doctor.
+pharmacie | noun, f | pharmacy, drugstore | The shop where you bring a prescription. The ph sounds like f. Say far-mah-see. | pharmacie pharmacies | La pharmacie est fermée. = The pharmacy is closed. ; Il va à la pharmacie. = He goes to the pharmacy.
+docteur | noun, m | doctor | Another word for médecin. You also use it to speak to a doctor: Bonjour, docteur. Say dok-tur. | docteur docteurs | Merci, docteur. = Thank you, doctor. ; Le docteur arrive. = The doctor is coming.
+calmer | verb | to calm, to soothe | Like the adjective calme, made into a verb. Say kahl-may. | calment:soothe calmé:calmed calmer:to_calm | Le miel et le thé calment la toux. = Honey and tea soothe a cough. ; Elle a calmé le chien. = She calmed the dog.
+déjeuner | noun, m | breakfast (in Canada) | In Canada and Québec, le déjeuner is the morning meal, le dîner is at noon, and le souper is in the evening. In France, le déjeuner is lunch. Say day-zhuh-nay. | déjeuner déjeuners | Le déjeuner est prêt. = Breakfast is ready. ; Je mange un œuf au déjeuner. = I eat an egg at breakfast.
+@add
+il faut | faut:is_needed,_must falloir:to_be_needed
+tousser | tousses:cough
+attraper | attrape:catch,_catches attrapé:caught
+apporter | apporte:brings

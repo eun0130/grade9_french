@@ -1,0 +1,88 @@
+@title Malik at the nurse’s office
+@intro A new case. Every day at ten o’clock, Malik puts up his hand and says his stomach hurts. Then he goes to the nurse’s office, and the door closes. Learn five words for the body and for being sick, then say where it hurts.
+@prompt Write about the last time you were sick: where it hurt, who looked after you, and what you did.
+@end Malik a mal au ventre à dix heures, mais à midi, il mange deux sandwichs ! = Malik has a stomach ache at ten o’clock, but at noon, he eats two sandwiches! = *a mal au ventre* is today’s tool. A real stomach ache doesn’t stop for lunch.
+@after Gaston is worried about Malik, so he offers him his own lunch: a bowl of grass.
+@next what happened to Malik’s arm? He says he got hurt at soccer yesterday.
+@pins 322,246 322,186 322,310 160,356 92,92
+@tool Where it hurts: avoir mal à = To say where it hurts, French uses *avoir mal*, then *à* and the body part: *j’ai mal à la tête*. Two pairs melt together: *à* plus *le* becomes *au* (*au ventre*), and *à* plus *les* becomes *aux* (*aux dents*). *à la* and *à l’* stay as they are: *à la gorge*, *à l’oreille*. English says my head, but French says the head.
+J’ai mal à la tête ce matin. = I have a headache this morning. = *tête* is feminine, so *à la* stays as it is. French says the head, not my head.
+Malik a mal au ventre à dix heures. = Malik has a stomach ache at ten o’clock. = *ventre* is masculine: *à* plus *le* melts into *au*.
+Zoé a mal aux dents. = Zoé has a toothache. = Several teeth: *à* plus *les* melts into *aux*. The x is silent before a consonant.
+Est-ce que tu as mal à l’oreille ? = Does your ear hurt? = Before a vowel sound, *le* and *la* shrink to *l’*, and *à l’* stays as it is.
+Sam n’a pas mal au genou. = Sam’s knee doesn’t hurt. = *ne … pas* wraps around *a*. The rest, *mal au genou*, stays together after it.
+@word ventre | un | m | stomach, belly | toucher | to touch | Talking from the belly | A ventriloquist seems to talk from the belly, and the old word for belly hides inside the name. Say vahn-truh, with the an through your nose. | a stomach
+Le ventre de Gaston est plus rond que le ventre de Max. = Gaston’s belly is rounder than Max’s belly. = *plus rond que* is rounder than. *rond* has no e, because *ventre* is masculine.
+Est-ce que tu as mal au ventre après le dîner ? = Do you have a stomach ache after lunch? = Today’s tool: *au ventre*. In Canada, *le dîner* is the meal at noon.
+L’infirmière *touche* le ventre de Malik doucement. = The nurse touches Malik’s stomach gently. = *doucement* is gently. It comes right after what she touches.
+Hier, Zoé *a touché* le ventre de Gaston, et il a fait un petit bruit. = Yesterday, Zoé touched Gaston’s belly, and he made a little noise. = *a touché* is one finished event. *faire un bruit* is to make a noise.
+@clue À dix heures, Malik lève la main : « J’ai mal au ventre ! » = At ten o’clock, Malik puts up his hand: “My stomach hurts!” = At two o’clock, Malik puts up his hand: “My stomach hurts!” = At ten o’clock, Malik puts up his hand: “My head hurts!” = Always the same hour, and always the same words. A clock is a good friend to an inspector. = *dix* is ten. Two would be *deux*. = Which word comes after *mal au*: *ventre* or *tête*?
+@word gorge | une | f | throat | soigner | to treat, to look after | Gorge goes down the throat | When you gorge on food, it all goes down your throat: English took that word from the French gorge. Say gorzh. | a throat
+Ce soir, ma gorge est plus rouge que ce matin. = This evening, my throat is redder than this morning. = *rouge* is the same for masculine and feminine. *plus rouge que* is redder than.
+Tu n’as pas mal à la gorge ? = Your throat doesn’t hurt? = *gorge* is feminine, so *à la* stays as it is. A question with *ne … pas* expects a yes or a no.
+Le soir, je *soigne* ma gorge avec du thé et du miel. = In the evening, I look after my throat with tea and honey. = *soigner* is to treat or look after. *du thé* and *du miel* are some tea and some honey.
+L’hiver dernier, Léa *a soigné* son mal de gorge à la maison. = Last winter, Léa treated her sore throat at home. = *un mal de gorge* is a sore throat, as a thing. Compare *avoir mal à la gorge*.
+@clue Malik n’a pas mal à la gorge : il chante dans le couloir. = Malik’s throat doesn’t hurt: he sings in the hallway. = Malik’s throat doesn’t hurt: he shouts in the hallway. = Malik’s throat doesn’t hurt: he sings in the classroom. = *il chante* is he sings. A boy with a sore throat does not sing on his way to the nurse. = *chante* comes from *chanter*. Is that the same as *crier*? = *couloir* is the hallway. Where does he sing?
+@word genou | un | m | knee | plier | to bend | Bend the knee | To genuflect is to bend one knee: the Latin word for knee, genu, is inside it. The French plural ends in x: genoux. Say zhuh-noo. | a knee | genoux
+Après le hockey, mon genou gauche est plus gros que l’autre. = After hockey, my left knee is bigger than the other one. = *gros* is big. A knee that is bigger after a game is not a good sign.
+Est-ce que tu as mal aux genoux après le soccer ? = Do your knees hurt after soccer? = Two knees: *à* plus *les* melts into *aux*. The x of *genoux* is silent.
+Pour ramasser le ballon, je *plie* les genoux. = To pick up the ball, I bend my knees. = French says bend the knees, not my knees: your own body takes *le*, *la*, *les*.
+Hier, Malik *a plié* le genou sans problème. = Yesterday, Malik bent his knee with no problem. = *plier* is a regular -er verb, so its done form is *plié*.
+@clue À la récréation, Malik saute très haut : il n’a pas mal aux genoux. = At recess, Malik jumps very high: his knees don’t hurt. = After lunch, Malik jumps very high: his knees don’t hurt. = At recess, Malik jumps very high: his knees hurt. = *saute très haut* is jumps very high. Another part of Malik that works very well. = *à la récréation* is at recess. When does he jump? = Look for *n’a pas* before *mal*.
+@word fièvre | la | f | fever | avoir | to have | Fever with an extra i | Take fever, add an i after the f, put an accent on the first e, and swap the last two letters: fièvre. In French you have a fever: avoir de la fièvre. Say fyev-ruh. | -
+Ce matin, la fièvre de Zoé est moins forte qu’hier. = This morning, Zoé’s fever is lower than yesterday. = French says a strong fever, *forte*, where English says a high one. *moins forte* is less strong.
+Tu n’as pas de fièvre, mais tu restes au lit ? = You don’t have a fever, but you’re staying in bed? = *de la fièvre* turns into *de fièvre* after *pas*.
+Quand j’*ai* de la fièvre, je reste à la maison. = When I have a fever, I stay home. = English says a fever. French says some fever: *de la fièvre*.
+La semaine dernière, Sam *a eu* de la fièvre pendant deux jours. = Last week, Sam had a fever for two days. = *eu* is the done form of *avoir*. It sounds like the French u alone.
+@clue L’infirmière vérifie : Malik n’a pas de fièvre. = The nurse checks: Malik has no fever. = The nurse checks: Malik has a fever. = The principal checks: Malik has no fever. = *n’a pas de fièvre* is has no fever. No fever, no sore throat, sore knees? No. = Look for *pas de*. Does he have one? = *l’infirmière* is the nurse. Who checks?
+@word infirmière | une | f | nurse | appeler | to call | A room for the sick | Infirmière is a cousin of the English word infirmary, a room for sick people. A man who does this job is un infirmier. Say an-feer-myair, with the an through your nose. | a nurse
+L’infirmière de notre école est gentille et très calme. = The nurse at our school is kind and very calm. = *gentille* has an e for the nurse. *calme* ends in e for everybody.
+Pourquoi est-ce que tu ne vas pas voir l’infirmière ? = Why don’t you go and see the nurse? = *aller voir* is to go and see. French needs no word for and between the two verbs.
+Quand un élève a de la fièvre, le professeur *appelle* l’infirmière. = When a student has a fever, the teacher calls the nurse. = *appelle* has two l. The whole verb *appeler* has only one.
+Ce matin, Léa *a appelé* l’infirmière pour Zoé. = This morning, Léa called the nurse for Zoé. = The done form *appelé* has one l, like the whole verb.
+@clue Quand Malik arrive, l’infirmière ferme la porte, et elle rit. = When Malik arrives, the nurse closes the door, and she laughs. = When Malik arrives, the nurse opens the door, and she laughs. = When Sam arrives, the nurse closes the door, and she laughs. = A closed door and a laugh: the nurse knows something. = *ferme* is closes. Opens would be *ouvre*. = Who arrives? Look at the name after *quand*.
+@talk
+Où est-ce que tu as mal ? = Where does it hurt? = *où* is where. This is the first question at the nurse’s office. = J’ai mal au ventre et à la tête. = My stomach and my head hurt. = *au ventre* for a masculine word, *à la tête* for a feminine one. = j’ai mal au … · et à la …
+Monsieur Gagnon, est-ce que vous avez mal au dos ? = Mr. Gagnon, does your back hurt? = *vous* for an adult you respect. *au dos*, because *dos* is masculine. = Oui, j’ai mal au dos, parce que je déplace des boîtes lourdes. = Yes, my back hurts, because I move heavy boxes. = *lourdes* agrees with *boîtes*: feminine and plural. = oui, j’ai mal au … · parce que …
+@model
+Solid = Chaque jour, à dix heures, Malik a mal au ventre, et il va à l’infirmerie. L’infirmière vérifie : il n’a pas de fièvre, et il n’a pas mal à la gorge. À midi, il mange deux sandwichs. Demain, je vais le suivre. = Every day, at ten o’clock, Malik has a stomach ache, and he goes to the nurse’s office. The nurse checks: he has no fever, and his throat doesn’t hurt. At noon, he eats two sandwiches. Tomorrow, I am going to follow him.
+@gap
+Zoé pleure : elle a mal ___ dents. = aux / au / à la = *dents* is plural: *à* plus *les* gives *aux*. = *au* is for one masculine word. Count the teeth. = *à la* is for one feminine word. *dents* has an s.
+Sam ne parle pas : il a mal ___ gorge. = à la / au / aux = *gorge* is feminine, so *à la* stays as it is. = *au* is for masculine words, like *ventre*. = *aux* is for several things. Sam has one throat.
+Après le soccer, Léa a mal ___ genou. = au / à la / aux = One knee, and *genou* is masculine: *au*. = *à la* is for feminine words. *genou* is not one. = *aux* would need *genoux*, with an x.
+Hier, Léa ___ l’infirmière pour sa sœur. = a appelé / appelle / appeler = *hier* is over, so helper *a* plus *appelé*. = *appelle* is now, but *hier* is yesterday. = *appeler* is the whole verb. After *Léa* it needs a form.
+@lie
+J’ai mal à le ventre. = J’ai mal au ventre. = J’ai mal à la tête. = *à* and *le* always melt into *au*. = This one is true French: *au ventre*. = This one is true French: *à la* never melts.
+Malik a mal à les genoux. = Malik a mal aux genoux. = Malik a mal au genou. = *à* and *les* always melt into *aux*. = This one is true French: *aux genoux*, with an x on both. = This one is true French: one knee, *au genou*.
+Ma genou est rouge. = Mon genou est rouge. = Ma gorge est rouge. = *genou* is masculine: *mon genou*. = This one is true French: *mon* for a masculine word. = This one is true French: *gorge* is feminine, so *ma*.
+@read listen = Ten o’clock, every day
+Malik est nouveau dans notre classe, et il est très gentil. = Malik is new in our class, and he is very kind.
+Mais chaque matin, à dix heures, il lève la main pendant le cours de maths. = But every morning, at ten o’clock, he puts up his hand during math class.
+« Monsieur, j’ai mal au ventre ! » = “Sir, my stomach hurts!”
+Le professeur dit oui, et Malik part tout de suite à l’infirmerie. = The teacher says yes, and Malik leaves right away for the nurse’s office.
+Aujourd’hui, je vais aussi à l’infirmerie avec lui. = Today, I go to the nurse’s office with him too.
+L’infirmière touche son ventre, puis elle vérifie : il n’a pas de fièvre. = The nurse touches his stomach, then she checks: he has no fever.
+Elle me dit : « Merci, tu peux partir maintenant. » = She tells me: “Thank you, you can go now.”
+Malik reste à l’infirmerie, et la porte se ferme. = Malik stays in the nurse’s office, and the door closes.
+À midi, il arrive à la cafétéria, et il mange deux sandwichs et une pomme. = At noon, he arrives at the cafeteria, and he eats two sandwiches and an apple.
+Sam pense que Gaston est malade, et que Malik l’aide. = Sam thinks that Gaston is sick, and that Malik helps him.
+Léa n’est pas d’accord : ce matin, Gaston a mangé tout son pain. = Léa doesn’t agree: this morning, Gaston ate all his bread.
+Moi, j’ai une question : pourquoi est-ce que Malik va à l’infirmerie chaque jour ? = As for me, I have a question: why does Malik go to the nurse’s office every day?
+@rq When does Malik say his stomach hurts? = At ten o’clock, in math class = At noon, in the cafeteria = At ten o’clock, at recess = *chaque matin, à dix heures, il lève la main pendant le cours de maths*. = At noon he is eating, and his stomach is fine. Listen to the second sentence. = Listen for *pendant le cours de …*. Is it recess?
+@rq What does the nurse find? = He has no fever = He has a high fever = He has a sore throat = *elle vérifie : il n’a pas de fièvre*. = Listen for *pas de* before *fièvre*. = The throat is not in this text. What does she check?
+@rq What does Malik do at noon? = He eats two sandwiches and an apple = He stays at the nurse’s office = He eats nothing = *il mange deux sandwichs et une pomme*. = He stays with the nurse in the morning. Where is he at noon? = Listen for *il mange*. How many sandwiches?
+@sound ph, th and gn = *ph* sounds like f, as in the English word phone: *photo*. *th* is just a t, because French has no English th sound: *thé* sounds like tay. *gn* sounds like the ny in canyon: *montagne*, *signer*.
+Sur la photo, Gaston gagne une médaille. = In the photo, Gaston wins a medal.
+Je prends du thé à la montagne. = I have tea in the mountains.
+Au téléphone, Malik signe son nom ? = On the phone, Malik signs his name?
+@sense mal = pain, it hurts = With avoir, mal means pain: j’ai mal à la tête, my head hurts. Un mal de gorge is a sore throat.
+@lex
+oreille | noun, f | ear | You hear with it. Say oh-ray, with a little y at the end. | oreille oreilles | J’ai mal à l’oreille. = My ear hurts. ; Max a de grandes oreilles. = Max has big ears.
+thé | noun, m | tea | The th sounds like a plain t. Say tay. | thé | Je prends du thé. = I have some tea. ; Le thé est chaud. = The tea is hot.
+miel | noun, m | honey | Bees make it. Say myel. | miel | J’aime le miel. = I like honey. ; Il y a du miel dans le thé. = There is honey in the tea.
+plier | verb | to bend, to fold | You bend a knee or fold a sheet of paper. A regular -er verb. Say plee-ay. | plie:bend,_bends plié:bent plier:to_bend | Je plie les genoux. = I bend my knees. ; Il plie la lettre. = He folds the letter.
+soigner | verb | to treat, to look after | What a nurse or a doctor does for a sick person or a wound. The gn sounds like ny. Say swah-nyay. | soigne:treat,_look_after soigné:treated soigner:to_treat | L’infirmière soigne Sam. = The nurse looks after Sam. ; Il faut soigner ce chat. = This cat needs care.
+infirmerie | noun, f | nurse’s office (at school) | The room where the school nurse works. Say an-feer-muh-ree, with the an through your nose. | infirmerie infirmeries | Malik va à l’infirmerie. = Malik goes to the nurse’s office. ; L’infirmerie est fermée. = The nurse’s office is closed.
+@add
+rester | restes:stay
+sandwich | sandwichs:sandwiches

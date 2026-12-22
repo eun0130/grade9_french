@@ -1,0 +1,77 @@
+@title At the clinic
+@intro Everybody thinks Gaston is sick, so you take him to a clinic for animals. Learn six words for a visit to the doctor, ask questions politely with vous, then write a short scene at a clinic.
+@prompt Write a short scene at a clinic. The doctor uses vous, asks where it hurts and gives one piece of advice. The patient describes two symptoms.
+@end Gaston n’est pas malade, mais Malik apporte de la laitue à l’infirmerie ! = Gaston isn’t sick, but Malik is bringing lettuce to the nurse’s office! = *de la laitue* is some lettuce. Nobody needs lettuce for a stomach ache.
+@after Gaston is not happy about it. Why does somebody else get the lettuce?
+@next the last day of the case. What is behind the door of the nurse’s office?
+@pins 150,100 100,192 290,36 214,148 200,366 344,246
+@tool Review: At the clinic with vous = A doctor or a nurse says *vous* to an adult patient. Three questions open almost every visit: *Qu’est-ce qui ne va pas ?* (What’s wrong?), *Où avez-vous mal ?* and *Avez-vous de la fièvre ?* Answer with *j’ai mal à …*. You may also hear *j’ai mal depuis lundi*: learn it whole. It says the pain started on Monday and is still there.
+Bonjour, monsieur. Qu’est-ce qui ne va pas ? = Hello, sir. What’s wrong? = Learn *qu’est-ce qui ne va pas* in one piece. It is the first question at a clinic.
+Où avez-vous mal, madame ? = Where does it hurt, madam? = *avez-vous* is a polite question: the verb jumps before *vous*, with a hyphen.
+Avez-vous de la fièvre ? = Do you have a fever? = The same polite question, with *avez* first. In a café you would just say *vous avez*, with a rising voice.
+J’ai mal au ventre depuis lundi. = My stomach has hurt since Monday. = Just for your ears: French uses the present here, because the pain is still there.
+Attendez dans la salle d’attente, s’il vous plaît. = Please wait in the waiting room. = *attendez* is a polite order, for *vous*. *s’il vous plaît* makes it softer.
+@word rendez-vous | un | m | appointment | prendre | to make, to take | Present yourselves | Rendez-vous is really an order: present yourselves. It is the time when you must be there. One spelling for one or many. Say rahn-day-voo. | an appointment | rendez-vous
+Mon rendez-vous est plus tôt que le rendez-vous de Sam. = My appointment is earlier than Sam’s appointment. = *plus tôt que* is earlier than. *tôt* is early.
+Est-ce que vous avez un rendez-vous, monsieur ? = Do you have an appointment, sir? = Today’s tool: *vous* for an adult at the clinic.
+Je *prends* rendez-vous avec le médecin pour lundi. = I make an appointment with the doctor for Monday. = French takes an appointment: *prendre rendez-vous*. No *un* is needed here.
+Hier, Léa *a pris* un rendez-vous pour Gaston à la clinique. = Yesterday, Léa made an appointment for Gaston at the clinic. = *pris* is the done form of *prendre*. The s is silent.
+@clue Pendant le rendez-vous de Gaston, Malik est à l’école. = During Gaston’s appointment, Malik is at school. = During Gaston’s appointment, Malik is at the clinic. = After Gaston’s appointment, Malik is at school. = *Malik est à l’école*: he is not with Gaston. So his secret is not Gaston. = *à l’école* is at school. Is Malik at the clinic? = *pendant* is during. After would be *après*.
+@word patient | un | m | patient | examiner | to examine | Patient, and patient | As in English, patient is a sick person, and it is also an adjective that means patient. A woman is une patiente. Say pah-syahn, with the end through your nose. | a patient
+Aujourd’hui, Gaston est le patient le plus drôle de la clinique. = Today, Gaston is the funniest patient in the clinic. = *le plus drôle* is the funniest. French says of the clinic, *de la clinique*, where English says in.
+Le patient ne parle pas : c’est une oie ! = The patient doesn’t talk: it’s a goose! = *c’est une oie* is it’s a goose. French uses *c’est* for things and animals too.
+La vétérinaire *examine* chaque patient doucement. = The vet examines every patient gently. = *chaque* is each or every, and the noun after it is singular.
+Ce matin, elle *a examiné* les ailes de Gaston. = This morning, she examined Gaston’s wings. = *examiné* is one finished event. *les ailes de Gaston* is Gaston’s wings.
+@clue La vétérinaire examine Gaston, et elle dit : « Il n’est pas malade ! » = The vet examines Gaston, and she says: “He isn’t sick!” = The vet examines Gaston, and she says: “He is sick!” = The vet examines Max, and she says: “He isn’t sick!” = *il n’est pas malade* is he isn’t sick. Gaston is not the reason for the nurse’s office. = Look for *n’est pas* before *malade*. = Who is the patient: Gaston or Max?
+@word clinique | une | f | clinic | trouver | to find | Clinic with -que | Many English words in -ic end in -ique in French: music is musique, and a clinic is une clinique. Say klee-neek. | a clinic
+La clinique est plus près que l’hôpital. = The clinic is closer than the hospital. = *plus près que* is closer than. *près* is near.
+Il n’y a pas de clinique dans notre rue. = There is no clinic on our street. = *une clinique* turns into *de clinique* after *pas*. French says in the street: *dans la rue*.
+Avec la carte, je *trouve* la clinique tout de suite. = With the map, I find the clinic right away. = *tout de suite* is right away. *trouver* is a regular -er verb.
+Hier, Sam *a trouvé* une clinique pour les animaux. = Yesterday, Sam found a clinic for animals. = *pour les animaux* is for animals. French needs *les* here.
+@clue À la clinique, Gaston mange tout son pain : il a très faim. = At the clinic, Gaston eats all his bread: he is very hungry. = At the clinic, Gaston eats half his bread: he is very hungry. = At school, Gaston eats all his bread: he is very hungry. = *il a très faim* is he is very hungry. A sick goose would not eat like that. = *tout son pain* is all his bread. Is it half? = *à la clinique* is at the clinic. Where is Gaston today?
+@word symptôme | un | m | symptom | décrire | to describe | Symptom with a hat | Symptôme is symptom with a hat on the o and an e at the end. You hear the p. Say sanp-tohm, with the an through your nose. | a symptom
+Une toux est un symptôme moins grave qu’une forte fièvre. = A cough is a less serious symptom than a high fever. = *grave* is serious. *moins grave que* is less serious than.
+Quels sont vos symptômes, madame ? = What are your symptoms, madam? = *quels* agrees with *symptômes*: masculine and plural. *vos* is the polite your.
+Le patient *décrit* ses symptômes au médecin. = The patient describes his symptoms to the doctor. = *décrit* ends with a silent t. You describe something *à* someone.
+Léa *a décrit* les symptômes de Gaston à la vétérinaire. = Léa described Gaston’s symptoms to the vet. = The done form of *décrire* is *décrit*, the same as the present with *il*.
+@clue Léa décrit un seul symptôme : Gaston tousse quand il mange trop vite. = Léa describes only one symptom: Gaston coughs when he eats too fast. = Léa describes two symptoms: Gaston coughs when he eats too fast. = Léa describes only one symptom: Gaston coughs when he runs too fast. = *quand il mange trop vite* is when he eats too fast. That is not a cold. = *un seul* is only one. How many symptoms? = *mange* comes from *manger*. Does he run or eat?
+@word salle d’attente | une | f | waiting room | attendre | to wait, to wait for | A room for waiting | Word for word, a salle d’attente is a room of waiting: attente comes from attendre. Say sahl dah-tahnt, with the an through your nose. | a waiting room | salles d’attente
+La salle d’attente est plus calme que notre classe. = The waiting room is quieter than our class. = *calme* is calm or quiet. Only the first word, *salle*, decides the gender.
+Il n’y a pas de chaise libre dans la salle d’attente. = There’s no free chair in the waiting room. = *libre* is free, not taken. *une chaise* turns into *de chaise* after *pas*.
+Nous *attendons* dans la salle d’attente avec Gaston. = We wait in the waiting room with Gaston. = *attendre* already has the for inside: you wait for someone with no extra word.
+Sam *a attendu* une heure dans la salle d’attente. = Sam waited for an hour in the waiting room. = *attendu* is the done form of *attendre*. *une heure* alone is for an hour.
+@clue Dans la salle d’attente, Gaston saute partout. = In the waiting room, Gaston jumps everywhere. = In the waiting room, Gaston walks everywhere. = In the hallway, Gaston jumps everywhere. = *saute partout* is jumps everywhere. This goose has a lot of energy. = *saute* comes from *sauter*, to jump. Walks would be *marche*. = *la salle d’attente* is the waiting room, not the hallway.
+@word thermomètre | un | m | thermometer | lire | to read | Measure the heat | Thermo is heat, as in thermos, and mètre is a measure. The th sounds like a plain t. Say tair-moh-meh-truh. | a thermometer
+Ce thermomètre est plus petit qu’un crayon. = This thermometer is smaller than a pencil. = *plus petit que* is smaller than. *que* becomes *qu’* before *un*.
+Où est le thermomètre ? Je ne le trouve pas. = Where is the thermometer? I can’t find it. = *le* stands for the thermometer. *ne … pas* goes around *le trouve*.
+À la maison, je *lis* le thermomètre : trente-sept degrés. = At home, I read the thermometer: thirty-seven degrees. = *lis* is from *lire*, to read. Its s is silent.
+La vétérinaire *a lu* le thermomètre, et elle a dit : « Parfait ! » = The vet read the thermometer, and she said: “Perfect!” = *lu* is the done form of *lire*. It is very short.
+@clue Le thermomètre dit que Gaston n’a pas de fièvre. = The thermometer says that Gaston has no fever. = The thermometer says that Gaston has a fever. = The thermometer says that Max has no fever. = *n’a pas de fièvre* is has no fever. One more proof: Gaston is fine. = Look for *pas de* before *fièvre*. = Whose temperature is it: Gaston’s or Max’s?
+@talk
+Bonjour, madame. Qu’est-ce qui ne va pas ? = Hello, madam. What’s wrong? = Today’s tool: the first question at a clinic. = J’ai mal à la tête, et je tousse la nuit. = I have a headache, and I cough at night. = Two symptoms: *mal à la tête* and *je tousse*. = j’ai mal à la … · et je …
+Avez-vous de la fièvre ? = Do you have a fever? = A polite question: *avez* comes first, with a hyphen. = Oui, un peu. Le thermomètre dit trente-huit. = Yes, a little. The thermometer says thirty-eight. = *un peu* is a little. Thirty-eight is *trente-huit*. = oui, un peu … · le thermomètre dit …
+@model
+Solid = Médecin : Bonjour, monsieur. Qu’est-ce qui ne va pas ? Patient : Je suis malade. Médecin : Où avez-vous mal ? Patient : J’ai mal à la gorge, et je tousse la nuit. Médecin : Avez-vous de la fièvre ? Patient : Oui, un peu. Médecin : C’est un rhume. Il faut dormir et boire de l’eau. Patient : Merci, docteur. Je vais prendre un autre rendez-vous lundi. Médecin : Bonne journée, monsieur ! = Doctor: Hello, sir. What’s wrong? Patient: I am sick. Doctor: Where does it hurt? Patient: My throat hurts, and I cough at night. Doctor: Do you have a fever? Patient: Yes, a little. Doctor: It’s a cold. You need to sleep and drink water. Patient: Thank you, doctor. I am going to make another appointment for Monday. Doctor: Have a good day, sir!
+@gap
+Bonjour, monsieur. Où ___-vous mal ? = avez / êtes / as = *avoir mal*, and with *vous*: *avez*. = *êtes* is from *être*. In French you have pain. = *as* is for *tu*. The doctor says *vous* here.
+Qu’est-ce qui ne ___ pas, madame ? = va / vas / vont = Learn it whole: *qu’est-ce qui ne va pas*. = *vas* is for *tu*. Here the verb goes with *qu’est-ce qui*. = *vont* is for several people. The fixed question uses *va*.
+Est-ce que vous ___ de la fièvre ? = avez / êtes / avoir = You have a fever: *avoir*, so *vous avez*. = *êtes* is from *être*. Fever goes with *avoir*. = *avoir* is the whole verb. After *vous*, it needs a form.
+Hier, Léa ___ un rendez-vous pour Gaston. = a pris / prend / prendre = *hier* is over: helper *a* plus *pris*. = *prend* is now, but *hier* is yesterday. = *prendre* is the whole verb. After *Léa*, it needs a form.
+@lie
+Où as-vous mal ? = Où avez-vous mal ? = Où as-tu mal ? = *vous* always takes *avez*, never *as*. = This one is true French: *avez-vous*. = This one is true French: *as-tu* for a friend.
+Qu’est-ce que ne va pas ? = Qu’est-ce qui ne va pas ? = Qu’est-ce que vous avez ? = Before *ne va pas*, the fixed question needs *qui*: *qu’est-ce qui*. = This one is true French: *qu’est-ce qui ne va pas*. = This one is true French: *qu’est-ce que* is right before a subject like *vous*.
+J’ai attendu dans le salle d’attente. = J’ai attendu dans la salle d’attente. = J’ai attendu dans le salon. = *salle* is feminine, so *la salle d’attente*. = This one is true French: *la* with *salle*. = This one is true French: *salon* is masculine.
+@aim 60
+@check I used vous with the patient = \b(vous|avez|votre|vos)\b = Salut, tu as mal ou ?
+@check I said where it hurts with mal a, au or aux = \bmal (a|au|aux)\b = Je suis malade, et je tousse.
+@check I gave advice with il faut or devoir = \b(il faut|il ne faut pas|dois|doit|devez)\b = Je vais dormir ce soir.
+@rubric The doctor used vous in every question / The patient described two symptoms / The doctor gave advice with il faut or vous devez
+@lex
+qu’est-ce qui | phrase | what (as the subject) | Use it when what does the action: qu’est-ce qui ne va pas, what is wrong. Before a person who acts, use qu’est-ce que. Say kess kee. | qu’est-ce_qui | Qu’est-ce qui ne va pas ? = What’s wrong? ; Qu’est-ce qui fait ce bruit ? = What is making this noise?
+vétérinaire | noun, m or f | vet, veterinarian | The doctor for animals. A man is un vétérinaire. Say vay-tay-ree-nair. | vétérinaire vétérinaires | La vétérinaire est gentille. = The vet is kind. ; Max va chez le vétérinaire. = Max goes to the vet.
+examiner | verb | to examine | A doctor examines a patient. Say eg-zah-mee-nay. | examine:examine,_examines examiné:examined examiner:to_examine | Le médecin examine Sam. = The doctor examines Sam. ; Elle a examiné le chat. = She examined the cat.
+grave | adjective | serious | For an illness, a wound or a problem. The same form for masculine and feminine. Say grahv. | grave graves | Ce n’est pas grave. = It’s not serious. ; C’est un problème grave. = It’s a serious problem.
+laitue | noun, f | lettuce | The green leaves in a salad. Say leh-tew. | laitue laitues | J’aime la laitue. = I like lettuce. ; La laitue est verte. = The lettuce is green.
+@add
+décrire | décrit:describes,_described
+trente | trente-huit:thirty-eight trente-sept:thirty-seven

@@ -1,0 +1,72 @@
+@title Nobody heard a thing
+@intro The podcast was recorded at seven in the morning. Who was at school so early? Even Mr. Gagnon, who looks after the school now too, was not there. Learn five words for recording, say nobody in French, then speak for ninety seconds.
+@prompt Say out loud how you listened to music when you were little, what you no longer do, and what nobody in your family does.
+@end La voix enregistre à sept heures, quand personne n’est en classe ! = The voice records at seven o’clock, when nobody is in class! = *personne* comes first, and *ne* follows. There is no *pas* with *personne*.
+@after Gaston offers to watch the school from six o’clock. At five past six, he is asleep on the front steps.
+@next at the very end of the recording, a door creaks. Which door?
+@pins 200,160 335,152 70,152 345,72 300,412
+@tool Nobody, nothing, never = You know the ne … sandwiches: *ne … pas*, *ne … jamais* (never), *ne … rien* (nothing) and *ne … plus* (no longer). Now add *ne … personne*, nobody: *je ne vois personne*. When nobody does the action, *personne* comes first: *personne ne parle*. Never add *pas* to these sandwiches.
+Le matin, je ne vois personne dans le couloir. = In the morning, I see nobody in the hallway. = *personne* takes the place of *pas*, right after the verb.
+Personne ne parle pendant le balado. = Nobody talks during the podcast. = When nobody is the subject, *personne* starts the sentence, then *ne*, then the verb. No *pas*.
+Sans écouteurs, Malik n’entend rien. = Without earbuds, Malik hears nothing. = *ne … rien* is nothing. *ne* turns into *n’* before the vowel of *entend*.
+M. Gagnon n’arrive jamais avant huit heures. = Mr. Gagnon never arrives before eight o’clock. = *ne … jamais* is never. *jamais* takes the place of *pas*.
+Sam n’utilise plus le vieux micro. = Sam no longer uses the old microphone. = *ne … plus* is no longer. In this sandwich, the s of *plus* is silent.
+@word enregistrement | un | m | recording | faire | to make | A verb turned into a thing | Enregistrer is to record, and -ment turns it into the thing you get: un enregistrement, a recording. Say ahn-ruh-zhees-truh-mahn. | a recording
+Cet enregistrement est plus long que le balado d’hier. = This recording is longer than yesterday’s podcast. = *cet* goes before a masculine word that starts with a vowel. *d’hier* is yesterday’s.
+Est-ce que quelqu’un a fait cet enregistrement à l’école ? = Did someone make this recording at school? = *quelqu’un* is someone. Its opposite is today’s *personne*.
+Avant, Sam *faisait* ses enregistrements dans sa chambre. = Before, Sam used to make his recordings in his room. = *faisait* is the imperfect of *faire*. Its first part sounds like fuh: fuh-zeh.
+Ce matin, la voix *a fait* un enregistrement de dix minutes. = This morning, the voice made a ten-minute recording. = English puts the number first. French says a recording of ten minutes.
+@clue L’enregistrement commence à sept heures : à cette heure-là, personne n’est en classe. = The recording starts at seven: at that time, nobody is in class. = The recording starts at eight: at that time, nobody is in class. = The recording starts at seven: at that time, everybody is in class. = *personne n’est en classe*: the classrooms are empty. But someone is in the building. = *sept* is seven. Which hour is it? = *personne* with *ne* is nobody. Is the class full?
+@word volume | un | m | volume | baisser | to turn down | Same word, French sound | It is the English word with a French u: round your lips. Monter le volume is to turn it up. Say vo-lewm. | a volume
+Le volume de ton téléphone est plus fort que le volume de la télé. = Your phone’s volume is louder than the TV’s volume. = *fort* is loud for a sound. *plus fort que* is louder than.
+Pendant le balado, personne ne baisse le volume. = During the podcast, nobody turns down the volume. = Today’s tool: *personne* first, then *ne*, then the verb, and no *pas*.
+Quand j’étais petite, ma mère *baissait* le volume à neuf heures. = When I was little, my mother used to turn down the volume at nine o’clock. = A girl says *petite*. The imperfect *baissait* tells what happened every night.
+Hier soir, Léa *a baissé* le volume de la télé. = Last night, Léa turned down the volume of the TV. = *baisser* is to lower: a temperature, a voice or the volume.
+@clue Quand on monte le volume, on n’entend jamais d’autres voix. = When you turn the volume up, you never hear other voices. = When you turn the volume up, you always hear other voices. = When you turn the volume down, you never hear other voices. = *jamais d’autres voix*: the person records alone. = *ne … jamais* is never. Is it never, or always? = *monter le volume* is to turn it up. Which way?
+@word sondage | un | m | poll, survey | répondre | to answer | It sounds out opinions | Sonder is to sound the depth of the water. Un sondage sounds out what people think. Say sohn-dazh. | a poll
+Ce sondage est plus court que l’examen de maths. = This poll is shorter than the math test. = *plus court que* is shorter than. French *maths* has an s; Canadian English says math.
+Est-ce que tu as répondu au sondage de Léa ? = Did you answer Léa’s poll? = You answer *à* something, and *à* plus *le* makes *au*.
+Avant, les élèves *répondaient* aux sondages sur papier. = Before, students used to answer polls on paper. = *aux* is *à* plus *les*. The imperfect paints how things used to be done.
+Hier, quarante élèves *ont répondu* au sondage. = Yesterday, forty students answered the poll. = Many students, but it happened once: *ont répondu*.
+@clue Selon le sondage de Léa, les élèves n’arrivent jamais avant huit heures. = According to Léa’s poll, the students never arrive before eight. = According to Léa’s poll, the students always arrive before eight. = According to Léa’s poll, the teachers never arrive before eight. = *n’arrivent jamais avant huit heures*: no student was at school at seven. = *jamais* is never. Is it never, or always? = *élèves* are students. Who answered the poll?
+@word écho | un | m | echo | entendre | to hear | A silent h | Same word as English, with an accent. The h is silent, and ch sounds like k here. Say ay-koh. | an echo
+L’écho du gymnase est plus fort que l’écho de la classe. = The echo in the gym is louder than the echo in the classroom. = *du gymnase* is *de* plus *le*. A big empty room gives a strong echo.
+Est-ce que tu entends un écho derrière la voix ? = Do you hear an echo behind the voice? = *entends* ends in s for *tu*, and its d is silent.
+Avant, nous *entendions* un écho dans le vieux gymnase. = Before, we used to hear an echo in the old gym. = The ending -ions goes with *nous* in the imperfect. *vieux* comes before *gymnase*.
+Ce matin, Gaston *a entendu* un écho dans le couloir. = This morning, Gaston heard an echo in the hallway. = One event: *a entendu*, the done form of *entendre*, with a u.
+@clue Il n’y a pas d’écho : la voix n’est pas dans le gymnase. = There is no echo: the voice isn’t in the gym. = There is an echo: the voice is in the gym. = There is no echo: the voice isn’t in the library. = No echo means a small room, not a big gym. = Look for *ne … pas* around *y a*. = *gymnase* is the gym. Is it a room full of books?
+@word vidéo | une | f | video | filmer | to film | Same word, with an accent | It is the English word with an é, and it is feminine: une vidéo. Say vee-day-oh. | a video
+Cette vidéo est plus drôle que le film de Sam. = This video is funnier than Sam’s film. = *plus drôle que* is funnier than. *cette* shows that *vidéo* is feminine.
+Zoé ne regarde jamais de vidéos le soir. = Zoé never watches videos in the evening. = After *ne … jamais*, *des* turns into *de*, just as after *pas*.
+Avant, Sam *filmait* une vidéo de chaque match. = Before, Sam used to film a video of every game. = *chaque match* shows a habit, so the imperfect: *filmait*.
+Hier, Léa *a filmé* une vidéo pour le balado. = Yesterday, Léa filmed a video for the podcast. = *filmer* is a regular -er verb: *filmé* sounds like *filmer*.
+@clue Sur une vidéo de l’école, M. Gagnon arrive à huit heures. = On a school video, Mr. Gagnon arrives at eight o’clock. = On a school video, Mr. Gagnon arrives at seven o’clock. = On a school video, Mr. Gagnon leaves at eight o’clock. = *arrive à huit heures*: at seven, the concierge was not there yet. = *huit* is eight. Which hour do you see? = *arriver* is to arrive. Is he coming, or going?
+@talk
+Monsieur Gagnon, à quelle heure est-ce que vous arrivez à l’école ? = Mr. Gagnon, what time do you arrive at school? = *vous* for one adult you respect. *à quelle heure* asks for the time. = Je n’arrive jamais avant huit heures. = I never arrive before eight o’clock. = *ne … jamais*: *jamais* sits where *pas* would be. = je n’arrive jamais … · huit heures
+Qui est dans la classe à sept heures ? = Who is in the classroom at seven o’clock? = *qui* asks about a person. = Personne n’est là : la porte est fermée. = Nobody is there: the door is closed. = *personne* first, then *n’est*, and no *pas*. = personne n’est … · la porte …
+Est-ce que tu entends quelque chose dans l’enregistrement ? = Do you hear something in the recording? = *quelque chose* is something. = Non, je n’entends rien, seulement la voix. = No, I hear nothing, only the voice. = *ne … rien* answers *quelque chose*. = non, je n’entends … · seulement …
+Est-ce que tu utilises encore le vieux micro ? = Do you still use the old microphone? = *encore* means still here. = Non, je ne l’utilise plus : il est cassé. = No, I don’t use it any more: it is broken. = *l’* stands before the verb, inside the *ne … plus* sandwich. = non, je ne l’utilise … · cassé
+@model
+Solid = À sept heures, personne n’est en classe, mais la voix fait un enregistrement. Il n’y a pas d’écho, et on n’entend jamais d’autres voix. M. Gagnon n’arrive jamais avant huit heures. Alors, qui est à l’école à cette heure-là ? = At seven o’clock, nobody is in class, but the voice makes a recording. There is no echo, and you never hear other voices. Mr. Gagnon never arrives before eight. So who is at school at that time?
+@gap
+La classe est vide : je ne vois ___. = personne / quelqu’un / pas personne = *ne … personne* is nobody. = *quelqu’un* is someone. It cannot fill a *ne* sandwich. = *pas* and *personne* never go together.
+___ ne parle pendant le balado. = Personne / Quelqu’un / Pas personne = Nobody is the subject: *personne* comes first, then *ne*. = With *quelqu’un*, the sentence would need *pas*, and the meaning changes. = *pas* never goes with *personne*.
+Avant, les élèves ___ aux sondages sur papier. = répondaient / ont répondu / répondre = *avant* shows the old way of doing things: the imperfect. = *ont répondu* is one event. Here it was a habit. = *répondre* is the whole verb. *les élèves* need a form.
+Hier soir, Léa ___ le volume de la télé. = a baissé / baissait / baisser = *hier soir* points to one event: *a baissé*. = *baissait* is a habit or a scene. This happened once. = *baisser* is the whole verb. *Léa* needs a form.
+@lie
+Personne ne parle pas dans la classe. = Personne ne parle dans la classe. = Je ne vois personne dans la classe. = *personne* never takes *pas*: *personne ne parle*. = This one is true French: *personne*, *ne*, then the verb. = This one is true French: *personne* stands where *pas* would be.
+Je ne vois pas personne. = Je ne vois personne. = Je ne vois jamais Max le matin. = *pas* and *personne* never go together. = This one is true French: *ne … personne*. = This one is true French: *ne … jamais*.
+Le vidéo de Léa est drôle. = La vidéo de Léa est drôle. = Le volume est trop fort. = *vidéo* is feminine: *la vidéo*. = This one is true French: *la* matches *vidéo*. = This one is true French: *volume* is masculine.
+@speak Comment est-ce que tu écoutais de la musique quand tu étais petit ou petite, et qu’est-ce que tu ne fais plus maintenant ? = Quand j’étais petite, j’écoutais de la musique dans la voiture avec mes parents. Mon père choisissait toujours les chansons, et personne ne baissait le volume. Je n’avais pas de téléphone, et je ne regardais jamais de vidéos. Le samedi, ma sœur et moi, nous chantions devant un vieux micro. Maintenant, tout est différent. J’écoute des balados avec mes écouteurs, et je télécharge mes chansons. Mais le soir, je ne regarde plus mon téléphone au lit. Je ne chante plus devant le micro, parce que ma sœur habite à Vancouver. Hier, j’ai fait un enregistrement pour ma sœur, et elle a répondu tout de suite. Avant, on ne s’écrivait jamais. Maintenant, on se parle chaque jour ! = When I was little, I listened to music in the car with my parents. My father always chose the songs, and nobody turned the volume down. I didn’t have a phone, and I never watched videos. On Saturdays, my sister and I sang in front of an old microphone. Now, everything is different. I listen to podcasts with my earbuds, and I download my songs. But in the evening, I don’t look at my phone in bed any more. I don’t sing in front of the microphone any more, because my sister lives in Vancouver. Yesterday, I made a recording for my sister, and she answered right away. Before, we never wrote to each other. Now, we talk to each other every day! = 90
+@around earbuds = Ce sont deux petits trucs blancs. On met ça dans les oreilles pour écouter un balado sans déranger les autres. = They are two small white things. You put them in your ears to listen to a podcast without bothering the others.
+@around a microphone = C’est un bidule pour enregistrer la voix. On parle devant ça, et l’ordinateur garde chaque mot. = It’s a gadget for recording your voice. You speak in front of it, and the computer keeps every word.
+@sense personne = nobody = With ne, personne means nobody: je ne vois personne, I see nobody. It can also start the sentence: personne ne parle. Never add pas.
+@lex
+filmer | verb | to film | To make a video or a film with a camera or a phone. Say feel-may. | filme:film,_films filmait:used_to_film filmé:filmed filmer:to_film | Je filme mon chat. = I film my cat. ; Il a filmé le match. = He filmed the game.
+oreille | noun, f | ear | You hear with your ears. Say o-ray, with a little y at the end. | oreille oreilles | J’ai froid aux oreilles. = My ears are cold. ; Le lapin a de longues oreilles. = The rabbit has long ears.
+@add
+entendre | entendions:used_to_hear
+répondre | répondaient:used_to_answer
+arriver | arrivent:arrive arrivez:arrive
+petit | petits:small
+chanter | chantions:used_to_sing

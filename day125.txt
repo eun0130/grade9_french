@@ -1,0 +1,15 @@
+@test
+@title Test: whose dream?
+@intro Twenty rounds on everything from Days 56 to 59. Get 16 right and you will knock on the right door on Maple Street. Then speak for ninety seconds, rewrite your text and talk with a partner.
+@prompt Rewrite your text about yourself in ten years, longer. Say your job, your city and your goal with the simple future. Add one wish with j’aimerais, name one source with selon or d’après, put someone’s exact words in « », and give one reason with parce que.
+@end C’est la mère de Léa, et aujourd’hui, elle est pilote ! = It’s Léa’s mother, and today, she is a pilot! = *la mère de Léa* is Léa’s mother. Léa got her round handwriting from her, the family lives on Maple Street, and their dog got the name from her old dream.
+@after Léa’s mother reads her old letter twice and laughs. One promise came true too: Max sleeps in her room. She invites the whole class to the airport. Gaston stays home.
+@next a box of old postcards arrives from all over French-speaking Canada. Who sent them?
+@speak Qu’est-ce que tu feras dans vingt-cinq ans ? = Dans vingt-cinq ans, j’aurai quarante ans, et je serai chef. D’abord, je ferai un stage dans un restaurant à Québec, et j’apprendrai les recettes de ma grand-mère. Ensuite, j’irai à Montréal, et je créerai une petite entreprise. J’adore préparer des repas, et mon but est simple : j’aimerais servir des plats délicieux à tout le monde. Mon restaurant s’appellera « Chez Gaston ». Je ne gagnerai pas un gros salaire au début, mais ce n’est pas vraiment important. Le dimanche, j’aiderai les bénévoles de mon quartier. Selon ma mère, ce métier est difficile. Moi, je pense que je pourrai réaliser mon projet. Et toi, qu’est-ce que tu aimerais faire ? = In twenty-five years, I will be forty, and I will be a chef. First, I will do an internship in a restaurant in Québec City, and I will learn my grandmother’s recipes. Then, I will go to Montréal, and I will start a small company. I love making meals, and my goal is simple: I would like to serve delicious dishes to everybody. My restaurant will be called “Chez Gaston”. I will not earn a big salary at the beginning, but that is not really important. On Sundays, I will help the volunteers in my neighbourhood. According to my mother, this job is difficult. As for me, I think I will be able to carry out my plan. And you, what would you like to do? = 90
+@rubric I used the simple future at least four times / I said one wish with j’aimerais or je voudrais / I gave one reason with parce que
+@aim 100
+@pair You write for the school newspaper, and your partner has just put a letter in a time capsule. Ask about plans and dreams, then change roles. = Qu’est-ce que tu feras dans dix ans ? / Où est-ce que tu habiteras ? / Quelle est ta passion ? / Qu’est-ce que tu aimerais mettre dans une capsule temporelle ? / Est-ce que tu utilises un traducteur pour tes devoirs ? / Selon toi, quel métier sera important dans vingt ans ?
+@lex
+@add
+apprendre | apprendrai:will_learn
+habiter | habiteras:will_live

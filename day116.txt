@@ -1,0 +1,94 @@
+@title A voice on the class podcast
+@intro Every morning this week, a new episode appears on the class podcast. It starts with “Bonjour, les inspecteurs !”, and nobody knows the voice. Learn five words for listening, then the little à or de that some verbs need before a second verb.
+@prompt Write about how you listen: what you used to do when you were little, what you started to do this year, and what you often forget to do.
+@end La voix parle un français parfait, et elle dit « vous » à tout le monde ! = The voice speaks perfect French, and it says “vous” to everybody! = *parfait* comes after *français*, like most describing words. Saying *vous* to everybody, even to students, is very polite.
+@after Gaston has listened to the episode eleven times. The voice says hello to the inspectors, and he is an inspector too.
+@next who knows the school’s big secret? The comments under the podcast are buzzing.
+@pins 200,40 74,132 200,196 200,410 330,206
+@tool À or de before a second verb = Some verbs need a little word before a second, whole verb. *commencer*, *apprendre* and *réussir* take *à*: *j’apprends à nager*. *essayer*, *oublier*, *décider* and *finir* take *de*: *j’oublie de manger*. English says to or -ing there. Learn each verb with its little word, as a pair.
+Léa commence à écouter le balado. = Léa starts to listen to the podcast. = *commencer à*: the little word *à* sits between the two verbs, and *écouter* stays whole.
+Zoé apprend à utiliser l’application. = Zoé is learning to use the app. = *apprendre à* is learning to. After *à*, the second verb never changes its form.
+Malik réussit à brancher le micro. = Malik manages to plug in the microphone. = *réussir à* is to manage to. English often says succeed in plus -ing, but French keeps the whole verb.
+J’essaie de reconnaître la voix. = I’m trying to recognize the voice. = *essayer de* is to try to. Before a vowel, *de* turns into *d’*: *j’essaie d’écouter*.
+N’oublie pas de charger ta batterie ! = Don’t forget to charge your battery! = *oublier de* is to forget to. In an order for *tu*, *oublie* has no s.
+@word balado | un | m | podcast | écouter | to listen to | A show for your walks | Balado is the Québec word for a podcast. It is short for baladodiffusion, made from baladeur, a little music player you carry on a walk. Say bah-lah-doh. | a podcast
+Le balado de notre classe est plus court qu’un film. = Our class podcast is shorter than a film. = *plus court que* is shorter than. *que* turns into *qu’* before *un*.
+Est-ce que tu as fini d’écouter le balado ? = Have you finished listening to the podcast? = Today’s tool: *finir de*, and *de* turns into *d’* before *écouter*. English says listening; French keeps the whole verb.
+Avant, Sam *écoutait* un balado chaque soir dans son lit. = Before, Sam used to listen to a podcast every evening in his bed. = *avant* and *chaque soir* show an old habit, so the imperfect: *écoutait*.
+Ce matin, nous *avons écouté* le balado de la classe. = This morning, we listened to the class podcast. = One finished event: the passé composé. *écouter* already means to listen to, with no extra word.
+@clue Chaque matin, le nouveau balado commence par « Bonjour, les inspecteurs ! » = Every morning, the new podcast begins with “Hello, inspectors!” = Every evening, the new podcast begins with “Hello, inspectors!” = Every morning, the new podcast ends with “Hello, inspectors!” = *commence par* is begins with: a thing comes after *par*. Before a second verb, you would need *à*. = *chaque matin* is every morning. When does the new podcast come? = *commence* is begins. Is this the first sentence or the last one?
+@word micro | un | m | microphone, mic | brancher | to plug in | Mic in French | Micro is the short form of microphone, just as mic is in English. Say mee-kroh. | a microphone
+Ce micro est plus petit que mon téléphone. = This microphone is smaller than my phone. = *petit* has no e, because *micro* is masculine.
+Est-ce que tu réussis à brancher le micro ? = Are you managing to plug in the microphone? = *réussir à* plus the whole verb. *réussis* ends in s for *tu*.
+Avant, Sam *branchait* le vieux micro sur l’ordinateur de l’école. = Before, Sam used to plug the old microphone into the school computer. = An old routine, so the imperfect. French plugs something *sur* a computer; English plugs it into.
+Hier, Malik *a branché* un nouveau micro. = Yesterday, Malik plugged in a new microphone. = *hier* points to one event: *a branché*. *nouveau* comes before *micro*.
+@clue La voix n’utilise pas le micro de la classe : Sam l’a dans son sac. = The voice doesn’t use the class microphone: Sam has it in his bag. = The voice doesn’t use the class microphone: Léa has it in her bag. = The voice doesn’t use the class microphone: Sam has it in his locker. = *l’a* is has it, with *l’* for the microphone. So the voice has its own microphone somewhere. = Whose name comes before *l’a*? = *sac* is a bag. Where is the microphone?
+@word application | une | f | app | télécharger | to download | French says the whole word | English shortens it to app, but French often says the whole word, une application. Say ah-plee-kah-syohn, with the end through your nose. | an app
+Cette application est plus utile que mon vieux jeu. = This app is more useful than my old game. = *cette* goes with feminine *application*. *utile* is the same for masculine and feminine.
+Est-ce que tu as décidé de télécharger l’application ? = Have you decided to download the app? = *décider de* plus the whole verb. Inside *télécharger* you can see *charger*, to load.
+Avant, nous *téléchargions* des chansons sur l’ordinateur de mon père. = Before, we used to download songs on my father’s computer. = The ending -ions goes with *nous* in the imperfect. Old habits often start with *avant*.
+Ce matin, Léa *a téléchargé* l’application du balado. = This morning, Léa downloaded the podcast app. = *téléchargé* sounds just like *télécharger*: both end in ay.
+@clue Dans l’application, la voix dit « vous » à tout le monde, même à Gaston. = In the app, the voice says “vous” to everybody, even to Gaston. = In the app, the voice says “tu” to everybody, even to Gaston. = In the app, the voice says “vous” to everybody, except Gaston. = *même* is even here. Most people say *tu* to a goose! = Which little word does the voice use, *tu* or *vous*? = *même à Gaston* is even to Gaston. Is he left out?
+@word écouteur | un | m | earbud, earphone | perdre | to lose | The little listener | Écouter is to listen, and an écouteur sits right in your ear while you listen. You usually have two: des écouteurs. Say ay-koo-tur. | an earbud
+Les écouteurs de Malik sont plus chers que mon téléphone. = Malik’s earbuds are more expensive than my phone. = *chers* takes an s for plural *écouteurs*. *cher* means expensive here.
+Est-ce que tu as oublié de mettre tes écouteurs ? = Did you forget to put in your earbuds? = *oublier de*, today’s tool. French uses *mettre* for earbuds, as for a hat.
+Quand j’étais petit, je *perdais* toujours mes écouteurs. = When I was little, I always used to lose my earbuds. = *quand j’étais petit* sets the scene for a habit: *perdais*. A girl says *petite*.
+Hier, Gaston *a perdu* un écouteur dans la neige. = Yesterday, Gaston lost an earbud in the snow. = One event: *a perdu*. *perdu* is the done form of *perdre*, with a u.
+@clue Avec des écouteurs, on entend bien : la voix ne fait pas une seule erreur. = With earbuds, you hear clearly: the voice doesn’t make a single mistake. = With earbuds, you hear clearly: the voice makes only one mistake. = Without earbuds, you hear clearly: the voice doesn’t make a single mistake. = *pas une seule erreur* is not a single mistake. This French is perfect. = Look for *ne … pas* around *fait*. Is there one mistake, or none? = *avec* is with. Is it with or without?
+@word batterie | une | f | battery | charger | to charge | Batteries and drums | Une batterie is the battery inside a phone or a car. It is also a drum kit! Say bah-tree. | a battery
+La batterie de ce micro dure plus longtemps que la batterie de mon téléphone. = This microphone’s battery lasts longer than my phone’s battery. = *plus longtemps que* is longer than, for time. *durer* is to last.
+Est-ce que tu penses à charger ta batterie le soir ? = Do you remember to charge your battery in the evening? = *penser à* plus a verb is to remember to. *le soir* means every evening.
+Avant, mon père *chargeait* son téléphone chaque nuit. = Before, my father used to charge his phone every night. = *chargeait* keeps an e after the g, so the g stays soft, like zh.
+Hier soir, j’*ai chargé* la batterie de mes écouteurs. = Last night, I charged the battery of my earbuds. = One evening, one event: *ai chargé*. *hier soir* is last night.
+@clue À la fin du balado, la voix dit : « Chargez vos batteries, et à demain ! » = At the end of the podcast, the voice says: “Charge your batteries, and see you tomorrow!” = At the beginning of the podcast, the voice says: “Charge your batteries, and see you tomorrow!” = At the end of the podcast, the voice says: “Charge your batteries, and see you next week!” = *chargez* is a *vous* order: polite again. *à demain* is see you tomorrow. = *la fin* is the end. Is it the start? = *demain* is tomorrow. When will the voice come back?
+@talk
+Est-ce que vous avez écouté le balado ce matin ? = Did you all listen to the podcast this morning? = Here *vous* is several people, the whole class. = Oui, nous avons commencé à l’écouter dans l’autobus. = Yes, we started listening to it on the bus. = *commencer à*, then *l’* for the podcast, right before the whole verb. = oui, nous avons commencé à … · dans l’autobus
+Est-ce que tu penses à charger ton téléphone ? = Do you remember to charge your phone? = *penser à* plus a verb: remember to. = Oui, j’essaie de le charger chaque soir. = Yes, I try to charge it every evening. = *essayer de*, then *le* before *charger*. = oui, j’essaie de … · chaque soir
+@model
+Solid = Chaque matin, j’écoute le balado de la classe avec mes écouteurs. Avant, j’écoutais seulement de la musique. La voix parle un français parfait. J’essaie de la reconnaître, mais je n’ai pas réussi à trouver son nom. = Every morning, I listen to the class podcast with my earbuds. Before, I only listened to music. The voice speaks perfect French. I’m trying to recognize it, but I haven’t managed to find its name.
+@gap
+Zoé apprend ___ brancher le micro. = à / de / pour = *apprendre* takes *à* before a second verb. = *de* goes with verbs like *essayer* and *oublier*, not with *apprendre*. = *pour* means in order to. Zoé is learning how to do it.
+N’oublie pas ___ charger ta batterie ! = de / à / pour = *oublier* takes *de*: *oublier de charger*. = *à* goes with *commencer*, *apprendre* and *réussir*. = *pour* means in order to. After *oublier*, French uses *de*.
+J’essaie ___ écouter le balado sans écouteurs. = d’ / de / à = *essayer de*, and *de* turns into *d’* before the vowel of *écouter*. = *de* is the right word, but it must shrink before a vowel. = *à* goes with *apprendre* or *commencer*, not with *essayer*.
+Hier, Gaston ___ un écouteur dans la neige. = a perdu / perdait / perdre = *hier* points to one event: the passé composé. = *perdait* describes a habit or a scene. Here it happened once. = *perdre* is the whole verb. After *Gaston* it needs a form.
+@lie
+J’ai décidé à écouter le balado. = J’ai décidé d’écouter le balado. = J’ai commencé à écouter le balado. = *décider* takes *de*, and it shrinks to *d’* before *écouter*. = This one is true French: *décidé d’écouter*. = This one is true French: *commencer* does take *à*.
+Malik essaie à reconnaître la voix. = Malik essaie de reconnaître la voix. = Malik apprend à reconnaître la voix. = *essayer* takes *de*, not *à*. = This one is true French: *essaie de reconnaître*. = This one is true French: *apprendre* takes *à*.
+Le batterie de mon téléphone est vide. = La batterie de mon téléphone est vide. = Le micro de mon téléphone est petit. = *batterie* is feminine: *la batterie*. = This one is true French: *la* matches *batterie*. = This one is true French: *micro* is masculine.
+@read listen = Bonjour, les inspecteurs !
+Notre classe a un balado, et d’habitude, Sam et Léa l’enregistrent le vendredi. = Our class has a podcast, and usually, Sam and Léa record it on Fridays.
+Mais cette semaine, il y a un nouveau balado chaque matin dans l’application. = But this week, there is a new podcast every morning in the app.
+Il commence toujours par la même phrase : « Bonjour, les inspecteurs ! » = It always begins with the same sentence: “Hello, inspectors!”
+Ce matin, dans l’autobus, j’ai mis mes écouteurs, et j’ai écouté le nouveau balado deux fois. = This morning, on the bus, I put in my earbuds, and I listened to the new podcast twice.
+La voix parle un français parfait, sans une seule erreur. = The voice speaks perfect French, without a single mistake.
+Elle dit « vous » à tout le monde : aux élèves, aux professeurs et même à Gaston ! = It says “vous” to everybody: to the students, to the teachers and even to Gaston!
+Elle donne aussi des conseils : « N’oubliez pas de manger un bon déjeuner, et essayez de parler français à la récréation. » = It also gives advice: “Don’t forget to eat a good breakfast, and try to speak French at recess.”
+À l’école, nous avons écouté la voix ensemble devant l’ordinateur. = At school, we listened to the voice together in front of the computer.
+Sam a essayé de la reconnaître, mais il n’a pas réussi. = Sam tried to recognize it, but he didn’t manage.
+Malik pense que c’est une actrice de la télé. = Malik thinks it is a TV actress.
+Léa pense que c’est un professeur de français, parce que la voix est très polie. = Léa thinks it is a French teacher, because the voice is very polite.
+Zoé pense que c’est Gaston, mais Gaston ne parle pas : il crie ! = Zoé thinks it is Gaston, but Gaston doesn’t talk: he honks!
+Gaston adore cette voix : il écoute le balado chaque matin avec Max. = Gaston loves this voice: he listens to the podcast every morning with Max.
+Moi, j’ai décidé de trouver cette voix avant vendredi. = As for me, I have decided to find this voice before Friday.
+Demain matin, je vais écouter le nouveau balado avec Gaston, et nous allons chercher des indices. = Tomorrow morning, I am going to listen to the new podcast with Gaston, and we are going to look for clues.
+@rq How does each new podcast begin? = With “Bonjour, les inspecteurs !” = With the name of the speaker = With a song = *Il commence toujours par la même phrase : « Bonjour, les inspecteurs ! »* = Nobody knows the name: that is the mystery. Listen for *commence par*. = There is no song at the start. Listen for *la même phrase*.
+@rq What is special about the voice? = It makes no mistakes and says vous to everyone = It speaks very fast and says tu to everyone = It speaks English and French = *un français parfait, sans une seule erreur*, and *elle dit « vous » à tout le monde*. = Listen again: which word does the voice say to everybody? = Listen for the language of the podcast: *un français parfait*.
+@rq What advice does the voice give? = Eat a good breakfast and speak French at recess = Go to bed early and read a book = Charge your phone and listen twice = *N’oubliez pas de manger un bon déjeuner, et essayez de parler français à la récréation.* = Nothing about bed or books. Listen to the sentence with *N’oubliez pas*. = You listen twice, but the voice doesn’t say that. Listen for *déjeuner*.
+@sound c, r, f, l at the end = Most final consonants in French are silent, but c, r, f and l are often heard: *sac*, *jour*, *neuf*, *sel*. Think of the English word careful: it holds all four. Watch out: the r of an -er verb, like *parler*, stays silent.
+Le chef met du sel dans le bol. = The chef puts salt in the bowl.
+Il y a neuf sacs dans le couloir. = There are nine bags in the hallway.
+Ce soir, je porte un sac noir. = This evening, I’m carrying a black bag.
+@lex
+enregistrer | verb | to record | To put a voice, music or pictures on a phone or a computer. Say ahn-ruh-zhees-tray, with the first part through your nose. | enregistre:record,_records enregistrent:record enregistrer:to_record | Je veux enregistrer ma voix. = I want to record my voice. ; Ils enregistrent une chanson. = They record a song.
+brancher | verb | to plug in | You plug a thing sur a computer or into the wall. Say brahn-shay. | branche:plug_in,_plugs_in branchait:used_to_plug_in branché:plugged_in brancher:to_plug_in | Je branche le micro. = I plug in the microphone. ; Il a branché la lampe. = He plugged in the lamp.
+télécharger | verb | to download | To bring a song, a file or an app onto your phone or computer. Say tay-lay-shar-zhay. | télécharge:download,_downloads téléchargions:used_to_download téléchargé:downloaded télécharger:to_download | Je télécharge une chanson. = I download a song. ; Elle a téléchargé le jeu. = She downloaded the game.
+charger | verb | to charge, to load | You charge a phone or a battery. Before a or o, it keeps an e: chargeait. Say shar-zhay. | charge:charge,_charges chargeait:used_to_charge chargé:charged chargez:charge charger:to_charge | Je charge mon téléphone. = I charge my phone. ; Il a chargé la batterie. = He charged the battery.
+déjeuner | noun, m | breakfast | In Canada, le déjeuner is the morning meal. Lunch is le dîner, and supper is le souper. Say day-zhuh-nay. | déjeuner déjeuners | Le déjeuner est prêt. = Breakfast is ready. ; Je mange un bon déjeuner. = I eat a good breakfast.
+@add
+professeur | professeurs:teachers
+essayer | essayez:try
+oublier | oubliez:forget
+réussir | réussit:manages réussis:manage réussi:managed
+écouter | écoutais:used_to_listen
+perdre | perdais:used_to_lose
+inspecteur | inspecteurs:inspectors

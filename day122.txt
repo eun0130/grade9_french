@@ -1,0 +1,113 @@
+@title A letter from the past
+@intro The letter with no name is neat, round and full of big plans. Learn six words, review the futures that break the rule, then read the letter from the first word to the last.
+@end La lettre sans nom a la même écriture que Léa ! = The letter with no name has the same handwriting as Léa! = *la même … que* is the same … as. Twenty-five years ago, Léa was not there, so who held the pen?
+@after Léa writes her own name ten times to be sure. Same round letters, same big L.
+@next the second page talks about a dog. What is its name?
+@pins 78,404 96,40 300,186 304,44 330,400 96,192
+@tool Review: futures that break the rule = A few common verbs keep the usual endings but change the front part. Learn that part once: *être* gives *je serai*, *avoir* gives *j’aurai*, *aller* gives *j’irai*, *faire* gives *je ferai*, *pouvoir* gives *je pourrai*, *venir* gives *je viendrai*, *voir* gives *je verrai*. The r before the ending is always there.
+Dans dix ans, je serai pilote. = In ten years, I will be a pilot. = *être* turns into ser- in the future. No article before a job: *je serai pilote*.
+L’année prochaine, tu auras seize ans. = Next year, you will be sixteen. = French gives your age with *avoir*, so *tu auras*, you will have.
+Samedi, Malik ira à l’université avec son cousin. = On Saturday, Malik will go to the university with his cousin. = *aller* shrinks to ir-: *il ira*. The new part is tiny, but the r is still there.
+Demain, nous verrons la deuxième page. = Tomorrow, we will see the second page. = *voir* changes to verr-, with two r: *nous verrons*.
+Vous viendrez vendredi, et vous pourrez lire la lettre. = You will come on Friday, and you will be able to read the letter. = Two rule-breakers: *venir* gives viendr-, *pouvoir* gives pourr-.
+@word capsule temporelle | une | f | time capsule | enterrer | to bury | A capsule for time | Temporelle comes from temps, time: a capsule that carries things across the years. Say kahp-sewl tahn-po-rel. | a time capsule | capsules temporelles
+Notre capsule temporelle est plus petite qu’une valise. = Our time capsule is smaller than a suitcase. = *petite* matches *capsule temporelle*, which is feminine.
+Est-ce que ta classe a déjà une capsule temporelle ? = Does your class already have a time capsule? = *déjà* is already. It sits after the verb *a*.
+Cette année, notre classe *enterre* une capsule temporelle sous l’arbre. = This year, our class is burying a time capsule under the tree. = *enterrer* is to put something into the ground.
+Vendredi, nous *enterrerons* une nouvelle capsule temporelle. = On Friday, we will bury a new time capsule. = A regular future: the whole verb *enterrer* plus -ons. *nouvelle* is the feminine of *nouveau*.
+@clue La capsule temporelle est restée sous l’arbre pendant vingt-cinq ans. = The time capsule stayed under the tree for twenty-five years. = The time capsule stayed under the tree for fifteen years. = The time capsule stayed under the school for twenty-five years. = *pendant vingt-cinq ans* is for twenty-five years. The writer is an adult today. = *quinze* would be fifteen. Which number do you read? = *l’arbre* is the tree. Where did the capsule stay?
+@word université | une | f | university | choisir | to choose | University with an é | It is university with a French é at the end instead of y. Say ew-nee-vair-see-tay. | a university
+Cette université est plus grande que notre quartier. = This university is bigger than our neighbourhood. = *grande* has an e because *université* is feminine.
+Mon frère ne va pas à l’université cette année. = My brother isn’t going to university this year. = French says *à l’université*, with *la* shortened before the vowel.
+Cette semaine, ma cousine *choisit* son université. = This week, my cousin is choosing her university. = *son université*, not *sa*: before a vowel, *sa* becomes *son*.
+L’année prochaine, Sam *choisira* une université à Vancouver. = Next year, Sam will choose a university in Vancouver. = *choisir* plus -a. Before a city, *à* means in.
+@clue Dans la lettre, l’élève écrit : « J’irai à l’université à Montréal. » = In the letter, the student writes: “I will go to university in Montréal.” = In the letter, the student writes: “I will go to university in Ottawa.” = In the letter, the student writes: “I went to university in Montréal.” = *j’irai* is the future of *aller*: in those days, it was a plan. = Which city comes after the last *à*? = *irai* is a future form. Had it happened yet?
+@word pilote | un | b | pilot | devenir | to become | Pilot with an e | It is the English pilot with an e at the end. The same word works for a man and a woman: un pilote, une pilote. Say pee-lot. | - | pilotes
+Un pilote voyage plus souvent qu’un chauffeur d’autobus. = A pilot travels more often than a bus driver. = *plus souvent que* is more often than. *que* becomes *qu’* before *un*.
+Est-ce que le pilote parle français et anglais ? = Does the pilot speak French and English? = No article before a language: *parler français*.
+Cette année, ma voisine *devient* pilote. = This year, my neighbour is becoming a pilot. = After *devenir*, French drops the article before a job: *devient pilote*.
+Un jour, Noah *deviendra* pilote : c’est son rêve. = One day, Noah will become a pilot: it’s his dream. = *devenir* breaks the rule like *venir*: *deviendra*.
+@clue La lettre dit : « Dans vingt-cinq ans, je serai pilote. » = The letter says: “In twenty-five years, I will be a pilot.” = The letter says: “In twenty-five years, I will be a bus driver.” = The letter says: “In fifteen years, I will be a pilot.” = Twenty-five years have passed. Is there a pilot near you now? = A bus driver is *un chauffeur d’autobus*. Which job do you read? = Look at the number again: *vingt-cinq*.
+@word projet | un | m | project, plan | réaliser | to carry out, to make real | Project without the c | Projet is project without the c, and its t is silent. It can be a school project or a big plan for your life. Say pro-zheh. | a project
+Mon projet est moins difficile que ton projet. = My project is less difficult than your project. = *moins … que* is less … than. *difficile* is the same for both genders.
+Est-ce que tu as un projet pour cet été ? = Do you have a plan for this summer? = *cet* comes before a vowel: *cet été*, not *ce été*.
+Cette semaine, notre classe *réalise* un projet sur les oiseaux. = This week, our class is doing a project on birds. = *réaliser un projet* is to carry it out, to make it real.
+Un jour, je *réaliserai* mon grand projet. = One day, I will carry out my big plan. = A regular future: *réaliser* plus -ai.
+@clue L’élève a un grand projet : voler au-dessus des nuages. = The student has a big plan: to fly above the clouds. = The student has a big plan: to swim under the sea. = The student has a small plan: to fly above the clouds. = *voler* is to fly here, because of *au-dessus des nuages*. Planes, again. = *au-dessus des nuages* is above the clouds. Is that in the sea? = *grand* is big. Does the plan sound small?
+@word génération | une | f | generation | comparer | to compare | Generation, with accents | The same word as in English, with two é. Your parents are one generation, and you are the next. Say zhay-nay-rah-syohn. | a generation
+Notre génération écrit moins de lettres que nos parents. = Our generation writes fewer letters than our parents. = *moins de* plus a noun is fewer. Most of us send texts.
+Est-ce que ta génération écoute la même musique ? = Does your generation listen to the same music? = *génération* is one group, so the verb is singular: *écoute*.
+Aujourd’hui, en classe, nous *comparons* deux générations. = Today, in class, we are comparing two generations. = *comparer* is like compare. *en classe* is in class.
+Demain, Malik *comparera* sa génération et la génération de son père. = Tomorrow, Malik will compare his generation and his father’s generation. = *sa génération*: *sa* goes with the feminine noun, even for a boy.
+@clue La lettre vient de la génération de nos parents. = The letter comes from our parents’ generation. = The letter comes from our grandparents’ generation. = The photo comes from our parents’ generation. = Twenty-five years: the writer is about the age of your parents. = Your grandparents would be *nos grands-parents*. Whose generation do you read? = *la lettre* is the letter. Which object is it about?
+@word paragraphe | un | m | paragraph | relire | to read again | Paragraph with an e | It is the English paragraph with an e at the end. Say pah-rah-grahf. | a paragraph
+Le deuxième paragraphe est plus long que le premier. = The second paragraph is longer than the first one. = *le premier* alone means the first one. No noun needed.
+Il n’y a pas d’erreur dans ce paragraphe. = There is no mistake in this paragraph. = *une erreur* becomes *d’erreur* after *pas*.
+Malik *relit* chaque paragraphe avec une loupe. = Malik reads each paragraph again with a magnifying glass. = re- in front of a verb often means again: *lire*, *relire*.
+Ce soir, je *relirai* le dernier paragraphe. = This evening, I will read the last paragraph again. = *relire* drops its last e, like *lire*: *relirai*.
+@clue Chaque paragraphe commence par une grande lettre ronde, comme chez Léa. = Each paragraph starts with a big round letter, just like Léa’s. = Each paragraph starts with a big square letter, just like Léa’s. = Each paragraph starts with a big round letter, just like Sam’s. = *comme chez Léa* is as in Léa’s writing. Her letters are big and round. = *ronde* is round. Is that square? = Whose name comes after *chez*?
+@talk
+Qu’est-ce que tu feras dans dix ans ? = What will you do in ten years? = *feras* is *faire* in the future, with the rule-breaking front part fer-. = Je serai pilote, et je verrai beaucoup de pays. = I will be a pilot, and I will see many countries. = Two rule-breakers: *serai* and *verrai*. = je serai … · je verrai …
+Monsieur Gagnon, est-ce que vous pourrez lire la lettre avec nous ? = Mr. Gagnon, will you be able to read the letter with us? = *vous* for an adult. *pourrez* is *pouvoir* in the future. = Oui, je viendrai demain matin, avec mes lunettes. = Yes, I will come tomorrow morning, with my glasses. = *venir* gives *viendrai*. Note the d. = oui, je viendrai … · demain matin
+@model
+Solid = Dans vingt-cinq ans, je serai pilote. D’abord, j’irai à l’université, et je ferai un stage à l’aéroport. Ensuite, je verrai beaucoup de pays, et je pourrai réaliser mon grand projet. = In twenty-five years, I will be a pilot. First, I will go to university, and I will do an internship at the airport. Then, I will see many countries, and I will be able to carry out my big plan.
+@gap
+Dans dix ans, je ___ pilote. = serai / suis / étais = *dans dix ans* looks ahead: *être* becomes *serai*. = *suis* is now. Ten years from now needs the future. = *étais* is the past. The time is still ahead.
+Demain, nous ___ la deuxième page. = verrons / avons vu / verrez = *demain* looks ahead, and *nous* takes -ons: *verrons*. = *avons vu* is already done, but *demain* is tomorrow. = -ez goes with *vous*. The subject is *nous*.
+Vendredi, est-ce que tu ___ venir avec nous ? = pourras / pourra / pourrai = *tu* takes -as: *pourras*. = -a goes with *il* or *elle*. Who is the subject? = -ai goes with *je*. The question is about *tu*.
+Ma cousine veut devenir ___ : elle adore les avions. = pilote / bénévole / université = She loves planes, so the job is *pilote*. = *une bénévole* helps for free. Which job flies? = *université* is a place, not a job.
+@lie
+Demain, je irai au musée. = Demain, j’irai au musée. = Demain, nous irons au musée. = *je* loses its e before a vowel: *j’irai*. = This one is true French: *j’irai*. = This one is true French: *nous irons*.
+L’année prochaine, j’aurerai seize ans. = L’année prochaine, j’aurai seize ans. = L’année prochaine, tu auras seize ans. = *avoir* breaks the rule: *aur-*, then the ending. = This one is true French: *j’aurai*. = This one is true French: *tu auras*.
+C’est un bonne université. = C’est une bonne université. = C’est un bon projet. = *université* is feminine: *une bonne*. = This one is true French: *une* and *bonne* match. = This one is true French: *projet* is masculine.
+@read read = The letter with no name
+À la bibliothèque, Léa ouvre la lettre sans nom, et elle la lit à voix haute. = At the library, Léa opens the letter with no name, and she reads it out loud.
+« Bonjour, élève de l’avenir ! = “Hello, student of the future!
+Aujourd’hui, ma classe enterre une capsule temporelle sous le grand arbre de la cour. = Today, my class is burying a time capsule under the big tree in the schoolyard.
+J’ai quinze ans, et j’adore le ciel, les nuages et les avions. = I am fifteen, and I love the sky, the clouds and planes.
+Le samedi, je fais un stage à l’aéroport : j’aide les bénévoles, et je regarde les avions décoller. = On Saturdays, I do an internship at the airport: I help the volunteers, and I watch the planes take off.
+Mon projet est simple : dans vingt-cinq ans, je serai pilote. = My plan is simple: in twenty-five years, I will be a pilot.
+D’abord, j’irai à l’université à Montréal, parce que je veux comprendre les moteurs. = First, I will go to university in Montréal, because I want to understand engines.
+Ensuite, je ferai mille heures de vol au-dessus des montagnes de l’Alberta. = Then, I will do a thousand hours of flight above the mountains of Alberta.
+Je parlerai français et anglais avec les voyageurs. = I will speak French and English with the travellers.
+Je verrai la France, le Mexique et les îles de l’océan. = I will see France, Mexico and the islands of the ocean.
+Mes parents trouvent mon projet dangereux, mais moi, je le trouve magnifique. = My parents find my plan dangerous, but I find it wonderful.
+Mon voisin dit que c’est impossible, mais je ne suis pas d’accord. = My neighbour says it is impossible, but I don’t agree.
+Et toi ? Quel est ton grand projet ? = And you? What is your big plan?
+Un jour, tu pourras le réaliser, toi aussi. » = One day, you will be able to make it real, you too.”
+La lettre n’a pas de signature, seulement le petit dessin d’avion. = The letter has no signature, only the little drawing of a plane.
+Sam compare l’écriture avec les cahiers de la classe. = Sam compares the handwriting with the class notebooks.
+Soudain, il crie : « Léa, c’est ton écriture ! » = Suddenly, he shouts: “Léa, it’s your handwriting!”
+Il a raison : les lettres sont grandes et rondes, comme chez Léa. = He is right: the letters are big and round, as in Léa’s writing.
+Léa rit : « Impossible ! Il y a vingt-cinq ans, je n’étais pas là ! » = Léa laughs: “Impossible! Twenty-five years ago, I wasn’t there!”
+Malik relit chaque paragraphe avec ma loupe, et il compare les lettres une par une. = Malik reads each paragraph again with my magnifying glass, and he compares the letters one by one.
+Gaston regarde Léa, puis la lettre, puis encore Léa. = Gaston looks at Léa, then at the letter, then at Léa again.
+Moi, je pense à une autre génération : ces élèves ont aujourd’hui quarante ans. = As for me, I think of another generation: those students are forty today.
+Mais qui écrivait comme Léa, il y a vingt-cinq ans ? = But who wrote like Léa, twenty-five years ago?
+@rq Where does the writer do an internship on Saturdays? = At the airport = At the university = At the library = *Le samedi, je fais un stage à l’aéroport*. = The university comes later, in the plan. Read the sentence with *le samedi*. = The library is where Léa reads the letter today. Read the sentence with *stage*.
+@rq What will the writer do first? = Go to university in Montréal = Fly a thousand hours = Visit France and Mexico = *D’abord, j’irai à l’université à Montréal*. *d’abord* is first. = That comes after *ensuite*, then. Look for *d’abord*. = That comes near the end of the plan. Look for *d’abord*.
+@rq Why can’t Léa be the writer? = Twenty-five years ago, she wasn’t there = Her handwriting is very different = She doesn’t like planes = *Il y a vingt-cinq ans, je n’étais pas là !* = Sam says the opposite: *c’est ton écriture*. = Nothing in the text says that. Read what Léa says when she laughs.
+@culture The Official Languages Act of 1969 made English and French the official languages of Canada’s federal institutions. Today, many jobs in the federal government are bilingual positions, and the person must be able to work in both languages.
+@source Office of the Commissioner of Official Languages
+@cognate impossible = impossible = impassable = impolite
+@cognate moteurs = engines = monitors = motorcycles
+@cognate dangereux = dangerous = in danger = angry
+@lex
+devenir | verb | to become | It works like venir, and it uses être in the past: elle est devenue. Say duh-vuh-neer. | devient:becomes deviendra:will_become deviendrai:will_become devenir:to_become | Il veut devenir chef. = He wants to become a chef. ; Elle devient pilote. = She is becoming a pilot.
+réaliser | verb | to carry out, to make real | You réalise a project or a dream: you make it happen. Say ray-ah-lee-zay. | réalise:carries_out réaliserai:will_carry_out réaliser:to_carry_out | Je veux réaliser mon rêve. = I want to make my dream real. ; Elle réalise un projet. = She is carrying out a project.
+relire | verb | to read again | lire with re- in front: read again. Say ruh-leer. | relis:read_again relit:reads_again relirai:will_read_again relire:to_read_again | Je relis ma lettre. = I read my letter again. ; Il va relire le texte. = He is going to read the text again.
+enterrer | verb | to bury | To put something into the earth, la terre. Say ahn-teh-ray. | enterre:buries enterrerons:will_bury enterrer:to_bury | Le chien enterre son jouet. = The dog buries his toy. ; Ils vont enterrer la boîte. = They are going to bury the box.
+moteur | noun, m | engine, motor | The part that makes a car or a plane go. Say mo-tur. | moteur moteurs | Le moteur est chaud. = The engine is hot. ; L’avion a deux moteurs. = The plane has two engines.
+impossible | adjective | impossible | The same as in English. Say an-po-seebl, the an through the nose. | impossible impossibles | C’est impossible ! = It’s impossible! ; Rien n’est impossible. = Nothing is impossible.
+voisine | noun, f | neighbour (woman) | A woman who lives next door. A man is un voisin. Say vwah-zeen. | voisine voisines | Ma voisine est gentille. = My neighbour is kind. ; La voisine a un chat. = The neighbour has a cat.
+@add
+être | serez:will_be
+avoir | auras:will_have
+pouvoir | pourrai:will_be_able_to pourra:will_be_able_to pourrez:will_be_able_to
+venir | viendrai:will_come viendrez:will_come
+voir | verrai:will_see verrons:will_see verrez:will_see
+comparer | comparons:compare comparera:will_compare
+rond | rondes:round
+parler | parlerai:will_speak
+trouver | trouvent:find
+au-dessus de | au-dessus_des:above_the

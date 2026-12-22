@@ -1,0 +1,101 @@
+@title We text each other
+@intro The mystery podcast has a hundred followers now, and everybody is writing comments. Learn five words for life online, say each other in French, then read the rules for being polite on the internet.
+@prompt Write about how you and your friends stay in touch: how you write to each other, what you used to do before, and one comment you wrote.
+@end La voix connaît la date du nouveau gymnase, et c’est un secret ! = The voice knows the date of the new gym, and it’s a secret! = *connaître* is to know a person, a place, or a date like this one. *du* is *de* plus *le*, for masculine *gymnase*.
+@after Gaston gets his first follower: Max. Max follows him everywhere anyway.
+@next the new podcast was recorded at seven in the morning. Who was at school that early?
+@pins 96,168 318,160 200,112 96,312 318,322
+@tool Each other = To say each other, French uses the small words of reflexive verbs: *se* (or *s’*), *nous* and *vous*. *Ils s’écrivent* is they write to each other. *Nous nous aidons* is we help each other. *On se parle* is we talk to each other. English puts each other after the verb; French puts the small word before it.
+Léa et Malik s’écrivent chaque soir. = Léa and Malik write to each other every evening. = *se* turns into *s’* before the vowel of *écrivent*. Two people, so the ils form.
+Le soir, on se parle au téléphone. = In the evening, we talk to each other on the phone. = *on* means we here. It takes *se* and the il form: *parle*.
+Nous nous aidons avec les devoirs. = We help each other with our homework. = Two *nous*: the first one does the helping, the second one gets the help.
+Vous vous voyez le samedi ? = Do you see each other on Saturdays? = Two *vous*, just like the two *nous*. *le samedi* means every Saturday.
+Sam et Gaston ne se regardent pas. = Sam and Gaston aren’t looking at each other. = *ne … pas* wraps around *se* and the verb together.
+@word réseau | un | m | network | utiliser | to use | One réseau, two réseaux | Most words that end in -eau take an x in the plural: un réseau, des réseaux. Un réseau social is a social network. Say ray-zoh. | a network | réseaux
+Ce réseau est plus populaire que le journal de l’école. = This network is more popular than the school newspaper. = *populaire* ends in e for masculine and feminine. *plus populaire que* is more popular than.
+Est-ce que Léa et Malik s’écrivent sur ce réseau ? = Do Léa and Malik write to each other on this network? = Today’s tool in a question: *s’écrivent*. You write *sur* a network: on it.
+Avant, mes parents *utilisaient* un réseau très lent. = Before, my parents used a very slow network. = *avant* shows how things used to be, so the imperfect. *lent* comes after *réseau*.
+Hier, Sam *a utilisé* le réseau de l’école pour publier le balado. = Yesterday, Sam used the school network to publish the podcast. = One event: *a utilisé*. *pour* plus the whole verb gives the reason.
+@clue Sur le réseau de l’école, la voix a annoncé la date du nouveau gymnase. = On the school network, the voice announced the date of the new gym. = On the school network, the voice announced the date of the new library. = On the school network, the voice asked for the date of the new gym. = *a annoncé* is announced: the voice knows the date and tells everyone. = *gymnase* is the gym. Is it a place full of books? = *annoncer* is to announce. Did the voice ask, or tell?
+@word mot-clic | un | m | hashtag | créer | to create | A word you click | Mot is word and clic is click: a hashtag is a word you can click. The Québec language office recommends this word. Say moh-kleek. | a hashtag | mots-clics
+Ce mot-clic est plus court que le nom de notre école. = This hashtag is shorter than the name of our school. = *court* has no e, because *mot-clic* is masculine.
+Est-ce que vous avez un mot-clic pour le balado ? = Do you have a hashtag for the podcast? = *vous* to the whole team. In the plural, both parts take an s: *mots-clics*.
+Avant, Sam *créait* un mot-clic pour chaque match. = Before, Sam used to create a hashtag for every game. = *créait* keeps the é of *créer*. *chaque match* shows the habit.
+Hier soir, Léa *a créé* un mot-clic pour la voix mystérieuse. = Last night, Léa created a hashtag for the mystery voice. = *créé* has two é: one from the verb, one from the done form.
+@clue Sous le mot-clic, les élèves s’écrivent : la date du gymnase est un secret ! = Under the hashtag, the students write to each other: the gym date is a secret! = Under the hashtag, the students write to each other: the gym date is a joke! = Under the hashtag, the teachers write to each other: the gym date is a secret! = *un secret*: the students did not know the date. So who told the voice? = *secret* and *blague* are different. Is it funny, or hidden? = *élèves* are students. Who is writing?
+@word commentaire | un | m | comment | écrire | to write | Comment plus -aire | English comment plus -aire gives commentaire. Careful: the French word comment means how. Say ko-mahn-tair. | a comment
+Ton commentaire est plus gentil que le commentaire de Sam. = Your comment is kinder than Sam’s comment. = *plus gentil que* is kinder than. French says the comment of Sam: no ’s.
+Est-ce que tu as lu les commentaires sous le balado ? = Have you read the comments under the podcast? = *sous* is under. *lu* is the done form of *lire*.
+Avant, Léa *écrivait* des commentaires très longs. = Before, Léa used to write very long comments. = *écrivait* has a v, like *nous écrivons*. *longs* takes an s for *commentaires*.
+Ce matin, Gaston *a écrit* un commentaire avec son bec. = This morning, Gaston wrote a comment with his beak. = One event: *a écrit*. The t of *écrit* is silent.
+@clue La voix répond aux commentaires avant huit heures du matin. = The voice answers the comments before eight in the morning. = The voice answers the comments after eight in the morning. = The voice answers the comments before eight in the evening. = *avant huit heures du matin*: the voice is awake very early. = *avant* is before. Is it before or after? = *du matin* is in the morning. Is it the evening?
+@word lien | un | m | link | partager | to share | A link that ties | Un lien ties two things, like a link in a chain. Online, a lien takes you to another page. Say lyan, with the end through your nose. | a link
+Ce lien est plus long que mon mot de passe. = This link is longer than my password. = *long* has no e, because *lien* is masculine.
+Il n’y a pas de lien vers le balado dans ton courriel. = There is no link to the podcast in your email. = *un lien* turns into *de lien* after *pas*. *vers* is toward: a link goes to a page.
+Avant, Sam *partageait* ses liens seulement avec Léa. = Before, Sam used to share his links only with Léa. = *partageait* keeps an e after the g, so the g stays soft.
+Hier soir, Malik *a partagé* le lien du balado avec sa famille. = Last night, Malik shared the podcast link with his family. = You share something *avec* someone. *du balado* is of the podcast.
+@clue La voix a partagé un lien vers une photo du nouveau gymnase. = The voice shared a link to a photo of the new gym. = The voice shared a link to a photo of the old gym. = The voice shared a link to a photo of the new library. = A photo of a gym that is not open yet! Only a few adults have one. = *nouveau* is new. Is it the old gym? = *gymnase* is the gym. Is it a room full of books?
+@word abonné | un | m | follower, subscriber | compter | to count | Signed up | Un abonné signs up to follow a podcast, a network or a newspaper. For a girl or a woman, say une abonnée. Say ah-bo-nay. | a follower
+Notre balado a plus d’abonnés que le journal de l’école. = Our podcast has more followers than the school newspaper. = *plus de* plus a noun is more. *de* turns into *d’* before a vowel.
+Est-ce que tu comptes tes abonnés chaque jour ? = Do you count your followers every day? = *comptes* has a silent p and a silent s: say kohnt.
+Avant, Léa *comptait* ses abonnés chaque soir. = Before, Léa used to count her followers every evening. = *chaque soir* is a repeated action, so the imperfect. *comptait* sounds like kohn-teh.
+Ce matin, Sam *a compté* cinquante nouveaux abonnés. = This morning, Sam counted fifty new followers. = *nouveaux* takes an x before plural *abonnés*. One count, one event: *a compté*.
+@clue Les abonnés écrivent « Qui êtes-vous ? », mais la voix ne répond pas à cette question. = The followers write “Who are you?”, but the voice doesn’t answer that question. = The followers write “Who are you?”, and the voice answers that question. = The followers write “Where are you?”, but the voice doesn’t answer that question. = *Qui êtes-vous ?* asks with *vous*, the polite way. The voice keeps its secret. = Look for *ne … pas* around *répond*. = *qui* is who. Is the question about a place?
+@talk
+Léa et toi, vous vous écrivez souvent ? = You and Léa, do you write to each other often? = Two people, so *vous*, and today’s tool adds a second *vous*. = Oui, nous nous écrivons chaque soir. = Yes, we write to each other every evening. = Two *nous* in the answer. *écrivons* keeps the v of *écrire*. = oui, nous nous … · chaque soir
+Monsieur Gagnon, est-ce que vous lisez les commentaires ? = Mr. Gagnon, do you read the comments? = *vous* for one adult: polite. *lisez* comes from *lire*. = Oui, et les élèves se répondent très poliment. = Yes, and the students answer each other very politely. = *se répondent* is answer each other. *poliment* tells how. = oui, et les élèves se … · poliment
+@model
+Solid = Malik et moi, nous nous écrivons chaque soir. Avant, nous utilisions seulement le téléphone. Hier, Léa a créé un mot-clic pour le balado, et maintenant, les élèves se parlent dans les commentaires. Mais la voix connaît un secret : la date du nouveau gymnase. = Malik and I write to each other every evening. Before, we only used the phone. Yesterday, Léa created a hashtag for the podcast, and now the students talk to each other in the comments. But the voice knows a secret: the date of the new gym.
+@gap
+Léa et Malik ___ écrivent chaque soir. = s’ / se / me = *se* turns into *s’* before the vowel of *écrivent*. = *se* is the right word, but it must shrink before a vowel. = *me* goes with *je*. Here two people write to each other.
+Nous ___ aidons avec les devoirs. = nous / se / me = With *nous*, the second small word is *nous* too. = *se* goes with *ils*, *elles* or *on*. = *me* goes with *je*, not with *nous*.
+Avant, Léa ___ ses abonnés chaque soir. = comptait / a compté / compter = *avant* and *chaque soir* show a habit: the imperfect. = *a compté* is one event. Here it happened every evening. = *compter* is the whole verb. After *Léa* it needs a form.
+Hier soir, Léa ___ un mot-clic pour la voix. = a créé / créait / créer = *hier soir* points to one event: *a créé*. = *créait* is for habits or scenes. This happened once. = *créer* is the whole verb. *Léa* needs a form.
+@lie
+Sam et Léa se écrivent chaque soir. = Sam et Léa s’écrivent chaque soir. = Sam et Léa se parlent chaque soir. = *se* must turn into *s’* before a vowel. = This one is true French: *s’écrivent*. = This one is true French: *parlent* starts with a consonant, so *se* stays whole.
+Vous se voyez le samedi ? = Vous vous voyez le samedi ? = Nous nous voyons le samedi. = With *vous*, the small word is *vous* too, not *se*. = This one is true French: two *vous*. = This one is true French: two *nous*.
+Les réseaus sont très lents. = Les réseaux sont très lents. = Les liens sont très longs. = *réseau* ends in -eau, so its plural takes an x. = This one is true French: *réseaux* with an x. = This one is true French: *lien* simply takes an s.
+@read read = Polite on the internet
+Le balado mystérieux a déjà cent abonnés. = The mystery podcast already has a hundred followers.
+Sous chaque balado, les élèves écrivent des commentaires, et ils se répondent. = Under each podcast, the students write comments, and they answer each other.
+Hier soir, Léa a créé un mot-clic, et Malik a partagé le lien avec toute la classe. = Last night, Léa created a hashtag, and Malik shared the link with the whole class.
+Ce matin, j’ai lu les commentaires avec Gaston. = This morning, I read the comments with Gaston.
+Beaucoup de commentaires étaient gentils : « Merci pour vos conseils ! » ou « Votre voix est très belle ! » = Many comments were kind: “Thank you for your advice!” or “Your voice is very beautiful!”
+Mais un élève a écrit : « Ta voix est bizarre, et ton balado est ennuyeux ! » = But one student wrote: “Your voice is weird, and your podcast is boring!”
+Léa n’était pas contente, et elle nous a expliqué les règles de politesse sur internet. = Léa wasn’t happy, and she explained the rules of politeness on the internet to us.
+D’abord, on commence par une salutation, comme dans un courriel. = First, you start with a greeting, as in an email.
+Ensuite, quand on ne connaît pas la personne, on lui dit « vous ». = Next, when you don’t know the person, you say “vous” to them.
+Enfin, on n’écrit pas de commentaire méchant, parce qu’on parle à une vraie personne. = Finally, you don’t write a mean comment, because you are talking to a real person.
+Zoé a demandé si on dit « vous » à Gaston, et Léa a ri. = Zoé asked if you say “vous” to Gaston, and Léa laughed.
+Malik a ajouté une chose : au Québec, on dit souvent « courriel » et « mot-clic », parce que ce sont des mots français. = Malik added one thing: in Québec, people often say “courriel” and “mot-clic”, because they are French words.
+Sam a écrit un commentaire très poli à cet élève, et l’élève a répondu : « Pardon ! » = Sam wrote a very polite comment to that student, and the student answered: “Sorry!”
+À midi, la voix a écrit un commentaire aussi : « Merci, les inspecteurs, vous êtes très polis ! » = At noon, the voice wrote a comment too: “Thank you, inspectors, you are very polite!”
+Puis elle a ajouté une autre phrase : « Le nouveau gymnase ouvrira le premier mars. » = Then it added another sentence: “The new gym will open on March first.”
+Les élèves se regardent. = The students look at each other.
+Sam et Malik s’écrivent tout de suite : « Tu connais cette date ? » « Non, et toi ? » = Sam and Malik write to each other right away: “Do you know this date?” “No, and you?”
+Cette date est un secret : comment est-ce que la voix la connaît ? = This date is a secret: how does the voice know it?
+Gaston a écrit un commentaire aussi : vingt fois la même lettre. = Gaston wrote a comment too: the same letter twenty times.
+@rq Why was Léa not happy? = One student wrote a mean comment = Nobody wrote any comments = The voice did not answer = *un élève a écrit : « Ta voix est bizarre, et ton balado est ennuyeux ! »* = There are many comments: *beaucoup de commentaires*. Look at what one student wrote. = The voice writes at noon, later in the text. What made Léa unhappy first?
+@rq How do you write to a person you don’t know online? = You use vous = You use tu and a joke = You use only the first name = *quand on ne connaît pas la personne, on lui dit « vous »*. = *tu* is for friends. Read the sentence that starts with *ensuite*. = The text says nothing about first names. Read the sentence that starts with *ensuite*.
+@rq Why are the students surprised at the end? = The voice knows a secret date = The voice wrote a mean comment = The gym is already open = *Cette date est un secret : comment est-ce que la voix la connaît ?* = The voice is polite: *vous êtes très polis*. = *ouvrira* is the future: the gym is not open yet.
+@culture In Québec, the Office québécois de la langue française proposes French words for life online, for example mot-clic for a hashtag and clavarder for chatting with a keyboard.
+@source Office québécois de la langue française
+@cognate politesse = politeness = politics = a police rule
+@cognate phrase = a sentence = a short saying = a page
+@cognate secret = something hidden = a secretary = a second
+@sense se = each other = With two or more people, se can mean each other: ils se parlent, they talk to each other. Before a vowel it still turns into s’.
+@lex
+internet | noun, m | internet | Often with no article: sur internet, on the internet. Say an-tair-net. | internet | Je lis sur internet. = I read on the internet. ; Internet est lent ce soir. = The internet is slow this evening.
+méchant | adjective | mean, nasty | For a person or a comment that hurts. Feminine: méchante. Say may-shahn. | méchant:mean méchante:mean méchants:mean | Ce chat est méchant. = This cat is mean. ; Ce commentaire est méchant. = This comment is mean.
+date | noun, f | date | The day and the month: le premier mars is a date. Say daht. | date dates | Quelle est la date ? = What is the date? ; Je connais la date. = I know the date.
+@add
+écrire | écrivent:write écrivons:write écrivez:write
+répondre | répondent:answer
+voir | voyez:see
+aider | aidons:help
+lire | lisez:read
+utiliser | utilisaient:used utilisions:used
+poli | polis:polite
+lent | lents:slow
+compter | comptait:used_to_count comptes:count
+nouveau | nouveaux:new

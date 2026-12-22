@@ -1,0 +1,84 @@
+@title What happened to his arm?
+@intro Sam fell off his bike on Saturday, and now everybody signs his cast. Malik has a little wound on his arm, and he has a story about it. Learn three words, then the heavy part of the week: reflexive verbs in the past.
+@prompt Write about a morning when everything went wrong: when you woke up, when you got up, and one thing you did not do.
+@end Malik ne s’est pas blessé au soccer : hier, il n’y avait pas de match ! = Malik didn’t get hurt at soccer: yesterday, there was no game! = *ne s’est pas blessé* is today’s tool with a no. Malik has a wound, but not a soccer wound.
+@after Gaston signs Sam’s cast too. His signature is a wet footprint.
+@next small feathers on Malik’s sleeve. Is Gaston sick?
+@pins 165,172 340,150 233,372
+@tool Reflexive verbs in the past = In the passé composé, every reflexive verb takes *être*, never *avoir*. The small word stays before the helper: *je me suis levé*. The done form agrees with the subject, as in *elle est arrivée*: *elle s’est lavée*, *nous nous sommes dépêchés*. To say no, wrap *ne … pas* around the small word and the helper: *je ne me suis pas réveillé*.
+Ce matin, je me suis levé à six heures. = This morning, I got up at six o’clock. = *me*, then *suis*, then *levé*. A girl writes *levée*, with an e, and it sounds the same.
+Zoé s’est lavée avant l’école. = Zoé washed before school. = *se* shrinks to *s’* before *est*. *lavée* takes an e, because Zoé is a girl.
+Nous nous sommes dépêchés pour attraper l’autobus. = We hurried to catch the bus. = *nous* twice: once for who, once for the small word. Several people, so *dépêchés* takes an s.
+Je ne me suis pas réveillé à l’heure. = I didn’t wake up on time. = *ne* comes before *me*, and *pas* comes after *suis*. The done form comes last.
+Samedi, Sam s’est blessé à la jambe. = On Saturday, Sam hurt his leg. = *se blesser* is to get hurt. French says where with *à la jambe*, not his leg.
+@word blessure | une | f | wound, injury | soigner | to treat, to look after | Not a blessing | Blessure looks like bless, but it is a wound. The verb blesser means to hurt or to injure. Say bless-ewr. | a wound
+La blessure sur le bras de Malik est petite et rouge. = The wound on Malik’s arm is small and red. = *petite* agrees with *blessure*, which is feminine. *rouge* stays the same.
+Est-ce que tu t’es blessé au soccer, Malik ? = Did you get hurt at soccer, Malik? = Today’s tool in a question: *tu t’es blessé*. *te* shrinks to *t’* before *es*.
+L’infirmière *soigne* la blessure avec de l’eau et du savon. = The nurse treats the wound with water and soap. = *soigner* is what a nurse does for a wound. *du savon* is some soap.
+Hier, Léa *a soigné* la blessure de Max. = Yesterday, Léa treated Max’s wound. = *soigner* is a normal verb, so it takes *avoir*. Only the reflexive verbs take *être*.
+@clue Sur le bras de Malik, il y a une petite blessure rouge. = On Malik’s arm, there is a small red wound. = On Malik’s leg, there is a small red wound. = On Malik’s arm, there is a big red wound. = *sur le bras* is on the arm. The wound is small, like a little pinch. = *bras* is the arm. A leg would be *jambe*. = *petite* is small. Is it big?
+@word béquille | une | f | crutch | utiliser | to use | Two for one leg | When one leg is hurt, you walk with two béquilles under your arms. Say bay-kee-yuh. | a crutch
+Cette béquille est plus haute que Zoé ! = This crutch is taller than Zoé! = For things, French says high, *haute*, where English says tall. *haute* agrees with *béquille*.
+Sam ne peut pas marcher sans ses béquilles. = Sam can’t walk without his crutches. = *sans* is without. No article change after *sans*: *ses béquilles* stays.
+Sam *utilise* deux béquilles pour aller en classe. = Sam uses two crutches to go to class. = *pour aller* is to go, in order to go. *utiliser* is a regular -er verb.
+Samedi, Sam *a utilisé* les béquilles pour la première fois. = On Saturday, Sam used the crutches for the first time. = *pour la première fois* is for the first time. *première* agrees with *fois*.
+@clue Sam suit Malik avec ses béquilles, mais la porte de l’infirmerie est fermée. = Sam follows Malik on his crutches, but the door of the nurse’s office is closed. = Sam follows Malik on his crutches, and the door of the nurse’s office is open. = Sam follows Léa on his crutches, but the door of the nurse’s office is closed. = *est fermée* is closed. Behind that door, something is going on. = *mais* tells you the plan failed. Is the door *fermée* or open? = *suit Malik*: who does Sam follow?
+@word plâtre | un | m | cast (for a broken bone) | signer | to sign | Plaster on your leg | Plâtre is plaster: casts were made of it for a long time, and the word stayed. Friends often sign it. Say plah-truh. | a cast
+Lundi, le plâtre de Sam est plus blanc que la neige. = On Monday, Sam’s cast is whiter than snow. = *plus blanc que* is whiter than. *blanc* has no e, because *plâtre* is masculine.
+Est-ce que tu as un crayon pour le plâtre de Sam ? = Do you have a pencil for Sam’s cast? = French has no ’s: it says the cast of Sam, *le plâtre de Sam*.
+Tous les élèves *signent* le plâtre de Sam. = All the students sign Sam’s cast. = *tous les élèves* is all the students. The -ent of *signent* is silent.
+Malik *a signé* le plâtre avec le dessin d’une oie. = Malik signed the cast with a drawing of a goose. = *signé* is one finished event. *d’une* is of a, before a vowel sound.
+@clue Sur le plâtre, Malik a dessiné une oie avec de grands yeux. = On the cast, Malik drew a goose with big eyes. = On the cast, Malik drew a goose with small eyes. = On the cast, Malik drew a dog with big eyes. = Everybody thinks it is Gaston. Is it? = *grands* is big. Look at the word before *yeux*. = *oie* is a goose. Does Malik draw a dog?
+@talk
+À quelle heure est-ce que tu t’es levé ce matin ? = What time did you get up this morning? = Today’s tool: *tu t’es levé*. A girl would hear *levée*, with the same sound. = Je me suis levé à six heures, mais Zoé s’est levée à sept heures. = I got up at six o’clock, but Zoé got up at seven o’clock. = *levée* takes an e for Zoé. You hear no difference. = je me suis … · mais Zoé s’est …
+Madame, est-ce que vous avez soigné Malik ce matin ? = Madam, did you look after Malik this morning? = *vous* for the nurse, an adult. *soigner* takes *avoir*, like most verbs. = Oui, mais c’est un secret ! = Yes, but it’s a secret! = The nurse laughs and closes the door. A secret is *un secret*, like in English. = oui, mais c’est …
+@model
+Solid = Samedi, Sam est tombé de son vélo, et il s’est blessé à la jambe. Maintenant, il a un plâtre et deux béquilles. Malik a une petite blessure sur le bras. Il dit : « Je me suis blessé au soccer hier. » Mais hier, il n’y avait pas de match ! = On Saturday, Sam fell off his bike, and he hurt his leg. Now, he has a cast and two crutches. Malik has a small wound on his arm. He says: “I got hurt at soccer yesterday.” But yesterday, there was no game!
+@gap
+Ce matin, Zoé s’est ___ à sept heures. = levée / levé / lever = Zoé is a girl, so the done form takes an e: *levée*. = *levé* is for a boy. Who got up here? = *lever* is the whole verb. After *s’est*, you need the done form.
+Hier soir, nous ___ dépêchés pour le film. = nous sommes / avons / nous avons = Reflexive verbs take *être*, and the small word comes first: *nous nous sommes*. = *avons* is the wrong helper, and the small word *nous* is missing. = *nous avons* has the small word, but reflexive verbs never take *avoir*.
+Samedi, Sam ___ blessé à la jambe. = s’est / a / s’a = *se blesser* is reflexive: *s’* plus the helper *est*. = *a* is the wrong helper, and the small word is missing. = *s’a* has the small word, but reflexive verbs never take *avoir*.
+Hier, Malik ___ le plâtre de Sam. = a signé / signe / signer = *hier* is over, and *signer* takes *avoir*: *a signé*. = *signe* is now, but *hier* is yesterday. = *signer* is the whole verb. After *Malik* it needs a form.
+@lie
+Je me ai levé tôt. = Je me suis levé tôt. = Je suis arrivé tôt. = Reflexive verbs take *être*: *je me suis levé*. = This one is true French: *me suis levé*. = This one is true French: *arriver* takes *être* too.
+Léa s’est réveillé à sept heures. = Léa s’est réveillée à sept heures. = Sam s’est réveillé à sept heures. = Léa is a girl, so *réveillée* needs an e. = This one is true French: *réveillée* agrees with Léa. = This one is true French: Sam is a boy, so no e.
+Je me ne suis pas lavé. = Je ne me suis pas lavé. = Je ne suis pas sorti. = *ne* goes first, before the small word *me*. = This one is true French: *ne me suis pas*. = This one is true French: *ne*, helper, *pas*.
+@read read = A cast, two crutches and a story
+Samedi matin, Sam s’est levé tôt, et il est parti à vélo au parc. = On Saturday morning, Sam got up early, and he left on his bike for the park.
+Il allait trop vite, et il est tombé près du lac. = He was going too fast, and he fell near the lake.
+Il s’est blessé à la jambe, et son cousin a appelé ses parents. = He hurt his leg, and his cousin called his parents.
+À l’hôpital, on lui a mis un plâtre blanc, et il a reçu deux béquilles. = At the hospital, they put a white cast on him, and he got two crutches.
+Dimanche, il est resté au lit toute la journée. = On Sunday, he stayed in bed all day.
+Lundi, Sam est arrivé à l’école avec ses béquilles, et tous les élèves ont signé son plâtre. = On Monday, Sam arrived at school on his crutches, and all the students signed his cast.
+Malik a dessiné une oie avec de grands yeux. = Malik drew a goose with big eyes.
+« C’est Gaston ? » a demandé Zoé, mais Malik n’a pas répondu. = “Is that Gaston?” asked Zoé, but Malik didn’t answer.
+Avec ses béquilles, Sam marche lentement dans le couloir. = On his crutches, Sam walks slowly in the hallway.
+À dix heures, Sam est allé à l’infirmerie, parce que sa jambe lui faisait mal. = At ten o’clock, Sam went to the nurse’s office, because his leg was hurting.
+Malik était déjà là, avec une petite blessure rouge sur le bras. = Malik was already there, with a small red wound on his arm.
+« Je me suis blessé au soccer hier », a dit Malik. = “I got hurt at soccer yesterday,” said Malik.
+Mais Sam connaît bien l’horaire de l’équipe : hier, il n’y avait pas de match, à cause de la pluie. = But Sam knows the team’s schedule well: yesterday, there was no game, because of the rain.
+L’infirmière a soigné la blessure, et elle a ri. = The nurse treated the wound, and she laughed.
+Puis elle a fermé la porte de la petite salle, et Sam a entendu un bruit très bizarre. = Then she closed the door of the little room, and Sam heard a very strange noise.
+Qui est dans cette salle avec l’infirmière ? = Who is in that room with the nurse?
+@rq How did Sam get hurt? = He fell off his bike near the lake = He fell on the stairs at school = He got hurt at a soccer game = *il est parti à vélo … il est tombé près du lac*. = The school stairs are not in this text. Where was Sam on Saturday? = Malik is the one who talks about soccer. Read the first two sentences.
+@rq What does Malik say about his arm? = He got hurt at soccer yesterday = He fell off his bike = Gaston hurt him = *« Je me suis blessé au soccer hier », a dit Malik*. = Sam is the one on the bike. Read Malik’s own words. = Malik says nothing about Gaston. Find the sentence with *a dit Malik*.
+@rq Why doesn’t Sam believe Malik? = There was no game yesterday = Malik has no wound = The nurse told him the truth = *hier, il n’y avait pas de match, à cause de la pluie*. = The text says Malik has *une petite blessure rouge*. = The nurse only laughs and closes the door. Read the sentence with *l’horaire*.
+@culture In Canada, each province and territory runs its own public health insurance plan. These plans pay for medically necessary hospital and doctor services for eligible residents.
+@source Health Canada, Canada’s health care system
+@cognate hôpital = a hospital = a hotel = a hostel
+@cognate blessure = a wound = a blessing = a pleasure
+@cognate cousin = a cousin = a cushion = a cook
+@lex
+blesser | verb | to hurt, to injure | Se blesser is to get hurt. In the past it takes être: je me suis blessé. Say bleh-say. | blesse:hurt,_hurts blessé:hurt,_injured blesser:to_hurt | Il s’est blessé au bras. = He hurt his arm. ; Tu vas te blesser ! = You are going to get hurt!
+se dépêcher | verb | to hurry | A reflexive verb: je me dépêche, I hurry. In the past it takes être. Say suh day-peh-shay. | dépêche:hurry,_hurries dépêchés:hurried dépêcher:to_hurry | Je me dépêche. = I am hurrying. ; Nous nous sommes dépêchés. = We hurried.
+jambe | noun, f | leg | The part of the body you walk on. Say zhahmb, through your nose. | jambe jambes | Sam a mal à la jambe. = Sam’s leg hurts. ; J’ai de longues jambes. = I have long legs.
+hôpital | noun, m | hospital | The hat on the o hides an old s, as in hospital. Say oh-pee-tahl. | hôpital hôpitaux | L’hôpital est grand. = The hospital is big. ; Il est à l’hôpital. = He is in the hospital.
+salle | noun, f | room, hall | A room for a special use, often at school or in a public building. Say sahl. | salle salles | La salle est petite. = The room is small. ; C’est une grande salle. = It’s a big room.
+à cause de | phrase | because of | Before a noun. Before a whole sentence, use parce que. Say ah kohz duh. | à_cause_de à_cause_du | à cause de la pluie = because of the rain ; à cause du bruit = because of the noise
+@add
+lever | levée:got_up
+laver | lavée:washed
+réveiller | réveillée:woken_up
+utiliser | utilisé:used
+signer | signent:sign
+grand | grands:big

@@ -71,6 +71,17 @@ def conj(v):
     d = json.load(open(f'D:/0.study/tcf-french/site/forms/{unicodedata.normalize("NFD", v)[0]}.json', encoding='utf-8')).get(v)
     if not d: assert v.endswith('er'), v; return regular(v)
     return {k: [f'{p} {a} {v}' for p, a in zip(PR, AL)] if k == 'fp' else [x[0] for x in d['T'][k]] for k in O}
+RP = ['me', 'te', 'se', 'nous', 'vous', 'se']
+ASPH = ('hât', 'heurt', 'hiss', 'hasard', 'hai', 'haï', 'hauss')   # aspirated h: no elision (je me hâte)
+def irregular_er(v):
+    """an -er verb whose stem changes (ennuyer, allonger, lancer, lever) and that the TCF tables lack: regular() would print wrong forms"""
+    return bool(re.search(r'(?:[ygc]|[eé][^aeiouyéèêâîôû]{1,2})er$', v)) and v not in json.load(open(f'D:/0.study/tcf-french/site/forms/{unicodedata.normalize("NFD", v)[0]}.json', encoding='utf-8'))
+def refl_rows(t):
+    """the present of a reflexive verb from the plain present: je me lève, tu te lèves ... ; me/te/se become m’/t’/s’ before a vowel or a silent h (je m’habille)"""
+    out = []
+    for s, rp, x in zip(PR, RP, t):
+        f = re.split(r'[ ’]', x)[-1]; out.append(f"{s} {rp[0] + '’' if rp in ('me', 'te', 'se') and f[0] in 'aeiouyhéèêâîôûœ' and not f.startswith(ASPH) else rp + ' '}{f}")
+    return out
 def verb_sounds(v):
     """simple future, imperfect and feminine/plural participles the pronunciation dictionary lacks, from the forms it has"""
     try: t = conj(v)
@@ -146,25 +157,34 @@ GRADES = [dict(g=9, first=1, last=65, final=65, story='Where is Gaston?', weeks=
     ('Week 6: food and meals', 'Who is the secret chef? Say how much, order politely, and use en.', 'Who is the secret chef?'),
     ('Week 7: people and gifts', 'Who sends the gifts? It, them, me and you, then the midterm.', 'Who sends the gifts?'),
     ('Week 8: friends and messages', 'Who writes at midnight? To him, to her, to them.', 'Who writes at midnight?'),
+    ('Week 9: daily routine', 'Who takes the bathroom every morning? Say what you do to yourself.', 'Who takes the bathroom every morning?'),
+    ('Week 10: health', 'Why does Malik go to the nurse? Say where it hurts and give advice.', 'Why does Malik go to the nurse?'),
+    ('Week 11: technology', 'Who is the mystery voice? Verbs with à and de, each other, nobody.', 'Who is the mystery voice?'),
+    ('Week 12: dreams and plans', 'Whose dream is in the time capsule? Say what you will do and what you would like.', 'Whose dream is in the time capsule?'),
     ])]
 
 # ---- Grade 10 helpers -------------------------------------------------------------------------------------------------------
 NAMES |= {'malik', 'tremblay', 'gagnon', 'noah', 'québec', 'vancouver', 'alex', 'm'}  # m: M. Gagnon
+NAMES |= {'abracadabra', 'érables'}   # weeks 9 to 12: the magic word and Léa’s street (lower case: the checks compare lower case)
+P.setdefault('abracadabra', ['a.bʁa.ka.da.bʁa', '']); P.setdefault('érables', ['e.ʁabl', ''])
+for a, b in dict(capsule='kap.syl', capsules='kap.syl', temporelle='tɑ̃.pɔ.ʁɛl', temporelles='tɑ̃.pɔ.ʁɛl', dentifrice='dɑ̃.ti.fʁis', pyjama='pi.ʒa.ma', paillette='pa.jɛt', paillettes='pa.jɛt', rasoir='ʁa.zwaʁ', raser='ʁa.ze',
+                 habiller='a.bi.je', doré='dɔ.ʁe', amusons='a.my.zɔ̃', béquille='be.kij', béquilles='be.kij', plâtre='plɑtʁ', laitue='lɛ.ty', oison='wa.zɔ̃', oisons='wa.zɔ̃',
+                 chargeait='ʃaʁ.ʒɛ', chargez='ʃaʁ.ʒe').items(): P.setdefault(a, [b, ''])
 for a, b in dict(malik='ma.lik', noah='nɔ.a', vancouver='vɑ̃.ku.vɛʁ', alex='a.lɛks', tremblay='tʁɑ̃.blɛ', gagnon='ɡa.ɲɔ̃', québec='ke.bɛk').items(): P.setdefault(a, [b, ''])
 class BErr(Exception): pass
 LN = 0
 def gr(n): return next((x for x in GRADES if x['first'] <= n <= x['last']), None)
 fold = lambda t: re.sub(r'[\u0300-\u036f]', '', unicodedata.normalize('NFD', t.lower().replace('œ', 'oe')))  # same as app.js fold()
 wc = lambda t: len([x for x in t.split() if re.search(r'\w', x)])
-# word range of a @read text: weeks 1 to 3, week 4, weeks 5 to 7, week 8 (design 3 and 11.3)
-READ_RANGE = lambda mode, week: (75, 85) if mode == 'both' else (((62, 72) if week < 4 else (90, 100) if week == 4 else (95, 110) if week < 8 else (125, 140)) if mode == 'listen'
-                                                              else ((90, 120) if week < 4 else (130, 150) if week == 4 else (140, 175) if week < 8 else (185, 225)))
+# word range of a @read text: weeks 1 to 3, week 4, weeks 5 to 7, weeks 8 to 10, weeks 11 to 13 (design 3, 11.3 and 12.3)
+READ_RANGE = lambda mode, week: (75, 85) if mode == 'both' else (((62, 72) if week < 4 else (90, 100) if week == 4 else (95, 110) if week < 8 else (125, 140) if week < 11 else (185, 205)) if mode == 'listen'
+                                                              else ((90, 120) if week < 4 else (130, 150) if week == 4 else (140, 175) if week < 8 else (185, 225) if week < 11 else (240, 260)))
 TABLEN = 'Come back to this card when you need it.'   # from Day 86 on, the look-only card says this
 TN = dict(pres='présent', pc='passé composé', imp='imparfait', fut='futur simple')
 KINDS = dict(lesson=(10, 3), test=(20, 16), final=(30, 24), diag=(30, None), part1=(20, None), part2=(20, None))
 TESTS = ('test', 'final', 'part1', 'part2')   # days that read the week's lesson days
-# tenses of the two verb lines: weeks 1-2 present + passé composé, 3-5 imperfect + pc, 6 present + pc, 7-8 pc + simple future
-core10 = lambda n: [['pres', 'pc'], ['pres', 'pc'], ['imp', 'pc'], ['imp', 'pc'], ['imp', 'pc'], ['pres', 'pc'], ['pc', 'fut'], ['pc', 'fut']][min((n - 66) // 5, 7)]
+# tenses of the two verb lines: weeks 1-2 present + passé composé, 3-5 imperfect + pc, 6 present + pc, 7-8 pc + simple future, 9-10 present + pc, 11 imperfect + pc, 12 present + simple future
+core10 = lambda n: [['pres', 'pc'], ['pres', 'pc'], ['imp', 'pc'], ['imp', 'pc'], ['imp', 'pc'], ['pres', 'pc'], ['pc', 'fut'], ['pc', 'fut'], ['pres', 'pc'], ['pres', 'pc'], ['imp', 'pc'], ['pres', 'fut']][min((n - 66) // 5, 11)]
 def spread(nw, core):
     """LINES (10) and SAY (8) for a Grade 10 day from its word count: spread over all words and both sentence kinds, no fixed indexes"""
     if not nw: return [], []
@@ -323,7 +343,7 @@ def build(n):
                 if w is None: raise BErr('@clue before any @word')
                 c = rest.split(' = '); need(c, 7, '@clue'); a, r, x1, x2, tip, n1, n2 = c; w['clue'] = [a, say(a), r, x1, x2]; D['TIPM'][a] = tip; D['CLW'].append([n1, n2])
             elif tag == 'tool': c = rest.split(' = '); need(c, 2, '@tool'); D['TOOL'] = dict(t=c[0], x=c[1], ex=[]); sec = 'tool'
-            elif g == 9 and tag in ('read', 'rq', 'speak', 'around', 'sound', 'culture', 'source', 'cognate', 'aim', 'check', 'rubric', 'pair', 'table'): raise BErr(f'@{tag} is a Grade 10 tag')
+            elif g == 9 and tag in ('read', 'rq', 'speak', 'around', 'sound', 'culture', 'source', 'cognate', 'aim', 'check', 'rubric', 'pair', 'table', 'tablenote'): raise BErr(f'@{tag} is a Grade 10 tag')
             elif tag == 'read':
                 c = rest.split(' = ', 1)
                 if len(c) != 2 or c[0] not in ('listen', 'read', 'both'): raise BErr('@read: expected "@read listen|read|both = Title"')
@@ -371,14 +391,21 @@ def build(n):
                 D['PAIR'] = dict(role=c[0], q=[[x, say(x)] for x in q])
             elif tag == 'table':
                 D['TABLE'] = []
-                for v in rest.split():
-                    try: t = conj(v)['pres']
+                for v in re.findall(r'(?:se |s’)?\S+', rest):   # a reflexive verb is written with its pronoun: se lever, s’habiller
+                    refl = v.startswith(('se ', 's’')); base = v[3:] if v.startswith('se ') else v[2:] if refl else v
+                    try: t = conj(base)['pres']
                     except (AssertionError, KeyError, OSError): raise BErr(f'@table: no conjugation table for {v!r}')
-                    fs = [v] + [re.split(r'[ ’]', x)[-1] for x in t]; fdays = [FD1[f] for f in fs if f in FD1]
+                    if refl and irregular_er(base): raise BErr(f'@table: no conjugation table for {v!r}')
+                    fs = [v, base] + [re.split(r'[ ’]', x)[-1] for x in t]
+                    fdays = [FD1[f] for f in fs if f in FD1] + ([e['d'] for e in LEX if e['h'] in (v, base)] if refl else [])   # a reflexive verb may be explained by an @lex line of the same day, before the @table
                     if not fdays: raise BErr(f'@table: {v!r} is not in the dictionary yet')
+                    if refl: t = refl_rows(t)
                     D['TABLE'].append([v, min(fdays), t])
+            elif tag == 'tablenote':
+                if not rest.strip(): raise BErr('@tablenote: expected the sentence for the look-only card')
+                D['TABLEN'] = rest.strip()
             else: sec = tag
-            if tag in ('rq', 'speak', 'around', 'aim', 'check', 'rubric', 'culture', 'source', 'cognate', 'pair', 'table', 'diag', 'test', 'final', 'part1', 'part2', 'compare', 'real', 'sense'): sec = None
+            if tag in ('rq', 'speak', 'around', 'aim', 'check', 'rubric', 'culture', 'source', 'cognate', 'pair', 'table', 'tablenote', 'diag', 'test', 'final', 'part1', 'part2', 'compare', 'real', 'sense'): sec = None
             continue
         c = s.split(' = ')
         if sec == 'word':
@@ -502,7 +529,7 @@ def build(n):
                     D['XGAP'] = [[gp, x] for x in old for gp in days[x]['GAP']]; D['XLIE'] = [[l, x] for x in old for l in days[x]['LIE']]
                     D['GAPD'] = [x for x in D['days'] for _ in days[x]['GAP']]; D['LIED'] = [x for x in D['days'] for _ in days[x]['LIE']]; D['WD'] = [x for x in D['days'] for _ in days[x]['W']]
         if kind == 'final': D['final'] = 1; D['XGAP'] = [gp for x in DAYS if G['first'] < x <= G['last'] - 5 and gr(x) == G and days[x]['kind'] == 'lesson' for gp in days[x]['GAP']]
-    if D.get('TABLE') and n > 85: D['TABLEN'] = TABLEN
+    if D.get('TABLE') and n > 85: D.setdefault('TABLEN', TABLEN)
     if n == 2:  # day 1 notes by sentence, for later reuse
         T1 = d1['TIP']; TIP1 = {}
         for i, x in enumerate(d1['W']):

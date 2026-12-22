@@ -1,0 +1,13 @@
+@test
+@title Test: the mystery voice
+@intro Twenty rounds on everything from Days 51 to 54. Get 16 right, and you will be at school at seven o’clock when the office door opens. Then speak for ninety seconds and rewrite your text.
+@prompt Rewrite your text about technology, longer. Say how things were before, what you and your friends do now (avec lui, chez eux …), one thing that nobody does any more, and one thing for and one thing against technology.
+@end C’est la directrice : avec son balado, les élèves écoutent du français chaque matin ! = It’s the principal: with her podcast, the students hear some French every morning! = *son balado* is her podcast: *son* goes with masculine *balado*, even for a woman. *du français* is some French.
+@after The principal invites you to be the guest on Monday’s episode. Gaston comes too, and says one word into the microphone: honk.
+@next a time capsule from twenty-five years ago comes out of the ground at school. Whose dream is inside?
+@speak Est-ce que la technologie t’aide à apprendre le français ? = Oui, la technologie m’aide beaucoup. Quand j’étais petit, j’écoutais seulement des chansons en anglais. Maintenant, j’écoute un balado en français chaque matin avec mes écouteurs. J’ai commencé à comprendre les phrases, et j’essaie de répéter les nouveaux mots. Le soir, mon ami Malik et moi, nous nous écrivons en français. Avec lui, je n’ai jamais peur de faire des erreurs. Le samedi, j’essaie aussi de regarder un film en français avec ma famille. Hier, j’ai téléchargé une application pour apprendre des mots. Par contre, je ne regarde plus de vidéos le soir, parce que je dors mal après. Pour moi, un téléphone est utile, mais rien ne remplace un bon professeur. = Yes, technology helps me a lot. When I was little, I only listened to songs in English. Now, I listen to a podcast in French every morning with my earbuds. I started to understand the sentences, and I try to repeat the new words. In the evening, my friend Malik and I write to each other in French. With him, I am never afraid of making mistakes. On Saturdays, I also try to watch a film in French with my family. Yesterday, I downloaded an app to learn words. On the other hand, I don’t watch videos in the evening any more, because I sleep badly afterwards. For me, a phone is useful, but nothing replaces a good teacher. = 90
+@rubric I used a verb with à or de before a second verb / I used ne … personne, ne … jamais, ne … rien or ne … plus / I used a strong form after avec, pour or chez
+@aim 120
+@lex
+@add
+écouter | écoutent:listen,_hear

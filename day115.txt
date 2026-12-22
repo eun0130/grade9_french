@@ -1,0 +1,16 @@
+@test
+@title Test: Malik’s secret
+@intro Twenty rounds on everything from Days 46 to 49. Get 16 right and you will open the door of the nurse’s office. Then speak for sixty seconds, rewrite your clinic scene and talk with a partner.
+@prompt Rewrite your clinic scene, longer. The patient describes three symptoms and says what happened this morning (je me suis levé …, je ne me suis pas …). The doctor asks two questions with vous and gives two pieces of advice: one with il faut, one with il ne faut pas.
+@end Malik et l’infirmière soignent un oison : il a une aile blessée ! = Malik and the nurse are looking after a gosling: it has a hurt wing! = An *oison* is a baby goose. *blessée* agrees with *aile*, which is feminine.
+@after A vet from the wildlife centre has checked the little goose, and Malik says sorry: his stomach never hurt. When the wing is better, Gaston will have a new friend.
+@next every morning, a mystery voice opens the class podcast. Who is it?
+@speak Raconte une fois où tu étais malade. = L’hiver dernier, j’ai attrapé un gros rhume. Un matin, je me suis réveillé avec de la fièvre, et j’avais mal à la gorge. Je ne me suis pas levé, et je suis resté au lit. Ma mère a pris rendez-vous à la clinique. Le médecin m’a examiné, et il a dit : « Il faut dormir et boire beaucoup d’eau. » J’ai dormi trois jours, et ma sœur m’a prêté ses mouchoirs. Maintenant, je vais bien. La prochaine fois, je vais mettre ma tuque ! = Last winter, I caught a bad cold. One morning, I woke up with a fever, and my throat hurt. I didn’t get up, and I stayed in bed. My mother made an appointment at the clinic. The doctor examined me, and he said: “You need to sleep and drink a lot of water.” I slept for three days, and my sister lent me her tissues. Now, I am fine. Next time, I am going to wear my tuque! = 60
+@rubric I said where it hurt with avoir mal à, au or aux / I used a reflexive verb in the past (je me suis …) / I gave advice with il faut, il ne faut pas or tu dois
+@aim 90
+@pair You are the school nurse, and your partner is a student who comes to your office every day. Ask your questions, then change roles. = Bonjour, qu’est-ce qui ne va pas ? / Où est-ce que tu as mal ? / Est-ce que tu as de la fièvre ? / À quelle heure est-ce que tu t’es levé ce matin ? / Pourquoi est-ce que tu viens ici chaque jour ? / Quel conseil est-ce que tu me donnes pour un rhume ?
+@lex
+oison | noun, m | gosling, baby goose | A young goose. Say wah-zohn, through your nose. | oison oisons | L’oison est petit. = The gosling is small. ; Il y a trois oisons sur le lac. = There are three goslings on the lake.
+@add
+soigner | soignent:look_after
+blesser | blessée:hurt,_injured

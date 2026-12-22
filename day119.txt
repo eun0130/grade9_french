@@ -1,0 +1,73 @@
+@title Robots and us
+@intro Zoé is sure the voice is a robot. Sam thinks a computer program speaks on the podcast. Learn five words for machines, use moi, lui, elle and eux after a little word, then write your opinion about technology.
+@prompt Write about technology at school: one thing that was different before, what you and your friends do with it now (with him, at their place …), one thing for it and one thing against it.
+@end À la fin de l’enregistrement, on entend la porte d’un bureau : elle fait un bruit bizarre ! = At the end of the recording, you hear the door of an office: it makes a strange noise! = *elle* is the door here, because *porte* is feminine. *on entend* is you hear.
+@after Gaston tests every door in the school to find the creak. Now they all creak.
+@next who opens that creaky door at seven in the morning? Be there to find out.
+@pins 200,144 80,232 330,180 200,412 200,58
+@tool Me, you, him, them after a little word = After a little word like *avec*, *pour*, *chez* or *sans*, and after *c’est*, French uses strong forms: *moi*, *toi*, *lui*, *elle*, *nous*, *vous*, *eux*, *elles*. *eux* is them for boys or a mixed group, *elles* for girls only. In everyday French, *on* often means we: *on parle* means *nous parlons*.
+C’est toi, la voix du balado ? Non, ce n’est pas moi ! = Is it you, the podcast voice? No, it isn’t me! = After *c’est*, French says *toi* and *moi*, never *tu* or *je*.
+Malik est gentil : je répare l’imprimante avec lui. = Malik is kind: I’m repairing the printer with him. = After *avec*, him is *lui*.
+Léa et Zoé ? Je mange chez elles ce soir. = Léa and Zoé? I’m eating at their place this evening. = Two girls: *elles*. *chez* plus a person means at that person’s home.
+Malik et Noah ? Gaston dort chez eux. = Malik and Noah? Gaston sleeps at their place. = *eux* is for boys or a mixed group. It sounds like the end of *deux*.
+Ce soir, on regarde un film chez nous. = This evening, we’re watching a film at our place. = *on* means we here, and it takes the il form: *regarde*. *chez nous* is at our place.
+@word robot | un | m | robot | programmer | to program | A silent t | Same word as English, but the t is silent. Say roh-boh. | a robot
+Ce robot est plus petit que Gaston, mais il est plus lourd. = This robot is smaller than Gaston, but it is heavier. = *il* means it for a masculine thing. *plus lourd* is heavier.
+Est-ce que ce robot parle français comme toi ? = Does this robot speak French like you? = After *comme*, French uses the strong form *toi*.
+Avant, Malik *programmait* son robot chaque samedi. = Before, Malik used to program his robot every Saturday. = *programmait* has two m, like *programmer*. *chaque samedi* shows the habit.
+Hier, Sam *a programmé* le robot pour dire « Bonjour, les inspecteurs ! » = Yesterday, Sam programmed the robot to say “Hello, inspectors!” = *pour dire* is in order to say. Sam wants to test Zoé’s idea.
+@clue Le robot de Sam parle, mais il dit « tu » à tout le monde. = Sam’s robot talks, but it says “tu” to everybody. = Sam’s robot talks, and it says “vous” to everybody. = Malik’s robot talks, but it says “tu” to everybody. = The mystery voice always says *vous*. This robot is not the voice. = Which little word does the robot use? = *de Sam* tells you whose robot it is.
+@word tablette | une | f | tablet | prêter | to lend | Tablets and chocolate | Une tablette is a tablet computer, and also a bar of chocolate: une tablette de chocolat. Say tah-blet. | a tablet
+Ma tablette est plus légère que ton ordinateur. = My tablet is lighter than your computer. = *légère* is the feminine of *léger*: the second e gets an accent.
+Est-ce que cette tablette est à toi ? = Is this tablet yours? = *être à* plus a strong form tells who owns it: *à toi*, yours.
+Avant, ma sœur me *prêtait* sa tablette le dimanche. = Before, my sister used to lend me her tablet on Sundays. = *me* stands before the verb. *le dimanche* is every Sunday, a habit.
+Ce matin, Léa *a prêté* sa tablette à Malik. = This morning, Léa lent her tablet to Malik. = You lend something *à* someone. *prêté* ends in ay.
+@clue Sur la tablette de Léa, l’enregistrement finit par un bruit de porte. = On Léa’s tablet, the recording ends with the noise of a door. = On Léa’s tablet, the recording begins with the noise of a door. = On Léa’s tablet, the recording ends with the noise of a window. = *finit* is ends. The last sound is a door. = *finit* comes from *finir*, to end. Is it the start? = *porte* is a door. Is it a window?
+@word imprimante | une | f | printer | réparer | to repair | From imprimer | Imprimer is to print, like an imprint in English. Une imprimante is the machine that prints. Say an-pree-mahnt. | a printer
+L’imprimante de l’école est plus vieille que moi ! = The school printer is older than me! = After *que*, French uses the strong form *moi*. *vieille* is the feminine of *vieux*.
+Est-ce que M. Gagnon répare l’imprimante avec toi ? = Is Mr. Gagnon repairing the printer with you? = After *avec*, you is *toi*.
+Avant, M. Gagnon *réparait* toutes les imprimantes de l’école. = Before, Mr. Gagnon used to repair all the school printers. = *toutes* is feminine plural, for *imprimantes*. *réparait* tells an old routine.
+Hier, Malik *a réparé* l’imprimante avec un petit outil. = Yesterday, Malik repaired the printer with a small tool. = One event: *a réparé*. *avec un petit outil* tells how.
+@clue Avant le bruit de porte, on entend une imprimante. = Before the door noise, you hear a printer. = After the door noise, you hear a printer. = Before the door noise, you hear a robot. = A printer, then a door: the voice is in an office. = *avant* is before. Is it before or after? = *imprimante* is a printer. Is it a robot?
+@word câble | un | m | cable, cord | chercher | to look for | A hat on the a | Same word as English cable, with a little hat on the a. A charging cord is un câble too. Say kahbl. | a cable
+Ce câble est plus long que la table. = This cable is longer than the table. = *long* has no e, because *câble* is masculine.
+Je ne peux pas charger ma tablette sans câble. = I can’t charge my tablet without a cable. = After *sans*, French often drops *un*: *sans câble*.
+Avant, je *cherchais* toujours mon câble sous le lit. = Before, I was always looking for my cable under the bed. = *toujours* with the imperfect paints a habit: always looking.
+Ce matin, Gaston *a cherché* le câble de la tablette partout. = This morning, Gaston looked for the tablet cable everywhere. = *chercher* already means to look for: no extra word for for.
+@clue Sam cherche un câble au sous-sol : là, la porte de M. Gagnon ne fait pas de bruit. = Sam looks for a cable in the basement: there, Mr. Gagnon’s door makes no noise. = Sam looks for a cable in the basement: there, Mr. Gagnon’s door makes a lot of noise. = Sam looks for a cable in the attic: there, Mr. Gagnon’s door makes no noise. = The concierge’s door is quiet. The strange noise comes from another office. = Look for *ne … pas* around *fait*. = *sous-sol* is the basement. Is it the attic?
+@word logiciel | un | m | software, program | installer | to install | The logic inside | Logiciel comes from logique, logic: it is the logic inside the machine. French counts it: un logiciel, des logiciels. Say lo-zhee-syel. | a program
+Ce logiciel est plus facile que mon vieux jeu. = This program is easier than my old game. = *plus facile que* is easier than. *vieux* comes before *jeu*.
+Est-ce que tu as installé le logiciel chez toi ? = Did you install the program at your place? = *chez toi* is at your home. Today’s tool after *chez*.
+Avant, Sam *installait* un nouveau logiciel chaque semaine. = Before, Sam used to install a new program every week. = *chaque semaine* shows the habit, so the imperfect: *installait*.
+Hier, Léa *a installé* un logiciel pour reconnaître les voix. = Yesterday, Léa installed a program to recognize voices. = *voix* keeps the same form in the plural: *les voix*.
+@clue Le logiciel de Léa dit : ce n’est pas un robot, c’est une vraie voix. = Léa’s program says: it isn’t a robot, it’s a real voice. = Léa’s program says: it’s a robot, not a real voice. = Sam’s program says: it isn’t a robot, it’s a real voice. = A real person speaks on the podcast. Zoé’s robot idea is out. = Look for *ne … pas* around *est*. = *de Léa* tells you whose program it is.
+@talk
+Madame, est-ce que ce robot est à vous ? = Madam, is this robot yours? = Polite *vous* for an adult. *à vous* is yours. = Non, il n’est pas à moi : il est à Malik. = No, it isn’t mine: it’s Malik’s. = *à moi* is mine. With a name, just say *à Malik*. = non, il n’est pas à … · à Malik
+Tu fais tes devoirs avec Malik et Noah ? = Do you do your homework with Malik and Noah? = A yes-no question can be just your voice going up. = Oui, je travaille chez eux le samedi. = Yes, I work at their place on Saturdays. = Two boys: *chez eux*. = oui, je travaille chez … · le samedi
+@model
+Solid = Les robots et nous. Avant, on cherchait les réponses dans les livres. Maintenant, on utilise une tablette, et c’est plus rapide. Mon ami Malik programme un robot, et je travaille avec lui le samedi. C’est génial ! Par contre, l’imprimante de l’école est toujours cassée, et personne ne veut la réparer. Ma sœur passe trop de temps sur les réseaux. Pour moi, la technologie est utile, mais un robot ne remplace pas un ami. = Robots and us. Before, we looked for answers in books. Now, we use a tablet, and it is faster. My friend Malik programs a robot, and I work with him on Saturdays. It’s great! On the other hand, the school printer is always broken, and nobody wants to repair it. My sister spends too much time on social networks. For me, technology is useful, but a robot doesn’t replace a friend.
+@gap
+Malik et Noah ? Je mange chez ___ ce soir. = eux / ils / leur = Boys after *chez*: the strong form *eux*. = *ils* is a subject. It cannot follow *chez*. = *leur* is to them, and it stands before a verb.
+Léa est mon amie : je travaille avec ___. = elle / la / lui = A girl after *avec*: *elle*. = *la* stands before a verb, never after *avec*. = After *avec*, *lui* means him. Léa is a girl.
+C’est ___, la voix du balado ? = toi / tu / te = After *c’est*, you is *toi*. = *tu* is a subject, before a verb. = *te* stands before a verb, as in *je te vois*.
+Hier, Malik ___ l’imprimante de l’école. = a réparé / réparait / réparer = *hier* points to one event: *a réparé*. = *réparait* is a habit or a scene. It happened once. = *réparer* is the whole verb. *Malik* needs a form.
+@lie
+Je travaille avec il. = Je travaille avec lui. = Je travaille avec elle. = After *avec*, him is *lui*, never *il*. = This one is true French: *avec lui*. = This one is true French: *avec elle*, with her.
+Ce robot est pour tu. = Ce robot est pour toi. = Ce robot est pour moi. = After *pour*, you is *toi*. = This one is true French: *pour toi*. = This one is true French: *pour moi*.
+Le tablette est sur la table. = La tablette est sur la table. = Le câble est sur la table. = *tablette* is feminine: *la tablette*. = This one is true French: *la tablette*. = This one is true French: *câble* is masculine.
+@aim 72
+@check I used a strong form after a little word = \b(avec|pour|chez|sans|que|est) (moi|toi|lui|elle|nous|vous|eux|elles)\b = Je travaille avec mon ami Malik.
+@check I said how things were before, with the imperfect = \b(?!mais\b|jamais\b|francais\b|anglais\b|parfait\b|mauvais\b|plait\b)\w{2,}(ais|ait|aient)\b = Maintenant, j’utilise une tablette, mais je fais mes devoirs.
+@check I gave both sides with mais or par contre = \b(mais|par contre)\b = J’adore les robots et les tablettes.
+@rubric I gave one idea for technology and one against it / I used moi, toi, lui, elle or eux after avec, pour or chez / I used avant with the imperfect once
+@sense elle = her = After avec, pour, chez or c’est, elle means her: avec elle, with her. Elles is them, for girls only.
+@lex
+eux | pronoun | them | The strong form of ils, after avec, pour or chez: chez eux, at their place. For girls only, say elles. Say uh, like the end of deux. | eux | Je joue avec eux. = I play with them. ; Ce gâteau est pour eux. = This cake is for them.
+programmer | verb | to program | To tell a computer or a robot what to do. Say pro-grah-may. | programme:program,_programs programmait:used_to_program programmé:programmed programmer:to_program | Je programme un jeu. = I program a game. ; Il a programmé le robot. = He programmed the robot.
+prêter | verb | to lend | You lend something à someone. To borrow is emprunter. Say preh-tay. | prêtait:used_to_lend prêté:lent prêter:to_lend | Je prête mon livre à Léa. = I lend my book to Léa. ; Il a prêté son vélo. = He lent his bike.
+technologie | noun, f | technology | Computers, phones, robots and all the tools of today. Say tek-no-lo-zhee. | technologie technologies | La technologie est utile. = Technology is useful. ; J’aime la technologie. = I like technology.
+remplacer | verb | to replace | To put one thing in the place of another. Say rahn-plah-say. | remplace:replaces remplacer:to_replace | Je remplace la batterie. = I replace the battery. ; Rien ne remplace un ami. = Nothing replaces a friend.
+@add
+réparer | réparait:used_to_repair
+chercher | cherchais:used_to_look_for
+casser | cassée:broken

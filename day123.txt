@@ -1,0 +1,57 @@
+@title I would like to fly
+@intro Sam finds a second page stuck to the back of the letter. Learn three words, learn to say what you would like, then talk for ninety seconds about your own dreams.
+@end Notre Max a le même nom que le chien de la lettre ! = Our Max has the same name as the dog in the letter! = *le même nom que* is the same name as. Twenty-five years ago, someone already dreamed of a dog called Max.
+@after Max hears his name twenty times today. He thinks it is his birthday.
+@next an envelope falls out of the old capsule. Is there an address on it?
+@pins 112,50 310,44 310,394
+@tool I would like = To talk about a wish, French has a soft form: *j’aimerais*, I would like, and *je voudrais*. To ask a friend, say *tu aimerais … ?* Add a whole verb or a thing: *j’aimerais voler*, *je voudrais un billet*. With an adult, *je voudrais* is more polite than *je veux*. Careful: *j’aimerai*, with no s, is the future, I will like.
+J’aimerais voler au-dessus des nuages. = I would like to fly above the clouds. = *j’aimerais* plus the whole verb *voler*. No *de* in between.
+Tu aimerais devenir pilote un jour ? = Would you like to become a pilot one day? = *tu aimerais* is spelled like *j’aimerais*, with the same s at the end.
+Je voudrais un verre d’eau, s’il vous plaît. = I would like a glass of water, please. = With a thing, *je voudrais* is the polite way to ask an adult.
+Plus tard, j’aimerais travailler avec des animaux. = Later on, I would like to work with animals. = A wish for later: *j’aimerais* plus *travailler*.
+Qu’est-ce que tu aimerais faire cet été ? = What would you like to do this summer? = The question starts with *qu’est-ce que*, then *tu aimerais* plus a whole verb.
+@word ambition | une | f | ambition, big goal | avoir | to have | Ambition, same spelling | The same word as in English, with a French sound: say ahn-bee-syohn, with the first and last parts through your nose. | an ambition
+Ton ambition est plus grande que la montagne ! = Your ambition is bigger than the mountain! = *grande* has an e because *ambition* is feminine.
+Est-ce que tu as une grande ambition ? = Do you have a big ambition? = *grande* comes before *ambition*, as in English.
+Zoé *a* une ambition : elle veut parler aux oiseaux. = Zoé has an ambition: she wants to talk to birds. = *parler à* plus *les* makes *aux*.
+Dans dix ans, tu *auras* peut-être une autre ambition. = In ten years, you will maybe have another ambition. = *avoir* breaks the rule in the future: *auras*.
+@clue Sur la deuxième page, l’ambition est simple : voler partout dans le monde. = On the second page, the ambition is simple: to fly all over the world. = On the second page, the ambition is simple: to sail all over the world. = On the second page, the ambition is simple: to fly only in Canada. = *partout dans le monde* is everywhere in the world. Still the same dream. = *voler* is what planes and birds do. Is there a boat? = *partout* is everywhere. Is that one country?
+@word passion | une | f | passion, great love | partager | to share | Passion, same spelling | The same word as in English, for something you love deeply: music, hockey, planes. Say pah-syohn, with the end through your nose. | a passion
+Ma passion pour le hockey est plus forte que ma passion pour les maths. = My passion for hockey is stronger than my passion for math. = *forte* is the feminine of *fort*, strong. *pour* is for.
+Tu aimerais partager ta passion avec la classe ? = Would you like to share your passion with the class? = Today’s tool: *tu aimerais* plus the whole verb *partager*.
+Le samedi, Sam *partage* sa passion avec Noah. = On Saturdays, Sam shares his passion with Noah. = *sa passion* is his passion: *sa* matches *passion*, not Sam.
+Vendredi, je *partagerai* ma passion avec la classe. = On Friday, I will share my passion with the class. = A regular future: the whole verb *partager* plus -ai.
+@clue La deuxième page parle d’une autre passion : les chiens. = The second page talks about another passion: dogs. = The second page talks about another passion: cats. = The first page talks about another passion: dogs. = The writer loves planes and dogs. Which house has a dog? = *chiens* are dogs. Cats would be *chats*. = *la deuxième page* is the second page. Which page is it?
+@word but | un | m | goal, aim | atteindre | to reach | A target to aim at | Un but is what you aim at. In soccer and hockey, it is also a goal you score. Say bew or bewt: both are heard. | a goal
+Ce but est plus facile à atteindre que mon rêve. = This goal is easier to reach than my dream. = *facile à* plus a whole verb is easy to do.
+Sam n’a pas encore de but pour l’été. = Sam doesn’t have a goal for the summer yet. = *pas encore* is not yet. After it, *un but* becomes *de but*.
+Chaque semaine, Léa *atteint* un petit but. = Every week, Léa reaches a small goal. = The t at the end of *atteint* is silent.
+L’année prochaine, nous *atteindrons* notre but. = Next year, we will reach our goal. = *atteindre* drops its last e, then adds -ons: *atteindrons*.
+@clue Le dernier but de la liste : « J’aurai un chien, et il s’appellera Max. » = The last goal on the list: “I will have a dog, and its name will be Max.” = The last goal on the list: “I will have a cat, and its name will be Max.” = The last goal on the list: “I will have a dog, and its name will be Sam.” = *il s’appellera* is it will be called. Does that name ring a bell? = *un chien* is a dog. Is that a cat? = Which name comes after *s’appellera*?
+@talk
+Qu’est-ce que tu aimerais faire plus tard ? = What would you like to do later on? = Today’s tool in a question: *tu aimerais* plus *faire*. = J’aimerais devenir pilote, parce que j’adore le ciel. = I would like to become a pilot, because I love the sky. = *j’aimerais* plus *devenir*, then the reason with *parce que*. = j’aimerais devenir … · parce que …
+Madame, qu’est-ce que vous voulez boire ? = Madam, what do you want to drink? = *vous* already makes the question polite for an adult. = Je voudrais un chocolat chaud, s’il vous plaît. = I would like a hot chocolate, please. = *je voudrais* plus a thing, and *s’il vous plaît* at the end. = je voudrais … · s’il vous plaît
+Tu aimerais partager ta passion avec la classe ? = Would you like to share your passion with the class? = *tu* for a friend. = Oui, vendredi, je parlerai de ma passion : le hockey. = Yes, on Friday, I will talk about my passion: hockey. = A plan with a day: the simple future *parlerai*. = oui, vendredi, je parlerai …
+Quel est ton but pour cette année ? = What is your goal for this year? = *quel* matches *but*, which is masculine. = Je voudrais lire dix livres en français. = I would like to read ten books in French. = *je voudrais* plus the whole verb *lire*. = je voudrais lire …
+@model
+Solid = Plus tard, j’aimerais devenir pilote. Ma passion, c’est le ciel. Mon but est simple : je voudrais voler partout dans le monde. Un jour, j’aurai un chien, et nous voyagerons ensemble. = Later on, I would like to become a pilot. My passion is the sky. My goal is simple: I would like to fly all over the world. One day, I will have a dog, and we will travel together.
+@gap
+Madame, je ___ un billet pour Québec, s’il vous plaît. = voudrais / voudrons / voulez = With *je*, the polite form is *voudrais*. = -ons goes with *nous*. The subject is *je*. = *voulez* goes with *vous*. Who is asking?
+Est-ce que tu ___ devenir pilote ? = aimerais / aimerai / aime = *tu aimerais* is would you like. = *aimerai* goes with *je*, and it is a future. = With *tu*, the present needs an s: *aimes*. And a wish needs *aimerais*.
+Ma ___, c’est le hockey : j’y joue chaque jour. = passion / but / ambition = *ma* goes with a feminine noun before a consonant: *ma passion*. = *but* is masculine: *mon but*. = Before a vowel, French says *mon ambition*, even for a feminine word.
+L’année prochaine, nous ___ notre but. = atteindrons / avons atteint / atteindrez = *l’année prochaine* looks ahead, and *nous* takes -ons. = *avons atteint* is already done. Next year has not come yet. = -ez goes with *vous*. The subject is *nous*.
+@lie
+J’aimerais de voler au-dessus des nuages. = J’aimerais voler au-dessus des nuages. = Je voudrais voler au-dessus des nuages. = No *de* after *j’aimerais*: the whole verb follows right away. = This one is true French: *j’aimerais voler*. = This one is true French: *je voudrais voler*.
+C’est un grande passion. = C’est une grande passion. = C’est un grand but. = *passion* is feminine: *une grande*. = This one is true French: *une* and *grande* match. = This one is true French: *but* is masculine.
+Nous atteindrerons notre but. = Nous atteindrons notre but. = Vous atteindrez votre but. = *atteindre* drops its e, then the ending: *atteindrons*. = This one is true French: *atteindrons*. = This one is true French: *vous atteindrez*.
+@speak Qu’est-ce que tu aimerais faire plus tard ? = Plus tard, j’aimerais travailler avec des animaux. Ma passion, ce sont les chiens et les chevaux. D’abord, je ferai un stage dans une clinique pour animaux, et le samedi, j’aiderai les bénévoles. Ensuite, j’irai à l’université, parce que je voudrais soigner les animaux malades. Mon but est simple : un jour, j’aurai une petite clinique dans mon village. Je ne gagnerai pas un gros salaire, mais ce n’est pas important. J’aimerais aussi voyager : je verrai les ours et les castors de l’Alberta. Le dimanche, je partagerai ma passion avec les enfants du quartier. Mes parents trouvent mon projet difficile, mais moi, je le trouve magnifique. Et toi, qu’est-ce que tu aimerais faire ? = Later on, I would like to work with animals. My passion is dogs and horses. First, I will do an internship in an animal clinic, and on Saturdays, I will help the volunteers. Then, I will go to university, because I would like to care for sick animals. My goal is simple: one day, I will have a small clinic in my village. I will not earn a big salary, but that is not important. I would also like to travel: I will see the bears and the beavers of Alberta. On Sundays, I will share my passion with the children of the neighbourhood. My parents find my plan difficult, but I find it wonderful. And you, what would you like to do? = 90
+@around a time capsule = C’est un truc pour envoyer des lettres aux gens de l’avenir. Ça ressemble à une boîte, et on la cache sous un arbre. = It’s a thing for sending letters to the people of the future. It looks like a box, and you hide it under a tree.
+@lex
+atteindre | verb | to reach | You reach a goal, a place or a high shelf. Say ah-tandr, the an through the nose. | atteint:reaches atteindrons:will_reach atteindrez:will_reach atteindre:to_reach | Je veux atteindre mon but. = I want to reach my goal. ; Il atteint la grande étagère. = He reaches the big shelf.
+soigner | verb | to care for, to treat | To look after someone who is sick or hurt. Say swah-nyay. | soigne:cares_for soigner:to_care_for | Elle soigne le chat. = She is caring for the cat. ; Je veux soigner les animaux. = I want to care for animals.
+@add
+aimer | aimerais:would_like aimerai:will_like
+vouloir | voudrons:will_want
+partager | partagerai:will_share
+voyager | voyagerons:will_travel
+s’appeler | s’appellera:will_be_called

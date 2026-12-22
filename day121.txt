@@ -1,0 +1,97 @@
+@title The time capsule
+@intro Twenty-five years ago, a class hid a box under the big tree in the schoolyard. Today the principal opens it, and one letter has no name. Learn five words about work, review the simple future, then listen to the opening.
+@end Dans la boîte, une lettre n’a pas de nom, mais il y a un dessin d’avion ! = In the box, one letter has no name, but there is a drawing of a plane! = *n’a pas de nom* is has no name. *un dessin d’avion* is a drawing of a plane: *de* links the two nouns.
+@after Gaston will not look at the drawing. Since his trip, planes are not his favourite subject.
+@next the letter with no name is full of plans. Who writes exactly like that?
+@pins 94,30 300,84 290,346 92,220 80,398
+@tool Review: the simple future, regular verbs = For a plan or a promise further ahead, take the whole verb and add -ai, -as, -a, -ons, -ez, -ont: *je travaillerai*, *nous finirons*. A verb that ends in -re drops its last e first: *vendre* gives *ils vendront*. You always hear an r just before the ending.
+Plus tard, je travaillerai dans un musée. = Later on, I will work in a museum. = The whole verb *travailler* plus -ai. That ending sounds like ay.
+Est-ce que tu finiras tes devoirs avant le souper ? = Will you finish your homework before supper? = *finir* keeps its whole verb too, then adds -as: *finiras*.
+Nous choisirons notre métier dans quelques années. = We will choose our job in a few years. = *nous* takes -ons, as in the present, but here an r comes first: *choisirons*.
+Demain, vous parlerez français avec la directrice. = Tomorrow, you will speak French with the principal. = *vous* takes -ez: *parlerez*. The z is silent.
+L’été prochain, mes parents vendront la vieille voiture. = Next summer, my parents will sell the old car. = *vendre* loses its last e before the ending: *vendront*, never vendreront.
+@word carrière | une | f | career | commencer | to start | Career with an accent | Carrière looks like career, with an extra r and an è. It is the whole road of your working life. Say kah-ryair. | a career
+Une carrière est beaucoup plus longue qu’un stage. = A career is much longer than an internship. = *longue* is the feminine of *long*, for *carrière*. *beaucoup plus* is much more.
+Quelle carrière est-ce que tu choisiras plus tard ? = What career will you choose later on? = Today’s tool: *choisir* plus -as. *quelle* matches feminine *carrière*.
+Cette semaine, ma cousine *commence* sa carrière à Ottawa. = This week, my cousin is starting her career in Ottawa. = *cousine* with an e is a girl cousin. The present can say what is starting now.
+Dans dix ans, Léa *commencera* sa carrière à Montréal. = In ten years, Léa will start her career in Montréal. = No ç in *commencera*: the c already sounds like s before an e.
+@clue Selon les bénévoles, toutes ces lettres ont vingt-cinq ans. = According to the volunteers, all these letters are twenty-five years old. = According to the volunteers, all these letters are fifteen years old. = According to the students, all these letters are twenty-five years old. = French gives an age with *avoir*: the letters have twenty-five years. So the writer is not a student today. = *quinze* is fifteen. Which number do you see? = *élèves* are students. Who is speaking here?
+@word salaire | un | m | salary, pay | gagner | to earn | Salary with a French ending | Salaire is the English salary with a French ending: the money you get for your work. Say sah-lair. | a salary
+Mon premier salaire était plus petit que le salaire de ma sœur. = My first pay was smaller than my sister’s pay. = French repeats *le salaire* where English says sister’s. *petit salaire* is the usual way to say low pay.
+Un bénévole ne gagne pas de salaire. = A volunteer doesn’t earn a salary. = After *ne … pas*, *un salaire* becomes *de salaire*.
+Le samedi, Malik *gagne* un petit salaire au casse-croûte. = On Saturdays, Malik earns a small salary at the snack bar. = *gagner* means to win, and also to earn money.
+L’été prochain, je *gagnerai* mon premier salaire. = Next summer, I will earn my first salary. = *gagner* plus -ai. *premier* stands before the noun, as in English.
+@clue Dans la lettre sans nom, le salaire n’est pas important. = In the letter with no name, the salary is not important. = In the letter with no name, the salary is very important. = In the letter with a name, the salary is not important. = This writer dreams of something other than money. = Look for *ne … pas* around *est*. Does the writer care? = *sans nom* is with no name. Which letter is it?
+@word entreprise | une | f | company, business | créer | to start, to create | Enterprise | Like the English enterprise: a business that makes or sells something. Say ahn-truh-preez, with the first part through your nose. | a company
+Cette entreprise est plus petite que notre école. = This company is smaller than our school. = *petite* has an e because *entreprise* is feminine.
+Est-ce qu’il y a une entreprise dans ta rue ? = Is there a company on your street? = French says *dans ta rue*, in your street. English says on.
+Cette année, le père de Sam *crée* une entreprise de vélos. = This year, Sam’s father is starting a bike company. = *une entreprise de vélos* is a bike company: the kind comes after *de*.
+Un jour, Zoé *créera* une entreprise de chapeaux pour les oies. = One day, Zoé will start a company of hats for geese. = *créer* plus -a gives *créera*, with é and then e. Both letters stay.
+@clue Trois lettres parlent d’une entreprise, mais la lettre sans nom parle d’avions. = Three letters talk about a company, but the letter with no name talks about planes. = Three letters talk about planes, but the letter with no name talks about a company. = Three letters talk about a company, but the letter with no name talks about trains. = *parler de* is to talk about. One writer looks at the sky. = Which subject comes with *sans nom*? = *avions* are planes. Trains would be *trains*.
+@word stage | un | m | internship, work placement | faire | to do | Not a theatre stage | A false friend: un stage is a short time of work to learn a job. A theatre stage is une scène. Say stahzh. | an internship
+Ce stage est plus court que les vacances d’été. = This internship is shorter than the summer holidays. = *les vacances* is always plural in this sense. *court* is short in time here.
+Léa ne fait pas de stage cette année. = Léa isn’t doing an internship this year. = You do an internship in French: *faire un stage*. After *pas*, *un* becomes *de*.
+Cette semaine, Malik *fait* un stage à la bibliothèque. = This week, Malik is doing an internship at the library. = *fait* has a silent t. *à la bibliothèque* is at the library.
+L’été prochain, je *ferai* un stage dans un aéroport. = Next summer, I will do an internship at an airport. = *faire* breaks the rule: *ferai*, not faireai.
+@clue Dans la lettre, l’élève raconte un stage à l’aéroport. = In the letter, the student tells about an internship at the airport. = In the letter, the student tells about an internship at the train station. = In the letter, the student tells about a trip to the airport. = *un stage* is work to learn a job, not a trip. Planes again. = *la gare* is the train station. Which place do you see? = A trip is *un voyage*. Which word comes before *à l’aéroport*?
+@word bénévole | un | b | volunteer | aider | to help | Like benevolent | English benevolent means kind and generous. A bénévole is a kind person who works for free. It is un bénévole for a man and une bénévole for a woman. Say bay-nay-vol. | - | bénévoles
+Ce bénévole est plus vieux que les autres. = This volunteer is older than the others. = *plus vieux que* is older than. *les autres* is the others.
+Est-ce qu’un bénévole gagne un salaire ? = Does a volunteer earn a salary? = *est-ce que* turns into *est-ce qu’* before *un*. The answer is no.
+Chaque samedi, des bénévoles *aident* les enfants à la bibliothèque. = Every Saturday, volunteers help the children at the library. = *aident*: the -ent ending is silent. You hear *aide*.
+L’hiver prochain, Sam et Léa *aideront* les bénévoles du carnaval. = Next winter, Sam and Léa will help the carnival volunteers. = Two people, so -ont: *aideront*. *du carnaval* is of the carnival.
+@clue Les bénévoles cherchent un nom sur la lettre, mais il y a seulement un dessin. = The volunteers look for a name on the letter, but there is only a drawing. = The volunteers look for a name on the letter, but there is only a phone number. = The students look for a name on the letter, but there is only a drawing. = *seulement* is only. A drawing can sign a letter too, so look closely at it. = *un dessin* is a drawing. Do you see any numbers? = *les bénévoles* are the volunteers. Who is looking?
+@talk
+Qu’est-ce que tu feras plus tard ? = What will you do later on? = *feras* comes from *faire*, a rule-breaker. = Je travaillerai dans une entreprise, et j’aiderai les gens. = I will work in a company, and I will help people. = Two regular futures: the whole verb plus -ai. = je travaillerai … · j’aiderai …
+Madame, quand est-ce que vous ouvrirez la boîte ? = Madam, when will you open the box? = *vous* for the principal. *ouvrirez* is *ouvrir* plus -ez. = Nous l’ouvrirons ce matin, devant tous les élèves. = We will open it this morning, in front of all the students. = *l’* stands for the box, before the verb. *nous* takes -ons. = nous l’ouvrirons … · ce matin
+@model
+Solid = Plus tard, je ferai un stage dans une entreprise. Ensuite, je commencerai ma carrière à Montréal. Je gagnerai un petit salaire, mais le samedi, j’aiderai les bénévoles du quartier. Un jour, je créerai une petite entreprise. = Later on, I will do an internship in a company. Then, I will start my career in Montréal. I will earn a small salary, but on Saturdays, I will help the neighbourhood volunteers. One day, I will start a small company.
+@gap
+Dans dix ans, nous ___ une entreprise. = créerons / avons créé / créer = *dans dix ans* looks ahead, and *nous* takes -ons: *créerons*. = *avons créé* is already done, but *dans dix ans* is in the future. = *créer* is the whole verb. After *nous* it needs an ending.
+L’été prochain, mes cousins ___ leur vieux vélo. = vendront / ont vendu / vendrons = *vendre* drops its last e, and *mes cousins* takes -ont: *vendront*. = *ont vendu* is already done, but *l’été prochain* is still ahead. = The -ons ending goes with *nous*. Who sells the bike?
+Plus tard, tu ___ un bon salaire. = gagneras / gagnera / gagnerai = *tu* takes -as: *gagneras*. = -a goes with *il* or *elle*. The subject is *tu*. = -ai goes with *je*. The subject is *tu*.
+Un ___ aide les gens, mais il ne gagne pas d’argent. = bénévole / stage / salaire = A person who helps for free is *un bénévole*. = *un stage* is not a person. Who helps here? = *un salaire* is the money itself. This person gets none.
+@lie
+Demain, je finirerai mes devoirs. = Demain, je finirai mes devoirs. = Demain, nous finirons nos devoirs. = The ending goes right after the whole verb *finir*: *finirai*. No extra *er*. = This one is true French: *finir* plus -ai. = This one is true French: *finir* plus -ons.
+Vous parlerons français pendant le stage. = Vous parlerez français pendant le stage. = Nous parlerons français pendant le stage. = *vous* takes -ez, not -ons. = This one is true French: *vous parlerez*. = This one is true French: -ons goes with *nous*.
+Elle fait une stage au musée. = Elle fait un stage au musée. = Elle commence une carrière au musée. = *stage* is masculine: *un stage*. = This one is true French: *un stage*. = This one is true French: *carrière* is feminine, so *une*.
+@read listen = The box under the tree
+Ce matin, toute l’école attend dans la cour, sous la neige. = This morning, the whole school is waiting in the schoolyard, in the snow.
+Il y a vingt-cinq ans, des élèves ont caché une boîte sous le grand arbre. = Twenty-five years ago, students hid a box under the big tree.
+Aujourd’hui, la directrice ouvre cette boîte devant tout le monde. = Today, the principal opens this box in front of everyone.
+Dans la boîte, il y a quarante lettres, une vieille photo de classe et un ballon de soccer. = In the box, there are forty letters, an old class photo and a soccer ball.
+Chaque élève de cette classe a écrit une lettre sur son avenir. = Each student in that class wrote a letter about his or her future.
+La directrice lit plusieurs lettres à voix haute. = The principal reads several letters out loud.
+Un garçon écrit : « Je créerai une entreprise de vélos, et je gagnerai un gros salaire. » = A boy writes: “I will start a bike company, and I will earn a big salary.”
+Une fille écrit : « Je ferai un stage dans une clinique, et un jour, je serai médecin. » = A girl writes: “I will do an internship in a clinic, and one day, I will be a doctor.”
+Une autre lettre dit : « J’aiderai les bénévoles de mon quartier chaque samedi. » = Another letter says: “I will help the volunteers in my neighbourhood every Saturday.”
+Tout le monde rit quand un garçon écrit : « Je serai le roi du hockey ! » = Everybody laughs when a boy writes: “I will be the king of hockey!”
+Mais une lettre n’a pas de nom. = But one letter has no name.
+Il y a seulement un dessin : un petit avion dans un ciel bleu. = There is only a drawing: a small plane in a blue sky.
+Gaston a peur des avions, alors il ne regarde pas le dessin. = Gaston is afraid of planes, so he doesn’t look at the drawing.
+La directrice me donne la lettre : « Inspecteur, vous trouverez cette personne ! » = The principal gives me the letter: “Inspector, you will find this person!”
+Ce soir, je lirai cette lettre avec ma loupe, et je commencerai l’enquête. = This evening, I will read this letter with my magnifying glass, and I will start the investigation.
+@rq What is in the box? = Forty letters, an old class photo and a soccer ball = Forty letters and a hockey stick = Four letters and a soccer ball = The list comes after *dans la boîte*: *quarante lettres, une vieille photo de classe et un ballon de soccer*. = Hockey comes later, in a joke. Listen to the list after *dans la boîte*. = *quatre* is four, *quarante* is forty. Listen to the number again.
+@rq What will the boy with the bike plan do? = Start a company and earn a big salary = Become a doctor = Help the volunteers every Saturday = *Je créerai une entreprise de vélos, et je gagnerai un gros salaire*. = A girl wants that job. Who says *je serai médecin*? = Another letter says that. Listen for the word *vélos*.
+@rq Why doesn’t Gaston look at the drawing? = He is afraid of planes = He can’t see in the snow = He is busy with the soccer ball = *Gaston a peur des avions*: Gaston is afraid of planes. = Nothing in the text says he can’t see. Listen for *peur*. = The ball is in the box, and nobody plays with it. Listen for *alors*.
+@sound ille = In most words, *ille* sounds like ee followed by a short y: *fille* is fee-y, *famille* is fah-mee-y, *gentille* is zhahn-tee-y. A few common words keep a real l instead: *ville*, *mille* and *tranquille* end like eel. Learn those few by heart.
+La fille de cette famille est très gentille. = The daughter of this family is very kind.
+Ma famille habite dans une ville tranquille. = My family lives in a quiet town.
+Mille familles habitent dans cette ville. = A thousand families live in this town.
+@lex
+mille | number | a thousand | 1000. It never takes an s: deux mille. Say meel, with a real l. | mille | Il y a mille élèves. = There are a thousand students. ; Merci mille fois ! = Thanks a thousand times!
+vendre | verb | to sell | The opposite of acheter. Say vahn-dr, through your nose. | vend:sells vendu:sold vendront:will_sell vendrons:will_sell vendre:to_sell | Il vend son vélo. = He is selling his bike. ; Je vais vendre mes livres. = I am going to sell my books.
+quelques | adjective | a few, some | Always plural, before a noun. Say kel-kuh. | quelques | J’ai quelques idées. = I have a few ideas. ; Attends quelques minutes. = Wait a few minutes.
+cousine | noun, f | cousin (girl) | A girl cousin. A boy cousin is un cousin. Say koo-zeen. | cousine cousines | Ma cousine est drôle. = My cousin is funny. ; Mes cousines habitent à Ottawa. = My cousins live in Ottawa.
+@add
+travailler | travaillerai:will_work
+finir | finiras:will_finish
+choisir | choisirons:will_choose choisiras:will_choose
+parler | parlerons:will_speak
+créer | créerons:will_create créerai:will_create
+gagner | gagneras:will_earn gagnera:will_earn gagnerai:will_earn
+aider | aident:help aideront:will_help aiderai:will_help
+commencer | commencerai:will_start
+ouvrir | ouvrirez:will_open ouvrirons:will_open
+être | serai:will_be
+lire | lirai:will_read
+chercher | cherchent:look_for

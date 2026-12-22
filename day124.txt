@@ -1,0 +1,77 @@
+@title In my own words
+@intro The capsule has one more secret at the very bottom: an old envelope. Learn six words, learn to write honestly with your own words, then write about yourself in ten years.
+@prompt Write about yourself in ten years: your job, your city and your goal. Use the simple future and one wish with j’aimerais. Name one source with selon or d’après, and put someone’s exact words in « ».
+@end Sur la vieille enveloppe, il y a une adresse : rue des Érables ! = On the old envelope, there is an address: rue des Érables! = *rue des Érables* is Maple Street. You have seen that street before. Whose house is there?
+@after Gaston knows that street very well. The best bread crumbs in town fall there.
+@next test: a plane, a dog called Max, Léa’s handwriting and Maple Street. Whose dream is it?
+@pins 306,48 92,40 92,188 306,190 92,398 306,410
+@tool Writing honestly = When an idea comes from someone else, say whose it is: *selon …* or *d’après …*, according to. When you copy someone’s exact words, put them between French quotation marks, « … », with a space inside each mark. A translator is fine for one word you don’t know, never for a whole sentence: write your French with your own words.
+Selon le journal, il fera froid demain. = According to the newspaper, it will be cold tomorrow. = *selon* plus the source, with no *de* after it.
+D’après Léa, la bibliothèque ferme à huit heures. = According to Léa, the library closes at eight o’clock. = *d’après* means the same as *selon*. Here *après* is not after.
+Zoé a écrit : « Les oies sont les meilleures ! » = Zoé wrote: “Geese are the best!” = Her exact words go between « and », with a space inside each mark.
+J’utilise le traducteur pour un mot, pas pour une phrase. = I use the translator for one word, not for a sentence. = A whole sentence from a translator is not your French any more.
+J’écris avec mes mots, et je cite ma source. = I write with my own words, and I name my source. = French says with my words. English adds own.
+@word source | une | f | source | citer | to name, to quote | Source, same spelling | The same word as in English: where an idea or a fact comes from. In French it is also a spring where water comes out of the ground. Say soorss. | a source
+Un livre de la bibliothèque est une meilleure source qu’un texto. = A library book is a better source than a text message. = *meilleure* has an e because *source* is feminine.
+Est-ce que tu cites tes sources ? = Do you name your sources? = Today’s tool: you say where your ideas come from.
+Dans son texte, Malik *cite* trois sources. = In his text, Malik names three sources. = *citer une source* is to name where a fact comes from.
+Demain, je *citerai* la source de cette photo. = Tomorrow, I will name the source of this photo. = A regular future: the whole verb *citer* plus -ai.
+@clue Notre meilleure source, c’est l’enveloppe de la lettre. = Our best source is the envelope of the letter. = Our best source is the class photo. = Our worst source is the envelope of the letter. = An envelope often carries an address. Look at it closely. = *l’enveloppe* is the envelope. Is that a photo? = *meilleure* is best. Which word would say worst?
+@word traducteur | un | m | translator | utiliser | to use | It carries words across | Un traducteur is a person who translates, or an app that does it. For a woman, say une traductrice. Say trah-dewk-tur. | a translator
+Le traducteur est plus rapide que moi. = The translator is faster than me. = After *que*, French uses *moi*, not *je*.
+Le traducteur ne comprend pas toujours les blagues. = The translator doesn’t always understand jokes. = *ne … pas toujours* is not always. Jokes are hard to translate.
+Pour un mot difficile, Sam *utilise* un traducteur. = For a difficult word, Sam uses a translator. = *utiliser* is like use. *pour un mot* says what it is for.
+Ce soir, j’*utiliserai* le traducteur pour un seul mot. = This evening, I will use the translator for one single word. = *seul* before a noun is single. *utiliser* plus -ai.
+@clue Pas besoin de traducteur : l’adresse est en français. = No need for a translator: the address is in French. = No need for a translator: the address is in English. = No need for a translator: the letter is in French. = *pas besoin de* is no need for. The street has a French name. = *en français* is in French. Which language do you read? = *l’adresse* is the address. Which thing is the clue about?
+@word plagiat | un | m | plagiarism | éviter | to avoid | Copying in disguise | Un plagiat is copying someone else’s work and saying it is yours. English plagiarism comes from the same Latin word. Say plah-zhyah. | -
+Le plagiat est plus sérieux qu’une faute de frappe. = Plagiarism is more serious than a typo. = *sérieux* has no e here, because *plagiat* is masculine.
+Ce texte n’est pas un plagiat : Zoé l’a écrit seule. = This text isn’t plagiarism: Zoé wrote it alone. = *seule* has an e because Zoé is a girl.
+Léa *évite* le plagiat : elle cite ses sources. = Léa avoids plagiarism: she names her sources. = *éviter* is to stay away from something.
+Demain, nous *éviterons* le plagiat dans notre projet. = Tomorrow, we will avoid plagiarism in our project. = A regular future: *éviter* plus -ons.
+@clue Ce n’est pas un plagiat : Léa n’a pas écrit cette lettre. = It isn’t plagiarism: Léa didn’t write this letter. = It isn’t plagiarism: Sam didn’t write this letter. = It isn’t plagiarism: Léa wrote this letter. = Léa did not write or copy the letter, so why the same handwriting? = Whose name comes after the colon? = *ne … pas* is not. Did she write it?
+@word citation | une | f | quote, quotation | copier | to copy | Words you cite | Une citation is a sentence you take word for word from someone else. It comes from citer, to quote. Say see-tah-syohn. | a quote
+Cette citation est plus courte que mon paragraphe. = This quote is shorter than my paragraph. = *courte* has an e because *citation* is feminine.
+Il n’y a pas de citation dans ton texte. = There is no quote in your text. = After *pas*, *une citation* becomes *de citation*.
+Zoé *copie* une citation dans son cahier. = Zoé copies a quote into her notebook. = French says *dans son cahier*, in her notebook.
+Demain, je *copierai* une citation de la lettre. = Tomorrow, I will copy a quote from the letter. = *copier* plus -ai. The i stays before the ending.
+@clue Une citation de la lettre : « Mon chien dormira dans ma chambre. » = A quote from the letter: “My dog will sleep in my room.” = A quote from the letter: “My dog will sleep in the kitchen.” = A quote from the letter: “My cat will sleep in my room.” = The future dog again. Which dog sleeps in a bedroom today? = *ma chambre* is my bedroom. Is that the kitchen? = *mon chien* is my dog. Is that a cat?
+@word résumé | un | m | summary | écrire | to write | Not a job résumé | A false friend: un résumé is a short summary of a story or a text. A résumé for a job is a CV in French. Say ray-zew-may. | a summary
+Ce résumé est plus court que l’histoire. = This summary is shorter than the story. = *plus court que* is shorter than. A summary should be.
+Est-ce que tu as lu le résumé du film ? = Have you read the summary of the film? = *du* is *de* plus *le*.
+Chaque vendredi, Léa *écrit* un résumé de l’enquête. = Every Friday, Léa writes a summary of the investigation. = The t of *écrit* is silent.
+Ce soir, j’*écrirai* un résumé de dix lignes. = This evening, I will write a ten-line summary. = *écrire* drops its last e: *écrirai*.
+@clue Résumé de l’enquête : un avion, l’écriture de Léa et le nom Max. = Summary of the investigation: a plane, Léa’s handwriting and the name Max. = Summary of the investigation: a boat, Léa’s handwriting and the name Max. = Summary of the investigation: a plane, Sam’s handwriting and the name Max. = Three clues, and all three point to one house. = *un avion* is a plane. Is that a boat? = Whose handwriting comes after *l’écriture de*?
+@word conclusion | une | f | conclusion, ending | finir | to finish | Conclusion, same spelling | The same word as in English: the last part of a text, or what you decide at the end. Say kohn-klew-zyohn. | a conclusion
+Ta conclusion est plus courte que le premier paragraphe. = Your conclusion is shorter than the first paragraph. = *courte* has an e because *conclusion* is feminine.
+Je n’ai pas encore de conclusion. = I don’t have a conclusion yet. = *pas encore* is not yet. After it, *une* becomes *de*.
+Ce soir, Sam *finit* sa conclusion avant le souper. = This evening, Sam is finishing his conclusion before supper. = The t of *finit* is silent.
+Demain, je *finirai* ma conclusion à la bibliothèque. = Tomorrow, I will finish my conclusion at the library. = *finir* plus -ai: *finirai*.
+@clue Pas de conclusion aujourd’hui : nous attendrons vendredi. = No conclusion today: we will wait for Friday. = No conclusion today: we will wait for Monday. = A conclusion today: we will not wait for Friday. = *attendre* is to wait for. Friday is the test. = *vendredi* is Friday. Which day do you read? = *pas de conclusion* is no conclusion. Is there one today?
+@talk
+D’après toi, qui a écrit la lettre ? = According to you, who wrote the letter? = Today’s tool: *d’après* plus *toi*. = Selon moi, c’est une personne de la rue des Érables. = In my opinion, it’s someone from rue des Érables. = *selon moi* is in my opinion: you are the source. = selon moi, c’est …
+Monsieur Gagnon, est-ce que vous utilisez un traducteur ? = Mr. Gagnon, do you use a translator? = *vous* for an adult. = Oui, pour un mot, mais jamais pour une phrase. = Yes, for one word, but never for a sentence. = *jamais* alone, with no verb, is never. = oui, pour un mot …
+@model
+Solid = Dans dix ans, j’aurai vingt-cinq ans. J’habiterai à Québec, et je serai professeur de français. D’abord, j’irai à l’université, et je ferai un stage dans une école. Mon but est simple : j’aimerais aider les élèves timides. Selon mon père, ce métier est difficile, mais je ne suis pas d’accord. Ma grand-mère dit toujours : « Il faut rêver. » Le samedi, j’aiderai aussi les bénévoles du quartier. Un jour, j’aurai un chat, et il s’appellera Gaston. = In ten years, I will be twenty-five. I will live in Québec City, and I will be a French teacher. First, I will go to university, and I will do an internship in a school. My goal is simple: I would like to help shy students. According to my father, this job is difficult, but I don’t agree. My grandmother always says: “You have to dream.” On Saturdays, I will also help the neighbourhood volunteers. One day, I will have a cat, and its name will be Gaston.
+@gap
+___ le journal, il neigera demain. = Selon / Sans / Sous = *selon* is according to: the newspaper is the source. = *sans* is without. Without the newspaper makes no sense here. = *sous* is under. Nothing is under the newspaper.
+D’___ Sam, le film est trop long. = après / avant / abord = *d’après Sam* is according to Sam. = *avant* is before. *d’avant* does not give a source. = *d’abord* is first, the first step. It doesn’t name a source.
+Ces mots ne sont pas à moi : c’est une ___ de Léa. = citation / conclusion / plagiat = Someone else’s exact words make *une citation*. = *une conclusion* is the end of a text, not someone’s words. = *plagiat* is masculine, and it is copying without saying so.
+Demain, j’___ un résumé de l’enquête. = écrirai / ai écrit / écrira = *demain* looks ahead, and *je* takes -ai: *écrirai*. = *ai écrit* is already done, but *demain* is tomorrow. = -a goes with *il* or *elle*. The subject is *je*.
+@lie
+D’après de Léa, le parc ferme tôt. = D’après Léa, le parc ferme tôt. = Selon Léa, le parc ferme tôt. = No *de* after *d’après*: the source follows right away. = This one is true French: *d’après Léa*. = This one is true French: *selon Léa*.
+Il a écrit une bon résumé. = Il a écrit un bon résumé. = Il a écrit une bonne conclusion. = *résumé* is masculine: *un bon résumé*. = This one is true French: *un* and *bon* match. = This one is true French: *conclusion* is feminine.
+Vous citerons vos sources. = Vous citerez vos sources. = Nous citerons nos sources. = *vous* takes -ez, not -ons. = This one is true French: *vous citerez*. = This one is true French: -ons goes with *nous*.
+@aim 72
+@check I looked ahead with the simple future = \b(?!vrai\b)\w+(rai|ras|ra|rons|rez|ront)\b = Je vais habiter à Québec avec mon chien.
+@check I named a source with selon or d’après = \b(selon|d['’]apres)\b = Je pense que ce métier est difficile.
+@check I put someone’s exact words in « » = «[^»]+» = Ma grand-mère dit toujours qu’il faut rêver.
+@rubric I used the simple future at least three times / I named a source with selon or d’après / I put someone’s exact words between « and »
+@lex
+citer | verb | to name, to quote | You cite a source or quote someone’s words. Say see-tay. | cite:names cites:name citez:name citerai:will_name citerez:will_name citerons:will_name citer:to_name | Je cite mes sources. = I name my sources. ; Il cite le journal. = He quotes the newspaper.
+copier | verb | to copy | Like copy. Say ko-pyay. | copie:copies copierai:will_copy copier:to_copy | Je copie la phrase. = I copy the sentence. ; Ne copie pas mon texte ! = Don’t copy my text!
+d’après | preposition | according to | Same as selon. Here après does not mean after. Say dah-preh. | d’après | D’après Sam, il va pleuvoir. = According to Sam, it’s going to rain. ; D’après le journal, il fera beau. = According to the newspaper, the weather will be nice.
+@add
+attendre | attendrons:will_wait_for
+neiger | neigera:will_snow
+meilleur | meilleures:best
+habiter | habiterai:will_live

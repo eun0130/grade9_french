@@ -1,0 +1,69 @@
+@title Glitter in the sink
+@intro This morning, the bathroom sink sparkles. Learn five words for getting ready, say what you are going to do to yourself, then speak for sixty seconds about a big morning.
+@prompt Say out loud how you get ready on a big day: when you are going to get up, what you are going to wear, and what you are going to use.
+@end Dans le lavabo, il y a des paillettes dorées ! = In the sink, there is gold glitter! = French counts the shiny bits: *des paillettes*, plural. *dorées* agrees with them: feminine and plural.
+@after Gaston rolls in the glitter. Now he is the most beautiful goose in the city, he says.
+@next abracadabra at seven: who is talking behind the door?
+@pins 96,196 300,282 204,188 340,40 66,112
+@tool Going to + se = For the near future, use *aller* plus the whole verb, and the small word stays with the whole verb: *je vais me lever*, *on va se préparer*. To say no, *ne … pas* wraps around *aller* only: *je ne vais pas me coucher*. The small word still matches the person: *tu vas te laver*, *nous allons nous habiller*.
+Demain, je vais me lever à six heures. = Tomorrow, I am going to get up at six o’clock. = *vais* goes with *je*, and *me* sits right before *lever*.
+Ce soir, on va se préparer pour la fête. = This evening, we are going to get ready for the party. = *on* takes *se*, like *il*. Here *on* means we.
+Tu vas te laver avec ce savon ? = Are you going to wash with this soap? = *te* matches *tu*, even after *vas*.
+Je ne vais pas me coucher tard. = I am not going to go to bed late. = *ne … pas* wraps around *vais*, not around *me coucher*.
+Nous allons nous habiller dans le salon. = We are going to get dressed in the living room. = *nous allons*, then *nous habiller*: two *nous* again.
+@word maquillage | du | m | makeup | mettre | to put on | Makeup for the stage | Maquillage is makeup for the face, every day or on a stage. Say mah-kee-yahzh. | -
+Le maquillage vert est plus drôle que le maquillage noir. = The green makeup is funnier than the black makeup. = *vert* and *noir* come after the noun, like most colours.
+Est-ce que tu vas mettre du maquillage pour la photo ? = Are you going to put on makeup for the photo? = *mettre* is to put on, for makeup and for clothes.
+Pour le concert, Léa *met* un peu de maquillage. = For the concert, Léa puts on a little makeup. = *un peu de* is a little. After it, *du* turns into *de*.
+Hier soir, Sam *a mis* du maquillage pour son rôle. = Last night, Sam put on makeup for his role. = *mis* is the done form of *mettre*. The s is silent.
+@clue La mère de Léa est en voyage, mais quelqu’un a utilisé son maquillage. = Léa’s mother is away on a trip, but someone used her makeup. = Léa’s mother is at home, but someone used her makeup. = Léa’s mother is away on a trip, but someone used her soap. = She is not home this week, so who used it? = *en voyage* is away on a trip. Is she at home? = *maquillage* is today’s word. Is it soap?
+@word sèche-cheveux | un | m | hair dryer | brancher | to plug in | It dries hair | Sèche comes from sécher, to dry, and cheveux is hair. The word never changes: un sèche-cheveux, deux sèche-cheveux. Say sesh-shuh-vuh. | a hair dryer | sèche-cheveux
+Le sèche-cheveux fait plus de bruit que Gaston ! = The hair dryer makes more noise than Gaston! = *plus de bruit que* is more noise than. That is a lot of noise.
+Est-ce que tu vas te sécher les cheveux ? = Are you going to dry your hair? = Today’s tool: *vas*, then *te sécher*. French says *les cheveux*, not *tes cheveux*.
+Le matin, je *branche* le sèche-cheveux près du miroir. = In the morning, I plug in the hair dryer near the mirror. = *près du miroir*: *de* plus *le* makes *du*.
+Hier, le père de Léa *a branché* le sèche-cheveux dans la cuisine. = Yesterday, Léa’s father plugged in the hair dryer in the kitchen. = *branché* is one finished event. *brancher* works for every machine with a cord.
+@clue À huit heures, le sèche-cheveux est froid, et il n’est pas branché. = At eight o’clock, the hair dryer is cold, and it isn’t plugged in. = At eight o’clock, the hair dryer is hot, and it isn’t plugged in. = At eight o’clock, the hair dryer is cold, and it is plugged in. = Nobody dried their hair in there. The person inside does something else. = *froid* is cold. Is it hot? = Look for *ne … pas* around *est*.
+@word paillette | une | f | sequin, bit of glitter | trouver | to find | A tiny bit of straw | Paillette comes from paille, straw: a tiny shiny bit. In the plural, des paillettes is glitter. Say pah-yet. | a sequin
+Ces paillettes sont plus petites que des miettes. = These bits of glitter are smaller than crumbs. = *petites* agrees with *paillettes*: feminine and plural.
+Il n’y a pas de paillettes sur mon chandail ? = Is there no glitter on my sweater? = *des paillettes* turns into *de paillettes* after *pas*.
+Après une fête, je *trouve* des paillettes partout. = After a party, I find glitter everywhere. = *partout* is everywhere. Glitter is very hard to clean.
+Ce matin, Max *a trouvé* une paillette sur son nez. = This morning, Max found a sequin on his nose. = *une paillette* is one shiny bit. *trouvé* sounds like *trouver*.
+@clue Il y a aussi des paillettes sur le grand miroir. = There is glitter on the big mirror too. = There is glitter on the big window too. = There is toothpaste on the big mirror too. = Glitter in the sink and on the mirror: someone shiny stands close to it. = *miroir* is not a window. = *paillettes* is today’s word. Is it toothpaste?
+@word coiffure | une | f | hairstyle | choisir | to choose | Coiffure in English too | English borrowed coiffure for a fancy hairstyle. In French, any hairstyle is une coiffure, even a messy one. Say kwah-fewr. | a hairstyle
+La coiffure de Sam est plus haute que son chapeau. = Sam’s hairstyle is taller than his hat. = *haute* agrees with feminine *coiffure*. Its h is silent.
+Tu ne vas pas changer de coiffure ? = Aren’t you going to change your hairstyle? = *changer de coiffure* uses *de* with no article: to switch to another one.
+Pour la photo, Malik *choisit* une coiffure simple. = For the photo, Malik chooses a simple hairstyle. = *simple* ends in e for everybody.
+Hier, Léa *a choisi* une nouvelle coiffure pour le concert. = Yesterday, Léa chose a new hairstyle for the concert. = *nouvelle* is the feminine of *nouveau*, before the noun.
+@clue Le père de Léa a une drôle de coiffure : pas de miroir ! = Léa’s father has a funny-looking hairstyle: no mirror! = Léa’s father has a funny-looking hairstyle: no comb! = Léa’s father has a funny-looking hat: no mirror! = *une drôle de coiffure* is a strange hairstyle. The mirror is behind the locked door. = *peigne* would be the comb. Which word do you see? = *coiffure* is about hair, not a hat.
+@word rasoir | un | m | razor | ranger | to put away | It shaves | A rasoir is for shaving, raser in French. Say rah-zwahr. | a razor
+Ce rasoir est plus vieux que moi ! = This razor is older than me! = After *que*, use *moi*, not *je*.
+Est-ce que vous allez vous raser ce matin ? = Are you going to shave this morning? = Today’s tool with *vous*: *allez*, then *vous raser*.
+Après la douche, je *range* le rasoir dans le tiroir. = After the shower, I put the razor away in the drawer. = *ranger* is to put back in its place, or to tidy.
+Hier soir, le père de Léa *a rangé* son rasoir dans son sac. = Last night, Léa’s father put his razor away in his bag. = *rangé* is the done form, with the ay sound at the end.
+@clue Demain, le père de Léa va se raser dans la cuisine. = Tomorrow, Léa’s father is going to shave in the kitchen. = Tomorrow, Léa’s father is going to shave in the garden. = Tomorrow, Léa’s father is going to wash in the kitchen. = He has no other choice: the bathroom is locked again. = *cuisine* is the kitchen. Is it the garden? = *se raser* is to shave. Is it to wash?
+@talk
+Est-ce que tu vas te lever tôt demain ? = Are you going to get up early tomorrow? = Today’s tool: *vas*, then *te lever*. = Oui, je vais me lever à six heures. = Yes, I’m going to get up at six o’clock. = *me* stays with *lever*, right after *vais*. = oui, je vais me …
+Monsieur, où est-ce que vous allez vous raser ? = Sir, where are you going to shave? = Polite *vous*, twice: *vous allez vous raser*. = Dans la cuisine ! La salle de bain est encore fermée à clé. = In the kitchen! The bathroom is locked again. = *encore* means again here. = dans la cuisine … · encore fermée à clé
+Zoé, est-ce que tu vas monter sur scène vendredi ? = Zoé, are you going to go on stage on Friday? = *monter sur scène* is to go up on stage. = Oui ! Je vais porter un costume avec des étoiles. = Yes! I’m going to wear a costume with stars. = *porter* is to wear. *des étoiles* are stars. = oui ! je vais porter …
+Est-ce qu’on va se préparer ensemble ? = Are we going to get ready together? = *on va se préparer*: *on* takes *se*. = Non, je ne vais pas me préparer ici : il y a trop de monde ! = No, I’m not going to get ready here: there are too many people! = *ne … pas* wraps around *vais*. *trop de monde* is too many people. = non, je ne vais pas …
+@model
+Solid = Demain, je vais me lever à six heures, avant la file. Je vais me laver, puis je vais m’habiller dans ma chambre. Je ne vais pas mettre de maquillage. Je vais choisir une coiffure simple, et je vais brancher le sèche-cheveux. = Tomorrow, I am going to get up at six o’clock, before the line. I am going to wash, then I am going to get dressed in my room. I am not going to put on makeup. I am going to choose a simple hairstyle, and I am going to plug in the hair dryer.
+@gap
+Demain, je vais ___ lever à six heures. = me / te / se = *je* goes with *me*, even after *vais*. = *te* goes with *tu*. = *se* goes with *il*, *elle* or *on*.
+Ce soir, on va ___ préparer pour la fête. = se / te / me = *on* takes *se*, like *il*: *on va se préparer*. = *te* goes with *tu*. = *me* goes with *je*.
+Je ne ___ pas me coucher tard. = vais / va / vas = *je* goes with *vais*: *je ne vais pas*. = *va* is for *il*, *elle* or *on*. = *vas* is for *tu*.
+Hier soir, Sam ___ du maquillage. = a mis / met / mettre = *hier soir* is finished: *a mis*. = *met* is now, but *hier soir* is last night. = *mettre* is the whole verb. Sam needs a form.
+@lie
+Je vais se lever à six heures. = Je vais me lever à six heures. = Il va se lever à six heures. = With *je*, the small word is *me*, even after *vais*. = This one is true French: *je vais me lever*. = This one is true French: *il* goes with *se*.
+Je ne vais me coucher pas. = Je ne vais pas me coucher. = Je ne me couche pas. = *pas* comes right after *vais*, before *me coucher*. = This one is true French: *ne vais pas*, then *me coucher*. = This one is true French: one verb, so *ne … pas* wraps around *me couche*.
+Le coiffure de Sam est drôle. = La coiffure de Sam est drôle. = Le rasoir de Sam est vieux. = *coiffure* is feminine: *la coiffure*. = This one is true French: *la* matches *coiffure*. = This one is true French: *rasoir* is masculine.
+@speak Comment est-ce que tu vas te préparer pour une grande journée ? = Demain, il y a une fête à l’école. Je vais me lever à six heures, avant ma sœur. D’abord, je vais me laver avec mon nouveau savon, qui sent bon. Ensuite, je vais me brosser les dents et choisir une coiffure. Je ne vais pas mettre de maquillage. Après, je vais m’habiller : je vais porter une chemise bleue. Enfin, je vais manger un bon repas, et je ne vais pas être en retard ! = Tomorrow, there is a party at school. I am going to get up at six o’clock, before my sister. First, I am going to wash with my new soap, which smells good. Then, I am going to brush my teeth and choose a hairstyle. I am not going to put on makeup. After that, I am going to get dressed: I am going to wear a blue shirt. Finally, I am going to eat a good meal, and I am not going to be late! = 60
+@around a towel = C’est un grand truc doux. On l’utilise après la douche, pour se sécher. = It’s a big soft thing. You use it after the shower, to dry yourself.
+@lex
+doré | adjective | golden, gold-coloured | The colour of gold, not real gold. Feminine: dorée. Say do-ray. | doré dorée dorés dorées | Le cadre est doré. = The frame is golden. ; Les paillettes sont dorées. = The glitter is gold.
+sécher | verb | to dry | Make something dry. With se, to dry yourself. Say say-shay. | sèche:dries sécher:to_dry séché:dried | Je vais me sécher les cheveux. = I am going to dry my hair. ; La serviette sèche dehors. = The towel is drying outside.
+se raser | verb | to shave | The small word se tells you it is your own face. Say suh rah-zay. | rase:shave(s) raser:to_shave | Il se rase le matin. = He shaves in the morning. ; Je vais me raser. = I am going to shave.
+drôle de | adjective | funny-looking, strange | Before a noun, drôle de means strange or odd, not always funny. Say drohl duh. | drôle_de | C’est une drôle de coiffure. = That’s a funny-looking hairstyle. ; Il a une drôle de voix. = He has a strange voice.
+brancher | verb | to plug in | To connect a machine to the wall with its cord. Say brahn-shay, through your nose. | branche:plug_in,_plugs_in branché:plugged_in brancher:to_plug_in | Je branche le sèche-cheveux. = I plug in the hair dryer. ; Il a branché la lampe. = He plugged in the lamp.
+@add
+ranger | range:put_away rangé:put_away
