@@ -1,0 +1,94 @@
+@title A box of old postcards
+@intro A big box arrives at school with no name on it. Inside are old postcards from all over French-speaking Canada. Learn five words, pick up some local French, then listen while the class opens the box. First, play your recordings from Weeks 1 and 12 and hear how far you have come; the model answers are optional.
+@compare w1 w12
+@end Les cartes postales viennent de partout au Canada francophone ! = The postcards come from all over French-speaking Canada! = *venir de* is to come from, and *partout* is everywhere. *francophone* also means French-speaking.
+@after Gaston has eaten one stamp. He says it tasted like Ontario.
+@next there is the same small drawing on every card. Look in the corner.
+@pins 200,40 80,196 310,196 200,262 88,396
+@tool Local words and set phrases = Some French you cannot translate word by word. *Donner sa langue au chat* is literally to give your tongue to the cat, but it means to give up guessing. Other words belong to a place: in Québec, people say *magasiner* for to go shopping and *jaser* for to chat. Learn each one as a whole, with a sentence.
+J’aime jaser avec mes amis après l’école. = I like chatting with my friends after school. = *jaser* is a friendly word for talking about this and that.
+Samedi, nous irons magasiner au centre-ville. = On Saturday, we will go shopping downtown. = *magasiner* comes from *magasin*, a store. In France, people say *faire les magasins*.
+Je ne sais pas, je donne ma langue au chat ! = I don’t know, I give up! = Say this when you stop guessing. *ma* changes with the person: *tu donnes ta langue au chat*.
+Il pleut des cordes, alors prends ton parapluie. = It’s pouring rain, so take your umbrella. = Literally it is raining ropes. English has cats and dogs, French has ropes.
+Chez nous, on soupe à six heures. = At our house, we have supper at six o’clock. = In Canada, *souper* is the evening meal. In France, most people say *dîner*.
+@word expression | une | f | expression, saying | expliquer | to explain | Expression, same spelling | The same word as in English: a group of words that go together, like il pleut des cordes. Say ek-spreh-syohn, with the end through your nose. | an expression
+Cette expression est plus drôle en français qu’en anglais. = This expression is funnier in French than in English. = *plus … que* compares, and *que* becomes *qu’* before *en*.
+Est-ce que tu connais une expression avec le mot « chat » ? = Do you know an expression with the word “cat”? = *connaître* is for things you are familiar with.
+Hier, Malik *a expliqué* une expression de Montréal. = Yesterday, Malik explained an expression from Montréal. = *a expliqué*: one finished action with *avoir*.
+Demain, il *expliquera* une autre expression à Zoé. = Tomorrow, he will explain another expression to Zoé. = The whole verb *expliquer* plus -a.
+@clue Une expression revient sur beaucoup de cartes : « On a jasé toute la nuit. » = One expression comes back on many cards: “We chatted all night.” = One expression comes back on many cards: “We walked all night.” = One expression comes back on only one card: “We chatted all night.” = *jaser* is to chat. This person loves people. = *marcher* is to walk. Which verb do you see after *on a*? = *beaucoup de cartes* is many cards. Is that only one?
+@word dépanneur | un | m | corner store, convenience store | fermer | to close | The store that helps you out | Dépanner is to help someone out. In Québec, un dépanneur is the little store on the corner that saves you when there is no milk. Say day-pa-nur. | a corner store
+Le dépanneur est plus petit que le supermarché, mais il est près de chez moi. = The corner store is smaller than the supermarket, but it’s near my house. = *plus petit que* is smaller than.
+Est-ce qu’il y a un dépanneur près de l’école ? = Is there a corner store near the school? = *est-ce qu’il y a* is is there or are there.
+Hier soir, le dépanneur *a fermé* à onze heures. = Last night, the corner store closed at eleven o’clock. = *fermer* takes *avoir* in the past.
+Ce soir, le dépanneur *fermera* plus tôt. = Tonight, the corner store will close earlier. = The whole verb *fermer* plus -a. *plus tôt* is earlier.
+@clue Sur une carte de Québec, on lit : « J’ai acheté ce timbre au dépanneur. » = On a card from Québec City, we read: “I bought this stamp at the corner store.” = On a card from Québec City, we read: “I bought this stamp at the train station.” = On a card from Québec City, we read: “I found this stamp at the corner store.” = *au dépanneur* is at the corner store. The writer really was in Québec. = The train station is *la gare*. Which place do you see? = *acheté* is bought. Found would be *trouvé*.
+@word poutine | une | f | poutine | goûter | to taste | Fries, cheese and gravy | Poutine is a famous dish from Québec: fries, cheese curds and hot brown sauce. In Acadia, some dishes called poutine are quite different! Say poo-teen. | a poutine
+Cette poutine est plus grosse que mon assiette ! = This poutine is bigger than my plate! = *grosse* is the feminine of *gros*, because *poutine* is feminine.
+Gaston n’aime pas la poutine froide. = Gaston doesn’t like cold poutine. = After *aimer*, keep *la*, even with *ne … pas*.
+Samedi, Zoé *a goûté* sa première poutine. = On Saturday, Zoé tasted her first poutine. = *goûter* is a regular verb: *a goûté*.
+Demain, vous *goûterez* la poutine de la cafétéria. = Tomorrow, you will taste the cafeteria’s poutine. = The whole verb *goûter* plus -ez.
+@clue Une carte parle d’une poutine énorme, mangée après minuit. = One card talks about a huge poutine, eaten after midnight. = One card talks about a huge poutine, eaten before noon. = One card talks about a tiny poutine, eaten after midnight. = *après minuit* is after midnight. Who still works so late? = Noon is *midi*. Which word comes after *après*? = *énorme* looks like enormous. Is that tiny?
+@word communauté | une | f | community | visiter | to visit | Community, one letter group away | Communauté is community: the ending -té is often -ty in English, like beauté and beauty. Say koh-mew-noh-tay. | a community
+Cette communauté est plus vieille que notre ville. = This community is older than our town. = *vieille* is the feminine of *vieux*.
+Est-ce que ta communauté a une fête en été ? = Does your community have a festival in the summer? = *ta communauté*: *ta* because the noun is feminine.
+L’été dernier, nous *avons visité* une communauté francophone. = Last summer, we visited a French-speaking community. = *visiter* is for places. For people, say *rendre visite à*.
+L’été prochain, nous *visiterons* une communauté de l’Ontario. = Next summer, we will visit a community in Ontario. = The whole verb *visiter* plus -ons.
+@clue Dans chaque communauté, cette personne est restée seulement deux jours. = In each community, this person stayed only two days. = In each community, this person stayed two months. = In each community, this person stayed only two hours. = *deux jours* is two days. Who has to leave again so fast? = Months are *mois*. Which word comes after *deux*? = Hours are *heures*. Which word comes after *deux*?
+@word francophone | un | b | French speaker | rencontrer | to meet | Franco plus phone | Franco- is French and -phone is voice, as in telephone. A francophone speaks French, on any continent. Say frahn-koh-fun. | a French speaker | francophones
+Un francophone de Moncton a un autre accent qu’un francophone de Paris. = A French speaker from Moncton has a different accent from a French speaker from Paris. = *un autre … que* is a different one from. Both accents are French.
+Est-ce qu’il y a des francophones dans ta rue ? = Are there any French speakers on your street? = *des* is some or any, for more than one.
+En Alberta, Léa *a rencontré* une francophone de Calgary. = In Alberta, Léa met a French speaker from Calgary. = For a woman, say *une francophone*. The word itself does not change.
+Un jour, tu *rencontreras* des francophones de partout. = One day, you will meet French speakers from everywhere. = The whole verb *rencontrer* plus -as.
+@clue Un francophone de l’Ontario a écrit sur une carte aussi : « Merci pour la musique ! » = A French speaker from Ontario wrote on a card too: “Thank you for the music!” = A French speaker from Ontario wrote on a card too: “Thank you for the meal!” = A French speaker from Ontario tore up a card: “Thank you for the music!” = *la musique* is music. So our traveller did something special. = A meal is *un repas*. Which word comes after *merci pour*? = *a écrit* is wrote. Is the card still in one piece?
+@talk
+Est-ce que vous connaissez une expression drôle ? = Do you know a funny expression? = *vous* for an adult, or for several people. = Oui, j’aime bien « donner sa langue au chat ». = Yes, I quite like “to give your tongue to the cat”. = Learn the whole expression, then change *sa* for the person. = oui, j’aime bien …
+Qu’est-ce que tu achètes au dépanneur ? = What do you buy at the corner store? = *au* is *à* plus *le*. = J’achète du lait et des bonbons. = I buy milk and candy. = *du* and *des* for some: *du lait*, *des bonbons*. = j’achète du … · des …
+@model
+Solid = Dans ma communauté, il y a un petit dépanneur au coin de la rue. Samedi, j’ai rencontré une francophone de Moncton, et nous avons jasé longtemps. Un jour, je goûterai une vraie poutine à Québec. = In my community, there is a small corner store at the corner of the street. On Saturday, I met a French speaker from Moncton, and we chatted for a long time. One day, I will taste a real poutine in Québec City.
+@gap
+Je ne trouve pas la réponse : je donne ma ___ au chat. = langue / main / lettre = The whole expression is *donner sa langue au chat*: to give up guessing. = *main* is a hand. The expression uses the part of your body that talks. = *lettre* is a letter. The cat gets something else in this expression.
+Samedi, nous irons ___ : j’ai besoin d’un manteau. = magasiner / jaser / souper = To buy a coat, you go shopping: *magasiner*. = *jaser* is to chat. Can you buy a coat that way? = *souper* is to have supper. A coat is not on the menu.
+Demain, il ___ une expression à la classe. = expliquera / a expliqué / expliqueras = *demain* looks ahead, and *il* takes -a. = *a expliqué* is already finished. Look at *demain*. = -as goes with *tu*. The subject is *il*.
+Il n’y a plus de lait : va vite au ___ ! = dépanneur / traversier / camion = The little store on the corner is *le dépanneur*. = *traversier* is a ferry. It does not sell milk. = *camion* is a truck. You need a store.
+@lie
+Il pleut des chats et des chiens. = Il pleut des cordes. = Il pleut beaucoup. = That is English in French clothes. A francophone says *il pleut des cordes*. = This one is true French: *des cordes* is the set phrase. = This one is true French: it is raining a lot.
+Hier, nous avons magasinons au centre-ville. = Hier, nous avons magasiné au centre-ville. = Demain, nous magasinerons au centre-ville. = After *avons*, the verb ends in -é: *magasiné*. = This one is true French: *avons magasiné*. = This one is true French: a plan with -ons.
+Elle habite dans un communauté francophone. = Elle habite dans une communauté francophone. = Elle habite dans un village francophone. = *communauté* is feminine: *une communauté*. = This one is true French: *une* matches *communauté*. = This one is true French: *village* is masculine.
+@read listen = The box opens
+Ce matin, une grande boîte est arrivée à l’école, sans adresse de retour. = This morning, a big box arrived at school, with no return address.
+Dans la boîte, il y avait cent vieilles cartes postales en français. = In the box, there were a hundred old postcards in French.
+La première carte vient d’un petit village du Manitoba. = The first card comes from a small village in Manitoba.
+« Mon petit, ici, la communauté francophone est petite, mais tout le monde chante ! » = “My little one, here, the French-speaking community is small, but everybody sings!”
+La deuxième carte vient du nord de l’Ontario. = The second card comes from northern Ontario.
+« Mon petit, hier soir, j’ai goûté une poutine énorme, et nous avons jasé jusqu’à minuit. » = “My little one, last night, I tasted a huge poutine, and we chatted until midnight.”
+Malik connaît bien ce mot : chez lui, à Montréal, on jase tout le temps. = Malik knows this word well: at his home, in Montréal, people chat all the time.
+La troisième carte vient d’une île, près du Nouveau-Brunswick. = The third card comes from an island, near New Brunswick.
+« Mon petit, demain, je vais magasiner, et je t’achèterai un beau cadeau. » = “My little one, tomorrow, I’m going shopping, and I will buy you a nice present.”
+Selon la directrice, les cartes ont plus de trente ans, et les couleurs sont encore belles. = According to the principal, the cards are more than thirty years old, and the colours are still beautiful.
+Mais personne n’a signé ! Il y a toujours les mêmes mots au début : « Mon petit ». = But nobody signed! There are always the same words at the beginning: “My little one”.
+Qui est ce petit garçon, et qui a voyagé si loin de lui ? = Who is this little boy, and who travelled so far from him?
+Sam ne trouve pas la réponse, et il donne sa langue au chat. = Sam can’t find the answer, and he gives up guessing.
+Max, le chien de Léa, sent toutes les cartes, mais il ne parle pas. = Max, Léa’s dog, smells all the cards, but he doesn’t talk.
+Demain, nous regarderons chaque carte avec une loupe, et nous trouverons peut-être un indice. = Tomorrow, we will look at each card with a magnifying glass, and maybe we will find a clue.
+@rq What was missing on the box? = A return address = A stamp = The name of the school = *sans adresse de retour*: *sans* is without. = Nobody talks about a stamp on the box. Listen for the words after *sans*. = The school is where the box arrived. Listen for the words after *sans*.
+@rq What did the writer do in Ontario until midnight? = Chatted with people = Went shopping = Wrote postcards = *nous avons jasé jusqu’à minuit*: *jaser* is to chat. = Shopping is on the third card, near New Brunswick. Listen for the verb just before *jusqu’à minuit*. = The card was written the next day. Listen for the verb just before *jusqu’à minuit*.
+@rq How does every card begin? = With “My little one” = With the writer’s name = With the name of the village = *les mêmes mots au début : « Mon petit »*: the beginning is always the same. = *personne n’a signé*: nobody signed. Listen for the words after *au début*. = The villages change from card to card. Listen for the words after *au début*.
+@sound The tune of a sentence = French is a tune as much as words. In a yes or no question, your voice climbs at the end: *Tu viens ?* In a statement, it falls at the last syllable. In a longer sentence, it goes up a little at each comma, then down at the full stop. Draw the line in the air with your hand.
+Tu viens au dépanneur ? = Are you coming to the corner store?
+Je viens au dépanneur. = I’m coming to the corner store.
+Hier soir, après le concert, nous avons jasé. = Last night, after the concert, we chatted.
+@lex
+onze | number | eleven | The number after ten. Say ohnz. | onze | J’ai onze cartes. = I have eleven cards. ; Il est onze heures. = It’s eleven o’clock.
+jaser | verb | to chat | A friendly Canadian word for talking about this and that. Say zhah-zay. | jase:chat(s) jasé:chatted jaser:to_chat | On jase avec les voisins. = We chat with the neighbours. ; J’aime jaser. = I like to chat.
+magasiner | verb | to go shopping | From magasin, a store. Québec made a verb out of it. Say mah-gah-zee-nay. | magasiné:went_shopping magasiner:to_go_shopping magasinerons:will_go_shopping | J’aime magasiner. = I like to go shopping. ; Nous avons magasiné hier. = We went shopping yesterday.
+centre-ville | noun, m | downtown | The centre of the ville. Say sahn-truh veel. | centre-ville | Le centre-ville est loin. = Downtown is far away. ; Elle travaille au centre-ville. = She works downtown.
+supermarché | noun, m | supermarket | A super marché: marché is a market. Say sew-pehr-mar-shay. | supermarché | Le supermarché est grand. = The supermarket is big. ; Il va au supermarché. = He is going to the supermarket.
+nord | noun, m | north | The d is silent. Say nor. | nord | Il habite dans le nord. = He lives in the north. ; Le vent vient du nord. = The wind comes from the north.
+rencontrer | verb | to meet | You meet someone for the first time or by chance. An encounter has the same family. Say rahn-kohn-tray. | rencontre:meet(s) rencontré:met rencontrer:to_meet rencontreras:will_meet | J’ai rencontré Léa au parc. = I met Léa at the park. ; Je veux rencontrer ta sœur. = I want to meet your sister.
+@add
+acheter | achètes:buy
+expliquer | expliquera:will_explain
+goûter | goûterai:will_taste goûterez:will_taste
+manger | mangée:eaten
+même | mêmes:same

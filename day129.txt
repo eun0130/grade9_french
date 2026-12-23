@@ -1,0 +1,78 @@
+@part1
+@title Final test, part 1
+@intro Twenty rounds on the whole year: listen to the night in the archive room, read the longest postcard of all, and match words from every week. Take your time. Part 2 is tomorrow, and both parts make one score.
+@end Sous la boîte, il y a une photo : une femme joue du violon devant un grand public ! = Under the box, there is a photo: a woman is playing the violin in front of a big audience! = *jouer du violon* is to play the violin. *un public* is an audience. Tomorrow, you will know who she is.
+@after Gaston found the photo. He was looking for sandwiches.
+@next the final test, part 2, and who the woman with the violin is.
+@read listen = What Gaston found
+Hier soir, je suis resté à l’école avec Malik, Zoé et Gaston. = Last night, I stayed at school with Malik, Zoé and Gaston.
+Nous voulions classer toutes les cartes postales sur une grande table. = We wanted to sort all the postcards on a big table.
+Dehors, il neigeait, et tout était tranquille. = Outside, it was snowing, and everything was quiet.
+Zoé lisait les cartes, et moi, j’écrivais le nom de chaque village dans mon cahier. = Zoé was reading the cards, and I was writing the name of each village in my notebook.
+Nous avons compté vingt-deux villes et villages, dans six provinces ! = We counted twenty-two towns and villages, in six provinces!
+Vers sept heures, Malik a eu faim, et il est allé au dépanneur. = Around seven o’clock, Malik got hungry, and he went to the corner store.
+Il nous a rapporté des pommes et du fromage. = He brought us back some apples and some cheese.
+Gaston ne s’intéressait pas aux cartes. Il cherchait un sandwich sous la boîte. = Gaston wasn’t interested in the cards. He was looking for a sandwich under the box.
+Soudain, il a tiré quelque chose avec son bec. = Suddenly, he pulled something with his beak.
+Ce n’était pas un sandwich : c’était une vieille photo en noir et blanc ! = It wasn’t a sandwich: it was an old black and white photo!
+Sur la photo, une jeune femme joue du violon devant un grand public. = In the photo, a young woman is playing the violin in front of a big audience.
+Elle porte une longue robe et des bottes d’hiver. = She is wearing a long dress and winter boots.
+Au dos, quelqu’un a écrit : « Mon dernier concert avant de rentrer à la maison. » = On the back, someone wrote: “My last concert before going back home.”
+Zoé a crié : « C’est elle ! C’est la personne des cartes ! » = Zoé shouted: “That’s her! That’s the person from the cards!”
+Malik a regardé la photo avec sa loupe, et il a reconnu la petite étoile sur le violon. = Malik looked at the photo with his magnifying glass, and he recognized the small star on the violin.
+Mais nous ne connaissions pas son visage. = But we didn’t know her face.
+Demain, nous montrerons la photo à tout le monde. = Tomorrow, we will show the photo to everybody.
+@rq What was the weather like outside? = It was snowing = It was raining = It was windy = *Dehors, il neigeait*: *neiger* is to snow. = *il pleuvait* would be raining. Listen for the verb after *dehors*. = *le vent* is the wind. Listen for the verb after *dehors*.
+@rq How many towns and villages did they count? = Twenty-two = Twelve = Thirty-two = *Nous avons compté vingt-deux villes et villages*: *vingt* is twenty. = *douze* is twelve. Listen for the number after *compté*. = *trente* is thirty. Listen for the number after *compté*.
+@rq What did Malik bring back? = Apples and cheese = Apples and bread = Sandwiches = *des pommes et du fromage*: *fromage* is cheese. = *pain* is bread. Which word comes after *du*? = Malik brought back two things. Listen for the words after *rapporté*.
+@rq What was Gaston looking for under the box? = A sandwich = A photo = A postcard = *Il cherchait un sandwich sous la boîte*. The photo was a surprise. = He found a photo, but that was not his plan. Listen for the word after *cherchait*. = He was not interested in the cards. Listen for the word after *cherchait*.
+@rq What does the back of the photo say? = It was her last concert before going home = It was her first concert in a big city = It was a concert for her family = *Mon dernier concert avant de rentrer à la maison*: *dernier* is last. = First is *premier*. Listen for the word before *concert*. = Her home is in the sentence, but as the place she goes back to. Listen for the words after *avant de*.
+@read read = The longest postcard
+« Mon petit, ce soir, je t’écris d’un village francophone, près d’un grand lac. = “My little one, tonight, I am writing to you from a French-speaking village, near a big lake.
+Il fait très froid, mais les gens sont gentils avec moi. = It is very cold, but people are kind to me.
+Ce matin, je me suis levée à cinq heures, et j’ai pris un vieil autobus. = This morning, I got up at five o’clock, and I took an old bus.
+Pendant le voyage, une dame m’a parlé de ses ancêtres. = During the trip, a lady talked to me about her ancestors.
+Ils sont venus ici il y a deux cents ans, et ils ne savaient pas lire. = They came here two hundred years ago, and they didn’t know how to read.
+Mais ils connaissaient cent chansons par cœur ! = But they knew a hundred songs by heart!
+Elle m’a demandé : « Est-ce que vous voulez en apprendre une ? » = She asked me: “Do you want to learn one of them?”
+Alors, dans l’autobus, nous avons chanté, et tous les voyageurs nous ont écoutées. = So, on the bus, we sang, and all the travellers listened to us.
+Ce soir, avec sa permission, j’ai joué cette chanson au concert. = Tonight, with her permission, I played this song at the concert.
+Tout le monde s’est levé pour danser, même le directeur de l’école. = Everybody got up to dance, even the school principal.
+Après, on m’a servi une bonne soupe et du pain chaud. = Afterwards, they served me a good soup and warm bread.
+C’était délicieux, mais je pensais à notre petite cuisine, à notre chat et surtout à toi. = It was delicious, but I was thinking about our little kitchen, our cat and above all you.
+Est-ce que tu dors bien ? Est-ce que tu aides ton papa à faire la vaisselle ? = Are you sleeping well? Are you helping your dad do the dishes?
+Hier, je t’ai acheté une petite surprise, mais je ne te dirai pas ce que c’est ! = Yesterday, I bought you a little surprise, but I won’t tell you what it is!
+Ne t’inquiète pas : le concert de Moncton est le dernier, et dans dix jours, je serai à la maison. = Don’t worry: the Moncton concert is the last one, and in ten days, I will be home.
+Je t’apprendrai la chanson de l’autobus, et nous la jouerons ensemble. = I will teach you the bus song, and we will play it together.
+Un jour, toi aussi, tu la joueras pour tes enfants. = One day, you too will play it for your children.
+Quand je suis triste, je regarde ta photo dans mon sac, et je retrouve mon courage tout de suite. = When I’m sad, I look at your photo in my bag, and I find my courage again right away.
+Garde bien toutes mes cartes : ce sont nos souvenirs. » = Take good care of all my cards: they are our memories.”
+@rq How did the writer travel that day? = By bus = By train = By car = *j’ai pris un vieil autobus*: *autobus* is a bus. = A train is *un train*. Read the sentence that starts with *Ce matin*. = A car is *une voiture*. Read the sentence that starts with *Ce matin*.
+@rq What did the lady’s ancestors know by heart? = A hundred songs = Two hundred stories = The names of the villages = *ils connaissaient cent chansons par cœur*: *cent* is a hundred. = Two hundred is the number of years. Read the words after *connaissaient*. = Nobody lists the villages here. Read the words after *connaissaient*.
+@rq What did the writer have before playing the song at the concert? = The lady’s permission = A new violin = The words on paper = *avec sa permission, j’ai joué cette chanson*: the lady said yes. = Nothing here is new. Read the words between *Ce soir* and *j’ai joué*. = They sang from memory on the bus. Read the words between *Ce soir* and *j’ai joué*.
+@rq What happened at the concert? = Everybody got up to dance = Everybody sang on the bus = The principal went home = *Tout le monde s’est levé pour danser*: *se lever* is to get up. = The singing on the bus came earlier. What happened after the song at the concert? = *même le directeur* is even the principal. What did he do with the others?
+@rq When will the writer be home? = In ten days = In two days = Tomorrow = *dans dix jours, je serai à la maison*: *dix* is ten. = Two is *deux*. Which number comes after *dans*? = Tomorrow is *demain*. Read the words before *je serai*.
+@lex
+classer | verb | to sort, to put in order | Think of putting things in classes. Say klah-say. | classer:to_sort | Je vais classer mes photos. = I’m going to sort my photos. ; Il faut classer les livres. = We need to sort the books.
+province | noun, f | province | The same word as in English. Say pro-vanss. | province provinces | Quelle est ta province ? = What is your province? ; Il y a dix provinces au Canada. = There are ten provinces in Canada.
+rapporter | verb | to bring back | Re- is back, and apporter is to bring. Say rah-por-tay. | rapporte:brings_back rapporté:brought_back rapporter:to_bring_back | Je rapporte le livre. = I’m bringing the book back. ; Il a rapporté du pain. = He brought back some bread.
+s’intéresser | verb | to be interested | It goes with à: s’intéresser à la musique. Say san-tay-reh-say. | intéresse:am/is_interested intéressait:was_interested intéresser:to_be_interested | Je m’intéresse aux timbres. = I’m interested in stamps. ; Elle s’intéresse à tout. = She is interested in everything.
+visage | noun, m | face | Think of visual: what you see of a person first. Say vee-zahzh. | visage visages | Son visage est rouge. = His face is red. ; Je connais ce visage. = I know this face.
+par cœur | phrase | by heart | The same idea as in English: with the heart. Say par kur. | par_cœur | Je sais la chanson par cœur. = I know the song by heart. ; Apprends-la par cœur. = Learn it by heart.
+s’inquiéter | verb | to worry | Ne t’inquiète pas is don’t worry. Say san-kyay-tay. | inquiète:worry inquiéter:to_worry | Ne t’inquiète pas. = Don’t worry. ; Elle s’inquiète pour lui. = She worries about him.
+retrouver | verb | to find again | Re- is again, and trouver is to find. Say ruh-troo-vay. | retrouve:find(s)_again retrouvé:found_again retrouver:to_find_again | Je retrouve ma clé. = I find my key again. ; Il a retrouvé son chien. = He found his dog again.
+surtout | adverb | above all, especially | Sur is over, and tout is all: over all. Say sewr-too. | surtout | J’aime surtout le fromage. = Above all, I like cheese. ; Il lit surtout le soir. = He reads mostly in the evening.
+@add
+ville | villes:towns
+aider | aides:help
+savoir | savaient:knew
+connaître | connaissaient:knew connaissions:knew
+vouloir | voulions:wanted
+écrire | écrivais:was_writing
+montrer | montrerons:will_show
+penser | pensais:was_thinking
+écouter | écoutées:listened_to
+jouer | joueras:will_play
+dire | dirai:will_say
+vieux | vieil:old
+cent | cents:hundreds

@@ -1,0 +1,110 @@
+@title The fiddle in every card
+@intro There is a tiny drawing in the corner of every postcard: a violin. Learn five words about people and where they come from, review the two past tenses, then read about people who changed French in Canada.
+@end Dans le coin de chaque carte, il y a un petit violon ! = In the corner of every card, there is a small violin! = *dans le coin de* is in the corner of. The person who wrote the cards also drew a violin each time.
+@after Gaston tries to play the violin with his beak. The violin survives. Our ears do not.
+@next an artist visits the class, and she reads one card very slowly. It talks about food.
+@pins 94,40 150,228 316,40 80,302 312,330
+@tool Review: telling a life with two past tenses = To introduce a person from the past, use two tenses. The *imparfait* paints the background: *elle habitait*, *il était*. The *passé composé* tells each event: *elle a écrit*, *il est venu*. For a birth, say *il est né* or *elle est née*: *naître* takes *être*, so a girl adds an e.
+Elle est née dans un petit village du Manitoba. = She was born in a small village in Manitoba. = One event, with *être*: *née* has an extra e for *elle*.
+Son père travaillait souvent loin de la maison. = Her father often worked far from home. = A habit in the past: *travaillait*, the *imparfait*.
+Quand elle était jeune, elle aimait lire. = When she was young, she liked to read. = Both verbs paint the background, so both are in the *imparfait*.
+Un jour, elle a écrit une histoire. = One day, she wrote a story. = *un jour* announces one event: *a écrit*.
+Ses livres ont voyagé partout au Canada. = Her books travelled all over Canada. = A finished event with *avoir*: *ont voyagé*.
+@word ancêtre | un | b | ancestor | venir | to come | Ancestor with a hat | The little hat on the ê often marks an old s: ancêtre, ancestor, like forêt, forest. Say ahn-seh-truh. | an ancestor | ancêtres
+Mes ancêtres étaient plus courageux que moi ! = My ancestors were braver than me! = *courageux* already ends in x, so the plural looks the same.
+D’où viennent tes ancêtres ? = Where do your ancestors come from? = *d’où* is from where. It goes with *venir de*.
+Une ancêtre de Sam *est venue* de France. = An ancestor of Sam’s came from France. = *venir* takes *être*, so *venue* has an e for a woman.
+Un jour, mes cousins *viendront* au village de nos ancêtres. = One day, my cousins will come to the village of our ancestors. = *venir* changes in the future: *viendr-* plus -ont.
+@clue Sur une carte, on lit : « Ce soir, je joue la musique de nos ancêtres. » = On one card, we read: “Tonight, I’m playing the music of our ancestors.” = On one card, we read: “Tonight, I’m playing the music of our neighbours.” = On one card, we read: “Tonight, I’m listening to the music of our ancestors.” = *je joue* is I play. So the traveller is a musician. = Neighbours are *voisins*. Which word comes after *nos*? = *écouter* is to listen. Which verb comes after *je*?
+@word violon | un | m | violin, fiddle | apporter | to bring | Violin, one letter changed | Change the last i of violin to an o: violon. In Canadian folk music, English speakers often call it a fiddle. Say vee-oh-lohn, with the end through your nose. | a violin
+Un violon est plus léger qu’un piano. = A violin is lighter than a piano. = *plus léger que* is lighter than.
+Est-ce que tu joues du violon ou de la guitare ? = Do you play the violin or the guitar? = With an instrument, say *jouer de*: *du violon*, *de la guitare*.
+Hier, Zoé *a apporté* son violon à l’école. = Yesterday, Zoé brought her violin to school. = *apporter* is to bring a thing.
+Vendredi, nous *apporterons* nos violons au concert. = On Friday, we will bring our violins to the concert. = The whole verb *apporter* plus -ons.
+@clue Sur chaque carte, le violon est rouge, avec une petite étoile. = On every card, the violin is red, with a small star. = On every card, the violin is blue, with a small star. = On every card, the violin is red, with a small feather. = *rouge* is red, and *étoile* is star. Remember that violin! = *bleu* is blue. Which colour comes after *est*? = A feather is *une plume*. Which word comes after *petite*?
+@word contribution | une | f | contribution | faire | to make, to do | Contribution, same spelling | The same word as in English: something you give to a group, like work, music or ideas. Say kohn-tree-bew-syohn. | a contribution
+Une petite contribution est meilleure qu’un grand discours. = A small contribution is better than a big speech. = *meilleure* is the feminine of *meilleur*, better.
+Quelle est ta contribution à la fête de l’école ? = What is your contribution to the school party? = *quelle* matches *contribution*, which is feminine.
+L’an dernier, cet artiste *a fait* une grande contribution au musée. = Last year, this artist made a big contribution to the museum. = *faire une contribution*: *a fait* in the past.
+L’an prochain, vous *ferez* une contribution au journal. = Next year, you will make a contribution to the newspaper. = *faire* has its own future form: *fer-* plus -ez.
+@clue Un village a dit merci pour sa contribution : dix concerts gratuits ! = One village said thank you for this person’s contribution: ten free concerts! = One village said thank you for this person’s contribution: two free concerts! = One village said thank you for this person’s contribution: ten free meals! = *dix* is ten, and *gratuits* is free. A generous musician! = Two is *deux*. Which number comes before *concerts*? = Meals are *repas*. What came after *dix*?
+@word immigration | une | f | immigration | changer | to change | Immigration, same spelling | The same word as in English: coming to live in a new country. Say ee-mee-grah-syohn. | immigration
+L’immigration est une partie importante de l’histoire du Canada. = Immigration is an important part of Canada’s history. = French keeps *l’* before a general idea. English drops the.
+Est-ce que tu lis un livre sur l’immigration ? = Are you reading a book about immigration? = *sur* is on, and also about.
+L’immigration *a changé* la musique de notre ville. = Immigration has changed the music of our city. = *a changé*: the change has already happened.
+L’immigration *changera* encore notre façon de parler. = Immigration will change our way of speaking again. = The whole verb *changer* plus -a.
+@clue Une carte de Montréal parle d’immigration et d’un ami né en Haïti. = A card from Montréal talks about immigration and a friend born in Haiti. = A card from Ottawa talks about immigration and a friend born in Haiti. = A card from Montréal talks about immigration and a friend born in France. = *né en Haïti* is born in Haiti. Our traveller made friends everywhere. = Which city comes after *une carte de*? = Which country comes after *né en*?
+@word roman | un | m | novel | écrire | to write | Not a Roman | A roman is a long story in a book: a novel. It has nothing to do with Rome here. Say roh-mahn, with the end through your nose. | a novel
+Ce roman est plus long que mon livre de maths. = This novel is longer than my math book. = *long* is before *que* here: *plus long que*.
+Je n’ai pas encore fini ce roman. = I haven’t finished this novel yet. = *pas encore* is not yet. It sits between *ai* and *fini*.
+Une amie de Léa *a écrit* un roman sur sa famille. = A friend of Léa’s wrote a novel about her family. = *écrire* gives *écrit* in the past.
+Un jour, tu *écriras* peut-être un roman en français. = One day, maybe you will write a novel in French. = *écrire* drops its last e, then adds -as.
+@clue Dans la boîte, il y a aussi un vieux roman, avec un billet de concert. = In the box, there is also an old novel, with a concert ticket. = In the box, there is also an old novel, with a train ticket. = In the box, there is also a new novel, with a concert ticket. = *un billet de concert* is a concert ticket. It was the bookmark! = Which word comes after *billet de*? = *vieux* is old. New would be *nouveau*.
+@talk
+Où est-ce que vous êtes né, monsieur ? = Where were you born, sir? = For a man, *né*. For a woman, *née*. = Je suis né à Moncton, au Nouveau-Brunswick. = I was born in Moncton, New Brunswick. = *à* plus the city, then *au* plus the province. = je suis né à … · je suis née à …
+Qui a écrit ce roman ? = Who wrote this novel? = *qui* asks who, and the verb stays with *il*: *a écrit*. = C’est une femme du Manitoba. Elle était institutrice. = It’s a woman from Manitoba. She was a teacher. = No *une* before a job after *être*: *elle était institutrice*. = c’est … · elle était …
+@model
+Solid = Mon ancêtre est né dans un petit village de France. Il était musicien, et il jouait du violon. Un jour, il est venu au Canada. Plus tard, j’écrirai un roman sur lui. = My ancestor was born in a small village in France. He was a musician, and he played the violin. One day, he came to Canada. Later on, I will write a novel about him.
+@gap
+Ma grand-mère est ___ en Acadie. = née / né / naître = For *ma grand-mère*, *né* takes an extra e: *née*. = *né* is for a man or a boy. = After *est*, you need the done form, not the whole verb.
+Quand il ___ jeune, il jouait du violon chaque soir. = était / a été / sera = The background of a story takes the *imparfait*: *était*. = *a été* is one finished event. Being young is background here. = *sera* is the future. The violin nights are in the past.
+Elle joue ___ violon dans un groupe. = du / au / le = With an instrument, say *jouer de*: *de* plus *le* makes *du*. = *au* goes with games and sports: *jouer au hockey*. = *jouer* needs *de* before an instrument.
+Un jour, il a ___ un roman sur l’immigration. = écrit / écrivait / écrire = After *a*, use the done form: *écrit*. = *écrivait* never follows *a*. It stands alone. = After *a*, the whole verb does not work.
+@lie
+Elle a née au Manitoba. = Elle est née au Manitoba. = Il est né au Manitoba. = *naître* takes *être*: *elle est née*. = This one is true French: *être*, plus the extra e. = This one is true French: no extra e for *il*.
+Il joue le violon. = Il joue du violon. = Il joue au hockey. = With an instrument, *jouer* needs *de*: *du violon*. = This one is true French: *du violon*. = This one is true French: *au* goes with sports.
+Mes ancêtres ont venus de France. = Mes ancêtres sont venus de France. = Mon ancêtre est venu de France. = *venir* takes *être*: *sont venus*. = This one is true French: *venus* has an s for many people. = This one is true French: *est venu* for one man.
+@read read = Voices of French in Canada
+Aujourd’hui, Léa présente un roman de Gabrielle Roy à la classe. = Today, Léa is presenting a novel by Gabrielle Roy to the class.
+Gabrielle Roy est née au Manitoba, il y a plus de cent ans. = Gabrielle Roy was born in Manitoba, more than a hundred years ago.
+Elle était la plus jeune d’une famille de onze enfants. = She was the youngest in a family of eleven children.
+D’abord, elle a été institutrice, puis elle est devenue journaliste et romancière. = First, she was a teacher, then she became a journalist and a novelist.
+Elle écrivait en français, et ses romans ont voyagé partout dans le monde. = She wrote in French, and her novels travelled all over the world.
+Dans ses livres, elle a souvent décrit la maison de son enfance. = In her books, she often described the house of her childhood.
+Aujourd’hui, on peut visiter cette maison : c’est un musée. = Today, you can visit this house: it’s a museum.
+Mais on n’a pas besoin d’être célèbre pour faire une contribution ! = But you don’t need to be famous to make a contribution!
+Le médecin de Zoé, par exemple, est né au Sénégal. = Zoé’s doctor, for example, was born in Senegal.
+Là-bas, il parlait déjà français à l’école, et il aidait les gens de son village. = There, he already spoke French at school, and he helped the people of his village.
+Il y a dix ans, il est venu au Canada avec sa famille. = Ten years ago, he came to Canada with his family.
+Au début, il trouvait notre accent un peu difficile, mais ses voisins l’ont beaucoup aidé. = At the beginning, he found our accent a little difficult, but his neighbours helped him a lot.
+Maintenant, il soigne ses patients en français et en anglais. = Now, he treats his patients in French and in English.
+Le samedi, il fait la cuisine avec ses voisins dans une grande salle, et tout le monde apprend une nouvelle recette. = On Saturdays, he cooks with his neighbours in a big room, and everybody learns a new recipe.
+« Je suis venu avec ma langue, dit-il, et elle a trouvé une place ici. » = “I came with my language,” he says, “and it found a place here.”
+Après la présentation, Malik regarde les vieilles cartes avec sa loupe. = After the presentation, Malik looks at the old cards with his magnifying glass.
+Dans le coin de chaque carte, il découvre un petit violon rouge ! = In the corner of every card, he discovers a small red violin!
+Alors, cette personne inconnue a fait une contribution, elle aussi. = So, this unknown person made a contribution too.
+Elle a apporté sa musique de village en village, pendant plusieurs années. = This person brought their music from village to village, for several years.
+Mais pour qui a-t-elle écrit toutes ces cartes ? = But who did this person write all these cards for?
+@rq What was Gabrielle Roy’s first job? = Teacher = Journalist = Museum guide = *D’abord, elle a été institutrice*: *d’abord* is first. = She became a journalist later. Read the words after *d’abord*. = The museum is her old house today. Read the words after *d’abord*.
+@rq What does the doctor do on Saturdays? = He cooks with his neighbours = He treats patients at home = He teaches French = *Le samedi, il fait la cuisine avec ses voisins*: *faire la cuisine* is to cook. = He treats patients, but the text never says at home. Find the sentence with *samedi*. = People learn a recipe, not French. Find the sentence with *samedi*.
+@rq What does Malik find on the cards? = A small red violin in the corner = A red signature in the corner = A photo of a violin in the corner = *Dans le coin de chaque carte, il découvre un petit violon rouge*. = Nobody signed the cards. What is *violon*? = It is not a photo. Which words come after *il découvre*?
+@culture Gabrielle Roy (1909 to 1983), a writer from Saint-Boniface, Manitoba, is a National Historic Person of Canada. Her family home is a national historic site.
+@source Parks Canada, Directory of Federal Heritage Designations
+@cognate célèbre = famous = nervous = empty
+@cognate journaliste = journalist = traveller = daily
+@cognate présentation = presentation = present, gift = president
+@lex
+naître | verb | to be born | It takes être in the past: il est né, elle est née. Say neh-truh. | né:born née:born naître:to_be_born | Il est né en mai. = He was born in May. ; Elle est née à Moncton. = She was born in Moncton.
+célèbre | adjective | famous | Think of celebrity. The same form for a man and a woman. Say say-leh-bruh. | célèbre célèbres | Une chanson célèbre = a famous song ; Des livres célèbres = famous books
+institutrice | noun, f | teacher (primary school) | A woman who teaches young children. A man is un instituteur. Say an-stee-tew-treess. | institutrice | Mon institutrice était gentille. = My teacher was kind. ; Elle est institutrice. = She is a teacher.
+romancière | noun, f | novelist | A woman who writes novels: it comes from roman. A man is un romancier. Say roh-mahn-syair. | romancière | La romancière signe ses livres. = The novelist signs her books. ; Elle est romancière. = She is a novelist.
+jeune | adjective | young | The same form for a man and a woman. Say zhun. | jeune jeunes | Il est jeune. = He is young. ; Une jeune artiste = a young artist
+femme | noun, f | woman | The e sounds like a. Say fam. | femme femmes | Cette femme est pilote. = This woman is a pilot. ; Deux femmes chantent. = Two women are singing.
+artiste | noun, m or f | artist | The same word for a man and a woman: un artiste, une artiste. Say ar-teest. | artiste artistes | L’artiste dessine. = The artist is drawing. ; Une jeune artiste = a young artist
+courageux | adjective | brave | Courage with an ending: full of courage. The feminine is courageuse. Say koo-rah-zhuh. | courageux courageuse | Tu es courageux ! = You are brave! ; Elle est courageuse. = She is brave.
+façon | noun, f | way, manner | A façon de faire is a way of doing. The ç sounds like s. Say fah-sohn. | façon façons | C’est ma façon de parler. = It’s my way of speaking. ; Quelle façon de danser ! = What a way to dance!
+journaliste | noun, m or f | journalist | The same word for a man and a woman. Say zhoor-nah-leest. | journaliste journalistes | Elle est journaliste. = She is a journalist. ; Le journaliste écrit. = The journalist is writing.
+musicien | noun, m | musician | A woman is une musicienne. Say mew-zee-syan, with the end through your nose. | musicien musiciens musicienne | Il est musicien. = He is a musician. ; Les musiciens arrivent. = The musicians are arriving.
+présentation | noun, f | presentation | The same word as in English, with an accent. Say pray-zahn-tah-syohn. | présentation | Ta présentation est longue. = Your presentation is long. ; La présentation est finie. = The presentation is over.
+Haïti | country | Haiti | A country in the Caribbean where people speak Haitian Creole and French. The two dots split a and i: ah-ee-tee. | Haïti | Il est né en Haïti. = He was born in Haiti. ; Elle vient d’Haïti. = She comes from Haiti.
+Sénégal | country, m | Senegal | A country in West Africa. French is used there with several other languages. Say say-nay-gal. | Sénégal | Il vient du Sénégal. = He comes from Senegal. ; Elle est née au Sénégal. = She was born in Senegal.
+Acadie | place, f | Acadia | The land of the Acadians, on Canada’s Atlantic coast. Say ah-kah-dee. | Acadie | Elle habite en Acadie. = She lives in Acadia. ; J’aime l’Acadie. = I like Acadia.
+@add
+aider | aidait:used_to_help
+aimer | aimait:used_to_like
+travailler | travaillait:used_to_work
+faire | ferez:will_do
+venir | viendront:will_come venus:come
+gratuit | gratuits:free
+apporter | apporterons:will_bring
+devenir | devenue:become

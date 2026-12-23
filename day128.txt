@@ -1,0 +1,80 @@
+@title Ask before you borrow
+@intro A Métis artist visits the class with beads, thread and flowers in every colour. Learn five words, review your whole year of grammar in five lines, then talk for ninety seconds about a person who matters to you.
+@prompt Introduce a person who matters to you: where they were born, what they were like, and what they did.
+@end Sur la dernière carte, on lit : « Ici, la soupe est bonne, mais mon fricot est meilleur ! » = On the last card, we read: “Here, the soup is good, but my fricot is better!” = *meilleur* is better, for a thing. *Fricot* is an Acadian stew. This person misses home cooking.
+@after Gaston asks for permission before he eats the artist’s sandwich. She says no. He is proud that he asked.
+@next the final test, part 1. Bring your ears and your eyes.
+@pins 200,44 72,172 316,196 90,392 312,392
+@tool Review: your year in five lines = Five lines, five big ideas from this year: verbs you do to yourself, small words before the verb, *ne … jamais* and its friends, two past tenses together, and the future. If one line feels hard, open that week again before Friday.
+Le matin, je me lève tôt et je m’habille vite. = In the morning, I get up early and I get dressed quickly. = Week 9: *me* points back to *je*, and it becomes *m’* before a vowel sound.
+Ces photos ? Je les ai montrées à mes parents. = These photos? I showed them to my parents. = Week 8: *les* goes before *ai*, and *montrées* agrees with *photos*.
+Personne ne connaît le nom de cette personne. = Nobody knows this person’s name. = Week 11: *personne ne* is nobody. The second *personne* is just a person.
+Il pleuvait quand l’artiste est arrivée. = It was raining when the artist arrived. = Week 4: the background in the *imparfait*, the event in the *passé composé*.
+L’été prochain, nous irons en Acadie. = Next summer, we will go to Acadia. = Week 12: *aller* changes in the future, *ir-* plus -ons.
+@word peuple | un | m | people, nation | respecter | to respect | A people, not just people | Un peuple is a whole people, with its languages and stories. For a few persons, say des gens. The First Nations, the Inuit and the Métis are distinct Indigenous peoples. Say puh-pluh. | a people
+Chaque peuple a ses histoires, ses langues et ses chansons. = Each people has its stories, its languages and its songs. = *chaque* always takes a singular noun.
+Est-ce que tu connais la langue d’un peuple autochtone ? = Do you know the language of an Indigenous people? = *autochtone* is Indigenous. It is the same for *un* and *une*.
+Hier, la classe *a respecté* la règle de l’artiste : on ne copie pas. = Yesterday, the class respected the artist’s rule: no copying. = *respecter* looks like respect and works like *parler*.
+Demain, nous *respecterons* aussi cette règle au musée. = Tomorrow, we will respect this rule at the museum too. = The whole verb *respecter* plus -ons.
+@clue « Le peuple acadien aime la danse », dit une carte de la côte. = “The Acadian people love dancing,” says a card from the coast. = “The Acadian people love silence,” says a card from the coast. = “The Acadian people love dancing,” says a card from the mountains. = *acadien* is Acadian. This time, the writer sounds very much at home. = *le silence* is silence. Which word comes after *aime*? = *la côte* is the coast. Mountains are *montagnes*.
+@word territoire | un | m | territory, land | traverser | to cross | Territory, French ending | The -ory of English is often -oire in French: territoire, histoire, victoire. Say teh-ree-twar. | a territory
+Ce territoire est plus grand que certains pays. = This territory is bigger than some countries. = *certains* before a plural noun is some.
+Sur quel territoire est ton école ? = Which territory is your school on? = A good question to ask in Canada: many schools name the First Nation whose land they are on.
+L’été dernier, Malik *a traversé* un grand territoire en train. = Last summer, Malik crossed a large territory by train. = *traverser* takes *avoir*: *a traversé*.
+L’été prochain, tu *traverseras* le territoire à vélo. = Next summer, you will cross the territory by bike. = The whole verb *traverser* plus -as.
+@clue Pour ses concerts, cette personne a traversé tout le territoire en autobus. = For the concerts, this person crossed the whole territory by bus. = For the concerts, this person crossed the whole territory by plane. = For the concerts, this person crossed half of the territory by bus. = *en autobus* is by bus. That is a long road with a violin! = A plane is *un avion*. Which word comes after *en*? = *tout le* is the whole. Is that half?
+@word motif | un | m | pattern, design | créer | to create | A pattern with a reason | A motif is a design you see again and again, like flowers on a bag. In French, it can also mean a reason. Say moh-teef. | a pattern
+Ce motif de fleurs est plus beau que mon dessin. = This flower pattern is more beautiful than my drawing. = *plus beau que*: more beautiful than.
+Pourquoi est-ce que tu ne copies pas ce motif ? = Why don’t you copy this pattern? = A good answer: because it belongs to someone.
+Ce matin, l’artiste *a créé* un nouveau motif. = This morning, the artist created a new pattern. = *créer* has two é sounds in the past: *créé*.
+Vendredi, vous *créerez* votre propre motif. = On Friday, you will create your own pattern. = *votre propre motif*: your own, from your own ideas.
+@clue Le motif au dos des cartes est toujours le même : une étoile jaune. = The pattern on the back of the cards is always the same: a yellow star. = The pattern on the back of the cards is always the same: a yellow leaf. = The pattern on the back of the cards is never the same: a yellow star. = There is a yellow star on the Acadian flag. Now where are those cards from? = A leaf is *une feuille*. Which word comes after *une*? = *toujours* is always. Never would be *jamais*.
+@word permission | une | f | permission | demander | to ask for | Permission, same spelling | The same word as in English. You ask for it with demander la permission. Say pehr-mee-syohn. | permission
+Demander la permission est plus poli que copier en silence. = Asking for permission is more polite than copying in silence. = A whole verb can be the subject: *demander*.
+Tu n’as pas la permission de copier ce motif. = You don’t have permission to copy this pattern. = *la permission de* plus a whole verb.
+Zoé *a demandé* la permission avant de prendre une photo. = Zoé asked for permission before taking a photo. = *avant de* plus a whole verb is before doing.
+La prochaine fois, je *demanderai* la permission à l’artiste. = Next time, I will ask the artist for permission. = *demander quelque chose à quelqu’un*: the person comes after *à*.
+@clue Une carte dit : « J’ai demandé la permission d’apprendre cette chanson. » = One card says: “I asked for permission to learn this song.” = One card says: “I asked for permission to sell this song.” = One card says: “I forgot to ask for permission to learn this song.” = *apprendre* is to learn. This musician asks before borrowing. = To sell is *vendre*. Which verb comes after *permission d’*? = *j’ai demandé* is I asked. Forgot would be *oublié*.
+@word perle | une | f | bead, pearl | choisir | to choose | Pearl and bead | One French word for two English ones: a pearl from the sea, and a small bead you sew. Say pehrl. | a bead
+Cette perle est plus petite qu’un grain de sel ! = This bead is smaller than a grain of salt! = *plus petite* has an e because *perle* is feminine.
+Où est-ce que tu as trouvé cette perle bleue ? = Where did you find this blue bead? = *bleue* takes an e to match *perle*.
+L’artiste *a choisi* des perles rouges et blanches. = The artist chose red and white beads. = *choisir* gives *choisi*.
+Demain, elle *choisira* des perles pour une autre fleur. = Tomorrow, she will choose beads for another flower. = The whole verb *choisir* plus -a.
+@clue Dans une carte, il y a une perle et trois mots : « Pour ton papa ». = In one card, there is a bead and three words: “For your dad”. = In one card, there is a bead and three words: “For your teacher”. = In one card, there is a coin and three words: “For your dad”. = *papa* is dad. So the writer’s little one was at home with his father. = A teacher is *un professeur*. Who is the bead for? = A coin is *une pièce*. What came before *et trois mots*?
+@talk
+Madame, est-ce que je peux prendre une photo de vos perles ? = Madam, may I take a photo of your beads? = Ask first, with *est-ce que je peux* and *vos* for politeness. = Oui, merci d’avoir demandé ! = Yes, thank you for asking! = *merci d’avoir* plus a done form thanks someone for something finished. = est-ce que je peux … ?
+Pourquoi est-ce que vous créez des motifs de fleurs ? = Why do you create flower patterns? = *vous* for an adult you have just met. = Ma grand-mère créait ces fleurs, et je continue. = My grandmother used to create these flowers, and I carry on. = The habit is in the *imparfait*: *créait*. = ma grand-mère … · et je continue
+Est-ce que nous pouvons copier votre motif ? = Can we copy your pattern? = *pouvoir* plus the whole verb *copier*. = Non, mais vous pouvez créer votre propre motif. = No, but you can create your own pattern. = *votre propre motif*: your own. = non, mais vous pouvez …
+Où est-ce qu’on peut acheter une vraie broche ? = Where can we buy a real brooch? = *on* is we or you in general. = Achetez-la à l’artiste, et demandez son nom. = Buy it from the artist, and ask their name. = *acheter à quelqu’un* can mean to buy from someone. = achetez-la … · demandez …
+@model
+Solid = Hier, une artiste métisse a montré ses perles à la classe. J’ai demandé la permission avant de prendre une photo. Elle respecte les fleurs de son territoire. Demain, je créerai mon propre motif. = Yesterday, a Métis artist showed her beads to the class. I asked for permission before taking a photo. She respects the flowers of her territory. Tomorrow, I will create my own pattern.
+@gap
+Avant de copier ce dessin, demande la ___ à l’artiste. = permission / contribution / communauté = You ask for *la permission*. = *contribution* is something you give. What do you ask for? = *communauté* is a community. What do you ask for?
+Ces perles ? L’artiste ___ a choisies hier. = les / leur / en = *les* stands for *ces perles*, and it goes before *a*. = *leur* is to them, for people. You choose a thing directly. = *en* is some of them. Here we mean these very beads, all of them.
+Demain, vous ___ votre propre motif. = créerez / avez créé / créerons = *demain* looks ahead, and *vous* takes -ez. = *avez créé* is already done. Look at *demain*. = -ons goes with *nous*. The subject is *vous*.
+Il ___ déjà quand nous sommes arrivés au musée. = pleuvait / a plu / pleuvra = The rain was already going on: *pleuvait*, the *imparfait*. = *a plu* is one finished rain. *déjà* says it was still going on when we arrived. = *pleuvra* is the future. We have already arrived.
+@lie
+Personne connaît cette chanson. = Personne ne connaît cette chanson. = Tout le monde connaît cette chanson. = *personne* needs *ne* before the verb: *personne ne connaît*. = This one is true French: *personne ne*. = This one is true French: *tout le monde* takes no *ne*.
+L’artiste a choisi des perle rouges. = L’artiste a choisi des perles rouges. = L’artiste a choisi une perle rouge. = After *des*, the noun takes an s: *des perles*. = This one is true French: *perles rouges*. = This one is true French: one bead, no s.
+Demain, elle a créé un nouveau motif. = Demain, elle créera un nouveau motif. = Hier, elle a créé un nouveau motif. = *demain* needs the future: *elle créera*. = This one is true French: *demain* and the future. = This one is true French: *hier* and the past.
+@speak Présente une personne importante pour toi. Où est-elle née, et qu’est-ce qu’elle a fait ? = Je vous présente mon arrière-grand-mère. Elle est née dans un petit village de l’Ontario, près d’un grand lac. Quand elle était jeune, elle habitait dans une ferme, et sa famille parlait français à la maison. Elle avait quatre frères et beaucoup d’animaux. Chaque dimanche, elle jouait du piano pour ses voisins. À vingt ans, elle est devenue institutrice. Pendant trente ans, elle a appris à lire aux enfants de sa communauté. Selon ma mère, elle ne se fâchait jamais, et tout le monde l’aimait. L’année dernière, j’ai trouvé une vieille lettre de ses élèves. J’ai lu tous les noms, et j’étais très fier. Plus tard, j’écrirai peut-être un roman sur sa vie. Et vous, qui est important pour vous ? = Let me introduce my great-grandmother. She was born in a small village in Ontario, near a big lake. When she was young, she lived on a farm, and her family spoke French at home. She had four brothers and lots of animals. Every Sunday, she played the piano for her neighbours. At twenty, she became a teacher. For thirty years, she taught the children of her community to read. According to my mother, she never got angry, and everybody loved her. Last year, I found an old letter from her students. I read all the names, and I was very proud. Later on, maybe I will write a novel about her life. And you, who is important to you? = 90
+@around a snowshoe = C’est un truc pour marcher sur la neige. Ça ressemble à une très grande chaussure, et on en porte une à chaque pied. = It’s a thing for walking on snow. It looks like a very big shoe, and you wear one on each foot.
+@culture The First Nations, the Inuit and the Métis are distinct peoples, with many living languages. Some of those languages met French: Michif, a Métis language, joins mainly French nouns to Cree verbs, and Chinook Jargon, a trade language once widely used in British Columbia, took in many French words. Patterns, songs and stories belong to people: ask first, name the nation and the artist, and buy from the maker.
+@source Gabriel Dumont Institute; The Canadian Encyclopedia, “Chinook Jargon”
+@lex
+autochtone | adjective | Indigenous | It describes the First Nations, the Inuit and the Métis. The same form for a man and a woman. Say oh-tok-tun. | autochtone autochtones | Une langue autochtone = an Indigenous language ; Les peuples autochtones = Indigenous peoples
+arrière-grand-mère | noun, f | great-grandmother | Arrière is back: one generation further back. Say ah-ryair grahn mair. | arrière-grand-mère | Mon arrière-grand-mère a cent ans. = My great-grandmother is a hundred years old. ; Voici mon arrière-grand-mère. = Here is my great-grandmother.
+broche | noun, f | brooch, pin | A small piece of jewellery you pin on your clothes. Say brosh, with the r in your throat. | broche broches | Une broche en perles = a beaded brooch ; Elle porte une broche. = She is wearing a brooch.
+côte | noun, f | coast | Where the land meets the sea. The hat on the o hides an old s: coste. Say koht. | côte côtes | Il habite sur la côte. = He lives on the coast. ; La côte est belle. = The coast is beautiful.
+grain | noun, m | grain | A very small piece, like a grain of salt or sand. Say gran, through your nose. | grain grains | Un grain de sel = a grain of salt ; Un grain de café = a coffee bean
+papa | noun, m | dad | What a child calls a father. Say pah-pah. | papa papas | Mon papa cuisine. = My dad cooks. ; Papa, viens ! = Dad, come!
+vie | noun, f | life | It rhymes with fee. Say vee. | vie vies | La vie est belle. = Life is beautiful. ; C’est l’histoire de sa vie. = It’s the story of her life.
+se fâcher | verb | to get angry | Literally to anger yourself. Say suh fah-shay. | fâche:get(s)_angry fâchait:used_to_get_angry fâcher:to_get_angry | Il se fâche vite. = He gets angry quickly. ; Je ne veux pas me fâcher. = I don’t want to get angry.
+@add
+acheter | achetez:buy
+choisir | choisies:chosen
+copier | copies:copy
+créer | créez:create créerez:will_create
+demander | demanderai:will_ask demandez:ask
+montrer | montrées:shown
+traverser | traverseras:will_cross

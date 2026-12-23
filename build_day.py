@@ -69,7 +69,7 @@ def regular(v):
     return t
 def conj(v):
     d = json.load(open(f'D:/0.study/tcf-french/site/forms/{unicodedata.normalize("NFD", v)[0]}.json', encoding='utf-8')).get(v)
-    if not d: assert v.endswith('er'), v; return regular(v)
+    if not d or 'T' not in d: assert v.endswith('er'), v; return regular(v)   # no entry, or the entry is the noun (le goûter)
     return {k: [f'{p} {a} {v}' for p, a in zip(PR, AL)] if k == 'fp' else [x[0] for x in d['T'][k]] for k in O}
 RP = ['me', 'te', 'se', 'nous', 'vous', 'se']
 ASPH = ('hât', 'heurt', 'hiss', 'hasard', 'hai', 'haï', 'hauss')   # aspirated h: no elision (je me hâte)
@@ -161,10 +161,14 @@ GRADES = [dict(g=9, first=1, last=65, final=65, story='Where is Gaston?', weeks=
     ('Week 10: health', 'Why does Malik go to the nurse? Say where it hurts and give advice.', 'Why does Malik go to the nurse?'),
     ('Week 11: technology', 'Who is the mystery voice? Verbs with à and de, each other, nobody.', 'Who is the mystery voice?'),
     ('Week 12: dreams and plans', 'Whose dream is in the time capsule? Say what you will do and what you would like.', 'Whose dream is in the time capsule?'),
+    ('Week 13: French in Canada', 'Who sent the old postcards? Local words, people and peoples, then the final test.', 'Who sent the old postcards?'),
     ])]
 
 # ---- Grade 10 helpers -------------------------------------------------------------------------------------------------------
 NAMES |= {'malik', 'tremblay', 'gagnon', 'noah', 'québec', 'vancouver', 'alex', 'm'}  # m: M. Gagnon
+NAMES |= {'moncton', 'gabrielle', 'boniface', 'saint', 'calgary', 'paris'}   # week 13
+for a, b in dict(moncton='mɔŋk.tɔn', calgary='kal.ɡa.ʁi', gabrielle='ɡa.bʁi.jɛl', boniface='bɔ.ni.fas', acadie='a.ka.di', haïti='a.i.ti', sénégal='se.ne.ɡal', autochtone='o.tɔk.tɔn', autochtones='o.tɔk.tɔn', perle='pɛʁl', perles='pɛʁl', broche='bʁɔʃ', broches='bʁɔʃ',
+                 fâchait='fɑ.ʃɛ', intéressait='ɛ̃.te.ʁɛ.sɛ').items(): P.setdefault(a, [b, ''])
 NAMES |= {'abracadabra', 'érables'}   # weeks 9 to 12: the magic word and Léa’s street (lower case: the checks compare lower case)
 P.setdefault('abracadabra', ['a.bʁa.ka.da.bʁa', '']); P.setdefault('érables', ['e.ʁabl', ''])
 for a, b in dict(capsule='kap.syl', capsules='kap.syl', temporelle='tɑ̃.pɔ.ʁɛl', temporelles='tɑ̃.pɔ.ʁɛl', dentifrice='dɑ̃.ti.fʁis', pyjama='pi.ʒa.ma', paillette='pa.jɛt', paillettes='pa.jɛt', rasoir='ʁa.zwaʁ', raser='ʁa.ze',
@@ -183,8 +187,8 @@ TABLEN = 'Come back to this card when you need it.'   # from Day 86 on, the look
 TN = dict(pres='présent', pc='passé composé', imp='imparfait', fut='futur simple')
 KINDS = dict(lesson=(10, 3), test=(20, 16), final=(30, 24), diag=(30, None), part1=(20, None), part2=(20, None))
 TESTS = ('test', 'final', 'part1', 'part2')   # days that read the week's lesson days
-# tenses of the two verb lines: weeks 1-2 present + passé composé, 3-5 imperfect + pc, 6 present + pc, 7-8 pc + simple future, 9-10 present + pc, 11 imperfect + pc, 12 present + simple future
-core10 = lambda n: [['pres', 'pc'], ['pres', 'pc'], ['imp', 'pc'], ['imp', 'pc'], ['imp', 'pc'], ['pres', 'pc'], ['pc', 'fut'], ['pc', 'fut'], ['pres', 'pc'], ['pres', 'pc'], ['imp', 'pc'], ['pres', 'fut']][min((n - 66) // 5, 11)]
+# tenses of the two verb lines: weeks 1-2 present + passé composé, 3-5 imperfect + pc, 6 present + pc, 7-8 pc + simple future, 9-10 present + pc, 11 imperfect + pc, 12 present + simple future, 13 pc + simple future
+core10 = lambda n: [['pres', 'pc'], ['pres', 'pc'], ['imp', 'pc'], ['imp', 'pc'], ['imp', 'pc'], ['pres', 'pc'], ['pc', 'fut'], ['pc', 'fut'], ['pres', 'pc'], ['pres', 'pc'], ['imp', 'pc'], ['pres', 'fut'], ['pc', 'fut']][min((n - 66) // 5, 12)]
 def spread(nw, core):
     """LINES (10) and SAY (8) for a Grade 10 day from its word count: spread over all words and both sentence kinds, no fixed indexes"""
     if not nw: return [], []
@@ -330,6 +334,7 @@ def build(n):
                 p = rest.split(' | ')
                 if len(p) != 9 and not (g == 10 and len(p) == 10): raise BErr(f'@word: expected 9 fields separated by " | "{" (10 with the plural)" if g == 10 else ""}, found {len(p)}')
                 h, art, gen, en, v, ven, t1, t2, one = p[:9]
+                if '*' in rest: raise BErr(f'@word {h}: no * here, the word card shows it as it is')
                 if gen not in ('m', 'f', 'b'): raise BErr(f'@word {h}: gender must be m, f or b, not {gen!r}')
                 if g == 10 and (any(e['h'] == h for e in LEX) or any(x['w'] == h for x in D['W'])): raise BErr(f'@word {h}: already in the dictionary (use @add for new forms)')
                 w = dict(w=h, a=art, g=gen, ipa=say(h), v=v, en=en, ven=ven, trick=[t1, t2], ex=[], t={})
@@ -521,7 +526,7 @@ def build(n):
                 sc = D['SPEAK'][0][5] if D.get('SPEAK') else (30 if week < 4 else 45); D['REC'] = dict(prep=60, rec=30, play=30) if sc < 45 else dict(prep=30, rec=sc, play=sc)
                 D['prompt'] = D.get('prompt') or 'Rewrite your Thursday text, longer.'
             if kind in ('part1', 'part2'):
-                D['MID'] = {'pair': n + 1 if kind == 'part1' else n - 1, 'pass': 32, 'of': 40}
+                D['MID'] = {'pair': n + 1 if kind == 'part1' else n - 1, 'pass': 32, 'of': 40, **({'final': 1} if n >= G['last'] - 1 else {})}   # the last two days of a grade are its final test
                 before = [x for x in DAYS if G['first'] < x < n and x in days and gr(x) == G and days[x]['kind'] == 'lesson']
                 if kind == 'part1': D['XREV'] = [[w['w'], w['ipa'], w['en'], w['trick'], x] for x in before for w in days[x]['W']]   # every word of weeks 1 to 7
                 else:
@@ -631,8 +636,7 @@ def course_sub(n, G, D):
     k = n - G['first'] + 1
     if D['kind'] == 'diag': return 'Thirty questions on Grade 9: what to review'
     if D['kind'] == 'final': return 'Final test: 30 rounds on the whole course'
-    if D['kind'] == 'part1': return 'Midterm, part 1: listening, reading, words'
-    if D['kind'] == 'part2': return 'Midterm, part 2: grammar and sentences'
+    if D['kind'] in ('part1', 'part2'): return ('Final test' if D['MID'].get('final') else 'Midterm') + (', part 1: listening, reading, words' if D['kind'] == 'part1' else ', part 2: grammar and sentences')
     if D['kind'] == 'test':
         if G['g'] == 9: return f'Weekly test: 20 rounds on Days {n - 4} to {n - 1}'
         ds = [x - G['first'] + 1 for x in D['days']]
