@@ -1,0 +1,3 @@
+// Day 110, test: sticker only
+(window.HK=window.HK||{})[110]=k=>{const{K,sk,at,gas}=k;
+return{stick:()=>`<circle cx="80" cy="75" r="68" fill="#8CD3F5" stroke="#fff" stroke-width="8"/><g class="ch">${at(58,124,.9,gas({head:1,e:"smug",b:"up",front:[[40,-34,10],[56,-32,10],[70,-34,8],[48,-22,10],[62,-20,10],[55,-9,9]].map(([x,y,r])=>`<circle cx="${x}" cy="${y}" r="${r}" fill="#fff" stroke="${K}" stroke-width="3"/>`).join("")+`<path d="M2-80Q4-122 40-122 78-118 90-76L74-78Q66-98 58-84z" fill="#4A90D9" ${sk}/><path d="M22-114L16-90M46-119L44-90M66-110L58-90" stroke="#fff" stroke-width="6" stroke-linecap="round"/><path d="M-2-88H62V-74H-2z" fill="#8A63C9" ${sk}/><circle cx="84" cy="-72" r="9" fill="#FFC52E" ${sk}/>`}))}</g>`,words:{}}};

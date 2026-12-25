@@ -1,0 +1,3 @@
+// Day 80, weekly test: sticker only
+(window.HK=window.HK||{})[80]=k=>{const{K,sk,at,gas}=k;
+return{stick:()=>`<circle cx="80" cy="75" r="68" fill="#FFC52E" stroke="#fff" stroke-width="8"/><g class="ch"><g transform="rotate(-7 80 78)"><path d="M18 36H142V120H18z" fill="#fff" ${sk}/><path d="M27 45H133V111H27z" fill="#7CC4E0" ${sk}/><path d="M27 111V92L54 70 78 96 104 76 133 100V111z" fill="#3E8F5A" ${sk}/>${at(66,92,.6,gas({head:1,e:"smug"}))}<path d="M18 111H142V120H18z" fill="#fff"/><path d="M18 36V120H142V36" fill="none" ${sk}/><path d="M112 26H138V56H112z" fill="#D9432B" ${sk}/><path d="M125 33V48M119 34l6 7 6-7" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/></g></g>`,words:{}}};

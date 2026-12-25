@@ -1,0 +1,3 @@
+// Day 130, final test part 2: sticker only
+(window.HK=window.HK||{})[130]=k=>{const{K,sk,at,gas,medal}=k;
+return{stick:()=>`<circle cx="80" cy="75" r="68" fill="#D9432B" stroke="#fff" stroke-width="8"/><g class="ch">${[[34,40,"#FFC52E",20],[54,24,"#8CD3F5",-30],[122,34,"#FFC52E",40],[132,62,"#fff",10],[26,72,"#fff",-20],[104,20,"#7DBE4E",0]].map(([x,y,c,r])=>`<path d="M-6-4H6V4H-6z" transform="translate(${x} ${y}) rotate(${r})" fill="${c}" stroke="${K}" stroke-width="2.500"/>`).join("")}${at(70,98,.7,gas({e:"shut",b:"up",open:1,front:`<path d="M12-84L30-128 52-86Q32-96 12-84z" fill="#FFC52E" ${sk}/><path d="M20-104L44-100" stroke="#8A63C9" stroke-width="6"/><circle cx="30" cy="-130" r="8" fill="#fff" ${sk}/>`}))}${medal(94,114,.56)}</g>`,words:{}}};
