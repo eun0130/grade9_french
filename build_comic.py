@@ -6,7 +6,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 PARTS = ['kit', 'voice', 'recap', 'views', 'book', 'home', 'write']
 SY, AN, TH = ('fr-CA-%sNeural' % x for x in ('Sylvie', 'Antoine', 'Thierry'))
 VOICE = {'lea': (SY, '+25Hz', '-5%'), 'zoe': (SY, '+70Hz', '-2%'), 'mum': (SY, '-15Hz', '-6%'), 'prof': (SY, '-30Hz', '-8%'), 'cap': (SY, '+0Hz', '-8%'),
-         'dad': (AN, '+0Hz', '-6%'), 'driver': (AN, '-12Hz', '-5%'), 'roy': (TH, '-18Hz', '-8%'), 'gaston': (TH, '+50Hz', '+4%')}
+         'dad': (AN, '+0Hz', '-6%'), 'driver': (AN, '-12Hz', '-5%'), 'roy': (TH, '-18Hz', '-8%'), 'gaston': (TH, '+50Hz', '+4%'),
+         'sam': (AN, '+40Hz', '-3%'), 'myst': (TH, '+8Hz', '-14%')}   # myst = the mystery person of week 2: Roy's own voice, a little disguised
 FXN = ('gaston', 'toc', 'max', 'ding', 'crunch')
 # sounds of comic words the pronunciation dictionary does not have
 SOUND = {'oie': 'wa', 'entres': 'ɑ̃tʁ', 'd’oie': 'dwa', 'l’oie': 'lwa', 'lunch': 'lœntʃ', 'miam': 'mjam', 'toc': 'tɔk', 'crac': 'kʁak', 'zoé': 'zo.e', 'max': 'maks', 'roy': 'ʁɔj', 'dort': 'dɔʁ', 'l’autobus': 'lo.to.bys', 'oups': 'ups', 'chut': 'ʃyt',
