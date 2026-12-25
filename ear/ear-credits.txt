@@ -1,0 +1,2 @@
+vosk.js: vosk-browser 0.0.8 (Apache-2.0), https://github.com/ccoreilly/vosk-browser
+ear-fr-1.tar.gz: vosk-model-small-fr-0.22 (Apache-2.0), https://alphacephei.com/vosk/models , without its general language model (Gr.fst)

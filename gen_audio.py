@@ -1,5 +1,5 @@
 """Make mp3 clips (a/<slug>.mp3) for every French line in data.js. Skips clips that exist."""
-import asyncio, glob, json, os, re, unicodedata
+import asyncio, glob, json, math, os, random, re, struct, subprocess, sys, unicodedata, wave
 HERE = os.path.dirname(os.path.abspath(__file__))
 D = json.loads(open(os.path.join(HERE, 'data.js'), encoding='utf-8').read().removeprefix('const D=').rstrip().rstrip(';'))
 F, M = 'fr-CA-SylvieNeural', 'fr-CA-AntoineNeural'
@@ -64,19 +64,43 @@ for f in sorted(glob.glob(os.path.join(HERE, 'day*.js')), key=lambda p: int(re.s
 for e in LEXF['LEX']:
     add(e['h'])
     for x in e['x']: add(x[0])
+sys.path.insert(0, HERE); import build_comic
+DAYS = {1: D}; DAYS.update({int(re.search(r'day(\d+)', f)[1]): json.loads(open(f, encoding='utf-8').read().removeprefix('const D=').rstrip().rstrip(';')) for f in glob.glob(os.path.join(HERE, 'day*.js'))})
+CJ = build_comic.jobs(DAYS)   # comic lines: {slug: (text, voice, pitch, rate)}; a plain line another day already has keeps its clip
+def fx():
+    """sound effects drawn with numbers: (start Hz, end Hz, seconds, harshness, noise)"""
+    H = (0, 0, .15, 1, 0); T = (210, 80, .08, 4, 0)
+    S = {'toc': [T, H, T, H, T, H], 'gaston': [(330, 420, .16, 3, 0), (0, 0, .05, 1, 0), (400, 270, .32, 3, 0)], 'max': [(260, 150, .13, 4, 0), (0, 0, .1, 1, 0), (240, 130, .16, 4, 0)],
+         'ding': [(1320, 1310, .7, .6, 0)], 'crunch': [(120, 60, .09, 2, 1), (0, 0, .04, 1, 0), (150, 60, .12, 2, 1), (0, 0, .03, 1, 0), (110, 50, .1, 2, 1)]}
+    assert set(S) == set(build_comic.FXN)
+    for name, parts in S.items():
+        p = os.path.join(HERE, 'a', f'fx-{name}.mp3')
+        if os.path.exists(p): continue
+        R = 22050; out = []; ph = 0; rnd = random.Random(1)
+        for a, b, s, g, nz in parts:
+            n = int(R * s)
+            for q in range(n):
+                x = q / n; ph += (a + (b - a) * x) * (1 + .05 * math.sin(x * 60) * (name != 'ding')) / R; env = min(1, x * 14, (1 - x) * 7) if a else 0
+                if name == 'ding': env = min(1, x * 60) * math.exp(-5 * x)
+                out.append(env * .5 * (rnd.uniform(-1, 1) if nz else math.tanh(g * (math.sin(6.283 * ph) + .5 * math.sin(12.566 * ph) + .35 * math.sin(18.85 * ph)))))
+        w = p + '.wav'
+        with wave.open(w, 'wb') as f: f.setnchannels(1); f.setsampwidth(2); f.setframerate(R); f.writeframes(b''.join(struct.pack('<h', int(v * 26000)) for v in out))
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', w, '-b:a', '48k', p], check=True); os.remove(w)
 async def main():
     import edge_tts
     sem = asyncio.Semaphore(8); bad = []
-    async def one(s, t, v):
+    async def one(s, t, v, pitch='+0Hz', rate='-8%'):
         p = os.path.join(HERE, 'a', s[:90] + '.mp3')
         if os.path.exists(p) and os.path.getsize(p) > 1000: return
         async with sem:
             for k in range(4):
                 try:
-                    await asyncio.wait_for(edge_tts.Communicate(t, v, rate='-8%').save(p + '.part'), 30); os.replace(p + '.part', p); return
+                    await asyncio.wait_for(edge_tts.Communicate(t.replace('?!', '?'), v, rate=rate, pitch=pitch).save(p + '.part'), 30); os.replace(p + '.part', p); return
                 except Exception as e: err = e; await asyncio.sleep(1 + k)
             bad.append((s, repr(err)))
-    os.makedirs(os.path.join(HERE, 'a'), exist_ok=True)
+    os.makedirs(os.path.join(HERE, 'a'), exist_ok=True); fx()
+    for s, j in CJ.items():
+        if s not in jobs: jobs[s] = j
     await asyncio.gather(*(one(s, *j) for s, j in jobs.items()))
     print(len(jobs), 'clips', 'failed', bad)
 if __name__ == "__main__": asyncio.run(main())

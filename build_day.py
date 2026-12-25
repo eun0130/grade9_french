@@ -653,12 +653,17 @@ CJ = dict(v=1, grades=[dict(g=x['g'], first=x['first'], last=x['last'], **({'fin
           kinds={a: dict(nq=b[0], need=b[1]) for a, b in KINDS.items()}, days=CD)
 open('course.js', 'w', encoding='utf-8', newline='\n').write('const COURSE=' + json.dumps(CJ, ensure_ascii=False).replace('}, {"n"', '},\n{"n"') + ';\n')
 
+# ---- comic days (docs/comic-design.md): days with a comicN.js ---------------------------------------------------------------
+import build_comic
+COMIC, CERR = build_comic.run(days, ipa, P, LF['LEX'])
+for n in COMIC: print(f'comic {n}: ok')
+
 # ---- day files and pages --------------------------------------------------------------------------------------------------
 svg_write()
 fh = lambda f: hashlib.sha256(open(f, 'rb').read()).hexdigest()[:8]
 def stamp(h): return re.sub(r'((?:src|href)=")([^"?#:]+\.(?:js|css))(?:\?v=\w+)?"', lambda m: f'{m[1]}{m[2]}?v={fh(m[2])}"' if os.path.exists(m[2]) else m[0], h)
 TPL = open('day1.html', encoding='utf-8').read()
-TPL = re.sub(r'<script src="(?:course|lex-[0-9a-f]{8})\.js[^"]*"></script>\n?', '', TPL); TPL = re.sub(r'\?v=\w+', '', TPL)
+TPL = re.sub(r'<script src="(?:course|lex-[0-9a-f]{8})\.js[^"]*"></script>\n?', '', TPL); TPL = build_comic.unpage(re.sub(r'\?v=\w+', '', TPL))
 for n in DAYS:
     G = gr(n); D = days[n]
     if n > 1:
@@ -667,9 +672,12 @@ for n in DAYS:
     label = f'Day {n}' if G['g'] == 9 else f"Grade {G['g']} · Day {n - G['first'] + 1}"
     scripts = '<script src="course.js"></script>\n' + ('' if n == 1 else f'<script src="{LEXNAME}"></script>\n') + f'<script src="{"data" if n == 1 else f"day{n}"}.js"></script>'
     h = TPL.replace('>Day 1<', f'>{label}<').replace('<script src="data.js"></script>', scripts)
+    if n in COMIC: h = build_comic.page(h, n)
     open(f'day{n}.html', 'w', encoding='utf-8', newline='\n').write(stamp(h))
 ix = open('index.html', encoding='utf-8').read()
 if 'course.js' not in ix: ix = ix.replace('<script>\n{', '<script src="course.js"></script>\n<script>\n{', 1)
 open('index.html', 'w', encoding='utf-8', newline='\n').write(stamp(ix))
 for e in errs: print(*e)
+for e in CERR: print(e)
+if CERR: print('FAILED comics'); sys.exit(1)
 if FAIL: print('FAILED days:', FAIL); sys.exit(1)

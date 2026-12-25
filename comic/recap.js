@@ -1,0 +1,3 @@
+// a word grows each day you remember it: egg, crack, gosling, goose, golden goose
+const egg=n=>{const e=c=>`<path d="M0-40Q30-36 31 0 30 32 0 32T-31 0Q-30-36 0-40z" fill="${c}" ${sk}/>`,sp=`<circle cx="-10" cy="-14" r="5" fill="#8CD3F5"/><circle cx="12" cy="4" r="6" fill="#8CD3F5"/>`;
+ return `<svg viewBox="-44 -48 88 88" aria-hidden="true">${n===0?e("#fff")+sp:n===1?`<circle cy="-6" r="22" fill="#FFD84D" ${sk}/><circle cx="-8" cy="-10" r="3.500" fill="${K}"/><circle cx="8" cy="-10" r="3.500" fill="${K}"/><path d="M-6-3h12L0 5z" fill="#FF9B2E" ${sk}/><path d="M-31 4l10 8 10-9 11 9 11-9 10 9 10-8Q28 34 0 34T-31 4z" fill="#fff" ${sk}/>`:at(-14,14,.44,gas({b:"up"}))}</svg>`};
