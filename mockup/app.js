@@ -632,7 +632,7 @@ const mineT=async(t,end)=>{if(!TOP)return PACK[slug("me "+t)]?say("me "+t,1,end)
 const NOMIC="The microphone is off. Allow it in the browser, then try again.";
 // your voice for every word: record as often as you like, the last take stays
 const VO=M.v||(M.v={}),vr=w=>`<div class="vr" data-vr="${w}">${vrIn(w)}</div>`,vrIn=w=>`<button class="gh rc" data-a="vrec" data-w="${w}">${VO[w]?"Record again":"Record my voice"}</button>${VO[w]?`<button class="gh" data-a="vplay" data-w="${w}">My voice</button>`:""}<p class="mut sm">${VO[w]?`Take ${VO[w]} is saved. A new one replaces it.`:"Say it like the voice you just heard."}</p>`;
-let vend=null;A.vrec=b=>{const el=b.closest(".vr"),w=b.dataset.w;cap(R=>{if(!el.isConnected)return R&&R.stop();el.innerHTML=`<div class="turn"><i></i><span>Recording</span></div><button class="gh" data-a="vstop">Stop</button>`;vend=async()=>{clearInterval(tick);vend=null;const again=()=>{const q=$("[data-a=vrec]",el);q&&q.click()},walk1=el.closest("#sh"),has=walk1?$("#sh .go[data-a^=walk]"):1,next=walk1?()=>{const q=$("#sh .go[data-a^=walk]");q&&q.click()}:1;if(R)vbar(w,8,again,has?next:0);const bl=R?await R.stop():null;if(R&&!bl){el.innerHTML=vrIn(w);vbar(w,3);return}VO[w]=(VO[w]||0)+1;save();el.innerHTML=vrIn(w);if(!R)mineT(w);answer(w,bl,again,has?next:0)};timer(limit(w),$(".turn",el),()=>vend&&vend(),()=>"Speak now: "+w);listen(R,w,()=>vend&&vend())},()=>{el.innerHTML=vrIn(w);$("p",el).textContent=NOMIC},w)};
+let vend=null;A.vrec=b=>{const el=b.closest(".vr"),w=b.dataset.w;cap(R=>{if(!el.isConnected)return R&&R.stop();el.innerHTML=`<div class="turn"><i></i><span>Recording</span></div><button class="gh" data-a="vstop">Stop</button>`;vend=async()=>{clearInterval(tick);vend=null;const again=()=>{const q=$("[data-a=vrec]",el);q&&q.click()},walk1=el.closest("#sh"),has=walk1?$("#sh .go[data-a^=walk]"):1,next=walk1?()=>{const q=$("#sh .go[data-a^=walk]");q&&q.click()}:1;if(R)vbar(w,8,again,has?next:0);const bl=R?await R.stop():null;if(R&&!bl){el.innerHTML=vrIn(w);vbar(w,3);return}VO[w]=(VO[w]||0)+1;save();el.innerHTML=vrIn(w);if(!R)mineT(w);answer(w,bl,again,has?next:0)};timer(limit(w),$(".turn",el),()=>vend&&vend(),()=>el.closest("[data-hide]")?"Speak now":"Speak now: "+w);listen(R,w,()=>vend&&vend())},()=>{el.innerHTML=vrIn(w);$("p",el).textContent=NOMIC},w)};
 A.vstop=()=>vend&&vend();A.vplay=b=>mineT(b.dataset.w);addEventListener("hashchange",()=>{vend=null});
 // Previously...: every word from the days before comes back before the new episode
 const LV=M.l||(M.l={});let rq=[],rn=0,rs=0,rd=2,rok=0;
@@ -669,8 +669,8 @@ const step=()=>{const h=location.hash.slice(1)||"home",w=h.match(/^words-(\d+)$/
  if(h==="recap"){const s=mk(rh.length,1e9,i=>"Word "+(i+1),recap);return{...s,n:rn,at:rn-rq.length,nm:k=>k<0?MN[misT(-1)]:k>s.i?(rq.length>1?"Word "+(k+1):rq.length?"Finish":MN[misT(1)]):k===s.i&&!rq.length?"Finish":"Word "+(k+1),prev:()=>{const b=rh.pop();if(!b)return mis(-1);[rq,rok]=b;rs=0;rc()},next:r=>{if(!rq.length)return mis(1);if(r)return A.ryes();rh.push([[...rq],rok]);rq.shift();rs=0;rc()}}}
  if(h==="speak"){const n=DUB.length,s=mk($(".dub")?dn2:n,n,i=>"Scene "+(i+1),i=>{dn2=i;T=[];cnt=0;dub()});if(s.i===n)s.nm=k=>k===n?"Finish":k<n?"Scene "+(k+1):MN[misT(1)];if(s.i===n-1&&T.length){s.next=A.dnext;s.nm=k=>k===n?"Finish":"Scene "+(k+1)}return s}
  if(h==="book")return mk(bp,BK.length+1,i=>i<BK.length?"Page "+(i+1):"Quiz",i=>{bp=i;bw=0;book()},bp>=BK.length||!BK[bp].who||!!bo[bp]);
- if(h==="build")return mk(Math.min(B.n,10),10,i=>"Round "+(i+1),i=>{B.n=i;build()});if(h==="talk")return mk(Math.min(tk,D.TALK.length),D.TALK.length,i=>"Question "+(i+1),i=>{tk=i;talk()});
- return/^(comic|tenses|write)$/.test(h)?mk(0,1,()=>MN[h],()=>{}):null};
+ if(h==="build")return mk(Math.min(B.n,10),10,i=>"Round "+(i+1),i=>{B.n=i;build()});if(h==="talk")return mk(ti2,TN,tnm,i=>{ti2=i;tg=-1;hid=0;talk()});if(h==="write")return mk(wi,WN.length,i=>WN[i],i=>{wi=i;write()});
+ return/^(comic|tenses)$/.test(h)?mk(0,1,()=>MN[h],()=>{}):null};
 const sv1=d=>`<svg viewBox="0 0 16 16" width="13" height="13" fill="currentColor" aria-hidden="true"><path d="${d}"/></svg>`,SI={first:"M1 2h2v12H1zM9 2v12L3 8zM15 2v12L9 8z",prev:"M12 1v14L3 8z",top:"M2 1h12v2H2zM8 4l5 5h-3.500v6h-3V9H3z",next:"M4 1v14l9-7z"};
 const stepH=(hot,card)=>{const s=step(),i=s.i,b=(k,t,to,off,c="")=>`<button class="${c}" data-a="s${k}" ${off?"disabled":""}><b>${k==="next"?t+sv1(SI[k]):sv1(SI[k])+t}</b><small>${esc(to||"")}</small></button>`;return`<div class="st3 ${card?"c3":""}" role="group" aria-label="Steps">${b("first","First",s.nm(0),!i)}${b("prev","Back",s.nm(i-1),s.day&&!i)}${card?"":b("top","Top",s.nm(i))}${b("next","Next",s.nm(i+1),!s.ok,hot?"hot":"")}</div>`};
 const sgo=k=>()=>{const s=step(),r=!!$("#vb .vb1.y");if(!s)return;vbar();stop();onAir=0;vend=null;mcEnd=null;s[k](r);scrollTo(0,0)};A.sprev=sgo("prev");A.sfirst=sgo("first");A.snext=sgo("next");A.stop=()=>scrollTo({top:0,behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"});
@@ -743,5 +743,95 @@ const halt=async()=>{if(hd)return;hd=1;clearInterval(tick);const dn=dn2,k=plain(
 A.tstop=halt;A.tp=()=>playT(pick());A.dnext=()=>{dn2++;T=[];cnt=0;dub();scrollTo(0,0)};
 A.sturn=()=>cap(R=>{if(!$("#sr"))return R&&R.stop();RD=R;hd=0;$("#sr").innerHTML='<div class="turn" style="margin-top:18px"><i></i><span>Recording</span></div><button class="go" data-a="tstop">Stop</button>';const k=plain(DUB[dn2][2]);timer(limit(k),$(".turn"),halt,()=>"Speak now. It stops by itself");listen(R,k,halt)},()=>{list();$("#sr").insertAdjacentHTML("beforeend",`<p class="mut">${NOMIC}</p>`)},plain(DUB[dn2][2]));
 A.scene=()=>{const d=DUB[dn2],b=$$(".dub .bb"),mineB=b[b.length-1],go2=()=>{lit(mineB);playT(pick(),()=>lit())};if(d[6]){lit(b.length>1?b[0]:null);say(vk(...d[6]),1,go2)}else go2()};
+// ---- writing, interview and sentences, one small step at a time and without a keyboard: look at an example, tap blocks, say it
+const BX={"letters":[
+ {"w":"mère","g":"m_re","o":["e","è","é"],"why":"Hear the open “eh”? That is è. The accent leans back."},
+ {"w":"sœur","g":"s_ur","o":["o","œ","e"],"why":"o and e hold hands: œ."},
+ {"w":"famille","g":"fami__e","o":["ll","l","y"],"why":"Two l’s after an i sound like y."},
+ {"w":"chien","g":"_____","o":["ch","i","en"],"why":"ch sounds like sh."}],
+"write":[
+ {"t":"Say what you have","why":"J’ai stays the same. Only the green block changes.","x":[[0,3],[0,2]],"p":[
+  {"r":"who","o":[["J’ai","I have"]]},
+  {"r":"what","o":[["une petite famille","a small family"],["une grande famille","a big family"],["une sœur","a sister"],["un chien","a dog"]]}]},
+ {"t":"Describe someone","why":"Ma mère, but mon père: the small word copies its partner.","x":[[0,0,0],[1,0,0]],"p":[
+  {"r":"who","o":[["Ma mère","My mother"],["Mon père","My father"],["Mon chien","My dog"]]},
+  {"r":"does","o":[["est","is"]]},
+  {"r":"what","o":[["calme","calm"],["sympa","nice"],["drôle","funny"]]}]},
+ {"t":"Say what they do","why":"One person, one action. The orange block ends in e.","x":[[0,0],[0,2]],"p":[
+  {"r":"who","o":[["Ma mère","My mother"],["Mon père","My father"],["Mon chien","My dog"]]},
+  {"r":"does","o":[["parle français","speaks French"],["joue au soccer","plays soccer"],["mange un sandwich","eats a sandwich"]]}]},
+ {"t":"Yesterday","why":"Hier = it is over. So: j’ai + a word that ends in é.","x":[[0,1,1],[0,0,1]],"p":[
+  {"r":"when","o":[["Hier,","Yesterday,"]]},
+  {"r":"does","o":[["j’ai mangé","I ate"],["j’ai acheté","I bought"],["j’ai cherché","I looked for"]]},
+  {"r":"what","o":[["une pomme","an apple"],["un sandwich","a sandwich"],["une oie","a goose"]]}]},
+ {"t":"Tomorrow","why":"Demain = not yet. So: je vais + the whole verb.","x":[[0,0,0,0],[0,0,1,0]],"p":[
+  {"r":"when","o":[["Demain,","Tomorrow,"]]},
+  {"r":"who","o":[["je vais","I’m going to"]]},
+  {"r":"does","o":[["jouer avec","play with"],["parler à","talk to"],["chercher","look for"]]},
+  {"r":"what","o":[["ma sœur","my sister"],["mon chien","my dog"],["mon père","my father"]]}]}],
+"talk":[
+ {"k":1,"a":0,"c":[["As-tu","do you have"],["un chien ?","a dog?"]],"m":["Do I have a dog?","Where is my dog?","Do I like dogs?"],"x":[0],"p":[
+  {"r":"what","o":[["Oui, j’ai un chien","Yes, I have a dog"],["Non, je n’ai pas de chien","No, I don’t have a dog"],["Non, j’ai une oie","No, I have a goose"]]}]},
+ {"k":2,"a":1,"c":[["Où","where"],["habites-tu ?","do you live?"]],"m":["Who do I live with?","Where do I live?","What time is it?"],"x":[0,1],"p":[
+  {"r":"who","o":[["J’habite","I live"]]},
+  {"r":"what","o":[["à Vancouver","in Vancouver"],["près de l’école","near the school"],["dans un autobus","in a bus"]]}]},
+ {"k":0,"a":2,"c":[["Combien de personnes","how many people"],["y a-t-il","are there"],["dans ta famille ?","in your family?"]],"m":["Who is my mother?","Is my family nice?","How many are we in my family?"],"x":[0,2,0],"p":[
+  {"r":"who","o":[["Nous sommes","There are"]]},
+  {"r":"what","o":[["deux","two of us"],["trois","three of us"],["quatre","four of us"],["cinq","five of us"]]},
+  {"r":"when","n":"where","o":[["dans ma famille","in my family"]]}]},
+ {"k":3,"a":0,"c":[["Qu’est-ce que","what"],["tu as acheté","did you buy"],["hier ?","yesterday?"]],"m":["What did I buy yesterday?","What will I buy tomorrow?","Where is the shop?"],"x":[0,0,1],"p":[
+  {"r":"when","o":[["Hier,","Yesterday,"]]},
+  {"r":"who","o":[["j’ai acheté","I bought"]]},
+  {"r":"what","o":[["une pomme","an apple"],["un sandwich","a sandwich"],["une oie","a goose"]]}]}]}
+,WB=S.wb||(S.wb={}),nb=t=>esc(t).replace(/ ([?!:;]+)/g,"\u00a0$1"),dot=t=>/[.!?]$/.test(t)?t:t+".";
+const mkT=(p,k,j=0)=>dot(p.map((x,i)=>x.o[k[i]||0][j]).join(" ")),full1=(p,k)=>p.every((x,i)=>x.o.length<2||k[i]!=null);
+const RN1={who:"Who",does:"Does",what:"What",when:"When"},blk=(x,o,tag="span",at="")=>`<${tag} class="bk1 r-${x.r}" ${at}><b lang="fr">${nb(o[0])}</b><small>${esc(o[1])}</small></${tag}>`;
+const lad=(i,L)=>`<ol class="lad">${L.map((x,j)=>`<li class="${j<i?"y":j===i?"now":""}" ${j===i?'aria-current="step"':""}>${x}</li>`).join("")}</ol>`;
+const exB=(s,lab)=>`<section class="ex1"><h3>${lab}</h3>${s.x.length&&Array.isArray(s.x[0])?s.x.map(k=>exR(s,k)).join(""):exR(s,s.x)}</section>`,exR=(s,k)=>`<div class="exr"><div class="bks">${s.p.map((x,i)=>blk(x,x.o[k[i]||0])).join("")}</div>${ln(mkT(s.p,k),"")}</div>`;
+// the builder: one row of empty places, one group of blocks for each place
+const HK=t=>/une oie/.test(t)?/mangé une oie/.test(t)?"HONK?! You ate WHO?":/cherché/.test(t)?"HONK! Here I am!":"HONK! That’s me!":/Mon chien parle/.test(t)?"Max speaks French? Woof!":"";
+const yours=(s,id)=>{const k=WB[id]||[],ok=full1(s.p,k),t=ok?mkT(s.p,k):"",h=HK(t);const row=`<div class="bks">${s.p.map((x,i)=>x.o.length<2||k[i]!=null?blk(x,x.o[k[i]||0]):`<span class="bk1 no r-${x.r}"><b>?</b><small>${x.n||RN1[x.r]}</small></span>`).join("")}</div>`;return`<div class="you ${ok?"res":""}">${ok?`<p class="fr" lang="fr">${nb(t)}</p>${ln(t,mkT(s.p,k,1))}${h?`<p class="hnk"><svg viewBox="0 0 120 120" aria-hidden="true">${at(50,86,.72,gas({open:1,e:"wow"}))}</svg><b>${h}</b></p>`:""}`:row}</div>${s.p.map((x,i)=>x.o.length<2?"":`<div class="bkg r-${x.r}" role="group" aria-label="${RN1[x.r]}">${x.o.map((o,j)=>blk(x,o,"button",`data-bp="${id}:${i}:${j}" aria-pressed="${k[i]===j}"`)).join("")}</div>`).join("")}`};
+const STP=id=>id[0]==="w"?BX.write[+id.slice(1)]:BX.talk[+id.slice(1)];
+document.addEventListener("click",e=>{const b=e.target.closest("[data-bp]");if(!b)return;const[id,i,j]=b.dataset.bp.split(":"),s=STP(id),k=WB[id]=[...(WB[id]||[])];k[+i]=+j;save();const y=$("#yr");y.innerHTML=yours(s,id);const n=$(`[data-bp="${b.dataset.bp}"]`);n&&n.focus({preventScroll:true});if(full1(s.p,k)){say(mkT(s.p,k));$(".mk1").scrollIntoView({block:"nearest",behavior:"smooth"})}else say(s.p[+i].o[+j][0])});
+// ---- writing: letters, five sentences, my text
+let wi=0,LT={},lw=-1;const WN=["Letters",...BX.write.map((_,i)=>"Sentence "+(i+1)),"My text"];
+const lets=()=>BX.letters.map((l,i)=>{const all=l.g==="_____",g=LT[i]||[],ok=all?g.length===3:g.length,shown=all?l.o.map((_,j)=>g[j]?`<u class="y">${g[j]}</u>`:"<u>?</u>").join(""):l.g.replace(/_+/,ok?`<u class="y">${g[0]}</u>`:"<u>?</u>"),x=W.find(z=>z.w===l.w),op=all?["en","ch","i"]:l.o;
+ return`<section class="lt ${ok?"ok":""}"><svg viewBox="0 0 160 124" aria-hidden="true">${l.w==="famille"?at(-4,-14,.92,fam({e:"joy"})):face(l.w)}</svg><div><p class="ltw" lang="fr">${shown}</p><p class="mut sm">${x.en}</p>${ok?`<p class="re">${re(x.ipa)}</p><p class="ip">[${x.ipa}]</p>`:""}</div>${ok?sayB(l.w):""}${ok?`<p class="lty">${l.why}</p>`:`<div class="lto">${op.map(o=>`<button data-lt="${i}:${o}" lang="fr" ${all&&g.includes(o)?"disabled":""}>${o}</button>`).join("")}</div>`}${!ok&&lw===i?`<p class="lty n">Not that one. ${all?"What do you hear first?":"Listen, then look at the marks."} <button class="lnk dk" data-say="${l.w}">Listen</button></p>`:""}</section>`}).join("");
+document.addEventListener("click",e=>{const b=e.target.closest("[data-lt]");if(!b)return;const[i,o]=b.dataset.lt.split(":"),l=BX.letters[i],g=LT[i]||[];if(l.g==="_____"?l.o[g.length]===o:l.o[l.w==="mère"||l.w==="sœur"?1:0]===o){LT[i]=[...g,o];lw=-1;if(l.g!=="_____"||g.length===2){feather(1);say(l.w)}}else lw=+i;$("#lts").innerHTML=lets()});
+const mineL=()=>BX.write.map((s,i)=>full1(s.p,WB["w"+i]||[])?[mkT(s.p,WB["w"+i]),mkT(s.p,WB["w"+i],1),i]:[null,s.t,i]);
+const wr0=write;write=()=>{const s=BX.write[wi-1],head=`<h2>${wi?s?s.t:"My text":"Finish the words"}</h2>`;let h;
+ if(!wi)h=`${head}<p class="mut">Tap the missing letters. No keyboard.</p><div id="lts">${lets()}</div>`;
+ else if(s)h=`${head}${exB(s,"Look")}<p class="tip1">${s.why}</p><section class="mk1"><h3>Your turn: tap ${s.p.filter(x=>x.o.length>1).length===1?"one block":"one block in each row"}</h3><div id="yr">${yours(s,"w"+(wi-1))}</div></section>`;
+ else{const L=mineL(),n=L.filter(x=>x[0]).length;h=`${head}<p class="mut">${n===5?"You wrote five French sentences.":`${n} of 5 sentences are ready.`}</p><div class="ntb">${L.map(x=>`<div class="ntl">${x[0]?`<p class="fr" lang="fr">${nb(x[0])}</p>${ln(x[0],x[1])}`:`<p class="mut">${x[1]}: not made yet</p>`}<button class="lnk dk" data-a="wgo" data-n="${x[2]+1}">${x[0]?"Change it":"Make it"}</button></div>`).join("")}</div>${n?`<div class="row"><button class="go" data-a="wall">Hear my text</button></div>`:""}${S.done.write?`<div class="fb y keep"><b>Handed in.</b> Inspector Roy is reading it.</div>`:n>2?`<button class="go" data-a="wdone2">Give it to Inspector Roy</button>`:`<p class="mut">Make three sentences to hand it in.</p>`}<p><button class="lnk dk" data-a="wtype">I want to type my own text</button></p>`}
+ m.innerHTML=`<div class="in keep wb">${h}</div>`};
+V.write=()=>{wi=0;lw=-1;write()};A.wgo=b=>{wi=+b.dataset.n;write();scrollTo(0,0)};
+A.wall=()=>{const L=mineL().filter(x=>x[0]),R=$$(".ntl").filter(x=>$(".fr",x));let i=0;const nx=()=>{R.forEach((x,j)=>x.classList.toggle("on",j===i));if(i>=L.length||!$(".ntb"))return;say(L[i++][0],1,nx)};nx()};
+A.wdone2=()=>{done("write");S.draft=mineL().filter(x=>x[0]).map(x=>x[0]).join(" ");save();write()};A.wtype=()=>{if(!S.draft)S.draft=mineL().filter(x=>x[0]).map(x=>x[0]).join(" ");wr0();scrollTo(0,0)};
+// ---- interview: for each question, understand it, build an answer, say it. No clock
+let ti2=0,tg=-1,hid=0;const TL=["Understand","Build","Say"],TN=BX.talk.length*3+1,tnm=i=>i<TN-1?`${TL[i%3]} ${Math.floor(i/3)+1}`:"Playback",rq1=k=>D.TALK[BX.talk[k].k];
+const bubR=(q,open,c)=>`<div class="chat">${roy}<div class="bub"><p class="fr" lang="fr">${nb(q[0])}</p>${ln(q[0],open?q[2]:"")}</div></div>${c?`<div class="bks pk">${c.map((x,i)=>`<button class="bk1 r-${["when","does","what"][c.length>2?i:i*2]}" data-pk aria-expanded="${!!open}"><b lang="fr">${nb(x[0])}</b><small>${open?x[1]:"tap to peek"}</small></button>`).join("")}</div>`:""}`;
+talk=()=>{const k=Math.floor(ti2/3),r=ti2%3;if(ti2===TN-1){const n=BX.talk.filter((s,i)=>full1(s.p,WB["t"+i]||[])).length;done("talk");m.innerHTML=`<div class="in keep wb"><h2>Your interview</h2><p class="mut">${n?"Inspector Roy asks, you answer. Your last recordings play.":"Build an answer first."}</p><div class="ntb">${BX.talk.map((s,i)=>{const q=rq1(i),K=WB["t"+i]||[],ok=full1(s.p,K);return`<div class="ntl" data-iv="${i}"><p class="mut" lang="fr">Roy: ${nb(q[0])}</p>${ok?`<p class="fr" lang="fr">${nb(mkT(s.p,K))}</p>${ln(mkT(s.p,K),mkT(s.p,K,1))}`:`<button class="lnk dk" data-a="tgo" data-n="${i*3+1}">Build this answer</button>`}</div>`}).join("")}</div>${n?`<button class="go" data-a="tall">Play the interview</button>`:""}</div>`;return}
+ const s=BX.talk[k],q=rq1(k),top=`<h2>Question ${k+1} of ${BX.talk.length}</h2>${lad(r,TL)}`,K=WB["t"+k]||[];
+ m.innerHTML=`<div class="in keep wb">${top}${r===0?`${bubR(q,tg===1,s.c)}<h3 class="q1">What does he want to know?</h3><div class="op">${s.m.map((x,j)=>`<button data-tq="${j}" class="${tg===1&&x===rgt(k)?"y":""}" ${tg===1?"disabled":""}>${x}</button>`).join("")}</div>${tg===0?`<div class="fb n">Not that. Tap the blocks above to peek.</div>`:tg===1?`<div class="fb y"><b>Yes!</b> Now build your answer.</div>`:""}`
+ :r===1?`<p class="qs1" lang="fr">${nb(q[0])}</p>${exB(s,"Léa answers")}<section class="mk1"><h3>Your answer: tap a block</h3><div id="yr">${yours(s,"t"+k)}</div></section>`
+ :full1(s.p,K)?`${bubR(q,1)}<section class="mk1 ${hid?"hd":""}" ${hid?"data-hide":""}><h3>${hid?"From memory":"Read it out loud"}</h3><p class="fr big1" lang="fr">${hid?nb(mkT(s.p,K)).replace(/\p{L}+/gu,(w,i)=>w[0]+"·".repeat(w.length-1)):nb(mkT(s.p,K))}</p>${hid?`<p class="mut">${mkT(s.p,K,1)}</p>`:`<p class="re">${re(IPA[mkT(s.p,K)]||"")}</p><p class="ip">[${IPA[mkT(s.p,K)]||""}]</p><p>${mkT(s.p,K,1)}</p>`}<div class="row"><button class="gh" data-say="${esc(mkT(s.p,K))}">Listen</button><button class="gh" data-say="${esc(mkT(s.p,K))}" data-rate=".65">Slow</button><button class="gh" data-a="thid" aria-pressed="${!!hid}">${hid?"Show words":"Hide words"}</button></div>${vr(mkT(s.p,K))}<p class="mut sm">No clock. Take your time.</p></section>`
+ :`${bubR(q,1)}<p>Build your answer first.</p><button class="go" data-a="tgo" data-n="${ti2-1}">Build it</button>`}</div>`};
+const rgt=k=>BX.talk[k].m[BX.talk[k].a];
+V.talk=()=>{ti2=0;tg=-1;hid=0;talk()};A.tgo=b=>{ti2=+b.dataset.n;tg=-1;talk();scrollTo(0,0)};A.thid=()=>{hid=!hid;talk()};
+document.addEventListener("click",e=>{const p=e.target.closest("[data-pk]"),o=e.target.closest("[data-tq]");if(p){const k=Math.floor(ti2/3),i=$$("[data-pk]").indexOf(p);p.setAttribute("aria-expanded",true);$("small",p).textContent=BX.talk[k].c[i][1]}if(o){const k=Math.floor(ti2/3),ok=o.textContent===rgt(k);if(ok){if(tg<0)feather(1);tg=1}else tg=0;talk()}});
+A.tall=()=>{const L=$$("[data-iv]").map(x=>+x.dataset.iv).filter(i=>full1(BX.talk[i].p,WB["t"+i]||[]));let j=0;const nx=()=>{$$("[data-iv]").forEach(x=>x.classList.toggle("on",+x.dataset.iv===L[j]));if(j>=L.length||!$("[data-iv]"))return;const i=L[j++];say(vk("roy",rq1(i)[0]),1,async()=>{const t=mkT(BX.talk[i].p,WB["t"+i]);if(!$("[data-iv]"))return;if(VO[t]&&(!TOP||await recGet(t)))mineT(t,nx);else say(t,1,nx)})};nx()};
+// ---- sentences: short ones first, most words already in place, then fewer and fewer. Every block shows its meaning
+const pkL=([w,l,k])=>W[w][l][k];   // "pick" means something else in views.js
+LINES.sort((a,b)=>plain(pkL(a)[0]).split(" ").length-plain(pkL(b)[0]).split(" ").length);
+const bd0=build,gls=w=>{w=w.toLowerCase().replace(/[.,!?]/g,"");return D.G[w]||({"n’est":"is not"})[w]||w.split(/(?<=’)/).map(x=>D.G[x]).filter(Boolean).join(" + ")};
+build=()=>{if(B.type)return bd0();const s=pkL(LINES[B.n]),ws=plain(s[0]).split(" ").filter(x=>!/^[?!:]$/.test(x)),n=ws.length,miss=B.n<3?2:B.n<6?Math.ceil(n/2):n,from=n-miss,o=shuf(ws.map((_,i)=>i).slice(from));if(miss>1&&o.every((x,i)=>x===from+i))o.reverse();let sel=[],bad=-1,ok=0;
+ m.innerHTML=`<div class="in keep wb"><h2>Build a sentence</h2>${lad(B.n<3?0:B.n<6?1:2,["2 blocks","Half","All of it"])}<p class="ask">${s[2]}</p><div id="bx"></div><div id="bf" aria-live="polite"></div></div>`;
+ const t=(i,at,c="")=>`<button class="bk1 ${c}" ${at}><b lang="fr">${esc(ws[i])}</b><small>${esc(gls(ws[i]))}</small></button>`,box=$("#bx");
+ const dr=()=>{box.innerHTML=`<div class="bks you">${ws.slice(0,from).map((_,i)=>t(i,"disabled","fix")).join("")}${sel.map((i,j)=>t(i,ok?"disabled":`data-r="${j}"`,ok?"fix":j===bad?"bad":"")).join("")}${ok?"":Array(miss-sel.length).fill('<span class="bk1 no"><b>?</b></span>').join("")}</div>${ok?"":`<div class="bkg">${o.map(i=>t(i,`data-p="${i}" ${sel.includes(i)?"disabled":""}`)).join("")}</div><button class="lnk dk" data-h="1">Help me with one block</button>`}`};dr();
+ const chk=()=>{bad=-1;$("#bf").innerHTML="";if(sel.length===miss){bad=sel.findIndex((x,j)=>ws[x]!==ws[from+j]);if(bad<0){ok=1;feather(2);say(s[0]);$("#bf").innerHTML=`<div class="fb y keep"><b>That’s it.</b><div class="s"><div>${body(s)}</div>${sayB(s[0])}</div>${tutor(s[0],1)}</div>`}else $("#bf").innerHTML=`<div class="fb n">Almost. Tap the red block to take it out.</div>`}dr()};
+ box.onclick=e=>{const b=e.target.closest("button");if(!b||ok)return;if(b.dataset.p){if(sel.length<miss){sel.push(+b.dataset.p);say(ws[+b.dataset.p]);chk()}}else if(b.dataset.r){sel.splice(+b.dataset.r,1);chk()}else if(b.dataset.h){let j=0;while(j<sel.length&&ws[sel[j]]===ws[from+j])j++;sel=[...sel.slice(0,j),o.find(i=>ws[i]===ws[from+j]&&!sel.slice(0,j).includes(i))];chk()}}};
+V.build=()=>build();
+const pr0=practice;V.practice=practice=()=>{pr0();const T1={build:"Short sentences first. Most blocks are already there.",write:"Tap blocks to write five sentences. No keyboard.",talk:"Understand it, build it, say it. No clock."};for(const k in T1){const a=$(`.hub a[href="#${k}"] span`);if(a)a.textContent=T1[k]+(S.done[k]?" · done":"")}};
+
 if(!V.comic)throw 0;route()}
 }
