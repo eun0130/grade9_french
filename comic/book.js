@@ -8,7 +8,7 @@ const MN={home:dn(DAY),recap:"Warm-up",comic:"Comic",book:"Book","words-0":"Word
 const misT=d=>{const k=MS.findIndex(x=>x[0]===location.hash.slice(1).replace(/^words-\d+$/,"words-0")),x=MS[k+d];return k>=0&&x?x[0]:"home"},mis=d=>go(misT(d));
 const step=()=>{const h=location.hash.slice(1)||"home",w=h.match(/^words-(\d+)$/),mk=(i,n,nm,to,ok=1)=>({i,n,ok,nm:k=>k<0?MN[misT(-1)]:k<n?nm(k):MN[misT(1)],first:()=>to(0),prev:()=>i?to(i-1):mis(-1),next:()=>i<n-1?to(i+1):mis(1)});
  if(h==="home"){const F=GRD(DAY),N=(F.last||130)-F.first+1,to=d=>{location.href="day"+d+".html"};return{day:1,i:DAY-F.first,n:N,ok:DAY<(F.last||130),nm:k=>k>=0&&k<N?dn(F.first+k):"",first:()=>to(F.first),prev:()=>to(DAY-1),next:()=>to(DAY+1)}}
- if(w)return mk(+w[1],NW,i=>W[i].w,i=>go("words-"+i));
+ if(w)return mk(+w[1],W.length,i=>W[i].w,i=>go("words-"+i));
  if(h==="recap"){const s=mk(rh.length,1e9,i=>"Word "+(i+1),recap);return{...s,n:rn,at:rn-rq.length,nm:k=>k<0?MN[misT(-1)]:k>s.i?(rq.length>1?"Word "+(k+1):rq.length?"Finish":MN[misT(1)]):k===s.i&&!rq.length?"Finish":"Word "+(k+1),prev:()=>{const b=rh.pop();if(!b)return mis(-1);[rq,rok]=b;rs=0;rc()},next:r=>{if(!rq.length)return mis(1);if(r)return A.ryes();rh.push([[...rq],rok]);rq.shift();rs=0;rc()}}}
  if(h==="speak"){const n=DUB.length,s=mk($(".dub")?dn2:n,n,i=>"Scene "+(i+1),i=>{dn2=i;T=[];cnt=0;dub()});if(s.i===n)s.nm=k=>k===n?"Finish":k<n?"Scene "+(k+1):MN[misT(1)];if(s.i===n-1&&T.length){s.next=A.dnext;s.nm=k=>k===n?"Finish":"Scene "+(k+1)}return s}
  if(h==="book")return mk(bp,BK.length+1,i=>i<BK.length?"Page "+(i+1):"Quiz",i=>{bp=i;bw=0;book()},bp>=BK.length||!BK[bp].o||!!bo[bp]);
