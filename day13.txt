@@ -35,7 +35,7 @@ Ma sœur *nage* à la piscine. = My sister swims at the pool. = *nage* for he or
 Hier, nous *avons nagé* à la piscine. = Yesterday, we swam at the pool. = *nager* is not a coming-and-going verb, so the helper is *avoir*: *avons nagé*.
 Demain, Zoé *va nager* avec moi. = Tomorrow, Zoé is going to swim with me. = *va* plus the whole verb. After *avec*, French says *moi*. And take a towel.
 @clue Gaston a nagé dans la piscine de l’école. = Gaston swam in the school pool. = Gaston is going to swim in the school pool. = Gaston didn’t swim in the school pool. = *a nagé* is swam, and *dans la piscine* is where. = Going to would be *va nager*. Which helper is here, *va* or *a*? = A no would be *n’a pas nagé*. Look for *n’* and *pas*.
-@word guitare | une | f | guitar | apprendre | to learn | Gee, a guitar | guitare is guitar with a silent u. The u keeps the g hard, like in go. Say gee-tar. | a guitar
+@word guitare | une | f | guitar | apprendre | to learn | Gee, a guitar | guitare is guitar with a silent u. The u keeps the g hard, like in go. Say ghee-tar. | a guitar
 Ma guitare est grande et belle. = My guitar is big and beautiful. = Both describing words are feminine for *guitare*. And *belle* looks quite different from *beau*.
 Qui joue de la guitare chez toi ? = Who plays guitar at your house? = For an instrument, French says *jouer de la*. For a sport it’s *jouer au*. *chez toi* is at your place.
 Zoé n’a pas de guitare. = Zoé doesn’t have a guitar. = *a* alone is has, so *n’a pas* is has not. And *une guitare* turns into *de guitare*.

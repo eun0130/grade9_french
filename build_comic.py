@@ -7,10 +7,14 @@ PARTS = ['kit', 'voice', 'recap', 'views', 'book', 'home', 'write']
 SY, AN, TH = ('fr-CA-%sNeural' % x for x in ('Sylvie', 'Antoine', 'Thierry'))
 VOICE = {'lea': (SY, '+25Hz', '-5%'), 'zoe': (SY, '+70Hz', '-2%'), 'mum': (SY, '-15Hz', '-6%'), 'prof': (SY, '-30Hz', '-8%'), 'cap': (SY, '+0Hz', '-8%'),
          'dad': (AN, '+0Hz', '-6%'), 'driver': (AN, '-12Hz', '-5%'), 'roy': (TH, '-18Hz', '-8%'), 'gaston': (TH, '+50Hz', '+4%'),
-         'sam': (AN, '+40Hz', '-3%'), 'myst': (TH, '+8Hz', '-14%')}   # myst = the mystery person of week 2: Roy's own voice, a little disguised
+         'sam': (AN, '+40Hz', '-3%'), 'myst': (TH, '+8Hz', '-14%'), 'seller': (AN, '-6Hz', '+3%'), 'captain': (TH, '-32Hz', '-8%'),
+         'gran': (SY, '-24Hz', '-12%'), 'judge': (AN, '+12Hz', '+2%'), 'boss': (TH, '-10Hz', '-4%'),
+         'trav': (SY, '+0Hz', '+0%'), 'clerk': (AN, '+0Hz', '-2%'), 'librarian': (SY, '-8Hz', '-6%'), 'server': (AN, '+18Hz', '+4%'), 'king': (TH, '-26Hz', '-12%'), 'queen': (SY, '+6Hz', '-8%'), 'royg': (TH, '-18Hz', '-8%'),
+         'malik': (AN, '+26Hz', '-4%'), 'noah': (AN, '+70Hz', '-2%'), 'tremblay': (SY, '-18Hz', '-4%'), 'gagnon': (TH, '-24Hz', '-6%'), 'nurse': (SY, '+12Hz', '-6%'), 'dir': (SY, '-10Hz', '-4%'), 'voix': (SY, '-10Hz', '-4%'),
+         'vet': (SY, '+18Hz', '-2%'), 'artist': (SY, '-20Hz', '-10%'), 'mamie': (SY, '-28Hz', '-10%'), 'cousin': (AN, '+8Hz', '+0%')}   # myst = the mystery person of week 2: Roy's own voice, a little disguised
 FXN = ('gaston', 'toc', 'max', 'ding', 'crunch')
 # sounds of comic words the pronunciation dictionary does not have
-SOUND = {'oie': 'wa', 'entres': 'ɑ̃tʁ', 'd’oie': 'dwa', 'l’oie': 'lwa', 'lunch': 'lœntʃ', 'miam': 'mjam', 'toc': 'tɔk', 'crac': 'kʁak', 'zoé': 'zo.e', 'max': 'maks', 'roy': 'ʁɔj', 'dort': 'dɔʁ', 'l’autobus': 'lo.to.bys', 'oups': 'ups', 'chut': 'ʃyt',
+SOUND = {'porterai': 'pɔʁ.tə.ʁe', 'tricote': 'tʁi.kɔt', 'grimperai': 'ɡʁɛ̃.pʁe', 'installerai': 'ɛ̃s.tal.ʁe', 'inventerai': 'ɛ̃.vɑ̃.tʁe', 'crêpe': 'kʁɛp', 'georgette': 'ʒɔʁ.ʒɛt', 'lapins': 'la.pɛ̃', 'découvrirai': 'de.ku.vʁi.ʁe', 'découvriras': 'de.ku.vʁi.ʁa', 'dérangé': 'de.ʁɑ̃.ʒe', 'patte': 'pat', 'oie': 'wa', 'entres': 'ɑ̃tʁ', 'd’oie': 'dwa', 'l’oie': 'lwa', 'lunch': 'lœntʃ', 'miam': 'mjam', 'toc': 'tɔk', 'crac': 'kʁak', 'zoé': 'zo.e', 'max': 'maks', 'roy': 'ʁɔj', 'dort': 'dɔʁ', 'l’autobus': 'lo.to.bys', 'oups': 'ups', 'hop': 'ɔp', 'oies': 'wa', 'baleine': 'ba.lɛn', 'crocodile': 'kʁɔ.kɔ.dil', 'chut': 'ʃyt',
          'eus': 'y', 'eut': 'y', 'eûmes': 'ym', 'eûtes': 'yt', 'eurent': 'yʁ', 'j’eus': 'ʒy'}
 rd = lambda f: open(os.path.join(HERE, f), encoding='utf-8').read()
 def wr(f, s):
@@ -20,8 +24,9 @@ def slug(t):
     return re.sub(r'[^a-z0-9]+', '-', ''.join(c for c in t if not unicodedata.combining(c))).strip('-')[:90]
 plain = lambda t: re.sub(r'\(.*?\)', '', t.replace('*', ''))
 dot = lambda t: t if t[-1] in '.!?' else t + '.'
-def comic_days(): return sorted(int(re.search(r'comic(\d+)\.js$', f)[1]) for f in glob.glob(os.path.join(HERE, 'comic*.js')) if re.search(r'comic\d+\.js$', f))
-def hook_days(): return sorted(int(re.search(r'hooks(\d+)\.js$', f)[1]) for f in glob.glob(os.path.join(HERE, 'hooks*.js')))
+READY = 30   # comics after this day are drafts: not built, not tested, not published
+def comic_days(): return sorted(n for f in glob.glob(os.path.join(HERE, 'comic*.js')) if (m := re.search(r'comic(\d+)\.js$', f)) and (n := int(m[1])) <= READY)
+def hook_days(): return sorted(n for f in glob.glob(os.path.join(HERE, 'hooks*.js')) if (n := int(re.search(r'hooks(\d+)\.js$', f)[1])) <= READY)
 
 NODE = r'''
 const fs=require("fs"),vm=require("vm"),[H,...F]=process.argv.slice(1),out={};
@@ -65,6 +70,7 @@ def svgs(o, path=''):
     elif isinstance(o, list):
         for i, v in enumerate(o): yield from svgs(v, f'{path}[{i}]')
 
+ELIDE = re.compile(r"(?<![\w’'-])(?:que|de|le|la|je|ne|se|me|te|jusque|lorsque|puisque) (?!onz|oui|huit|yog|hockey|hibou|haut|hon|un ou |hockeyeur|hors|hamburger|homard|hasard|héros|halte|hum)[aeiouyhàâéèêëîïôöûüœ]", re.I)
 def check(n, C, D):
     """problems of one comic day, as short texts"""
     if C.get('err'): return [C['err']]
@@ -83,6 +89,10 @@ def check(n, C, D):
             if not str(X[k].get(x) or '').strip(): add(f'{k}: no {x}')
     for x in [X['coverAlt'], *(p.get('al') or '' for p in X['EP'] + [X['LAST']]), *(p.get(k) or '' for p in X['BK']['pages'] for k in ('al', 'al2', 'q')), *(t.get('why') or '' for t in X['TF']), *(y for t in texts(X, D) for y in t[2:]), *(str(X[k].get(x)) for k, o in (('SUS', ('title', 'right', 'wrong')), ('NEXT', ('text',)), ('BK', ('title', 'en'))) for x in o)]:
         if re.search('["<>&]', x): add(f'a sign that breaks the page (" < > &) in: {x}')
+    for t in texts(X, D):   # jobs() makes no sound for a line in capitals only
+        if t[1] != 'max' and re.search(r'[^\W\d_]', plain(t[2])) and not re.search(r'[a-zà-ÿœ]', plain(t[2])): add(f'write it in small letters, capitals get no sound: {t[2]}')
+    for t in texts(X, D):   # two words that must melt together: que + une = qu’une, le + ami = l’ami
+        if m := ELIDE.search(plain(t[2])): add(f'"{m[0]}" must become one word with an apostrophe in: {t[2]}')
     pan = [p for p in X['EP'] if not p.get('sus')]; ids = [i for p in pan + [X['LAST']] for i in re.findall(r'<pattern id="([^"]+)"', p.get('art', ''))]
     for i in {i for i in ids if ids.count(i) > 1 or i in ('dl', 'dc')}: add(f'dots id "{i}" is used twice in the comic')
     if not 6 <= len(X['EP']) <= 10: add(f'{len(X["EP"])} panels, need 6 to 10')

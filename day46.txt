@@ -41,7 +41,7 @@ Hier, Léa *a créé* un personnage pour son conte. = Yesterday, Léa created a 
 Avant, Léa *créait* un personnage chaque lundi. = Before, Léa used to create a character every Monday. = *chaque lundi* shows a habit, so *créait*. Say it kray-eh.
 Léa *avait déjà créé* le personnage quand Sam a parlé. = Léa had already created the character when Sam spoke. = *avait créé* came first. *a parlé* is the later moment, the snapshot.
 Plus tard, Zoé *créera* un personnage très drôle. = Later, Zoé will create a very funny character. = *créera* is *créer* plus -a, said kray-rah. *plus tard* is later.
-@clue Le personnage a perdu son ami. = The character lost his friend. = The character found his friend. = The character lost his bag. = *a perdu* is a snapshot of one sad event. A sad story is coming. = Found is *trouvé*. Look at the verb after *a*. = A bag is *un sac*, not *un ami*. Look at the last word.
+@clue Le personnage a perdu son amie. = The character lost his friend. = The character found his friend. = The character lost his bag. = *a perdu* is a snapshot of one sad event. A sad story is coming. = Found is *trouvé*. Look at the verb after *a*. = A bag is *un sac*, not *une amie*. Look at the last word.
 @word auteur | un | m | author | écrire | to write | Author with an eur | Think author, but the French ends in -eur. Say oh-tur: the au sounds like oh, and the r comes from your throat. | an author
 L’auteur est vieux et sérieux. = The author is old and serious. = No e on *vieux* or *sérieux*: *auteur* is masculine. *au* sounds like oh.
 Qui est l’auteur de ce livre ? = Who is the author of this book? = *de ce livre* is of this book. *le* shrinks to *l’* before *auteur*.
