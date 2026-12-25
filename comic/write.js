@@ -1,5 +1,5 @@
 // ---- writing, interview and sentences, one small step at a time and without a keyboard: look at an example, tap blocks, say it
-const BX=X.BX,WB=S.wb||(S.wb={}),nb=t=>esc(t).replace(/ ([?!:;]+)/g,"\u00a0$1"),dot=t=>/[.!?]$/.test(t)?t:t+".";
+const BX=X.BX||{letters:[],write:[],talk:[]},WB=S.wb||(S.wb={}),nb=t=>esc(t).replace(/« /g,"«\u00a0").replace(/ ([?!:;»]+)/g,"\u00a0$1"),dot=t=>/[.!?]$/.test(t)?t:t+".";
 const mkT=(p,k,j=0)=>dot(p.map((x,i)=>x.o[k[i]||0][j]).join(" ")),full1=(p,k)=>p.every((x,i)=>x.o.length<2||k[i]!=null);
 const RN1={who:"Who",does:"Does",what:"What",when:"When"},blk=(x,o,tag="span",at="")=>`<${tag} class="bk1 r-${x.r}" ${at}><b lang="fr">${nb(o[0])}</b><small>${esc(o[1])}</small></${tag}>`;
 const lad=(i,L)=>`<ol class="lad">${L.map((x,j)=>`<li class="${j<i?"y":j===i?"now":""}" ${j===i?'aria-current="step"':""}>${x}</li>`).join("")}</ol>`;

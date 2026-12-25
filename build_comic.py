@@ -14,7 +14,7 @@ VOICE = {'lea': (SY, '+25Hz', '-5%'), 'zoe': (SY, '+70Hz', '-2%'), 'mum': (SY, '
          'vet': (SY, '+18Hz', '-2%'), 'artist': (SY, '-20Hz', '-10%'), 'mamie': (SY, '-28Hz', '-10%'), 'cousin': (AN, '+8Hz', '+0%')}   # myst = the mystery person of week 2: Roy's own voice, a little disguised
 FXN = ('gaston', 'toc', 'max', 'ding', 'crunch')
 # sounds of comic words the pronunciation dictionary does not have
-SOUND = {'porterai': 'pɔʁ.tə.ʁe', 'tricote': 'tʁi.kɔt', 'grimperai': 'ɡʁɛ̃.pʁe', 'installerai': 'ɛ̃s.tal.ʁe', 'inventerai': 'ɛ̃.vɑ̃.tʁe', 'crêpe': 'kʁɛp', 'georgette': 'ʒɔʁ.ʒɛt', 'lapins': 'la.pɛ̃', 'découvrirai': 'de.ku.vʁi.ʁe', 'découvriras': 'de.ku.vʁi.ʁa', 'dérangé': 'de.ʁɑ̃.ʒe', 'patte': 'pat', 'oie': 'wa', 'entres': 'ɑ̃tʁ', 'd’oie': 'dwa', 'l’oie': 'lwa', 'lunch': 'lœntʃ', 'miam': 'mjam', 'toc': 'tɔk', 'crac': 'kʁak', 'zoé': 'zo.e', 'max': 'maks', 'roy': 'ʁɔj', 'dort': 'dɔʁ', 'l’autobus': 'lo.to.bys', 'oups': 'ups', 'hop': 'ɔp', 'oies': 'wa', 'baleine': 'ba.lɛn', 'crocodile': 'kʁɔ.kɔ.dil', 'chut': 'ʃyt',
+SOUND = {'miette': 'mjɛt', 'miettes': 'mjɛt', 'navet': 'na.vɛ', 'fricot': 'fʁi.ko', 'acadien': 'a.ka.djɛ̃', 'hi': 'i', 'honk': 'ɔ̃k', 'chandails': 'ʃɑ̃.daj', 'rubans': 'ʁy.bɑ̃', 'fourmis': 'fuʁ.mi', 'allumais': 'a.ly.mɛ', 'cauchemar': 'koʃ.maʁ', 'bec': 'bɛk', 'billes': 'bij', 'bille': 'bij', 'brillé': 'bʁi.je', 'grondé': 'ɡʁɔ̃.de', 'gronde': 'ɡʁɔ̃d', 'toutou': 'tu.tu', 'glissoire': 'ɡli.swaʁ', 'ronfle': 'ʁɔ̃fl', 'chantera': 'ʃɑ̃t.ʁa', 'utilisera': 'y.ti.liz.ʁa', 'bidule': 'bi.dyl', 'espion': 'ɛs.pjɔ̃', 'porterai': 'pɔʁ.tə.ʁe', 'tricote': 'tʁi.kɔt', 'grimperai': 'ɡʁɛ̃.pʁe', 'installerai': 'ɛ̃s.tal.ʁe', 'inventerai': 'ɛ̃.vɑ̃.tʁe', 'crêpe': 'kʁɛp', 'georgette': 'ʒɔʁ.ʒɛt', 'lapins': 'la.pɛ̃', 'découvrirai': 'de.ku.vʁi.ʁe', 'découvriras': 'de.ku.vʁi.ʁa', 'dérangé': 'de.ʁɑ̃.ʒe', 'patte': 'pat', 'oie': 'wa', 'entres': 'ɑ̃tʁ', 'd’oie': 'dwa', 'l’oie': 'lwa', 'lunch': 'lœntʃ', 'miam': 'mjam', 'toc': 'tɔk', 'crac': 'kʁak', 'zoé': 'zo.e', 'max': 'maks', 'roy': 'ʁɔj', 'dort': 'dɔʁ', 'l’autobus': 'lo.to.bys', 'oups': 'ups', 'hop': 'ɔp', 'oies': 'wa', 'baleine': 'ba.lɛn', 'crocodile': 'kʁɔ.kɔ.dil', 'chut': 'ʃyt',
          'eus': 'y', 'eut': 'y', 'eûmes': 'ym', 'eûtes': 'yt', 'eurent': 'yʁ', 'j’eus': 'ʒy'}
 rd = lambda f: open(os.path.join(HERE, f), encoding='utf-8').read()
 def wr(f, s):
@@ -24,7 +24,7 @@ def slug(t):
     return re.sub(r'[^a-z0-9]+', '-', ''.join(c for c in t if not unicodedata.combining(c))).strip('-')[:90]
 plain = lambda t: re.sub(r'\(.*?\)', '', t.replace('*', ''))
 dot = lambda t: t if t[-1] in '.!?' else t + '.'
-READY = 30   # comics after this day are drafts: not built, not tested, not published
+READY = 65   # comics after this day are drafts: not built, not tested, not published
 def comic_days(): return sorted(n for f in glob.glob(os.path.join(HERE, 'comic*.js')) if (m := re.search(r'comic(\d+)\.js$', f)) and (n := int(m[1])) <= READY)
 def hook_days(): return sorted(n for f in glob.glob(os.path.join(HERE, 'hooks*.js')) if (n := int(re.search(r'hooks(\d+)\.js$', f)[1])) <= READY)
 
@@ -57,11 +57,11 @@ def texts(X, D):
         for l in p['L']: o.append(('book', '', l['fr'], l['en']))
     for w in X.get('WD', []):
         for g in w['gag']: o.append(('gag', '', g[1], g[2]))
-    for k in ('write', 'talk'):
+    for k in ('write', 'talk') if X.get('BX') else ():
         for s in X['BX'][k]:
             for c in itertools.product(*[x['o'] for x in s['p']]): o.append((k, '', dot(' '.join(x[0] for x in c)), dot(' '.join(x[1] for x in c))))
     return o
-def tiles(X): return [o[0] for k in ('write', 'talk') for s in X['BX'][k] for p in s['p'] if len(p['o']) > 1 for o in p['o']]
+def tiles(X): return [] if not X.get('BX') else [o[0] for k in ('write', 'talk') for s in X['BX'][k] for p in s['p'] if len(p['o']) > 1 for o in p['o']]
 def svgs(o, path=''):
     if isinstance(o, str):
         if o.startswith(('SVG', 'ERR ')) or '<svg' in o: yield path, o
@@ -70,13 +70,13 @@ def svgs(o, path=''):
     elif isinstance(o, list):
         for i, v in enumerate(o): yield from svgs(v, f'{path}[{i}]')
 
-ELIDE = re.compile(r"(?<![\w’'-])(?:que|de|le|la|je|ne|se|me|te|jusque|lorsque|puisque) (?!onz|oui|huit|yog|hockey|hibou|haut|hon|un ou |hockeyeur|hors|hamburger|homard|hasard|héros|halte|hum)[aeiouyhàâéèêëîïôöûüœ]", re.I)
+ELIDE = re.compile(r"(?<![\w’'-])(?:que|de|le|la|je|ne|se|me|te|jusque|lorsque|puisque) (?!onz|oui|huit|yog|hockey|hibou|haut|hon|un ou |hockeyeur|hors|hamburger|homard|hasard|héros|halte|hum|hublot|hall|haricot|hérisson|handicap|hache|hurl)[aeiouyhàâéèêëîïôöûüœ]", re.I)
 def check(n, C, D):
     """problems of one comic day, as short texts"""
     if C.get('err'): return [C['err']]
-    X, H = C.get('X'), C.get('H'); bad = []; add = bad.append; test = D.get('kind') == 'test' or bool(D.get('test'))
+    X, H = C.get('X'), C.get('H'); bad = []; add = bad.append; diag = D.get('kind') == 'diag'; test = diag or D.get('kind') == 'test' or bool(D.get('test'))   # diag: a first test with no words, no interview, no writing
     if not H: return [f'hooks{n}.js is missing']
-    miss = [k for k in ('cover', 'coverAlt', 'EP', 'LAST', 'SUS', 'NEXT', 'TF', 'BK', 'DUB', 'BX', 'FUN') if k not in X] + ([] if test or 'WD' in X else ['WD'])
+    miss = [k for k in ('cover', 'coverAlt', 'EP', 'LAST', 'SUS', 'NEXT', 'TF', 'BK', 'DUB', 'BX', 'FUN') if k not in X and not (diag and k in ('BX', 'FUN'))] + ([] if test or 'WD' in X else ['WD'])
     if miss: return ['missing: ' + ', '.join(miss)]
     for pth, s in [*svgs(X, 'comic'), *svgs(H, 'hooks')]:
         if s.startswith('ERR '): add(f'{pth}: {s}'); continue
@@ -105,6 +105,7 @@ def check(n, C, D):
             if len(b) < 6 or not str(b[5]).strip(): add(f'panel {i}: no English')
             if len(plain(b[4])) > 45: add(f'panel {i}: bubble longer than 45 letters: {b[4]}')
             if b[1] + b[3] > 100: add(f'panel {i}: bubble wider than the panel')
+            if len(b) > 6 and not 4 <= b[6] <= 88: add(f'panel {i}: the tail of a bubble must stay between 4 and 88: {b[4]}')
     half = 0
     for i, p in enumerate(X['EP'] + [{'x': 1}]):
         if p.get('half'): half += 1
@@ -136,7 +137,7 @@ def check(n, C, D):
     star = ' '.join(re.findall(r'\*(.+?)\*', ' '.join(b[4] for p in X['EP'] + [X['LAST']] for b in p.get('b', [])))) + ' ' + ' '.join(s['fr'] for s in S['opts']); book = ' '.join(l['fr'] for p in P for l in p['L'])
     if test:
         k = sum(1 for w in words if has(w, plain(star + ' ' + book + ' ' + ' '.join(b[4] for p in X['EP'] for b in p.get('b', [])))))
-        if k < 10: add(f'only {k} words of the week in the comic and the book, need 10')
+        if k < 10 and not diag: add(f'only {k} words of the week in the comic and the book, need 10')
         if H['words']: add('a test day has no words of its own')
     else:
         for w in words:
@@ -151,14 +152,14 @@ def check(n, C, D):
             if len(x['gag']) != 4 or not x.get('mean') or not x.get('title'): add(f'{w}: needs mean, title and 4 gag panels')
             elif not has(w, ' '.join(g[1] for g in x['gag'])): add(f'{w} is not in its own gag')
     if 'stick' not in H: add('no sticker')
-    B = X['BX']; pool = words if not test else words
-    if len(B['letters']) != 4: add('letters needs 4 words')
+    B = X.get('BX') or dict(letters=[], write=[], talk=[]); pool = words; m = min(4, len(words))
+    if len(B['letters']) != m: add(f'letters needs {m} words')
     for l in B['letters']:
         if l['w'] not in pool: add(f'letters: {l["w"]} is not a word of today')
         elif set(l['g']) == {'_'}:
             if len(l['o']) != 3 or ''.join(l['o']) != l['w']: add(f'letters: the 3 parts must make {l["w"]}, in order')
         elif sum(re.sub('_+', o, l['g'], count=1) == l['w'] for o in l['o']) != 1: add(f'letters: exactly one choice must make {l["w"]}')
-    if len(B['write']) != 5: add('write needs 5 sentences')
+    if len(B['write']) != 5 and not diag: add('write needs 5 sentences')
     if sorted(t['k'] for t in B['talk']) != list(range(len(D['TALK']))): add(f'talk must use each of the {len(D["TALK"])} interview questions once')
     for k, s in [*(('write', s) for s in B['write']), *(('talk', s) for s in B['talk'])]:
         m = len(combos(s['p'])); nm = s.get('t') or f'talk {s["k"]}'
@@ -229,10 +230,10 @@ def run(days, ipa, P, lex=()):
         before = [m for m in days if m < n and days[m].get('g', 9) == D.get('g', 9) and (days[m].get('kind') or 'lesson') == 'lesson' and str(m) in C and C[str(m)].get('H')]
         prev = [[w['w'], m, *(C[str(m)]['H']['words'][w['w']][k] for k in ('a', 'g', 'ipa', 'en'))] for m in before for w in days[m]['W'] if w['w'] in C[str(m)]['H']['words']]
         wk = [m for m in HD if m in days and days[m].get('week', 1) == D.get('week', 1) and days[m].get('g', 9) == D.get('g', 9)]
-        cnt = []; k = len(prev) - 5 * sum(1 for m in before if m in wk)
+        cnt = []; nw = lambda m: len(C[str(m)]['H'].get('words') or {}) if C[str(m)].get('H') else 0; k = len(prev) - sum(nw(m) for m in before if m in wk)
         for m in wk:
             if k: cnt.append([m, k])
-            if not C[str(m)].get('H', {}).get('words') == {}: k += 5
+            k += nw(m)
         E = {}; lines = set(I) | {plain(s).strip() for s in walk(D)} | {plain(s).strip() for d, v in lx.items() if d <= n for s in v} | {plain(l) for l in tiles(X)}
         for t in lines:
             if len(t) > 200 or t not in I and not os.path.exists(os.path.join(AUDIO, slug(t) + '.mp3')): continue
@@ -244,7 +245,7 @@ def run(days, ipa, P, lex=()):
         if unk: print(f'comic {n}: the ear does not know', ', '.join(unk))
         old = {str(m): f'hooks{m}.js?v={fh(f"hooks{m}.js")}' for m in sorted({*before, *wk} - {n})}
         dump = lambda o: json.dumps(o, ensure_ascii=False, separators=(',', ':'))
-        wr(f'comic{n}.d.js', f'window.CXD={dump(dict(ipa=I, prev=prev, hk=old, wk=wk, cnt=cnt))};\nwindow.EARW={dump(E)};\n'); done.append(n)
+        wr(f'comic{n}.d.js', f'window.CXD={dump(dict(ipa=I, prev=prev, hk=old, wk=wk, cnt=cnt, wn={m: nw(m) for m in wk if nw(m) != 5}))};\nwindow.EARW={dump(E)};\n'); done.append(n)
     return done, errs
 AUDIO = os.path.join(HERE, 'a')
 def page(h, n):

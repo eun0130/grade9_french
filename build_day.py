@@ -21,7 +21,7 @@ for a, b in {'nettoie': 'ne.twa', 'nettoies': 'ne.twa', 'nettoyais': 'ne.twa.jɛ
 P.update({'crêpe': ['kʁɛp', ''], 'crêpes': ['kʁɛp', ''], 'soixante-dix': ['swa.sɑ̃t.dis', ''], 'quatre-vingt-dix': ['ka.tʁə.vɛ̃.dis', ''], 'quatre-vingts': ['ka.tʁə.vɛ̃', '']})
 P.update({f'admir{e}': [f'ad.mi.{x}', ''] for e, x in {'ais': 'ʁɛ', 'ait': 'ʁɛ', 'aient': 'ʁɛ', 'ions': 'ʁjɔ̃', 'iez': 'ʁje'}.items()})
 P.update({'peut-être': ['pø.tɛtʁ', ''], 'tremblent': ['tʁɑ̃bl', ''], 'tremble': ['tʁɑ̃bl', ''], 'mènera': ['mɛn.ʁa', ''], 'mèneras': ['mɛn.ʁa', '']})
-FIX += [(r'(?<=ɑ̃)t (?=ɑ̃)', '.t‿'), ('ʒii', 'ʒi'), (r'a\.və\.niʁ', 'av.niʁ')]
+FIX += [(r'(?<=ɑ̃)t (?=ɑ̃)', '.t‿'), ('ʒii', 'ʒi'), ('ʃɛf dœvʁ', 'ʃɛ dœvʁ'), (r'a\.və\.niʁ', 'av.niʁ')]
 # Grade 10 words the pronunciation dictionary lacks
 for a, b in dict(toutou='tu.tu', toutous='tu.tu', glissoire='ɡli.swaʁ', glissoires='ɡli.swaʁ', cauchemar='koʃ.maʁ', cauchemars='koʃ.maʁ', bille='bij', billes='bij', bidule='bi.dyl', bidules='bi.dyl',
                  colombie='kɔ.lɔ̃.bi', britannique='bʁi.ta.nik', michif='mi.ʃif', alberta='al.bɛʁ.ta', édouard='e.dwaʁ', ontario='ɔ̃.ta.ʁjo', métis='me.tis', métisse='me.tis', métisses='me.tis').items(): P.setdefault(a, [b, ''])

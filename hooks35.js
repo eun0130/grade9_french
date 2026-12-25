@@ -1,0 +1,3 @@
+// Day 35, weekly test: sticker only
+(window.HK=window.HK||{})[35]=k=>{const{K,sk,at,gas,rays}=k;
+return{stick:()=>`<circle cx="80" cy="75" r="68" fill="#8CD3F5" stroke="#fff" stroke-width="8"/><g class="ch">${at(48,116,.88,`<path d="M4-62Q0-99 30-99 58-99 50-70" fill="none" stroke="${K}" stroke-width="15"/><path d="M4-62Q0-99 30-99 58-99 50-70" fill="none" stroke="#FFC52E" stroke-width="8"/>`+gas({head:1,open:1,e:"shut",front:`<ellipse cx="7" cy="-62" rx="13" ry="18" fill="#D9432B" ${sk}/>`}))}<path d="M126 44q10 8 8 22M136 34q16 14 12 38" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/></g>`,words:{}}};
