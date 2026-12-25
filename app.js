@@ -687,7 +687,9 @@ stopAt=function(i){$$(".pin").forEach((p,j)=>{p.classList.toggle("on",i===j);p.c
 const pin0=pin;pin=function(i){if(walk)return pin0(i);stopAt(i);say(W[i].w)};for(let k=0;k<NW;k++)A["walk"+k]=()=>{stopAt(k);say(W[k].w)};
 const blind0=blind;A.walkT=()=>{$("#sh").hidden=true;blind0();$(".scene").scrollIntoView({block:"start",behavior:SMO})};
 // words: a four-panel gag on top of the sentences
-const words0=words;words=function(i){words0(i);$("#m .hero+.in").insertAdjacentHTML("afterbegin",backC(wp(i))+hookB(W[i].w)+vr(W[i].w)+`<div class="gag"><h3>${X.WD[i].title}</h3><p class="mut sm">Tap a panel to hear it.</p><div>${X.WD[i].gag.map(p=>`<div class="gp"><button data-say="${esc(p[1])}" aria-label="Listen: ${esc(p[1])}">${p[0]}</button><p class="fr" lang="fr">${p[1].replace(/ ([?!]+)/g,"\u00a0$1")}</p>${ln(p[1],p[2])}</div>`).join("")}</div></div>`)};V.words=()=>words(0);
+const words0=words;words=function(i){words0(i);
+ if(!X.WD){const w=W[i].w,p=$("#m .hero+.in"),x=MW[w];if(!p||!x)return;p.insertAdjacentHTML("afterbegin",`<div id="hkw"></div>${vr(w)}`);const f=()=>{const h=$("#hkw");if(h&&MW[w].art&&location.hash==="#words-"+i)h.innerHTML=hookB(w)};hkGet([x.d]).then(f);return}   // test day: a word of the week, its picture comes from its own day
+ $("#m .hero+.in").insertAdjacentHTML("afterbegin",backC(wp(i))+hookB(W[i].w)+vr(W[i].w)+`<div class="gag"><h3>${X.WD[i].title}</h3><p class="mut sm">Tap a panel to hear it.</p><div>${X.WD[i].gag.map(p=>`<div class="gp"><button data-say="${esc(p[1])}" aria-label="Listen: ${esc(p[1])}">${p[0]}</button><p class="fr" lang="fr">${p[1].replace(/ ([?!]+)/g,"\u00a0$1")}</p>${ln(p[1],p[2])}</div>`).join("")}</div></div>`)};V.words=()=>words(0);
 // speaking: be the voice of the comic, as many takes as you like
 let dn2=0,T=[],cnt=0;
 const dub=()=>{const d=DUB[dn2];if(!d){dn2=0;done("speak");m.innerHTML=fin("You are the voice of the comic",`${DUB.length} scenes, your voice.`,"comic","Read the comic again","speak");return}
