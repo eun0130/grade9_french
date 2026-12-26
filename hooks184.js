@@ -1,0 +1,33 @@
+// Day 184: memory pictures and sticker
+(window.HK=window.HK||{})[184]=k=>{const{K,sk,limb,at,kid,gas,rays,sfx,box,gr}=k;
+const bg=c=>`<rect width="360" height="225" fill="${c}"/>`,
+ ln=(d,c="#fff",w=6)=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`,
+ sh=(d,c="#fff")=>`<path d="${d}" fill="${c}" ${sk}/>`, ci=(x,y,r,c="#fff")=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}" ${sk}/>`,
+ el=(x,y,a,b,c="#fff")=>`<ellipse cx="${x}" cy="${y}" rx="${a}" ry="${b}" fill="${c}" ${sk}/>`,
+ rod=(d,c,w=8)=>ln(d,K,w+8)+ln(d,c,w),
+ txt=(x,y,s,t,c=K)=>`<text x="${x}" y="${y}" text-anchor="middle" font-family="Bangers,Impact,sans-serif" font-size="${s}" fill="${c}">${t}</text>`,
+ yx=(x,y,q=1,e="norm",d=0)=>at(x,y,q,e==="joy"?ln("M-19 4q8-13 16 0M3 4q8-13 16 0",K,4):[-12,12].map(X=>`<circle cx="${X}" r="${e==="wow"?12:10}" fill="#fff" ${sk}/><circle cx="${X+d}" cy="1" r="4.500" fill="${K}"/>`).join("")),
+ bch=(x,y,q=1,m="smile")=>at(x,y,q,m==="open"?sh("M-12-4H12Q10 14 0 14T-12-4z","#8E2A1C"):ln("M-9 0q9 9 18 0",K,4)),
+ // the comma, the exclamation mark and the suitcase of comic184
+ virg=(x,y,q=1,o={},r=0)=>at(x,y,q,sh("M0-30Q30-30 30 4 26 40-16 56 0 32 0 28-30 28-30-2-28-30 0-30z","#4A90D9")+(o.n?"":yx(0,-6,.86,o.e,o.d||0)+bch(0,12,.8,o.m)),0,r),
+ excl=(x,y,q=1)=>at(x,y,q,sh("M-26-92Q0-104 26-92L12-12H-12z","#D9432B")+ci(0,12,15,"#D9432B")),
+ vali=(x,y,q=1,s="")=>at(x,y,q,sh("M-62-22L-50-78H50L62-22z","#8E5A2E")+sh("M-48-28L-40-68H40L48-28z","#F3D9B8")+s+sh("M-62-30H62V36H-62z","#B9774A")+ln("M-40-26V32M40-26V32","#8E5A2E",7)+sh("M-9-12H9V4H-9z","#FFC52E")),
+ mot=(x,y,t,c="#fff",r=0,q=1)=>at(x,y,q,sh(`M${-t.length*6-7}-13H${t.length*6+7}V13H${-t.length*6-7}z`,c)+txt(0,8,22,t),0,r),
+ log=(x,y,q=1)=>at(x,y,q,sh("M-44-16H40V16H-44z","#A8703F")+el(40,0,10,16,"#F2D3A8")+el(40,0,4,7,"#E3B07C")+ln("M-30-6H6M-22 6H18","#7A4A26",3)),
+ cheval=(x,y,q=1,f=0)=>at(x,y,q,limb("M-44 26V72","#B07A4A",15)+limb("M22 26V72","#B07A4A",15)+sh("M-62-6Q-92 8-82 46-70 40-66 14z","#5A3A22")+sh("M-64 8Q-62-22-20-20H16L30-62 62-60 52-14Q48 38 10 40H-34Q-64 38-64 8z","#B07A4A")+sh("M36-88L42-108 54-90M24-20Q12-60 38-92L48-84Q30-54 36-20z","#5A3A22")+sh("M36-90Q64-98 74-76L104-54Q112-36 92-34L58-44Q34-52 36-90z","#B07A4A")+sh("M82-66L104-54Q112-36 92-34L78-39z","#F3D9B8")+ci(58,-74,9)+`<circle cx="61" cy="-73" r="4" fill="${K}"/><circle cx="98" cy="-50" r="2.500" fill="${K}"/>`+ln("M84-40q8-2 14-1",K,4),f);
+return{stick:()=>`<circle cx="80" cy="75" r="68" fill="#8A63C9" stroke="#fff" stroke-width="8"/><g class="ch">${at(52,92,.8,gas({head:1,e:"joy",b:"up"}))}${virg(124,102,.74,{e:"joy",m:"open"},8)}</g>`,words:{
+"néologisme":{a:"un",g:"m",ipa:"ne.ɔ.lɔ.ʒism",say:"nay-oh-loh-zheesm",en:"neologism, new word",key:"Neigh! Oh, logs!",hook:"The horse stands in front of a pile of wood and is delighted, because he has never seen logs. A new thing needs a new word! Neigh! Oh, logs! Nay-oh-loh-zheesm, néologisme.",
+ art:()=>box(bg("#BFE8F7"),gr(168,"#7DBE4E")+cheval(98,120,1.02)+log(230,168,.9)+log(276,168,.9)+log(253,138,.9)+sfx(230,54,38,"OH !","#FFC52E",-6)),
+ pic:()=>box(rays(160,110,"#8CD3F5","#A6DDF7",225),mot(90,50,"LIT","#FFC52E",-6,1.4)+ln("M132 50H156M144 38V62","#fff",8)+mot(224,52,"BISCUIT","#FF8A80",5,1.2)+mot(160,140,"LITSCUIT","#fff",0,2))},
+"mot-valise":{a:"un",g:"m",ipa:"mo va.liz",say:"moh-vah-leez",en:"blend, portmanteau word",key:"Mow! Valleys!",hook:"Dad mows the grass in two green valleys and pulls his suitcase behind him, full of words. Mow! Valleys! Moh-vah-leez, mot-valise.",
+ art:()=>box(bg("#BFE8F7"),sh("M-10 210V60Q60 150 130 128T250 128 330 50V210z","#5FA845")+sh("M-10 210V150Q160 190 330 150V210z","#8FCB5F")+ln("M30 176H100M50 188H120","#6FB04A",5)+rod("M196 92L228 150","#3B4658",6)+sh("M212 142H268V164H212z","#D9432B")+ci(222,168,9,"#3B4658")+ci(260,168,9,"#3B4658")+ln("M276 150l10-10M280 160h14","#3E8F5A",5)+at(156,100,.8,kid("dad",{e:"joy",m:"open",a:[-50,44,48,2]}))+vali(68,150,.66,mot(0,-62,"MOTS","#fff",-6,.9))),
+ pic:()=>box(bg("#E6DCF5"),vali(160,130,1.3,mot(-14,-78,"CLAVIER","#FFC52E",-8,.7)+mot(8,-52,"BAVARDAGE","#FF8A80",4,.66)))},
+"défi":{a:"un",g:"m",ipa:"de.fi",say:"day-fee",en:"challenge",key:"Day fee!",hook:"At the foot of the mountain stands a tiny man with a big sign: whoever wants to climb pays a day fee. That is the first challenge! Day-fee, défi.",
+ art:()=>box(bg("#8CD3F5"),sh("M80 190L200 20 330 190z","#8B95A5")+sh("M174 58L200 20 228 58 212 50 200 66 188 50z")+gr(176,"#7DBE4E")+rod("M84 176V120","#8A5A2B",7)+sh("M30 60H142V126H30z","#FFF6DC")+txt(86,90,28,"DAY FEE")+txt(86,118,26,"2 $","#D9432B")+at(178,142,.5,kid("dad",{e:"norm",d:4,m:"open",a:[-50,20,40,40]}))+at(258,120,.8,kid("sam",{e:"wow",d:-6,m:"o",b:"up",a:[-44,34,30,60]}))+ci(214,150,9,"#FFC52E")),
+ pic:()=>box(bg("#CDEBF7"),sh("M50 200L160 44 280 200z","#8B95A5")+sh("M136 80L160 44 188 80 172 72 160 88 148 72z")+rod("M160 44V14","#5A3A22",4)+sh("M162 12L190 20 162 30z","#D9432B")+at(96,118,.42,kid("lea",{e:"norm",d:4,m:"grin",a:[-30,40,50,0]}),0,-8))},
+virgule:{a:"une",g:"f",ipa:"viʁ.ɡyl",say:"veer-gewl",en:"comma",key:"Veer, ghoul!",hook:"A ghoul on a scooter races down the page. Suddenly there is a comma! Everybody shouts: Veer, ghoul! Veer-gewl, virgule.",
+ art:()=>box(bg("#3B4A86"),gr(172,"#5E8C61")+at(108,96,.84,sh("M-44 74V-10Q-42-60 0-60T44-10V74L29 60 15 74 0 60-15 74-29 60z")+yx(6,-16,1.1,"wow",4)+el(12,14,11,13,"#8E2A1C"),0,-10)+rod("M84 170H146L160 96","#D9432B",7)+rod("M146 98L176 92","#3B4658",6)+ci(84,180,10,"#3B4658")+ci(150,180,10,"#3B4658")+ln("M20 110h30M10 134h34M22 158h28","#fff",5)+virg(258,118,1.3,{e:"wow",d:-4,m:"open"})+sfx(196,40,26,"HIII !","#FFC52E",-8)),
+ pic:()=>box(bg("#FFF6DC"),txt(92,132,64,"1, 2")+ln("M20 168H300","#8CB8D8",4)+virg(228,96,1.5,{n:1}))},
+ponctuation:{a:"une",g:"f",ipa:"pɔ̃k.tɥa.sjɔ̃",say:"pohnk-tew-ah-syohn",en:"punctuation",key:"Punk, two, action!",hook:"Two punks with sky-high hair hit the drum. The boss of the film shouts: Punk one, punk two, action! From far away, they look like two exclamation marks. Pohnk-tew-ah-syohn, ponctuation.",
+ art:()=>box(rays(160,120,"#8A63C9","#9876D3",225),gr(180,"#5F4396")+[[84,"#D9432B"],[236,"#3EA35F"]].map(([x,c])=>at(x,130,1,sh("M-22-20L-32-104Q0-122 32-104L22-20z",c)+ci(0,6,32,"#F2D3A8")+yx(0,0,1,"joy")+bch(0,16,1.1,"open"))).join("")+at(160,164,1,sh("M-34-18V16Q0 30 34 16V-18z","#FFC52E")+el(0,-18,34,11))+rod("M118 116L146 140M202 116L176 140","#C98A54",5)+sfx(160,56,28,"BOUM !","#FFC52E",-6)),
+ pic:()=>box(bg("#D9F0DC"),excl(56,142,1)+txt(130,152,130,"?","#8A63C9")+virg(200,116,.9,{n:1})+ci(262,140,15,"#3EA35F")+ci(262,96,15,"#3EA35F")+ln("M20 178H300","#8CB8D8",4))}}}};

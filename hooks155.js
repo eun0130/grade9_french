@@ -1,0 +1,4 @@
+// Day 155, test: sticker only
+(window.HK=window.HK||{})[155]=k=>{const{K,sk,at,gas}=k;
+const pans=(x,y,q,r)=>at(x,y,q,`<rect x="-48" y="-17" width="96" height="34" rx="17" fill="#F3C08C" ${sk}/><path d="M-17-17H17V17H-17z" fill="#FFE9CF" ${sk}/>`,0,r);
+return{stick:()=>`<circle cx="80" cy="75" r="68" fill="#4A90D9" stroke="#fff" stroke-width="8"/><g class="ch">${at(72,90,.88,gas({e:"shut",b:"up",front:pans(-18,20,.56,-28)+pans(-18,20,.56,32)}))}<path d="M112 92Q138 96 136 108T110 118" fill="none" stroke="${K}" stroke-width="13"/><path d="M112 92Q138 96 136 108T110 118" fill="none" stroke="#fff" stroke-width="5"/><path d="M84 82H118V116Q116 126 108 126H94Q86 126 84 116z" fill="#fff" ${sk}/><path d="M101 116Q87 106 87 98 90 90 101 97 112 90 115 98 115 106 101 116z" fill="#D9432B"/></g>`,words:{}}};

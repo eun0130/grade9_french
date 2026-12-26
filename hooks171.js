@@ -1,0 +1,30 @@
+// Day 171: memory pictures and sticker
+(window.HK=window.HK||{})[171]=k=>{const{K,sk,limb,at,kid,gas,tree,rays,sfx,box,gr}=k;
+const bg=c=>`<rect width="360" height="225" fill="${c}"/>`,
+ ln=(d,c="#fff",w=6)=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`,
+ sh=(d,c="#fff")=>`<path d="${d}" fill="${c}" ${sk}/>`, ci=(x,y,r,c="#fff")=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}" ${sk}/>`,
+ yx=(x,y,q=1,e="norm",d=0)=>at(x,y,q,e==="joy"?ln("M-19 4q8-13 16 0M3 4q8-13 16 0",K,4):[-12,12].map(X=>`<circle cx="${X}" r="${e==="wow"?12:10}" fill="#fff" ${sk}/><circle cx="${X+d}" cy="1" r="4.500" fill="${K}"/>`).join("")),
+ piec=(x,y,q=1)=>at(x,y,q,ci(0,0,16,"#FFC52E")+`<circle r="10" fill="none" stroke="#B5790F" stroke-width="3"/>`+ln("M0-5V5","#B5790F",4)),
+ pile=(x,y,q=1,n=4)=>at(x,y,q,Array.from({length:n},(_,i)=>`<ellipse cx="${i%2*3}" cy="${-i*8}" rx="17" ry="6" fill="${i%2?"#FFD95A":"#FFC52E"}" ${sk}/>`).join("")),
+ cheq=(x,y,q=1,r=0,s="")=>at(x,y,q,sh("M-60-30H60V30H-60z","#D9F0DC")+(s||ln("M-48-16H-4M-48-2H12","#8B95A5",5)+sh("M26-20H52V-4H26z")+ln("M-48 18H-10","#8B95A5",3)+ln("M8 18q6-14 11-2t9-2 9 0 11 0","#2D5FB5",4)),0,r),
+ guic=(o={})=>kid("clerk",o).replaceAll("#B23F28","#2F6B52"),
+ guch=(x,y,q=1,s="")=>at(x,y,q,sh("M-80 72V-40Q-80-94 0-94T80-40V72z","#8A5A2B")+sh("M-66 72V-38Q-66-80 0-80T66-38V72z","#D9F0DC")+s+sh("M-98 66H98V84H-98z","#E3B07C")+sh("M-88 84H88V130H-88z","#2F6B52")),
+ dist=(x,f,q=1,s="",b="")=>at(x,f,q,sh("M-48-200H48V0H-48z","#2D5FB5")+sh("M-38-186H38V-134H-38z","#17202E")+at(0,-160,1,s)+[-26,0,26].map(a=>[-118,-102,-86].map(b=>`<rect x="${a-9}" y="${b-5}" width="18" height="11" rx="3" fill="#CDEBF7" stroke="${K}" stroke-width="2.500"/>`).join("")).join("")+b+sh("M-34-60H34V-48H-34z","#17202E")),
+ temp=(x,f,q=1)=>at(x,f,q,sh("M-82-94H82V0H-82z","#F4F6FA")+sh("M-94-94L0-150 94-94z","#2F6B52")+piec(0,-114,.9)+[-68,-40,40,68].map(a=>sh(`M${a-8}-90H${a+8}V-8H${a-8}z`)).join("")+sh("M-20 0V-52Q0-76 20-52V0z","#8A5A2B")+sh("M-92-10H92V2H-92z","#B8C0CC")),
+ botte=(x,y,q=1,f=0)=>at(x,y,q,sh("M-18-30H12V6Q34 8 34 24H-18z","#FFC52E")+sh("M-20 24H36V32H-20z",K),f);
+return{stick:()=>`<circle cx="80" cy="75" r="68" fill="#2F8F6B" stroke="#fff" stroke-width="8"/><g class="ch">${at(68,84,.86,gas({e:"smug",b:"up"}),0,-4)}${pile(112,136,1.1,3)}${pile(52,140,1.1,2)}${piec(134,66,1.1)}${piec(26,58,.8)}</g>`,words:{
+guichet:{a:"un",g:"m",ipa:"ɡi.ʃɛ",say:"ghee-sheh",en:"counter window, wicket",key:"Geese! Hey!",hook:"The little window at the bank opens, and two birds look out. The customer screams: Geese! Hey! Ghee-sheh, guichet.",
+ art:()=>box(rays(210,100,"#FFC52E","#FFD96F",225),guch(204,100,1.08,at(-6,40,.72,gas({head:1,e:"wow",b:"up"}),1)+at(8,40,.72,gas({head:1,e:"wow",b:"up"})))+at(52,118,.86,kid("sam",{half:1,e:"wow",d:6,m:"open",b:"up",a:[-34,24,34,24]}))),
+ pic:()=>box(bg("#E4F0E6"),guch(160,100,1.12,[[-30,-20],[0,-20],[30,-20],[-15,-2],[15,-2]].map(([a,b])=>`<circle cx="${a}" cy="${b}" r="4" fill="#3B4658"/>`).join("")+sh("M-26 66V44Q0 30 26 44V66z","#3B4658"))+ln("M160 178V120","#D9432B",0)+pile(100,170,.9,3)+piec(214,168,.9))},
+"chèque":{a:"un",g:"m",ipa:"ʃɛk",say:"shek",en:"cheque",key:"Shake!",hook:"The bank plays music, and the piece of paper starts to dance. Everybody shouts: Shake! Shek, chèque.",
+ art:()=>box(rays(160,110,"#8A63C9","#9876D3",225),gr(176,"#5F4396")+limb("M136 138L118 172h-14M186 138L210 166h14","#2F6B52",8)+limb("M92 96Q60 80 64 46M230 92Q262 104 270 70","#2F6B52",8)+cheq(160,96,1.3,-8,yx(0,-6,.9,"joy")+`<path d="M-12 10H12Q10 26 0 26T-12 10z" fill="#8E2A1C" ${sk}/>`)+ln("M50 118q-10-8 0-18M282 118q10-8 0-18M42 134q-14-14 0-34M292 134q14-14 0-34","#fff",5)),
+ pic:()=>box(bg("#CDEBF7"),cheq(156,96,2,-4)+at(272,142,1,sh("M-9-60H9V34L0 58-9 34z","#D9432B")+sh("M-9 34L0 58 9 34z","#FFC52E"),0,24))},
+banque:{a:"une",g:"f",ipa:"bɑ̃k",say:"bahnk",en:"bank",key:"Bonk!",hook:"Gaston runs to the bank with his coins, but the big door is shut. Bonk! Bahnk, banque.",
+ art:()=>box(bg("#BFE8F7"),gr(172,"#C9CFD8")+temp(226,174,1.02)+at(98,118,.94,gas({e:"wow",b:"up"}),0,-14)+sfx(66,40,34,"BONK !","#FFC52E",-8)+piec(40,176,.8)+piec(66,190,.7)+ln("M40 108l-12-6M36 124H22",K,4)),
+ pic:()=>box(bg("#FFE39A"),gr(168,"#C9CFD8")+temp(160,170,1.02))},
+distributeur:{a:"un",g:"m",ipa:"dis.tʁi.by.tœʁ",say:"dees-tree-bew-tuhr",en:"cash machine",key:"This tree: boot, sir!",hook:"A tree puts in its card and wants money, but the machine gives it one yellow thing. This tree: boot, sir! Dees-tree-bew-tuhr, distributeur.",
+ art:()=>box(bg("#BFE8F7"),gr(182,"#7DBE4E")+tree(92,96,1.06)+yx(92,54,1,"wow",4)+limb("M106 122Q150 130 176 116","#8A5A2B",9)+dist(238,186,.9,yx(0,0,.8,"joy"),"")+botte(204,150,1)),
+ pic:()=>box(bg("#FBDCE2"),dist(160,192,.92,ln("M-22-8H22M-22 8H8","#9FD4B4",5),sh("M-26-54H26V-12H-26z","#9FD4B4")+ci(0,-32,8,"#D9F0DC")))},
+guichetier:{a:"un",g:"m",ipa:"ɡiʃ.tje",say:"gheesh-tyay",en:"teller",key:"Geese, tea! Yay!",hook:"The man at the bank window serves a hot drink to two birds in the line. Geese, tea! Yay! Gheesh-tyay, guichetier.",
+ art:()=>box(rays(200,100,"#FF9C85","#FFB7A5",225),at(230,92,1,guic({half:1,e:"joy",m:"open",a:[-50,44,34,60]}))+`<path d="M130 152H326V206H130z" fill="#2F6B52" ${sk}/><path d="M120 142H336V158H120z" fill="#E3B07C" ${sk}/>`+[158,196].map(x=>at(x,132,.7,sh("M-16-14H16V8Q14 16 0 16T-16 8z")+ln("M16-8q12 0 10 8-4 8-12 6",K,4)+ln("M-6-22q-6-8 0-14M6-22q-6-8 0-14","#fff",4))).join("")+at(100,142,.62,gas({e:"shut",open:1,b:"up"}))+at(36,150,.66,gas({e:"wow",open:1,b:"up"}))),
+ pic:()=>box(bg("#D9F0DC"),guch(160,102,1.12,guic({half:1,e:"norm",m:"smile",a:[-34,56,34,56]}))+pile(92,170,.9,4)+pile(232,170,.9,3))}}}};

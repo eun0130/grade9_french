@@ -1,0 +1,4 @@
+// Day 165, midterm part 2: sticker only (no answer on it)
+(window.HK=window.HK||{})[165]=k=>{const{K,sk,at,gas}=k;
+const sh=(d,c)=>`<path d="${d}" fill="${c}" ${sk}/>`;
+return{stick:()=>`<circle cx="80" cy="75" r="68" fill="#D9694F" stroke="#fff" stroke-width="8"/><g class="ch">${sh("M44 34H138V120H44z","#8B95A5")}<path d="M48 54H134M48 74H134" stroke="#6F7989" stroke-width="5"/>${sh("M44 98H138V120H44z","#FFE98A")}${sh("M36 24H146V38H36z","#3B4658")}${at(36,134,.86,gas({head:1,e:"wow",b:"up"}))}<g transform="translate(12 6)"><path d="M104 88V64L124 58V80" fill="none" stroke="${K}" stroke-width="13" stroke-linejoin="round"/><circle cx="98" cy="88" r="10" fill="#FFC52E" ${sk}/><circle cx="118" cy="82" r="10" fill="#FFC52E" ${sk}/><path d="M104 88V64L124 58V80" fill="none" stroke="#FFC52E" stroke-width="6" stroke-linejoin="round"/></g></g>`,words:{}}};

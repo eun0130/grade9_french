@@ -1,0 +1,4 @@
+// Day 190, test day: sticker only (no answer on it)
+(window.HK=window.HK||{})[190]=k=>{const{K,sk,at,gas}=k;
+const sh=(d,c="#fff")=>`<path d="${d}" fill="${c}" ${sk}/>`,ln=(d,c,w)=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`;
+return{stick:()=>`<circle cx="80" cy="75" r="68" fill="#4A90D9" stroke="#fff" stroke-width="8"/><g class="ch">${at(96,56,1,sh("M-46-38H46V50H-46z")+`<path d="M-44-36H44V-20H-44z" fill="#D9432B"/>`+ln("M-45-19H45",K,4)+ln("M-30-4H30M-30 10H12",K,8)+ln("M-30 26H30M-30 38H20","#8B95A5",5),0,8)}${at(54,138,.9,gas({head:1,e:"smug",b:"up"}))}<g transform="translate(128 108) rotate(-30)"><path d="M0 18V42" stroke="${K}" stroke-width="15" stroke-linecap="round"/><path d="M0 20V41" stroke="#C07E45" stroke-width="7" stroke-linecap="round"/><circle r="19" fill="#CDEBF7" stroke="${K}" stroke-width="7"/></g></g>`,words:{}}};

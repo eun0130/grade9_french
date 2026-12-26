@@ -1,0 +1,3 @@
+// Day 164, midterm part 1: sticker only
+(window.HK=window.HK||{})[164]=k=>{const{K,sk,at,gas}=k;
+return{stick:()=>`<circle cx="80" cy="75" r="68" fill="#24305C" stroke="#fff" stroke-width="8"/><g class="ch"><circle cx="34" cy="42" r="12" fill="#FFE39A"/>${at(54,134,.96,gas({head:1,e:"shut",b:"up"}))}${at(126,112,.62,`<path d="M-24-40Q-34-52-20-54M24-40Q34-52 20-54" fill="none" ${sk}/><circle cx="-20" cy="-36" r="11" fill="#FFC52E" ${sk}/><circle cx="20" cy="-36" r="11" fill="#FFC52E" ${sk}/><path d="M-20 32l-8 12M20 32l8 12" stroke="${K}" stroke-width="8" stroke-linecap="round"/><circle r="36" fill="#D9432B" ${sk}/><circle r="27" fill="#fff" ${sk}/><path d="M0 0V-18M0 0L-12 8" stroke="${K}" stroke-width="5" stroke-linecap="round"/>`,0,8)}</g>`,words:{}}};
