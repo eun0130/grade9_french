@@ -60,9 +60,12 @@ def load(f): return json.loads(open(f, encoding='utf-8').read().removeprefix('co
 def regular(v):
     """regular -er verb that the TCF tables lack"""
     r, pp = v[:-2], v[:-2] + 'é'
+    o = r + 'e' if r[-1] == 'g' else r[:-1] + 'ç' if r[-1] == 'c' else r   # before a and o: nous chargeons, je lançais
+    q = re.sub(r'[eé](?=[^aeiouyéèêâîôûç]$)', 'è', r); f = re.sub(r'e(?=[^aeiouyéèêâîôûç]$)', 'è', r)   # before a silent e: je mène; in the future: je mènerai
+    st = lambda k, e: (f if k == 'fut' else q if k == 'pres' and e in ('e', 'es', 'ent') else o if e[0] in 'aoâ' else r) + e
     j = lambda i, x: ('j’' if i == 0 and x[0] in 'aeiouyhéê' else PR[i] + ' ') + x
     end = dict(pres='e es e ons ez ent', imp='ais ais ait ions iez aient', ps='ai as a âmes âtes èrent', fut='erai eras era erons erez eront')
-    t = {k: [j(i, r + e) for i, e in enumerate(x.split())] for k, x in end.items()}
+    t = {k: [j(i, st(k, e)) for i, e in enumerate(x.split())] for k, x in end.items()}
     aux = dict(pc='ai as a avons avez ont', pqp='avais avais avait avions aviez avaient', pa='eus eus eut eûmes eûtes eurent', fa='aurai auras aura aurons aurez auront')
     t.update({k: [j(i, h) + ' ' + pp for i, h in enumerate(x.split())] for k, x in aux.items()})
     t['fp'] = [f'{p} {q} {v}' for p, q in zip(PR, AL)]
