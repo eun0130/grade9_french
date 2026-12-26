@@ -1,0 +1,76 @@
+@title Give me two!
+@intro A piece of paper has fallen from the big blue bag. Learn six words for your shopping list, learn to give an order with two little words, then write a scene at a food shop.
+@prompt Write a short scene at a food shop. The customer and the seller use vous. Ask for two foods, give at least one order with two little words (donnez-m’en, montrez-le-moi …) and pay the bill.
+@end Sur la facture, il y a quarante kilos de fromage, et une bonne odeur chaude ! = On the bill, there are forty kilos of cheese, and a good warm smell! = *chaude* has an e because *odeur* is feminine. Cold cheese doesn’t smell like that.
+@after Gaston does the math. A mouse that eats forty kilos of cheese is bigger than the agency. He closes the window, just in case.
+@next test: an empty stall, a big blue bag, flour on the ground and a bill with a warm smell. Who buys all the cheese?
+@pins 70,52 200,52 330,52 70,250 200,250 330,250
+@tool Review: two little words, now in orders = In an order, the little words come after the verb, joined with hyphens. The thing comes first, then the person: *donne-le-moi*, *apportez-la-lui*. *en* still comes last, and *moi* becomes *m’*: *donnez-m’en deux*. With *ne … pas*, everything goes back before the verb, in the old order: *ne me le donne pas*.
+Ton dessin est drôle. Donne-le-moi, s’il te plaît ! = Your drawing is funny. Give it to me, please! = Thing first, *le*, then the person, *moi*. Two hyphens hold the order together.
+Vos saucisses sentent bon. Donnez-m’en deux ! = Your sausages smell good. Give me two! = *moi* plus *en* becomes *m’en*. One hyphen, one apostrophe.
+Monsieur Gagnon cherche sa facture. Apporte-la-lui ! = Mr. Gagnon is looking for his bill. Bring it to him! = *la* is the bill, *lui* is to him: the same order as *je la lui apporte*.
+Vous avez les photos ? Montrez-les-nous ! = You have the photos? Show them to us! = In an order, *les* comes before *nous*. In a normal sentence, it is *vous nous les montrez*.
+C’est une surprise. Ne me le dis pas ! = It’s a surprise. Don’t tell me! = With *ne … pas*, no hyphens: *me le* goes back before the verb.
+@word saucisse | une | f | sausage | griller | to grill | Sausage with a French ending | English sausage comes from an old northern French form of the same word, and both go back to a Latin word for salted. Say soh-seess. | a sausage
+Cette saucisse est plus longue que mon bras ! = This sausage is longer than my arm! = *longue* is the feminine of *long*, for *saucisse*.
+Combien de saucisses est-ce que vous voulez, monsieur ? = How many sausages do you want, sir? = A short answer with today’s tool: *donnez-m’en trois*.
+Le dimanche, mon père *grille* des saucisses dans le jardin. = On Sundays, my father grills sausages in the yard. = *griller* is a regular -er verb. The two l’s sound like y: gree-y.
+Samedi, nous *avons grillé* douze saucisses pour les voisins. = On Saturday, we grilled twelve sausages for the neighbours. = After a number, there is no *de*: *douze saucisses*.
+@clue La facture ne sent pas la saucisse : elle a une bonne odeur chaude. = The bill doesn’t smell of sausage: it has a good warm smell. = The bill doesn’t smell of fish: it has a good warm smell. = The bill doesn’t smell of sausage: it has a good cold smell. = French says *sentir la saucisse*, with no word for of. Cold cheese doesn’t smell warm, so where was this paper? = *saucisse* is a sausage. Does it swim? = *chaude* is warm. Is that cold?
+@word poivron | un | m | sweet pepper | couper | to cut | Poivre with a longer tail | Poivre is the pepper you shake on food, and a poivron is the big sweet vegetable. English uses one word for both. In Québec, you may also hear piment. Say pwah-vrohn. | a sweet pepper
+Ce poivron rouge est plus gros que ma main. = This red pepper is bigger than my hand. = The colour comes after the noun: *poivron rouge*.
+Est-ce qu’il y a du poivron dans cette soupe ? = Is there any sweet pepper in this soup? = *du poivron* is some pepper, cut into pieces. *un poivron* is a whole one.
+Sam *coupe* un poivron, et Gaston mange les morceaux. = Sam cuts a pepper, and Gaston eats the pieces. = *morceaux* is the plural of *morceau*, with an x.
+Hier, j’*ai coupé* trois poivrons pour le souper. = Yesterday, I cut up three peppers for supper. = *couper* does two English jobs: cut and cut up.
+@clue Sur la facture, il n’y a pas un seul poivron, seulement du fromage. = On the bill, there isn’t a single pepper, only cheese. = On the bill, there isn’t a single sausage, only cheese. = On the bill, there isn’t a single pepper, only bread. = No vegetables, no fruit, no meat. This person needs one thing only, and a lot of it. = *poivron* is a vegetable. Is a sausage a vegetable? = *seulement* is only. Which food comes right after it?
+@word courgette | une | f | zucchini | cuisiner | to cook | A little squash | Une courge is a squash, and -ette makes it small: une courgette. People in Britain say courgette in English too. Say koor-zhet. | a zucchini
+Cette courgette est plus longue que ma chaussure ! = This zucchini is longer than my shoe! = *longue* matches *courgette*, a feminine word. The g sounds hard, as in go.
+Vous n’avez plus de courgettes, madame ? = Don’t you have any more zucchini, madam? = *ne … plus de* is no more. After it, *des* becomes *de*.
+Ma grand-mère *cuisine* des courgettes avec du beurre. = My grandmother cooks zucchini with butter. = *cuisine* is also the kitchen. Here it is the verb.
+Hier soir, Malik *a cuisiné* trois courgettes pour sa famille. = Last night, Malik cooked three zucchini for his family. = *cuisiner* is to prepare food. The done form is *cuisiné*.
+@clue La vendeuse de courgettes a trouvé la facture derrière l’étal de fromage. = The zucchini seller found the bill behind the cheese stall. = The shrimp seller found the bill behind the cheese stall. = The zucchini seller found the bill under the cheese stall. = *derrière* is behind. The buyer left in a hurry and lost it there. = Look after *vendeuse de*. Is that a sea animal? = *sous* would be under. Which word do you see?
+@word huître | une | f | oyster | ouvrir | to open | The hat hides an s | The hat on the î marks a lost s, and English kept it: oyster. The h is silent, so say l’huître. Say weetr. | an oyster
+Une huître est plus difficile à ouvrir qu’une boîte. = An oyster is harder to open than a box. = *difficile à* plus a whole verb is hard to do.
+Est-ce que vous aimez les huîtres, madame Tremblay ? = Do you like oysters, Mrs. Tremblay? = The h is silent, so link the s: *les huîtres* sounds like lay-zweetr.
+Le vendeur *ouvre* les huîtres avec un petit couteau. = The seller opens the oysters with a small knife. = *ouvrir* takes the endings of an -er verb in the present: *il ouvre*.
+Hier, monsieur Gagnon *a ouvert* six huîtres en dix minutes. = Yesterday, Mr. Gagnon opened six oysters in ten minutes. = *ouvert* breaks the rule. *en dix minutes* says how long it took to finish.
+@clue Selon le vendeur d’huîtres, la facture est tombée du gros sac bleu. = According to the oyster seller, the bill fell out of the big blue bag. = According to the oyster seller, the bill fell out of the big green bag. = According to the oyster seller, the money fell out of the big blue bag. = So the bill belongs to the person with the bag. Two clues, one buyer. = *bleu* is the last word. Is that green? = *la facture* is the bill. Did any money fall?
+@word facture | une | f | bill, invoice | payer | to pay | The list of what you owe | Une facture lists what you bought and what it costs. After a restaurant meal, you ask for l’addition instead. Say fak-tewr. | a bill
+Cette facture est plus longue que ma lettre au père Noël ! = This bill is longer than my letter to Santa Claus! = *le père Noël* is Santa Claus, so *à* plus *le* makes *au*.
+Est-ce que vous avez déjà payé la facture ? = Have you already paid the bill? = *déjà* stands between the helper and the done form.
+Chaque mois, mes parents *paient* la facture du téléphone. = Every month, my parents pay the phone bill. = The -ent ending is silent: *paient* sounds like peh.
+Hier, l’agence *a payé* sa première facture : trois crayons et un biscuit. = Yesterday, the agency paid its first bill: three pencils and one cookie. = *payer* already means pay for: *payer un biscuit*.
+@clue Sur la facture, quelqu’un a écrit : « quarante kilos de fromage ». = On the bill, someone wrote: “forty kilos of cheese”. = On the bill, someone wrote: “fourteen kilos of cheese”. = On the bill, someone wrote: “forty kilos of flour”. = Forty kilos! One family can’t eat that much before it goes bad. = *quarante* is four tens, as in *quarante-huit*. Fourteen is much smaller. = Flour is *farine*. Which word comes after *kilos de*?
+@word coût | un | m | cost | comparer | to compare | Cost without its s | The hat on the û marks a lost s, and English kept it: cost. You don’t say the t: say koo. | a cost
+Pour Sam, le coût est moins important que le goût. = For Sam, the cost is less important than the taste. = One letter makes the difference: *coût* is cost, *goût* is taste.
+Est-ce que vous connaissez le coût de ce voyage ? = Do you know the cost of this trip? = *le coût de* is the cost of. For a price tag, people say *le prix*.
+Léa *compare* le coût des pommes dans trois magasins. = Léa compares the cost of apples in three stores. = *des* is *de* plus *les*: *le coût des pommes*.
+Hier, nous *avons comparé* le coût de deux vélos. = Yesterday, we compared the cost of two bikes. = *comparer* is regular: its done form is *comparé*.
+@clue Le coût est énorme, mais notre suspect a payé tout de suite. = The cost is huge, but our suspect paid right away. = The cost is small, but our suspect paid right away. = The cost is huge, and our suspect never paid. = *tout de suite* is right away. This person has a plan, and money for it. = *énorme* is huge. Is forty kilos of cheese cheap? = *a payé* is paid. Does the seller look worried?
+@talk
+Bonjour, monsieur, combien de saucisses est-ce que vous voulez ? = Hello, sir, how many sausages do you want? = The seller uses *vous* with every customer. = Donnez-m’en quatre, s’il vous plaît, et une belle courgette. = Give me four, please, and a nice zucchini. = Today’s tool: *donnez-m’en* plus the number. = donnez-m’en … · s’il vous plaît
+Voici la facture, madame. Est-ce que vous payez maintenant ? = Here is the bill, madam. Are you paying now? = *voici* hands something to someone. = Oui, mais montrez-la-moi d’abord, s’il vous plaît. = Yes, but show it to me first, please. = *la* is the bill. Thing first, then *moi*. = oui, mais montrez-la-moi …
+@model
+Solid = Vendeuse : Bonjour, monsieur. Qu’est-ce que vous cherchez ? Client : Je voudrais des saucisses, s’il vous plaît. Vendeuse : Combien est-ce que vous en voulez ? Client : Donnez-m’en six, et une courgette. Vous avez aussi un poivron rouge ? Vendeuse : Oui, voici mon plus beau poivron. Client : Il est parfait ! Donnez-le-moi, s’il vous plaît. Vendeuse : Voici la facture, monsieur. Client : Montrez-la-moi… Quinze dollars ? Voici vingt dollars. Vendeuse : Merci, monsieur. Je vous rends la monnaie. Bonne journée ! = Seller: Hello, sir. What are you looking for? Customer: I would like some sausages, please. Seller: How many do you want? Customer: Give me six, and a zucchini. Do you also have a red pepper? Seller: Yes, here is my most beautiful pepper. Customer: It’s perfect! Give it to me, please. Seller: Here is the bill, sir. Customer: Show it to me… Fifteen dollars? Here is twenty dollars. Seller: Thank you, sir. I am giving you your change. Have a good day!
+@gap
+J’aime ce poivron. Donnez-___, s’il vous plaît ! = le-moi / me-le / le-me = In an order, thing first, then *moi*: *donnez-le-moi*. = *me le* belongs before the verb. After it, use *moi*, and put the thing first. = The order is right, but after the verb *me* becomes *moi*.
+Ces huîtres sentent la mer. Donnez-m’___ douze ! = en / les / y = You count them, so *en* plus the number: *donnez-m’en douze*. = With a number after the verb, you need *en*, not *les*. = *y* is for a place. Oysters are things you count.
+Léa veut voir les photos. Montre-___ ! = les-lui / lui-les / les-leur = Thing first, then the person: *montre-les-lui*. = The right words, but the thing comes first in an order. = *leur* is for several people. Léa is only one.
+La vendeuse écrit tous les prix sur la ___. = facture / courgette / saucisse = The prices are on the bill: *la facture*. = *une courgette* is a vegetable. It is hard to write on. = *une saucisse* is for eating, not for reading.
+@lie
+Ce dessin est beau. Donne-me-le ! = Ce dessin est beau. Donne-le-moi ! = Ce dessin est beau. Montre-le-moi ! = After an order, *me* becomes *moi*, and the thing comes first: *donne-le-moi*. = This one is true French: *le*, then *moi*. = This one is true French: *le*, then *moi*.
+C’est un secret. Ne dis-le-moi pas ! = C’est un secret. Ne me le dis pas ! = C’est un secret. Ne le lui dis pas ! = With *ne … pas*, the little words go before the verb. = This one is true French: *me le* stands before *dis*. = This one is true French: *le lui* stands before *dis*.
+Il a ouvert un huître. = Il a ouvert une huître. = Il a coupé un poivron. = *huître* is feminine: *une huître*. = This one is true French: *une huître*. = This one is true French: *poivron* is masculine.
+@aim 72
+@check I gave an order with two little words = -(le|la|les)-(moi|nous|lui|leur)\b|-(m|t|lui|leur|nous)\W?en\b = Donnez-moi le poivron rouge, s’il vous plait.
+@check I used vous with the other person = \b(vous|votre|vos)\b = Salut ! Qu’est-ce que tu veux ?
+@check I paid the bill, or got my change = \b(facture|monnaie|dollars?)\b = Je voudrais deux saucisses et un poivron.
+@rubric I gave at least one order with two little words / The customer and the seller used vous / I asked for two foods and said how many or how much
+@lex
+griller | verb | to grill | You grill food over a fire or in a very hot oven. Say gree-yay. | grille:grills grillé:grilled griller:to_grill | Il grille du poisson. = He is grilling fish. ; J’aime griller des légumes. = I like to grill vegetables.
+cuisiner | verb | to cook | To prepare a meal. It comes from cuisine, the kitchen. Say kwee-zee-nay. | cuisiné:cooked cuisiner:to_cook | J’aime cuisiner avec toi. = I like to cook with you. ; Elle a cuisiné un poulet. = She cooked a chicken.
+mer | noun, f | sea | The salt water around the land. Mère, mother, sounds just the same. Say mair. | mer mers | La mer est froide. = The sea is cold. ; J’aime l’odeur de la mer. = I love the smell of the sea.
+@add
+comparer | comparé:compared
+payer | paient:pay payez:pay
+sentir | sentent:smell

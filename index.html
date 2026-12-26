@@ -7,8 +7,8 @@
 <title>Notes</title>
 <meta name="claude:search" content="Personal study notes. The course map of a phone-sized French course told as a detective story: open a day, see what is finished, and read what comes in the next weeks.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Gabarito:wght@700&family=Noto+Sans&display=swap">
-<link rel="stylesheet" href="app.css?v=7a90eae2">
-<style>.gr{grid-template-columns:repeat(3,1fr)}.gr a{min-height:48px;border-radius:12px;border:2px solid var(--line);font-weight:700;display:grid;place-content:center;color:inherit;text-decoration:none}</style>
+<link rel="stylesheet" href="app.css?v=a899514c">
+<style>.gr{grid-template-columns:repeat(4,1fr);gap:6px}.gr button{padding-inline:4px}.gr a{min-height:48px;border-radius:12px;border:2px solid var(--line);font-weight:700;display:grid;place-content:center;color:inherit;text-decoration:none}</style>
 </head>
 <body>
 <section class="poster"><div class="in"><h2>Where is Gaston?</h2><p>A runaway school goose, thirteen weeks of French. Thirty minutes a day, Monday to Thursday, and a test on Friday.</p></div></section>
@@ -17,13 +17,13 @@
 <div id="days"></div>
 <p class="mut sm" style="margin-top:24px">Your progress is saved in this browser only. Voices are computer-made.</p>
 </main>
-<script src="course.js?v=8f144433"></script>
+<script src="course.js?v=b90b15d1"></script>
 <script>
 {
 const C=COURSE,DS=C.days,done=n=>{try{return(JSON.parse(localStorage.getItem("bcf9-day"+n+"-v2"))||{}).done||{}}catch(e){return{}}};
 const first=DS.find(d=>!done(d.n).play);let g=0;try{g=+localStorage.getItem("bcf-grade")}catch(e){}
 if(!C.grades.some(x=>x.g===g))g=first?first.g:C.grades[C.grades.length-1].g;
-const HERO={9:["Where is Gaston?","A runaway school goose, thirteen weeks of French. Thirty minutes a day, Monday to Thursday, and a test on Friday."],10:["Inspector You","A retired inspector, a new student from Montréal and a goose with a bad habit. Thirty minutes a day, Monday to Thursday, and a test on Friday."]};
+const HERO={9:["Where is Gaston?","A runaway school goose, thirteen weeks of French. Thirty minutes a day, Monday to Thursday, and a test on Friday."],10:["Inspector You","A retired inspector, a new student from Montréal and a goose with a bad habit. Thirty minutes a day, Monday to Thursday, and a test on Friday."],11:["The Feather Agency","You open a small detective agency with Léa, Sam, Zoé, Malik and a goose. A new case every week. Thirty minutes a day, Monday to Thursday, and a test on Friday."]};
 function draw(){const G=C.grades.find(x=>x.g===g),ds=DS.filter(d=>d.g===g),now=ds.findIndex(d=>!done(d.n).play),wk=now<0?(ds.length?ds[ds.length-1].week:1):ds[now].week,hero=HERO[g]||[G.story,""];
 document.querySelector(".poster h2").textContent=hero[0];document.querySelector(".poster p").textContent=hero[1];
 document.getElementById("gs").innerHTML=C.grades.map(x=>`<button data-grade="${x.g}" aria-pressed="${x.g===g}">Grade ${x.g}</button>`).join("")+'<a href="essay/">Essay</a>';

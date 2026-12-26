@@ -1,0 +1,100 @@
+@title Not one slice left
+@intro Your second client arrives with a very sad sandwich. Learn six words for the market, review the little words y and en, then listen carefully: something is missing from the cheese stall.
+@end À huit heures, l’étal de fromage est déjà vide, et la fromagère sourit ! = At eight o’clock, the cheese stall is already empty, and the cheese seller is smiling! = *déjà* is already. An empty stall is good news for one person: the one who sold everything.
+@after Gaston’s drawing hangs on the agency wall: a giant mouse, wanted. The reward is one cookie, and he has already eaten it.
+@next every food shop on the street has seen the same big blue bag. Who carries it?
+@pins 200,24 72,250 334,250 62,414 200,414 336,414
+@tool Review: y and en = Two tiny words save you a lot of repeating. *y* stands for a place: *je vais au marché* becomes *j’y vais*. *en* stands for *de* plus a thing, or for a thing you count: *je veux deux pommes* becomes *j’en veux deux*. Keep the number at the end. Both stand before the verb, or before the whole verb after *aller*.
+Le marché ? J’y vais chaque samedi avec mon panier. = The market? I go there every Saturday with my basket. = *y* is there. English can drop there, but French keeps *y* with *aller*.
+Ces pommes sont belles. J’en veux deux, s’il vous plaît. = These apples are beautiful. I want two, please. = *en* is of them. English stops at two, but French needs *en* and *deux*.
+Il n’y a plus de pain, alors je vais en acheter. = There is no more bread, so I am going to buy some. = With two verbs, *en* stands before the second one: *en acheter*.
+Des œufs ? Nous en avons commandé une douzaine. = Eggs? We ordered a dozen. = In the past, *en* stands before the helper: *en avons commandé*.
+La cuisine de l’agence est petite, mais Sam y reste jusqu’à midi. = The agency’s kitchen is small, but Sam stays there until noon. = *y* does the job of *dans la cuisine*, and it stands right before *reste*.
+@word étal | un | m | market stall | installer | to set up | The s that became é | Put an s back in front and drop the é: stal, almost stall. French did the same with école and school. Say ay-tal. | a market stall | étals
+L’étal de fromage est plus petit que l’étal de légumes. = The cheese stall is smaller than the vegetable stall. = *de fromage* says what the stall sells. English puts cheese first, French puts it last.
+Est-ce que vous connaissez un bon étal de fruits ? = Do you know a good fruit stall? = *connaître* is to know a place or a person. *vous* is polite here.
+Chaque lundi, la fromagère *installe* son étal près du pont. = Every Monday, the cheese seller sets up her stall near the bridge. = *son étal*: the word is masculine, so *son*, even for a woman’s stall.
+Ce matin, Sam *a installé* un petit étal devant l’agence. = This morning, Sam set up a small stall in front of the agency. = *installer* is regular: its done form is *installé*.
+@clue À huit heures, l’étal de fromage est déjà vide. = At eight o’clock, the cheese stall is already empty. = At ten o’clock, the cheese stall is already empty. = At eight o’clock, the fruit stall is already empty. = *vide* is empty. Somebody came very early, so ask who gets up before everyone else. = *huit* is the number. Is that ten? = *fromage* tells you what the stall sells. Is it fruit?
+@word monnaie | une | f | change, coins | rendre | to give back | Money, but only the small kind | A false friend: la monnaie is the change you get back, or the coins in your pocket. Money in general is l’argent. Say moh-nay. | -
+Ma monnaie est plus lourde que mon téléphone ! = My change is heavier than my phone! = *lourde* has an e because *monnaie* is feminine.
+Excusez-moi, est-ce que vous avez de la monnaie ? = Excuse me, do you have any change? = *de la monnaie* is some change. French never leaves out *de la* here.
+La fromagère *rend* la monnaie à chaque client. = The cheese seller gives change to every customer. = *rendre la monnaie* is the fixed phrase for to give change. The d is silent.
+Hier, la vendeuse *a rendu* la monnaie à Sam avec un sourire. = Yesterday, the seller gave Sam his change with a smile. = *rendre* is an -re verb: the done form ends in -u, *rendu*.
+@clue La fromagère compte sa monnaie avec un grand sourire. = The cheese seller counts her change with a big smile. = The cheese seller counts her apples with a big smile. = Monsieur Gagnon counts his change with a big smile. = She has nothing left to sell, and she is happy. Business is very good for her. = *monnaie* is change. Can you eat it? = *la fromagère* is a woman. Who is counting?
+@word kilo | un | m | kilo, kilogram | acheter | to buy | A kilogram, cut short | Kilo is short for kilogramme: a thousand grams, a little more than two pounds. At a market, you ask for un kilo de something. Say kee-loh. | a kilo
+Un kilo de plumes est aussi lourd qu’un kilo de fromage. = A kilo of feathers is as heavy as a kilo of cheese. = *aussi … que* is as … as. It is an old trick question: a kilo is always a kilo.
+Combien de kilos est-ce que vous voulez, madame ? = How many kilos do you want, madam? = After *combien de*, the thing you count follows right away, with no *des*.
+Monsieur Gagnon *achète* un kilo de carottes pour sa soupe. = Mr. Gagnon buys a kilo of carrots for his soup. = *achète* takes è because the ending is silent. After *un kilo*, use *de*, never *des*.
+Hier, nous *avons acheté* deux kilos de pommes. = Yesterday, we bought two kilos of apples. = *acheté* has no è: the ending sounds like ay, so the e before it stays weak.
+@clue Quelqu’un achète plusieurs kilos de fromage avant huit heures. = Someone buys several kilos of cheese before eight o’clock. = Someone buys several kilos of cheese after eight o’clock. = Someone buys several kilos of carrots before eight o’clock. = *plusieurs* is several. That is a lot of cheese for one sandwich. = *avant* is before. Is the person late or early? = Orange and crunchy, or yellow and soft? Look after *kilos de*.
+@word tranche | une | f | slice | couper | to cut | A trench is a cut too | English trench comes from the old French verb for to cut: a trench is a long cut in the ground. A tranche is a thin cut of bread, cheese or cake. Say trahnsh. | a slice
+Cette tranche de fromage est plus petite qu’un timbre ! = This slice of cheese is smaller than a stamp! = *petite* matches *tranche*, not *fromage*.
+Monsieur Gagnon n’a pas une seule tranche pour son sandwich. = Mr. Gagnon doesn’t have one single slice for his sandwich. = *pas une seule* is not a single one. It is stronger than *pas de*.
+Sam *coupe* une tranche de pain pour Gaston. = Sam cuts a slice of bread for Gaston. = After *une tranche*, use *de* with no article: *de pain*.
+Ce matin, ma grand-mère *a coupé* douze tranches de pain. = This morning, my grandmother cut twelve slices of bread. = *tranches* takes an s, but *de pain* stays the same.
+@clue Sur l’étal, il ne reste pas une seule tranche de fromage. = On the stall, there is not a single slice of cheese left. = On the stall, there is only one slice of cheese left. = On the stall, there is not a single slice of bread left. = *il reste* is there is … left. One buyer took everything, down to the last slice. = Look for *ne … pas* around *reste*. Is there a slice or not? = The last word tells you what is missing. Is it bread?
+@word morceau | un | m | piece, bit | goûter | to taste | A morsel | English morsel and French morceau come from the same old word, a little bite. Say mor-soh. The plural takes an x: morceaux. | a piece | morceaux
+Ce morceau de gâteau est plus gros que ma main. = This piece of cake is bigger than my hand. = *morceau* is any piece. *tranche* is a flat piece, cut with a knife.
+Est-ce que vous voulez un morceau de fromage ? = Do you want a piece of cheese? = A seller says this at the market. *Oui, merci* is a fine answer.
+Gaston *goûte* un morceau de pomme, puis un autre. = Gaston tastes a piece of apple, then another. = *un autre* stands alone: no need to repeat *morceau*.
+Hier, Léa *a goûté* un morceau de fromage bleu. = Yesterday, Léa tasted a piece of blue cheese. = *goûté* keeps the hat on its û. *bleu* matches *fromage*.
+@clue Monsieur Gagnon cherche un morceau de fromage, mais il n’en trouve pas. = Mr. Gagnon looks for a piece of cheese, but he doesn’t find any. = Mr. Gagnon looks for a piece of chocolate, but he doesn’t find any. = Mr. Gagnon looks for a piece of cheese, and he finds one. = *en* stands for the cheese. So he is not the buyer, and he is hungry. = What comes after *morceau de*? Is it sweet? = *ne … pas* goes around *trouve*. Is he lucky today?
+@word douzaine | une | f | dozen | commander | to order | Twelve plus -aine | Douze is twelve, and -aine makes a group of it: une douzaine. English dozen comes from this French word. Say doo-zen. | a dozen
+Une douzaine d’œufs est moins chère qu’un gros fromage. = A dozen eggs is less expensive than a big cheese. = *douzaine* needs *de* before the thing. Before a vowel, *de* becomes *d’*.
+Est-ce que vous vendez les œufs à la douzaine ? = Do you sell eggs by the dozen? = *à la douzaine* is by the dozen. The f of *œufs* is silent in the plural.
+Chaque mois, Mme Tremblay *commande* une douzaine de savons. = Every month, Mme Tremblay orders a dozen bars of soap. = *commander* is to order something, not to command. Her hotel needs a lot of soap.
+Hier, Zoé *a commandé* une douzaine de biscuits pour l’agence. = Yesterday, Zoé ordered a dozen cookies for the agency. = *une douzaine de* works for cookies too. Gaston counted eleven.
+@clue Notre suspect ne commande pas une douzaine de tranches : il achète tout l’étal ! = Our suspect doesn’t order a dozen slices: they buy the whole stall! = Our suspect doesn’t order a dozen slices: they buy only one piece! = Our suspect doesn’t order a dozen eggs: they buy the whole stall! = *tout l’étal* is the whole stall. Who needs that much cheese in one day? = *tout* is all, the whole thing. Is that one piece? = *tranches* are slices. Do eggs come in slices?
+@talk
+Bonjour, madame, combien de tranches est-ce que vous voulez ? = Hello, madam, how many slices do you want? = *combien de* plus a plural noun, with no *des*. = J’en veux six, s’il vous plaît, pour deux sandwichs. = I want six, please, for two sandwiches. = Today’s tool: *en* plus the number, and no need to say *tranches* again. = j’en veux … · s’il vous plaît
+Monsieur Gagnon, est-ce que vous allez au marché ce matin ? = Mr. Gagnon, are you going to the market this morning? = *vous allez* for an adult you respect. = Oui, j’y vais tout de suite avec mon grand panier. = Yes, I am going there right away with my big basket. = *y* stands for *au marché*, right before *vais*. = oui, j’y vais …
+@model
+Solid = Le samedi, je vais au marché avec mon père, et nous y restons une heure. Nous achetons un kilo de pommes et une douzaine d’œufs. Hier, j’ai goûté un morceau de fromage, et j’en ai commandé quatre tranches. = On Saturdays, I go to the market with my father, and we stay there for an hour. We buy a kilo of apples and a dozen eggs. Yesterday, I tasted a piece of cheese, and I ordered four slices of it.
+@gap
+Le marché ? J’___ vais chaque samedi matin. = y / en / ai = *y* stands for the place, *le marché*: *j’y vais*. = *en* is for *de* plus a thing. Here you go to a place. = *ai* is from *avoir*. The verb here is already *vais*.
+Ces œufs sont beaux. Nous ___ voulons une douzaine. = en / y / les = You count them, so use *en* and keep *une douzaine*. = *y* is for a place. Eggs are things you count. = *les* is for all of them, with no number after the verb.
+Voici vingt dollars. Est-ce que vous avez la ___ ? = monnaie / tranche / douzaine = After paying, you wait for your change: *la monnaie*. = *la tranche* is a slice. Do you get one back when you pay? = *la douzaine* is twelve things. What does the seller owe you?
+Pour mon sandwich, je voudrais deux ___ de pain. = tranches / étals / monnaies = A sandwich needs two slices: *deux tranches*. = *étals* are market stalls. Your sandwich would be very big. = *monnaies* has to do with coins. They are hard to chew.
+@lie
+Je vais y chaque samedi. = J’y vais chaque samedi. = J’y reste chaque samedi. = *y* stands before the verb: *j’y vais*. = This one is true French: *y* comes right before *vais*. = This one is true French: *y* comes right before *reste*.
+Je voudrais une douzaine œufs. = Je voudrais une douzaine d’œufs. = Je voudrais un kilo de pommes. = *douzaine* needs *de*, and *de* becomes *d’* before a vowel. = This one is true French: *une douzaine d’œufs*. = This one is true French: *un kilo de* plus the thing.
+Sam coupe un tranche de fromage. = Sam coupe une tranche de fromage. = Sam coupe un morceau de fromage. = *tranche* is feminine: *une tranche*. = This one is true French: *une tranche*. = This one is true French: *morceau* is masculine.
+@read listen = The saddest sandwich in town
+Lundi, à huit heures du matin, monsieur Gagnon entre à l’agence, très triste. = On Monday, at eight in the morning, Mr. Gagnon comes into the agency, very sad.
+Dans sa main, il tient un sandwich sans fromage. = In his hand, he is holding a sandwich without cheese.
+« Inspecteur, vous devez m’aider ! Il n’y a plus de fromage au marché ! » = “Inspector, you must help me! There is no more cheese at the market!”
+Le marché est près de l’école, alors nous y allons tout de suite. = The market is near the school, so we go there right away.
+L’étal de fromage est bien là, mais on n’y trouve rien. = The cheese stall is there all right, but there is nothing on it.
+Il ne reste pas un seul morceau, pas une seule tranche. = There isn’t a single piece left, not a single slice.
+Derrière la table vide, la fromagère compte sa monnaie avec un grand sourire. = Behind the empty table, the cheese seller is counting her change with a big smile.
+« Bonjour, madame ! Je voudrais un kilo de fromage, s’il vous plaît », dit Léa. = “Hello, madam! I would like a kilo of cheese, please,” says Léa.
+« Désolée, je n’en ai plus, répond la fromagère. Quelqu’un a tout acheté. » = “Sorry, I don’t have any left,” answers the cheese seller. “Someone bought everything.”
+« Est-ce que vous connaissez cette personne ? » demande Malik. = “Do you know this person?” asks Malik.
+« Oui, mais je garde toujours les secrets de mes clients ! » = “Yes, but I always keep my customers’ secrets!”
+Sam cherche une miette sous l’étal, mais il n’en trouve pas. = Sam looks for a crumb under the stall, but he doesn’t find any.
+Gaston a déjà un suspect, et il le dessine dans mon carnet. = Gaston already has a suspect, and he draws it in my notebook.
+C’est une souris énorme, avec un panier et un chapeau. = It’s an enormous mouse, with a basket and a hat.
+Une gentille vendeuse de fruits nous offre une douzaine de pommes. = A kind fruit seller gives us a dozen apples.
+Monsieur Gagnon met une tranche de pomme dans son pain, et il goûte. = Mr. Gagnon puts a slice of apple in his bread, and he tastes it.
+« Inspecteur, dit-il, ce n’est pas la même chose. » = “Inspector,” he says, “it isn’t the same thing.”
+@rq Why is Mr. Gagnon sad? = There is no more cheese at the market = Somebody took his basket = His sandwich fell on the ground = He says it himself: *Il n’y a plus de fromage au marché !* = The only basket in the story is in a drawing. Listen to his first words. = He is holding the sandwich in his hand. What is missing from it?
+@rq What is the cheese seller doing behind her table? = She is counting her change = She is cutting a slice = She is eating a sandwich = *la fromagère compte sa monnaie avec un grand sourire*. = There isn’t a single slice left. Listen to the sentence with *derrière*. = Somebody else has the sandwich. Listen for the verb *compte*.
+@rq What does the cheese seller say about the buyer? = She knows the person, but keeps the secret = She has never seen the person = She will give the name tomorrow = *Oui, mais je garde toujours les secrets de mes clients !* = She answers *oui* to Malik’s question. What was the question? = She says *toujours*. Does a secret end tomorrow?
+@rq What does Gaston draw? = An enormous mouse with a basket and a hat = A cheese with a hat = The cheese seller with a basket = *C’est une souris énorme, avec un panier et un chapeau.* = The hat is right, but who is wearing it? Listen after *c’est*. = The basket is right, but the suspect is an animal. Listen after *c’est*.
+@rq What does the fruit seller give you? = A dozen apples = A kilo of carrots = Two slices of bread = *nous offre une douzaine de pommes*. Twelve apples, and still no cheese. = Listen to the word right after *offre*. Is it *un kilo*? = The bread belongs to Mr. Gagnon. What goes into it?
+@sound The weak e, part 2 = In everyday speech, the weak e drops when one consonant stands before it: *samedi* is sam-dee, *acheter* is ash-tay. After two consonants, it stays, because three in a row are hard to say: *vendredi* is vahn-druh-dee, *mercredi* is mair-kruh-dee.
+Samedi, nous allons acheter un kilo de pommes. = On Saturday, we are going to buy a kilo of apples.
+Vendredi, le médecin mange une tranche de gâteau. = On Friday, the doctor eats a slice of cake.
+Mercredi, je vais demander la monnaie à la vendeuse. = On Wednesday, I am going to ask the seller for the change.
+@lex
+marché | noun, m | market | A place, often outside, where sellers set up their stalls. It looks like marcher, to walk, but it is another word. Say mar-shay. | marché marchés | Le marché ouvre à sept heures. = The market opens at seven o’clock. ; J’aime ce petit marché. = I like this little market.
+fromagère | noun, f | cheese seller (woman) | A woman who makes or sells cheese. A man is un fromager. Say froh-mah-zhair. | fromagère fromagères | La fromagère est gentille. = The cheese seller is kind. ; Je parle à la fromagère. = I am talking to the cheese seller.
+désolé | adjective | sorry | You say it when you can’t help or when you made a mistake. A woman writes désolée. Say day-zoh-lay. | désolé désolée désolés:sorry | Je suis désolé, madame. = I am sorry, madam. ; Désolée, c’est fermé ! = Sorry, it’s closed!
+rendre | verb | to give back | You give back a book, or the change. Say rahn-dr, through your nose. | rend:gives_back rends:give_back rendu:given_back rendre:to_give_back | Tu me rends mon livre ? = Will you give me back my book? ; Elle rend la monnaie. = She gives back the change.
+mercredi | noun, m | Wednesday | The day in the middle of the week. Days take no capital letter in French. Say mair-kruh-dee. | mercredi | Mercredi, il va neiger. = On Wednesday, it is going to snow. ; Le musée est fermé le mercredi. = The museum is closed on Wednesdays.
+@add
+sourire | sourit:smiles
+acheter | achetons:buy
+rester | restons:stay
+vendre | vendez:sell

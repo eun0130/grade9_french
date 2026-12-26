@@ -1,0 +1,88 @@
+@title Open the hood
+@intro A horn under the tarp plays an old song, and it won’t stop. Learn six words for cars, learn five verbs that look like finir and behave like parler, then write an ad for a machine that nobody has built yet.
+@prompt Write an ad for an invention that doesn’t exist yet. Give it a name, say three things that it would do (conditional), use ouvrir, offrir, couvrir or découvrir, and speak to your customers with vous.
+@end Le klaxon de la machine joue une très vieille chanson, et tout le monde chante ! = The machine’s horn plays a very old song, and everybody sings! = *jouer une chanson* takes no *de*. *jouer de* is for the instrument itself: *jouer du violon*.
+@after Mr. Gagnon sings the loudest. Gaston sings too, but he has chosen a different song.
+@next test: a blue tarp, a notebook full of tea, very polite messages, warm cookies and a horn that sings. Whose machine is it?
+@pins 344,182 312,24 262,290 176,140 58,384 70,30
+@tool Open, offer, cover, discover, suffer = *ouvrir*, *offrir*, *couvrir*, *découvrir* and *souffrir* end in -ir, but in the present they take the endings of *parler*: *j’ouvre, tu ouvres, il ouvre, nous ouvrons, vous ouvrez, ils ouvrent*. Their participle ends in -ert: *ouvert*, *offert*, *couvert*, *découvert*, *souffert*. The future and the conditional are regular: *j’ouvrirai*, *j’ouvrirais*.
+J’ouvre le capot, et vous découvrez le moteur. = I open the hood, and you discover the engine. = *j’ouvre* and *vous découvrez* have the same endings as *je parle* and *vous parlez*.
+Est-ce que vous offrez toujours un biscuit avec les outils ? = Do you always give a cookie with the tools? = *offrir* is to give as a present. English offer is only close.
+Hier, la neige a couvert toutes les vitres. = Yesterday, the snow covered all the windows. = *couvrir* gives *couvert*. A lid, *un couvercle*, belongs to the same family.
+Nos plantes souffrent du froid, et elles ont déjà beaucoup souffert. = Our plants are suffering from the cold, and they have already suffered a lot. = Present *souffrent*, participle *souffert*. French suffers *de* something.
+Nous avons ouvert la remorque, et nous avons découvert un chat ! = We opened the trailer, and we discovered a cat! = *ouvert* and *découvert*: uncover something, and you discover it.
+@word capot | un | m | hood (of a car) | ouvrir | to open | A cape for the engine | Capot belongs to the family of cape. It covers the engine the way a cape covers you. The t is silent. Say kah-poh. | a hood
+Le capot est plus chaud que la soupe de Sam ! = The hood is hotter than Sam’s soup! = *chaud* is hot or warm. Here, don’t touch.
+Est-ce que vous ouvririez le capot pour nous, madame ? = Would you open the hood for us, madam? = The conditional is regular: *ouvrir* plus -iez.
+Chaque dimanche, mon père *ouvre* le capot et regarde le moteur. = Every Sunday, my father opens the hood and looks at the engine. = *il ouvre*, like *il parle*. Not *il ouvrit*.
+Vendredi, le juge *ouvrira* le capot de chaque machine. = On Friday, the judge will open the hood of each machine. = In the future, the whole verb is back: *ouvrir* plus -a.
+@clue Sous le capot de la machine, il y a une petite boîte à musique. = Under the machine’s hood, there is a small music box. = Under the machine’s hood, there is a small toolbox. = Behind the machine’s trailer, there is a small music box. = Who puts a music box in an engine? Somebody who likes to smile. = Listen for the last word. Can you repair a wheel with a song? = *sous le capot* is where the engine lives. Is that behind the machine?
+@word rétroviseur | un | m | rear-view mirror | régler | to adjust | Retro looks back | Rétro- is backwards, as in English retro, for things from the past. In this mirror, you see what is behind you. Say ray-troh-vee-zuhr. | a rear-view mirror
+Selon Gaston, ce rétroviseur est plus beau qu’un miroir. = According to Gaston, this rear-view mirror is nicer than a mirror. = *beau* is masculine. Gaston has been looking into it for an hour.
+Pourriez-vous régler le rétroviseur, s’il vous plaît ? = Could you adjust the rear-view mirror, please? = *régler* a mirror is to adjust it. *régler* a problem is to solve it.
+Avant de partir, ma mère *règle* toujours son rétroviseur. = Before leaving, my mother always adjusts her rear-view mirror. = The é of *régler* turns to è when the ending is silent.
+La prochaine fois, je *réglerai* le rétroviseur avant la course. = Next time, I will adjust the rear-view mirror before the race. = You may also see *règlerai*, a newer spelling. Both are correct.
+@clue Dans le rétroviseur, Léa a vu une ombre près de la bâche. = In the rear-view mirror, Léa saw a shadow near the tarp. = In the window, Léa saw a shadow near the tarp. = In the rear-view mirror, Léa saw a shadow near the door. = She turned around at once. There was only a smell of tea. = *le rétroviseur* shows you what is behind you. Is that a window? = *la bâche* covers the machine. Do you knock on it?
+@word vitre | une | f | window, pane of glass | baisser | to lower | A cousin of vitreous | English vitreous is a science word for like glass. La vitre is only the glass of a window, and also the window of a car. Say veetr. | a window
+Cette vitre est plus propre que mes lunettes. = This window is cleaner than my glasses. = *la fenêtre* is the whole window, *la vitre* is the glass.
+Est-ce que vous pourriez baisser la vitre, monsieur ? = Could you roll down the window, sir? = *baisser* is to lower. English still says roll, but French doesn’t.
+Quand il fait chaud, le chauffeur *baisse* la vitre. = When it is hot, the driver rolls down the window. = *il fait chaud* is for the weather. A person says *j’ai chaud*.
+Demain, nous *baisserons* les vitres, et nous chanterons plus fort. = Tomorrow, we will roll down the windows, and we will sing louder. = *plus fort* with a voice is louder. Poor neighbours.
+@clue Quelqu’un a dessiné un sourire sur la vitre sale. = Somebody drew a smile on the dirty window. = Somebody drew a smile on the clean window. = Somebody drew a goose on the dirty window. = Our inventor has a sense of humour. Remember that. = *sale* is the opposite of *propre*. Has anybody washed it? = *un sourire* is on your face when you are happy. Does it have feathers?
+@word klaxon | un | m | horn (of a car) | utiliser | to use | Sound the last n | English uses klaxon for a very loud alarm. In French, it is any car horn, and you hear the n at the end. Say klak-sonn. | a horn
+Ce klaxon est plus fort que la sonnerie de l’école. = This horn is louder than the school bell. = *fort* for a sound is loud.
+Je n’utiliserais pas ce klaxon pendant la nuit. = I wouldn’t use this horn during the night. = *n’* and *pas* go around *utiliserais*. It is advice, very softly.
+Devant l’école, le chauffeur *utilise* son klaxon une seule fois. = In front of the school, the driver uses his horn only once. = *une seule fois* is only one time.
+Pour appeler Gaston, nous *utiliserons* ce vieux klaxon. = To call Gaston, we will use this old horn. = *vieux* comes before the noun. Before a vowel, it is *vieil*.
+@clue Le klaxon de la machine joue une très vieille chanson. = The machine’s horn plays a very old song. = The machine’s horn plays a very new song. = The machine’s horn tells a very old story. = Mr. Gagnon knew every word of it. Zoé had never heard it. = *vieille* is the feminine of *vieux*. Is this the song of the summer? = *une chanson* has music. Would you sing a story?
+@word remorque | une | f | trailer | tirer | to pull | The thing behind the truck | In Québec, the truck that tows your car is une remorqueuse. La remorque is what gets pulled. Say ruh-mork. | a trailer
+Cette remorque est plus lourde que la voiture. = This trailer is heavier than the car. = *lourd* takes an e for *remorque*, and then you hear the d.
+Est-ce que votre vélo pourrait tirer cette remorque ? = Could your bike pull this trailer? = *pourrait*, because *votre vélo* is he, not you.
+Le samedi, Max *tire* une petite remorque pleine de journaux. = On Saturdays, Max pulls a small trailer full of newspapers. = *pleine de* matches *remorque*. Max the dog is very proud.
+Vendredi, une voiture *tirera* la remorque jusqu’à l’école. = On Friday, a car will pull the trailer to the school. = *jusqu’à* is all the way to.
+@clue Dans la remorque, il y a six sacs vides et une liste d’épicerie. = In the trailer, there are six empty bags and a grocery list. = In the trailer, there are six full bags and a grocery list. = In the trailer, there are six empty bags and a list of guests. = Butter, tea, flour, more tea. What does shopping have to do with a machine? = *vide* is the opposite of *plein*. Is there anything inside? = *une épicerie* sells food. Do you buy guests there?
+@word publicité | une | f | ad, advertisement | créer | to create | It makes things public | Look for public inside. English -ity is often French -ité: publicité, activité. People also say une pub. Say pew-blee-see-tay. | an ad
+Une bonne publicité est plus courte qu’un roman. = A good ad is shorter than a novel. = *court* takes an e for *publicité*, and you hear the t.
+Est-ce que cette publicité vous donnerait envie d’acheter la machine ? = Would this ad make you want to buy the machine? = *donner envie de* is to make somebody want to do something.
+Pour chaque concours, Zoé *crée* une publicité drôle. = For each contest, Zoé creates a funny ad. = *créer* keeps its é everywhere: *elle crée*.
+Demain, nous *créerons* une publicité pour notre agence. = Tomorrow, we will create an ad for our agency. = Two e’s in a row: the é of the stem, then the e of -erons.
+@clue La publicité présente une invention, mais elle ne montre aucun visage. = The ad presents an invention, but it doesn’t show any face. = The ad presents an invention, but it doesn’t show any price. = The ad promises a reward, but it doesn’t show any face. = So the inventor is shy, or wants to surprise somebody. = *un visage* has eyes and a nose. Do you pay with it? = *une invention* is a new machine. Is that something you get for finding a dog?
+@talk
+Pourriez-vous ouvrir le capot, s’il vous plaît ? = Could you open the hood, please? = *pourriez-vous* plus a whole verb: the politest way to ask. = Je l’ouvre tout de suite, mais ne touchez pas au moteur ! = I’m opening it right away, but don’t touch the engine! = *je l’ouvre*, like *je le ferme*. *toucher à* is to put your hands on something. = je l’ouvre … · ne touchez pas …
+Qu’est-ce que vous avez découvert sous le capot ? = What did you discover under the hood? = *découvrir* gives *découvert*, like *ouvert*. = Nous avons découvert une boîte à musique et une odeur de thé. = We discovered a music box and a smell of tea. = Use the same participle in the answer: *découvert*. = nous avons découvert …
+@model
+Solid = Vous détestez le matin ? Voici le Lit-Robot, la meilleure invention de l’année ! À sept heures, il jouerait doucement votre chanson préférée. Ensuite, il ouvrirait les rideaux, et il vous offrirait une tasse de thé. Il laverait même vos chaussettes. Vous n’auriez plus besoin de réveil. Avec ses quatre pneus, votre lit irait tout seul à l’école. Il s’arrêterait devant la porte, et un petit klaxon saluerait vos amis. Vous seriez toujours à l’heure ! Découvrez le Lit-Robot samedi, dans notre boutique. Pourriez-vous vraiment dire non ? = Do you hate mornings? Here is the Bed-Robot, the best invention of the year! At seven o’clock, it would softly play your favourite song. Then it would open the curtains, and it would offer you a cup of tea. It would even wash your socks. You wouldn’t need an alarm clock anymore. With its four tires, your bed would go to school all by itself. It would stop in front of the door, and a small horn would greet your friends. You would always be on time! Discover the Bed-Robot on Saturday, in our shop. Could you really say no?
+@gap
+Chaque matin, Zoé ___ la porte de l’agence. = ouvre / ouvres / ouvert = *ouvrir* takes the endings of *parler*: *elle ouvre*. = *ouvres* is for *tu*. Zoé is *elle*. = *ouvert* is the participle. It needs *a* in front of it.
+Hier, nous avons ___ une boîte à musique sous le capot. = découvert / découvrir / découvre = After *avons*, use the participle in -ert: *découvert*. = That is the whole verb. After *avons*, you need the participle. = *découvre* is the present, and it can’t follow *avons*.
+À Noël, mes voisins ___ toujours des biscuits à ma famille. = offrent / offre / offert = Several neighbours, so -ent, and you don’t hear it: *offrent*. = *offre* is for one person. Here, *mes voisins* are several. = *offert* needs *ont* in front of it.
+Pour voir derrière la voiture, il faut régler le ___. = rétroviseur / klaxon / capot = The mirror that looks back is *le rétroviseur*. = *le klaxon* is for the ears. It shows you nothing. = *le capot* covers the engine, at the front.
+@lie
+J’ai ouvri le capot. = J’ai ouvert le capot. = J’ouvre le capot. = The participle ends in -ert: *ouvert*. = This one is true French: *ai* plus *ouvert*. = This one is true French: the present, like *je parle*.
+Vous ouvrissez la fenêtre ? = Vous ouvrez la fenêtre ? = Vous finissez le travail ? = *ouvrir* doesn’t follow *finir*: say *vous ouvrez*. = This one is true French: *vous ouvrez*, like *vous parlez*. = This one is true French: *finir* does have -iss-.
+Il m’offrerait un cadeau. = Il m’offrirait un cadeau. = Il m’offre un cadeau. = In the conditional, keep the whole verb: *offrir* plus -ait. = This one is true French: *offrirait*, with an i. = This one is true French: in the present, *offre* has no i.
+@aim 84
+@check I said what my invention would do (conditional) = \b(?!(portrait|extrait|attrait|parait|disparait|apparait)\b)\w+rait\b = Cette machine prépare le souper et lave la vaisselle.
+@check I used ouvrir, offrir, couvrir or découvrir = \b(de)?(couvr|ouvr|offr)\w+|\b(ouvert|offert|couvert|decouvert)\b = Il ferme les rideaux, et il vous donne une tasse de thé.
+@check I spoke to my customers with vous = \bvous\b = Tu serais toujours à l’heure avec cette machine.
+@rubric I said three things that my invention would do / I used ouvrir or a verb of its family / My ad has a name for the machine, and it speaks to the customer with vous
+@lex
+souffrir | verb | to suffer | Same root as English suffer. In the present, it takes the endings of parler. Say soo-freer. | souffre:suffers souffrent:suffer,_are_suffering souffert:suffered souffrir:to_suffer | Il souffre du froid. = He suffers from the cold. ; Elle a beaucoup souffert. = She suffered a lot.
+couvrir | verb | to cover | You put something over something else. The family: couverture, couvercle. Say koo-vreer. | couvre:covers couvrent:cover couvert:covered couvrir:to_cover | La neige couvre le toit. = The snow covers the roof. ; J’ai couvert la soupe. = I covered the soup.
+régler | verb | to adjust, to settle | You régler a mirror, a clock or a problem. Say ray-glay. | règle:adjusts réglé:adjusted réglera:will_adjust régler:to_adjust | Il règle son vélo. = He is adjusting his bike. ; J’ai réglé le problème. = I settled the problem.
+boîte à musique | noun, f | music box | A small box that plays one song, again and again. Say bwaht ah mew-zeek. | boîte_à_musique boîtes_à_musique:music_boxes | Elle ouvre sa boîte à musique. = She opens her music box. ; Cette boîte à musique est vieille. = This music box is old.
+aucun | adjective | no, not any | It goes with ne and a singular noun: ne … aucun. The feminine is aucune. Say oh-kuhn. | aucun aucune:no,_not_any | Il n’a aucun ami ici. = He has no friends here. ; Je n’ai aucune idée. = I have no idea.
+@add
+découvrir | découvrez:discover
+offrir | offrez:give offrent:give offrirait:would_give
+ouvrir | ouvres:open ouvririez:would_open ouvrirait:would_open
+régler | réglerai:will_adjust règlerai:will_adjust
+baisser | baisserons:will_lower
+utiliser | utiliserais:would_use
+tirer | tirera:will_pull
+donner | donnerait:would_give
+aller | irait:would_go
+saluer | saluerait:would_greet
+arrêter | arrêterait:would_stop
+jouer | jouerait:would_play
+détester | détestez:hate

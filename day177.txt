@@ -1,0 +1,108 @@
+@title If I were the boss
+@intro A hundred and seventeen people want to work with you, and nobody has slept much. Learn three words for work, learn to dream out loud with si, then read about a small test with one amazing answer.
+@end Le candidat mystérieux connaît tous les formulaires par cœur ! = The mystery candidate knows all the forms by heart! = *par cœur* is by heart, as in English. *connaître* works here, because he knows them like old friends.
+@after Gaston has asked for the form for a promotion. It doesn’t exist, so he has drawn one.
+@next the candidate sends one more page, with a number on it that makes everybody whistle. How long can one person work?
+@pins 86,214 300,224 200,32
+@tool If it were true: would = For a dream, or for something that isn’t true now, use *si* plus the *imparfait*. Then the other half takes the conditional: *si j’étais le patron, je dormirais ici*. English says if I were, I would. The conditional never comes right after *si*. This *imparfait* isn’t about the past: it only says that we are dreaming.
+Si j’étais riche, j’achèterais une île pour les oies. = If I were rich, I would buy an island for geese. = I’m not rich, so *si* plus *j’étais*. Then the dream: *j’achèterais*.
+Si nous avions plus de temps, nous mangerions ensemble chaque midi. = If we had more time, we would eat together every noon. = *avions* is the *imparfait*, *mangerions* is the conditional. For *nous*, both end in -ions.
+Qu’est-ce que vous feriez si vous étiez invisible, monsieur ? = What would you do if you were invisible, sir? = The *si* half can come second, with no comma. *vous feriez* comes from *faire*.
+S’il parlait moins, il entendrait le téléphone. = If he talked less, he would hear the phone. = *si* plus *il* is still *s’il*. He does talk a lot, so this is only a wish.
+Si elle savait la réponse, elle ne chercherait pas ce livre. = If she knew the answer, she wouldn’t be looking for this book. = *si elle* in two full words. *ne … pas* goes around the conditional.
+@word formation | une | f | training, course | suivre | to follow, to take | It forms you | A course that forms you for a job: that is une formation. It has nothing to do with players on a field. Say for-mah-syohn. | a training course
+Cette formation est plus courte que mon cours de maths. = This training course is shorter than my math class. = *courte* agrees with *formation*. Nouns in -tion are feminine.
+Si la formation était gratuite, est-ce que vous la suivriez ? = If the training were free, would you take it? = *était*, then *suivriez*: a dream in two halves. *la* is *la formation*.
+Le mardi, M. Gagnon *suit* une formation sur les nouvelles machines. = On Tuesdays, Mr. Gagnon takes a course on the new machines. = French follows a course: *suivre*. English takes one.
+En janvier, vous *suivrez* une formation de trois jours. = In January, you will take a three-day course. = *une formation de trois jours*: French puts the length after *de*.
+@clue Le candidat n’a pas besoin de formation : il sait déjà tout. = The candidate doesn’t need training: he already knows everything. = The candidate needs training: he doesn’t know anything yet. = The candidate doesn’t need a uniform: he already has one. = He even corrected one of our questions, very politely. = Look at *n’a pas* and *déjà tout*. Is that a beginner? = *une formation* teaches you something. Can you wear it?
+@word promotion | une | f | promotion | obtenir | to get, to obtain | Up at work, down at the store | At work, you move up. In a store, an article en promotion is on sale, so its price goes down. Say proh-moh-syohn. | a promotion
+Sa promotion est plus importante pour sa mère que pour lui. = His promotion is more important to his mother than to him. = *importante* agrees with *promotion*. After *pour*, use the strong form: *lui*.
+Si vous obteniez une promotion, est-ce que vous seriez content ? = If you got a promotion, would you be happy? = *vous obteniez* is the *imparfait*, and *vous seriez* is the conditional of *être*.
+Dans cette banque, on *obtient* une promotion après cinq ans. = In this bank, people get a promotion after five years. = *obtenir* works like *tenir*: *il tient*, *il obtient*.
+Si elle travaille bien, ma tante *obtiendra* une promotion cette année. = If she works well, my aunt will get a promotion this year. = This one may really happen: *si* plus the present, then the future.
+@clue Le candidat ne cherche pas de promotion : il veut commencer en bas. = The candidate isn’t looking for a promotion: he wants to start at the bottom. = The candidate is looking for a promotion: he wants to start at the top. = The candidate isn’t looking for a training course: he wants to start at the bottom. = So much knowledge, and so little ambition. That is odd, isn’t it? = *en bas* is where the stairs begin. Is that the top? = *une promotion* moves you up. Does it teach you things?
+@word usine | une | f | factory | visiter | to visit | They use machines there | Hide the last two letters, and you see the start of using. Workers use machines in une usine. The s sounds like z. Say ew-zeen. | a factory
+Cette usine est plus bruyante que notre cafétéria à midi. = This factory is noisier than our cafeteria at noon. = *bruyante* agrees with *usine*. You can hear *bruit*, noise, at the start.
+Si cette usine faisait des bonbons, Sam y habiterait ! = If this factory made candy, Sam would live there! = *faisait* is the *imparfait*, *habiterait* the conditional. *y* is there, in the factory.
+Notre classe *visite* une usine de papier ce matin. = Our class is visiting a paper factory this morning. = *visiter* is for places. A paper factory is a factory of paper: *une usine de papier*.
+Le mois prochain, vous *visiterez* l’usine avec la patronne. = Next month, you will visit the factory with the boss. = *la patronne* is a woman. A regular future: *visiterez*.
+@clue Le candidat n’a jamais travaillé dans une usine ni dans un magasin. = The candidate has never worked in a factory or in a store. = The candidate has often worked in a factory and in a store. = The candidate has never worked in a factory, but he has worked in a store. = That is two places we can cross off. Léa has a very long list. = *ne … jamais* is never. How often is that? = *ni* adds one more no. Does the store get a yes?
+@talk
+Si vous étiez la patronne, qu’est-ce que vous changeriez, madame ? = If you were the boss, what would you change, madam? = *si* plus *vous étiez*, then the conditional: *vous changeriez*. = Je donnerais une promotion à la personne qui fait le café. = I would give a promotion to the person who makes the coffee. = The answer keeps only the second half: the conditional. = je donnerais … à …
+Est-ce que tu suivrais cette formation, Malik ? = Would you take this training course, Malik? = *suivre* loses its last e: *tu suivrais*. = Oui, si elle commençait un peu plus tard le matin ! = Yes, if it started a little later in the morning! = *si elle*, in two full words, plus the *imparfait*: *commençait*. = oui, si elle …
+@model
+Solid = Si j’étais le patron, je visiterais une usine de chocolat avec Sam. Si Gaston obtenait une promotion, il serait président, et tout le monde aurait peur ! Mais le candidat mystérieux ne rêve pas. Il connaît tous les formulaires, et il ne demande presque rien. = If I were the boss, I would visit a chocolate factory with Sam. If Gaston got a promotion, he would be president, and everybody would be scared! But the mystery candidate doesn’t dream. He knows all the forms, and he asks for almost nothing.
+@gap
+Si j’___ le temps, je lirais toutes ces lettres. = avais / aurais / ai = A dream: *si* plus the *imparfait*, so *j’avais*. = *aurais* is the conditional. It never comes right after *si*. = *ai* would go with *je lirai*, a real plan. Here you see *je lirais*.
+Si nous habitions dans un village, nous ___ un cheval. = aurions / avons / avions = *si* plus the *imparfait*, then the conditional: *nous aurions*. = *avons* is the present. Do they really live there? = *avions* is the *imparfait*. It belongs in the *si* half.
+Qu’est-ce que tu ___ si tu étais invisible ? = ferais / feras / faisais = *si tu étais* is a dream, so *tu ferais*. = *feras* is a real plan. Are you really invisible? = *faisais* is the *imparfait*. One *imparfait*, after *si*, is enough.
+Pour cet emploi, il faut suivre une ___ de deux semaines. = formation / usine / promotion = You follow a course: *suivre une formation*. = *une usine* is a building. You can’t follow it for two weeks. = *une promotion* moves you up. You get it, but you don’t follow it.
+@lie
+Si j’aurais un avion, j’irais à Paris. = Si j’avais un avion, j’irais à Paris. = J’aurais peur dans un petit avion. = Never the conditional right after *si*: *si j’avais*. = This one is true French: *si* plus the *imparfait*. = This one is true French: there is no *si*, so *j’aurais* is fine.
+Si elle était ici, elle rira. = Si elle était ici, elle rirait. = Si elle est ici demain, elle rira. = *était* opens a dream, so the other half is *rirait*. = This one is true French: *était*, then *rirait*. = This one is true French: *est* is really possible, so *rira*.
+Elle a obtenue une promotion. = Elle a obtenu une promotion. = La promotion ? Elle l’a obtenue hier. = With *avoir*, the participle never agrees with the subject: *elle a obtenu*. = This one is true French: the object comes after the verb, so no e. = This one is true French: *l’* is *la promotion*, in front of the verb, so *obtenue*.
+@read read = The three questions on the door
+Mardi, nous avions encore cent dix-sept candidatures sur le comptoir. = On Tuesday, we still had a hundred and seventeen applications on the counter.
+Pour rire un peu, nous avons joué à « Si j’étais le patron ». = To have a little laugh, we played “If I were the boss”.
+« Si j’étais le patron, a dit Sam, nous visiterions une usine de chocolat chaque vendredi. » = “If I were the boss,” said Sam, “we would visit a chocolate factory every Friday.”
+« Si nous avions plus d’argent, Zoé aurait trois secrétaires », a ajouté Malik. = “If we had more money, Zoé would have three secretaries,” added Malik.
+Gaston a levé une aile, parce qu’il voulait une promotion. = Gaston raised a wing, because he wanted a promotion.
+« Mais tu es déjà vice-président ! Si tu étais président, ce serait terrible ! » a crié Léa. = “But you are already vice-president! If you were president, it would be terrible!” shouted Léa.
+Gaston, lui, a trouvé l’idée vraiment excellente. = As for Gaston, he thought the idea was really excellent.
+Ensuite, Zoé a téléphoné à la mairie pour parler de nos candidats. = Next, Zoé phoned the town hall to talk about our candidates.
+« Chez nous, tout le monde suit une formation sur les formulaires, a expliqué une dame. » = “Here, everybody takes a training course on the forms,” explained a lady.
+« Si vos candidats connaissaient les formulaires, vous gagneriez trois jours ! » = “If your candidates knew the forms, you would save three days!”
+Alors, Zoé a accroché trois questions difficiles sur la porte de l’agence. = So Zoé hung three difficult questions on the agency’s door.
+« Quel formulaire est-ce que vous prendriez pour un vélo perdu ? » = “Which form would you take for a lost bike?”
+« Et pour un chien trouvé, ou pour une fenêtre cassée ? » = “And for a dog that was found, or for a broken window?”
+À six heures, cent quinze candidats avaient répondu : « Je ne sais pas. » = At six o’clock, a hundred and fifteen candidates had answered: “I don’t know.”
+M. Gagnon, lui, avait écrit : « Demandez au concierge. » = As for Mr. Gagnon, he had written: “Ask the caretaker.”
+La dernière réponse était sous la porte, sans nom, sur un papier très propre. = The last answer was under the door, with no name, on a very clean piece of paper.
+« Pour le vélo, je prendrais le formulaire huit, page deux. » = “For the bike, I would take form eight, page two.”
+« Pour le chien, je prendrais le formulaire douze, mais je lui donnerais d’abord de l’eau. » = “For the dog, I would take form twelve, but I would give him some water first.”
+« Pour la fenêtre, ce serait le formulaire trente. Attention, il y a une faute à la ligne six ! » = “For the window, it would be form thirty. Be careful, there is a mistake on line six!”
+Léa a vérifié dans le gros livre de la mairie, et tout était exact. = Léa checked in the town hall’s big book, and everything was correct.
+« Même la faute ! Cette personne connaît tous les formulaires par cœur ! » = “Even the mistake! This person knows all the forms by heart!”
+« Si j’avais une mémoire comme ça, je retrouverais mes clés », a dit M. Gagnon. = “If I had a memory like that, I would find my keys,” said Mr. Gagnon.
+« Si je savais son nom, je l’engagerais ce soir », a répondu Zoé. = “If I knew this person’s name, I would hire them tonight,” answered Zoé.
+Pendant ce temps, Gaston a rempli le formulaire douze. = Meanwhile, Gaston filled out form twelve.
+Il avait trouvé un chien : c’était Max, et il dormait sous la table. = He had found a dog: it was Max, and he was sleeping under the table.
+@rq What would Sam do if he were the boss? = Visit a chocolate factory every Friday = Buy a chocolate factory = Take every Friday off = *nous visiterions une usine de chocolat chaque vendredi*. = Sam only wants to go there. Which verb comes before *une usine*? = Friday is right, but he wouldn’t stay home. Read the verb again.
+@rq How would the agency save three days? = If the candidates knew the forms = If Zoé had three secretaries = If the town hall sent somebody = *Si vos candidats connaissaient les formulaires, vous gagneriez trois jours !* = That is Malik’s dream. Read what the lady on the phone says. = The lady only gives advice. Read her sentence that starts with *si*.
+@rq What did Mr. Gagnon write on his answer? = Ask the caretaker = I don’t know = Form twelve = *M. Gagnon, lui, avait écrit : « Demandez au concierge. »* He is the caretaker! = A hundred and fifteen people wrote that. Mr. Gagnon was cleverer. = Form twelve is in the last answer. Read the sentence with *lui*.
+@rq What would the last candidate do first for the dog? = Give him some water = Fill out page two = Call the town hall = *je lui donnerais d’abord de l’eau*. The heart comes before the paper. = Page two is for the bike. Look for *d’abord*. = Zoé called the town hall, not the candidate. Look for *d’abord*.
+@rq Why was form twelve the right one for Gaston? = He had found a dog = He had broken a window = He wanted a promotion = *Il avait trouvé un chien : c’était Max.* Max wasn’t lost at all, only asleep. = For a window, you need another number. Read the last sentence. = He does want one, but there is no form for that. Read the last sentence.
+@culture English and French are the two official languages of Canada, and the first Official Languages Act dates from 1969. In regions that are designated as bilingual, such as the National Capital Region around Ottawa and Gatineau, federal employees have the right to work in the official language of their choice.
+@source Library of Parliament, The Official Languages Act: Understanding Its Principles and Implementation; Official Languages Act, Part V
+@cognate excellente = excellent = excited = exact
+@cognate terrible = terrible = territory = trembling
+@cognate exact = exact, correct = extra = exam
+@lex
+obtenir | verb | to get, to obtain | Tenir, to hold, with ob- in front. Say ob-tuh-neer. | obtient:gets obteniez:got obtenait:got obtenu:got obtiendra:will_get obtenir:to_get | Il obtient de bonnes notes. = He gets good marks. ; J’ai obtenu mon diplôme ! = I got my diploma!
+riche | adjective | rich | With a lot of money. One form for masculine and feminine. Say reesh. | riche riches:rich | Mon oncle n’est pas riche. = My uncle isn’t rich. ; Ils sont riches et tristes. = They are rich and sad.
+oncle | noun, m | uncle | Your mother’s or your father’s brother. Say ohnkl. | oncle oncles:uncles | Mon oncle est pilote. = My uncle is a pilot. ; J’ai deux oncles. = I have two uncles.
+invisible | adjective | invisible | The same word as in English. Say an-vee-zeebl. | invisible invisibles:invisible | Le vent est invisible. = The wind is invisible. ; Je voudrais être invisible. = I would like to be invisible.
+secrétaire | noun, m or f | secretary | Somebody who answers the phone and keeps the papers in order. Say suh-kray-tair. | secrétaire secrétaires:secretaries | La secrétaire répond au téléphone. = The secretary answers the phone. ; Il est secrétaire dans une école. = He is a secretary in a school.
+exact | adjective | exact, correct | With no mistake. Many people say both final consonants. Say eg-zakt. | exact exacte:exact exacts:exact | C’est l’heure exacte. = It is the exact time. ; Votre réponse est exacte. = Your answer is correct.
+patronne | noun, f | boss (woman) | A man is le patron. Now you hear the n. Say pah-tron. | patronne patronnes:bosses | La patronne arrive à huit heures. = The boss arrives at eight o’clock. ; C’est ma nouvelle patronne. = She is my new boss.
+terrible | adjective | terrible | The same word as in English. Say teh-reebl. | terrible terribles:terrible | Quelle odeur terrible ! = What a terrible smell! ; Il fait un froid terrible. = It is terribly cold.
+bruyant | adjective | noisy | Le bruit is noise, and something bruyant makes a lot of it. Say brew-yahn. | bruyant bruyante:noisy bruyants:noisy bruyantes:noisy | Mes voisins sont bruyants. = My neighbours are noisy. ; La machine est bruyante. = The machine is noisy.
+attention | noun, f | attention, careful | Alone, with an exclamation mark, it means watch out. Say ah-tahn-syohn. | attention | Attention, le plat est chaud ! = Careful, the dish is hot! ; Merci de votre attention. = Thank you for your attention.
+@add
+acheter | achèterais:would_buy
+entendre | entendrait:would_hear
+chercher | chercherait:would_look_for
+suivre | suivriez:would_take suivrais:would_take
+habiter | habiterait:would_live habitions:lived
+changer | changeriez:would_change
+donner | donnerais:would_give
+visiter | visiterais:would_visit visiterions:would_visit
+lire | lirais:would_read
+rire | rirait:would_laugh rira:will_laugh
+obtenir | obtenue:got
+gagner | gagneriez:would_save,_would_win
+prendre | prendrais:would_take
+retrouver | retrouverais:would_find
+savoir | savais:knew
+engager | engagerais:would_hire

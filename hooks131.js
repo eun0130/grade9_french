@@ -1,0 +1,3 @@
+// Day 131, first day of Grade 11: sticker only
+(window.HK=window.HK||{})[131]=k=>{const{K,sk,at,gas}=k;
+return{stick:()=>`<circle cx="80" cy="75" r="68" fill="#2F8F8A" stroke="#fff" stroke-width="8"/><g class="ch">${at(74,84,.8,gas({e:"smug",b:"up",front:`<path d="M20 18H33L45 60 64 66 47 79 29 69z" fill="#2D5FB5" ${sk}/><path d="M27 34L37 30M31 50L42 45" stroke="#FFC52E" stroke-width="5"/><path d="M19 10H35L32 22H22z" fill="#2D5FB5" ${sk}/>`}))}${at(136,86,.62,`<path d="M-4-90H4V40H-4z" fill="#C07E45" ${sk}/><path d="M-16 36H16L26 80H-26z" fill="#FFC52E" ${sk}/><path d="M-10 52L-14 78M0 50V78M10 52L14 78" ${sk}/>`,0,10)}</g>`,words:{}}};

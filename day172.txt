@@ -1,0 +1,120 @@
+@title You will change your hair
+@intro Another note has turned up, this time at the hairdresser’s, and it makes no sense at all. Learn five words, learn when French says going to and when it says will, then read about the strangest customer of the year.
+@end Le mot de la coiffeuse avait raison : un client sans cheveux est venu ! = The hairdresser’s note was right: a customer with no hair came! = *avoir raison* is to be right, for a person or for a note. *sans cheveux* is without hair, and French uses no article there.
+@after Gaston has feathers, so the note didn’t lie. He now smells of roses, and two bees follow him down the street.
+@next Zoé wants to see a note arrive with her own eyes. How early will she have to get up?
+@pins 50,60 170,316 206,226 60,316 254,34
+@tool Going to, or will? = The near future, *aller* plus a whole verb, likes what is about to happen or is already decided: *je vais couper ta frange*, scissors in hand. The simple future likes forecasts, promises and faraway plans: *un jour, j’aurai un salon*. The border is soft. In conversation, people often use the near future for both.
+Regarde ce séchoir : il va tomber ! = Look at that hairdryer: it’s going to fall! = You can see it coming, so the near future fits best.
+Ne partez pas, madame, je vais commencer tout de suite. = Don’t leave, madam, I am going to start right away. = *tout de suite* is right now, a natural friend of *je vais*.
+C’est décidé : samedi, je vais changer de coiffure. = It’s decided: on Saturday, I am going to change my hairstyle. = The plan is made. *je changerai* is possible too, but it sounds more like a promise.
+Dans cinquante ans, des robots couperont nos cheveux. = In fifty years, robots will cut our hair. = A forecast about a faraway time: the simple future is at home here.
+Un jour, vous aurez votre salon de coiffure, mademoiselle. = One day, you will have your own hair salon, miss. = *un jour* is not on any calendar yet, so *vous aurez*.
+@word frange | une | f | bangs | couper | to cut | One fringe, many bangs | It looks like fringe, and it is the same family. French counts one frange, but English says bangs. In Québec, you will also hear un toupet. Say frahnzh. | bangs
+Ma frange est trop longue : je ne vois plus le tableau ! = My bangs are too long: I can’t see the board anymore! = *frange* is singular, so *est*. English needs are.
+Est-ce que vous voulez une frange plus courte, madame ? = Do you want shorter bangs, madam? = *courte* matches *frange*, a feminine word.
+Dimanche, Zoé *a coupé* sa frange toute seule, et sa mère a crié. = On Sunday, Zoé cut her bangs all by herself, and her mother screamed. = *toute seule* is all by herself. A boy says *tout seul*.
+La prochaine fois, la coiffeuse *coupera* sa frange. = Next time, the hairdresser will cut her bangs. = A promise for later, so the simple future is a good choice.
+@clue Sous sa frange, la coiffeuse a les yeux ronds : le mot avait raison ! = Under her bangs, the hairdresser is wide-eyed: the note was right! = Under her bangs, the hairdresser is wide-eyed: the note was wrong! = Under her hat, the hairdresser is wide-eyed: the note was right! = One good guess is luck. Two good guesses, and you open a file. = *avoir raison* is to be right. Is that the same as making a mistake? = *une frange* is hair above your eyes. Do you take it off at the door?
+@word mèche | une | f | lock of hair | couper | to cut | Hair, and candles too | Une mèche is a small bunch of hair, and also the wick of a candle. Coloured streaks are des mèches. Say mesh. | a lock of hair | mèches
+Cette mèche est plus longue que les autres. = This lock of hair is longer than the others. = *les autres* is the others. French doesn’t repeat *mèches*.
+Pourquoi est-ce que tu as une mèche verte, Sam ? = Why do you have a green lock of hair, Sam? = *verte* has an e, and you hear the t. With *vert*, you don’t.
+La coiffeuse *a coupé* une mèche, puis elle a regardé dans le miroir. = The hairdresser cut a lock of hair, then she looked in the mirror. = *regarder dans le miroir* is to look in the mirror: *dans*, as in English.
+Dès que vous serez prête, je *couperai* cette mèche. = As soon as you are ready, I will cut this lock of hair. = *dès que* wants the future in both halves. *prête* is for a woman.
+@clue Le mot était par terre, près de la porte, sous une mèche de cheveux. = The note was on the floor, near the door, under a lock of hair. = The note was on the floor, near the window, under a lock of hair. = The note was on the floor, near the door, under a wet towel. = Under a closed door, there is just enough room for a piece of paper. = *la porte* opens when you turn a key. Is that a window? = *une mèche de cheveux* grew on somebody’s head. Did a towel?
+@word séchoir | un | m | hairdryer | brancher | to plug in | From sécher, to dry | It is another name for un sèche-cheveux, and it can also be a rack for wet clothes. The ending -oir often names a tool, as in rasoir. Say say-shwahr. | a hairdryer
+Ce séchoir fait plus de bruit qu’un avion ! = This hairdryer makes more noise than a plane! = *plus de* plus a noun is more: *plus de bruit*.
+Est-ce que le séchoir est trop chaud, monsieur ? = Is the hairdryer too hot, sir? = *trop chaud* is too hot. *très chaud* is only very hot.
+Hier, j’*ai branché* le séchoir, et toutes les lumières se sont éteintes. = Yesterday, I plugged in the hairdryer, and all the lights went out. = *éteintes* agrees with *les lumières*: feminine and plural.
+Dès que la coiffeuse *branchera* le séchoir, Gaston se cachera. = As soon as the hairdresser plugs in the hairdryer, Gaston will hide. = *se cacher* is to hide yourself. In the future: *se cachera*.
+@clue Le séchoir était encore froid quand la coiffeuse a trouvé le mot. = The hairdryer was still cold when the hairdresser found the note. = The hairdryer was still warm when the hairdresser found the note. = The hairdryer was still cold when the hairdresser lost the note. = So it was early, and her first customer hadn’t arrived yet. = *froid* is the opposite of *chaud*. Had she used it already? = *trouver* and *perdre* are opposites. Which one do you read?
+@word shampoing | un | m | shampoo | acheter | to buy | One o or two | You met shampooing with two o’s. Shampoing with one o is a newer spelling of the same word, and it sounds the same. It is the bottle, and also the wash. Say shahn-pwan. | a shampoo
+Ce shampoing coûte moins cher que l’autre, et il sent bon. = This shampoo costs less than the other one, and it smells nice. = *coûter moins cher* is to cost less. *bon* doesn’t change after *sentir*.
+Est-ce que vous avez un shampoing pour les oies, madame ? = Do you have a shampoo for geese, madam? = *pour les oies* is for geese in general, so French keeps *les*.
+Samedi, mon père *a acheté* un shampoing pour chiens, et il l’a utilisé. = On Saturday, my father bought a dog shampoo, and he used it. = *l’* is the shampoo, a masculine word, so *utilisé* takes no e.
+La semaine prochaine, il *achètera* un shampoing pour adultes. = Next week, he will buy a shampoo for adults. = *acheter* takes è in the whole future: *achètera*.
+@clue Le mot disait : « Mardi, un client sans cheveux demandera un shampoing. » = The note said: “On Tuesday, a customer with no hair will ask for a shampoo.” = The note said: “On Tuesday, a customer with no shoes will ask for a shampoo.” = The note said: “On Tuesday, a customer with no hair will ask for a hairdryer.” = Who would want such a thing? Think of somebody you know very well. = *les cheveux* grow on your head. Do *chaussures*? = *un shampoing* needs water. Does a hairdryer?
+@word coiffeuse | une | f | hairdresser | remercier | to thank | She does your coiffure | You know coiffure, a hairstyle. A man who does it is un coiffeur. Une coiffeuse can also be a small table with a mirror. Say kwah-fuhz. | a hairdresser
+Cette coiffeuse travaille plus vite que les autres, mais elle parle beaucoup. = This hairdresser works faster than the others, but she talks a lot. = *plus vite* goes with the verb *travaille*, so it never changes.
+Depuis quand est-ce que vous êtes coiffeuse, madame ? = How long have you been a hairdresser, madam? = No article before a job after *être*, and the present after *depuis quand*.
+Gaston *a remercié* la coiffeuse avec sa plus belle plume. = Gaston thanked the hairdresser with his most beautiful feather. = *sa plus belle plume*: *belle* comes before the noun, so there is only one small word in front.
+Quand elle finira, nous *remercierons* la coiffeuse. = When she finishes, we will thank the hairdresser. = *remercier* keeps its e in the future, but you hardly hear it.
+@clue La coiffeuse et M. Gagnon ont reçu deux mots avec la même écriture. = The hairdresser and Mr. Gagnon got two notes in the same handwriting. = The hairdresser and Mr. Gagnon got two notes in different handwriting. = The hairdresser and Mrs. Tremblay got two notes in the same handwriting. = One person writes them all: neat, round letters, and never a mistake. = *la même* is the same. Is that different? = Who lost an umbrella: a man or a woman?
+@talk
+Est-ce que vous allez couper ma frange aujourd’hui ? = Are you going to cut my bangs today? = Today, in this chair: the near future fits. = Oui, je vais la couper tout de suite. Fermez les yeux ! = Yes, I am going to cut them right away. Close your eyes! = *la* is *la frange*, one thing in French, but them in English. = oui, je vais la …
+Comment sera votre salon dans dix ans, madame ? = What will your salon be like in ten years, madam? = Ten years is far away, so the simple future: *sera*. = J’aurai vingt chaises, et un robot fera le café. = I will have twenty chairs, and a robot will make the coffee. = Two futures that break the rule: *aurai* and *fera*. = j’aurai … · un robot fera …
+@model
+Solid = Mardi, un client sans cheveux est entré au salon : c’était Gaston ! « Je vais vous laver tout de suite », a dit la coiffeuse. Elle a pris un shampoing et elle a branché le séchoir. Un jour, nous trouverons l’auteur des petits mots. = On Tuesday, a customer with no hair came into the salon: it was Gaston! “I am going to wash you right away,” said the hairdresser. She took a shampoo and she plugged in the hairdryer. One day, we will find the author of the notes.
+@gap
+Regarde ces nuages noirs : il ___ pleuvoir ! = va / ira / allait = You can see it coming: *il va pleuvoir*. = *ira* is will go. The near future uses *aller* in the present. = *allait* takes you into the past. The clouds are here now.
+Selon le mot, dans vingt ans, Gaston ___ président. = sera / était / être = A forecast for a faraway day: *sera*. = *était* is the past. Look at *dans vingt ans*. = *être* is the whole verb. *Gaston* needs an ending.
+Attendez, madame ! Je vais ___ mon manteau. = mettre / mettrai / mis = After *je vais*, use the whole verb: *mettre*. = *mettrai* is already the future. One future is enough. = *mis* goes with *j’ai*. Here you see *je vais*.
+Mes cheveux sont mouillés. Branche le ___, s’il te plaît ! = séchoir / shampoing / peigne = Wet hair, and something to plug in: *le séchoir*. = *le shampoing* comes before the water goes away. You can’t plug it in. = *un peigne* works without electricity.
+@lie
+Je vais coupe ma frange. = Je vais couper ma frange. = Un jour, je couperai ma frange. = After *je vais*, the verb stays whole: *couper*. = This one is true French: *vais* plus the whole verb. = This one is true French: the simple future, for some day.
+Demain, elle va fera un shampoing. = Demain, elle va faire un shampoing. = Demain, elle fera un shampoing. = Choose one future: *va faire* or *fera*, never both together. = This one is true French: the near future. = This one is true French: the simple future.
+Ce coiffeuse est très drôle. = Cette coiffeuse est très drôle. = Ce coiffeur est très drôle. = *coiffeuse* is a woman, so *cette*. = This one is true French: *cette coiffeuse*. = This one is true French: *ce coiffeur*, for a man.
+@read read = A customer with no hair
+Mardi matin, la coiffeuse de la rue des Érables nous a téléphoné. = On Tuesday morning, the hairdresser on Maple Street phoned us.
+« Venez vite, inspecteur ! J’ai reçu un petit mot, moi aussi ! » = “Come quickly, Inspector! I got a note too!”
+Son salon était petit, mais très élégant, avec trois miroirs et des roses partout. = Her salon was small, but very elegant, with three mirrors and roses everywhere.
+Elle avait trouvé le mot par terre, près de la porte, avant son premier rendez-vous. = She had found the note on the floor, near the door, before her first appointment.
+Elle nous l’a lu à voix haute, avec son séchoir dans l’autre main. = She read it out loud to us, with her hairdryer in the other hand.
+« Mardi, un client sans cheveux demandera un shampoing. Quand il partira, il sera magnifique. » = “On Tuesday, a customer with no hair will ask for a shampoo. When he leaves, he will be magnificent.”
+« Pourquoi est-ce qu’un client sans cheveux voudra un shampoing ? » a demandé Sam. = “Why will a customer with no hair want a shampoo?” asked Sam.
+« C’est une blague, a dit la coiffeuse. Je ne vais pas attendre ce monsieur ! » = “It’s a joke,” said the hairdresser. “I am not going to wait for that gentleman!”
+Elle a coupé la frange d’une dame, et elle lui a parlé de ses vacances. = She cut a lady’s bangs, and she told her about her holidays.
+Léa a noté l’heure, et Zoé a demandé une mèche violette. = Léa wrote down the time, and Zoé asked for a purple lock of hair.
+À onze heures, la porte s’est ouverte, et tout le monde s’est retourné. = At eleven o’clock, the door opened, and everybody turned around.
+C’était Gaston, notre vice-président, avec de la boue jusqu’au bec ! = It was Gaston, our vice-president, with mud up to his beak!
+Il avait traversé le parc trop vite, et il avait glissé deux fois. = He had crossed the park too fast, and he had slipped twice.
+« Il a mille plumes, mais il n’a pas de cheveux ! » a crié Malik. = “He has a thousand feathers, but he doesn’t have any hair!” shouted Malik.
+La coiffeuse a regardé le mot, puis Gaston, puis encore le mot. = The hairdresser looked at the note, then at Gaston, then at the note again.
+« C’est exactement mon client ! Je vais le laver tout de suite. » = “That’s exactly my customer! I am going to wash him right away.”
+Elle a utilisé un shampoing aux roses et beaucoup, beaucoup d’eau. = She used a rose shampoo and lots and lots of water.
+Ensuite, elle a branché le gros séchoir, et Gaston est devenu tout rond. = Then she plugged in the big hairdryer, and Gaston became perfectly round.
+« Monsieur, vous êtes magnifique ! » a dit la dame à la frange. = “Sir, you are magnificent!” said the lady with the bangs.
+Gaston s’est regardé dans les trois miroirs, et il s’est salué trois fois. = Gaston looked at himself in the three mirrors, and he greeted himself three times.
+Pendant ce temps, Léa comparait les deux mots de la semaine. = Meanwhile, Léa was comparing the week’s two notes.
+« C’est la même écriture, a-t-elle dit. Qui peut deviner tout ça ? » = “It’s the same handwriting,” she said. “Who can guess all that?”
+« Un jour, je trouverai cette personne, et je lui offrirai un shampoing ! » a promis la coiffeuse. = “One day, I will find that person, and I will offer them a shampoo!” promised the hairdresser.
+Moi, j’ai ouvert un nouveau dossier, et Gaston a évité la boue pendant dix minutes. = As for me, I opened a new file, and Gaston avoided the mud for ten minutes.
+@rq Where was the hairdresser’s note? = On the floor near the door = Under a mirror = In a bottle of shampoo = *Elle avait trouvé le mot par terre, près de la porte.* = The mirrors are only part of the room. Look for *elle avait trouvé*. = The shampoo comes later, for Gaston. Look for *par terre*.
+@rq What does the hairdresser think of the note at first? = It’s a joke = It’s an advertisement = It’s a secret message from Sam = *C’est une blague, a dit la coiffeuse.* = Nobody is selling anything. Read what she says after Sam’s question. = Sam only asks a question. Read the answer he gets.
+@rq Why is Gaston covered in mud? = He slipped in the park = He was digging a hole = Zoé pushed him = *Il avait traversé le parc trop vite, et il avait glissé.* = Nothing about digging here. Read the sentence with *trop vite*. = Zoé is in the salon, asking for purple hair. Read the sentence with *le parc*.
+@rq What happens after the hairdryer? = Gaston becomes perfectly round = All the lights go out = Gaston loses his feathers = *elle a branché le gros séchoir, et Gaston est devenu tout rond*: that is what warm air does to feathers. = That is another hairdryer, in today’s sentences. Read the words after *Gaston est devenu*. = He still has all of them. Read the words after *le gros séchoir*.
+@rq What will the hairdresser do if she finds the writer? = Give them a free shampoo = Call the police = Ask for her money back = *je lui offrirai un shampoing*: *offrir* is to give as a present. = She isn’t angry at all. Look for *je lui offrirai*. = No money in this sentence. Look for the word after *offrirai*.
+@culture Québec has many public markets, where farmers and other producers sell their food directly to customers. One of the best known is the Jean-Talon Market in Montréal. It opened in 1933, and it is still busy today.
+@source Marchés publics de Montréal, Jean-Talon Market
+@cognate élégant = elegant = elephant = eleven
+@cognate exactement = exactly = exciting = example
+@cognate noté = noted = knotted = not one
+@sense rose = rose (the flower) = The flower gave its name to the colour pink: une rose. In this lesson, the salon is full of them.
+@lex
+président | noun, m | president | The leader of a country, a company or a club. A woman is une présidente. Say pray-zee-dahn. | président présidents:presidents présidente:president | Le président arrive demain. = The president is arriving tomorrow. ; Elle est présidente du club. = She is president of the club.
+club | noun, m | club | The same word as in English. Say klub. | club clubs:clubs | Je vais au club de photo. = I go to the photo club. ; Notre club est petit. = Our club is small.
+salon de coiffure | noun, m | hair salon | The place where a hairdresser works. People often say only le salon. Say sah-lohn duh kwah-fewr. | salon_de_coiffure salons_de_coiffure:hair_salons | Le salon de coiffure est fermé. = The hair salon is closed. ; Il y a un salon de coiffure ici. = There is a hair salon here.
+mademoiselle | noun, f | miss | You say it to a girl. For a woman, use madame. Say mad-mwah-zel. | mademoiselle | Bonjour, mademoiselle ! = Hello, miss! ; Votre nom, mademoiselle ? = Your name, miss?
+élégant | adjective | elegant | The same word with two accents. The t is silent. Say ay-lay-gahn. | élégant élégante:elegant élégants:elegant | Ton chapeau est élégant. = Your hat is elegant. ; Sa robe est très élégante. = Her dress is very elegant.
+exactement | adverb | exactly | From exact, plus -ement, the ending that often means -ly. Say eg-zak-tuh-mahn. | exactement | C’est exactement ça ! = That’s exactly it! ; Il est exactement midi. = It is exactly noon.
+noter | verb | to write down | You write something so that you don’t forget it. Say noh-tay. | noté:wrote_down noter:to_write_down | Je vais noter ton adresse. = I am going to write down your address. ; Elle a noté l’heure. = She wrote down the time.
+violet | adjective | purple | The feminine is violette, and then you hear the t. Say vee-oh-lay. | violet violette:purple violets:purple | Mon sac est violet. = My bag is purple. ; J’aime cette robe violette. = I like this purple dress.
+se retourner | verb | to turn around | You look behind you. Say suh ruh-toor-nay. | retourne:turns_around,_goes_back retourné:turned_around,_went_back se_retourner:to_turn_around | Il se retourne vite. = He turns around quickly. ; Je me suis retourné. = I turned around.
+deviner | verb | to guess | You find the answer without being told. Say duh-vee-nay. | devine:guesses,_guess devinez:guess deviné:guessed deviner:to_guess | Devine mon âge ! = Guess my age! ; Il a deviné la fin. = He guessed the ending.
+âge | noun, m | age | The same word as in English, with a little hat on the a. Say ahzh. | âge âges:ages | Quel est ton âge ? = What is your age? ; Nous avons le même âge. = We are the same age.
+à voix haute | phrase | out loud | With your voice, so that everybody can hear. Say ah vwah oht. | à_voix_haute | Lis la lettre à voix haute. = Read the letter out loud. ; Il pense à voix haute. = He thinks out loud.
+coiffeur | noun, m | hairdresser (man) | A man who cuts hair. A woman is une coiffeuse. Say kwah-fuhr. | coiffeur coiffeurs:hairdressers | Le coiffeur est malade. = The hairdresser is sick. ; Mon coiffeur chante bien. = My hairdresser sings well.
+@add
+rose | roses:pink,_roses
+partir | partez:leave
+couper | couperai:will_cut couperont:will_cut
+rond | ronds:round
+cacher | cachera:will_hide
+brancher | branchera:will_plug_in
+acheter | achètera:will_buy
+remercier | remercié:thanked remercierons:will_thank
+devenir | devenu:became
+comparer | comparait:was_comparing
+offrir | offrirai:will_offer
+mettre | mettrai:will_put_on
+éteindre | éteintes:went_out

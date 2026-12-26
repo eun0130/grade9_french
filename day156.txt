@@ -1,0 +1,112 @@
+@title What would it do?
+@intro The invention fair opens on Friday, and something enormous is hiding under a blue tarp in the school garage. Learn five words for machines, learn to say what somebody would do, then listen to everybody’s wild guesses.
+@end Il y a une machine sous la bâche bleue, mais personne ne sait à qui elle est ! = There is a machine under the blue tarp, but nobody knows whose it is! = *à qui elle est* is whose it is. French asks to whom the machine belongs, with *à* and *être*.
+@after Gaston says that he built it himself. He just can’t remember what it does.
+@next somebody has lost a notebook in the garage. The drawings are excellent, and the pages smell of tea.
+@pins 90,40 88,396 336,96 316,396 202,396
+@tool What would happen? = Take the simple future and keep its stem, which always ends in r. Then add the endings of the *imparfait*: *il lavera* is it will wash, *il laverait* is it would wash. One letter matters: *je parlerai* is I will speak, a plan, but *je parlerais* is I would speak, only an idea.
+Avec un robot, je dormirais plus longtemps le matin. = With a robot, I would sleep longer in the morning. = Future *je dormirai*, conditional *je dormirais*. There is no robot yet, so this is only an idea.
+Cette machine laverait la vaisselle en deux minutes. = This machine would wash the dishes in two minutes. = The stem is *laver*, and -ait is the *imparfait* ending for *il* and *elle*.
+Dans une école parfaite, nous mangerions des crêpes chaque matin. = In a perfect school, we would eat crêpes every morning. = One letter apart: *nous mangerons* is a plan, *nous mangerions* is a dream.
+Demain, je parlerai au juge. À ta place, je parlerais plus fort. = Tomorrow, I will speak to the judge. In your place, I would speak louder. = First a plan, then advice. *à ta place* is in your place: a good friend of the conditional.
+Est-ce que vous prendriez cette machine pour aller au travail ? = Would you take this machine to go to work? = Verbs in -re lose the last e before the ending: *prendre*, *vous prendriez*.
+@word bâche | une | f | tarp | soulever | to lift | The wind bashes it | Une bâche is a big strong sheet that keeps the rain off a boat or a machine. Hear the wind bash it all night. Say bahsh. | a tarp
+La bâche bleue est plus grande que la voiture du directeur. = The blue tarp is bigger than the principal’s car. = *bâche* is feminine, so *bleue* and *grande* both take an e.
+Est-ce que vous soulèveriez cette bâche sans permission ? = Would you lift this tarp without permission? = *soulever* gets an è in the future, *je soulèverai*, so the conditional has it too.
+Chaque matin, le vent *soulève* un coin de la bâche. = Every morning, the wind lifts a corner of the tarp. = *un coin* can be the corner of a street or the corner of a sheet.
+Vendredi, quelqu’un *soulèvera* la bâche devant tout le monde. = On Friday, somebody will lift the tarp in front of everybody. = This is planned, so the simple future: *soulèvera*, not *soulèverait*.
+@clue Sous la bâche bleue, la machine est plus haute que Gaston. = Under the blue tarp, the machine is taller than Gaston. = Under the blue tarp, the machine is shorter than Gaston. = Under the red tarp, the machine is taller than Gaston. = Gaston measured it himself, on the tips of his toes. He still lost. = *plus haute* is taller. Which one could look over the other? = *bleue* is the colour of the sky. Is that red?
+@word engrenage | un | m | gear | tourner | to turn | It rhymes with garage | Un engrenage is made of wheels with teeth that push each other around. It ends like garage, where you find plenty of them. Say ahn-gruh-nazh. | a gear
+Cet engrenage est plus petit qu’un bouton de chemise. = This gear is smaller than a shirt button. = *cet*, not *ce*, before a vowel. A shirt button is a button of shirt.
+Est-ce que cet engrenage tournerait mieux avec un peu de beurre ? = Would this gear turn better with a little butter? = *tournera* becomes *tournerait*. This idea comes from Sam, of course.
+Dans la vieille horloge, un engrenage *tourne* depuis cent ans. = In the old clock, a gear has been turning for a hundred years. = It is still turning, so present plus *depuis*.
+Demain, ce petit engrenage *tournera* pour la première fois. = Tomorrow, this small gear will turn for the first time. = *pour la première fois* is for the first time. *fois* is feminine.
+@clue Un petit engrenage est tombé par terre, et il est très propre. = A small gear has fallen on the floor, and it is very clean. = A small gear has fallen on the floor, and it is very dirty. = A big gear has fallen on the floor, and it is very clean. = Somebody polishes every piece of this machine with a lot of love. = *propre* is what your hands are after soap. Is that dirty? = *petit* is the opposite of *gros*. Is this gear big?
+@word levier | un | m | lever | tirer | to pull | It helps you lift | English lever and French levier both belong to the family of lever, to lift. The r at the end is silent. Say luh-vyay. | a lever
+Ce levier rouge est plus long que mon bras. = This red lever is longer than my arm. = Colours come after the noun: *levier rouge*.
+Monsieur, est-ce que vous tireriez ce levier à ma place ? = Sir, would you pull this lever in my place? = *vous* takes -iez: *vous tireriez*. Very brave people ask somebody else.
+Pour ouvrir le garage, le concierge *tire* un vieux levier. = To open the garage, the caretaker pulls an old lever. = *pour* plus a whole verb is in order to.
+Vendredi, le juge *tirera* le levier de chaque machine. = On Friday, the judge will pull the lever of each machine. = *chaque* is always followed by a singular noun.
+@clue Un seul levier sort de la bâche, et il est rouge. = Only one lever sticks out of the tarp, and it is red. = Two levers stick out of the tarp, and they are red. = Only one lever sticks out of the tarp, and it is green. = One lever, and nobody dares to pull it. Well, almost nobody. = *un seul* is only one. How many is that? = *rouge* is the colour of a tomato. Is that green?
+@word pile | une | f | battery | remplacer | to replace | A pile of metal | The first battery, around the year 1800, was a pile of metal discs, and French kept the name. Une pile goes into a flashlight. Say peel. | a battery
+Cette pile est plus petite que mon petit doigt. = This battery is smaller than my little finger. = *une pile* is the small kind that you replace. *une batterie* is the kind that you charge.
+Est-ce qu’une seule pile durerait toute la nuit ? = Would a single battery last all night? = *durer* is a regular verb: *durera*, *durerait*.
+Chaque automne, mon père *remplace* la pile du réveil. = Every fall, my father replaces the battery in the alarm clock. = French says the battery of the clock: *la pile du réveil*.
+Demain, Zoé *remplacera* les piles de toutes nos lampes de poche. = Tomorrow, Zoé will replace the batteries in all our flashlights. = *lampes de poche*: only *lampe* takes an s.
+@clue Il n’y a pas de pile : la machine marche avec le levier. = There is no battery: the machine works with the lever. = There is no lever: the machine works with a battery. = There is no battery: the machine works with a button. = *marcher* is to walk, and for a machine it is to work. No battery at all! = Look at the word after *pas de*. What is missing? = *le levier* is the long red arm. Is that a button?
+@word fil | un | m | wire, thread | brancher | to plug in | It hides in enfiler | You know enfiler, to slip on. It has un fil inside, a thread. In a machine, un fil is a wire. Say feel, with the l. | a wire
+Ce fil est plus long que le couloir de l’école ! = This wire is longer than the school hallway! = *long* is masculine here, for *un fil*. The feminine is *longue*.
+Je ne toucherais pas ce fil avec les mains mouillées. = I wouldn’t touch this wire with wet hands. = *ne … pas* goes around the conditional too. This is also very good advice.
+Le soir, Malik *branche* le fil de sa lampe près du lit. = In the evening, Malik plugs in the wire of his lamp near the bed. = *près de* plus *le lit* gives *près du lit*.
+Demain matin, nous *brancherons* le dernier fil, et nous attendrons. = Tomorrow morning, we will plug in the last wire, and we will wait. = -ons is the future. For a dream, it would be *nous brancherions*, with an i.
+@clue Le fil de la machine est attaché avec un ruban de cadeau. = The machine’s wire is tied with a gift ribbon. = The machine’s wire is tied with a blue scarf. = The machine’s lever is tied with a gift ribbon. = A machine that is wrapped like a present. Who does that? = *un ruban* goes around a present. Do you wear it around your neck? = *le fil* is thin and very long. Is it the arm that you pull?
+@talk
+Madame, est-ce que vous aimeriez voir sous la bâche ? = Madam, would you like to see under the tarp? = *aimer* is regular: *vous aimerez*, you will like, and *vous aimeriez*, you would like. = Oui, mais je demanderais d’abord la permission. = Yes, but I would ask for permission first. = *demander* already has for inside: ask for something is *demander quelque chose*. = oui, mais je demanderais …
+Selon toi, qu’est-ce que cette machine préparerait ? = In your opinion, what would this machine prepare? = *selon toi* is according to you: a nice way to ask for a guess. = Elle préparerait le souper, et elle laverait la vaisselle ! = It would make supper, and it would wash the dishes! = *une machine* is feminine, so *elle*. English says it. = elle préparerait … · elle laverait …
+@model
+Solid = Sous une bâche bleue, il y a une énorme machine avec un levier rouge. Selon Sam, elle préparerait des crêpes. Selon Léa, elle rangerait nos dossiers. Moi, je ne tirerais pas ce levier sans permission. Avec cette machine, Gaston dormirait toute la journée. Mais il dort déjà toute la journée ! = Under a blue tarp, there is an enormous machine with a red lever. According to Sam, it would make crêpes. According to Léa, it would tidy our files. I wouldn’t pull that lever without permission. With this machine, Gaston would sleep all day. But he already sleeps all day!
+@gap
+C’est seulement un rêve : avec un robot, je ___ plus longtemps. = dormirais / dormirai / dormirait = A dream, so the conditional, and *je* takes -ais: *dormirais*. = Without the s, *dormirai* is the future: a plan, not a dream. = -ait goes with *il* or *elle*. Here you see *je*.
+C’est décidé : demain, je ___ au juge. = parlerai / parlerais / parlait = It is decided, so the future: *parlerai*, with no s. = *parlerais* is I would speak. But the decision is made! = *parlait* is the *imparfait*, and it doesn’t go with *demain* or with *je*.
+À ta place, nous ___ encore un peu. = attendrions / attendrons / attendrait = Advice, so the conditional: *nous* takes -ions. = *attendrons* is we will wait, a plan. *à ta place* opens an idea. = -ait is for *il* or *elle*, not for *nous*.
+Ma lampe de poche ne marche plus. Je cherche une ___. = pile / bâche / machine = A small battery is *une pile*. = *une bâche* keeps the rain off, but it gives no light. = *une machine* is a bit big for a flashlight.
+@lie
+Cette machine laverais la vaisselle. = Cette machine laverait la vaisselle. = Avec cette machine, je laverais la vaisselle. = *cette machine* is she, so -ait: *laverait*. = This one is true French: -ait for *il* and *elle*. = This one is true French: here *je* is the subject, so -ais.
+Est-ce que vous prendreriez ce train ? = Est-ce que vous prendriez ce train ? = Est-ce que vous prendrez ce train demain ? = *prendre* loses its last e: *prendriez*. = This one is true French: would you take. = This one is true French: -ez is the future, will you take.
+Demain, c’est décidé, nous partirions à midi. = Demain, c’est décidé, nous partirons à midi. = À votre place, nous partirions à midi. = It is decided, so the future, with no i: *partirons*. = This one is true French: a plan in the future. = This one is true French: *à votre place* opens an idea, so -ions.
+@read listen = Something under a blue tarp
+Lundi, le garage de l’école était plein de machines bizarres. = On Monday, the school garage was full of strange machines.
+Le grand concours est vendredi, et tout le quartier prépare quelque chose. = The big contest is on Friday, and the whole neighbourhood is preparing something.
+Dans un coin, une chose énorme attendait sous une bâche bleue. = In a corner, an enormous thing was waiting under a blue tarp.
+Un levier rouge sortait de la bâche, et un long fil passait sous la porte. = A red lever was sticking out of the tarp, and a long wire ran under the door.
+« Est-ce que cette machine est à vous, madame ? » a demandé Léa à la directrice. = “Is this machine yours, madam?” Léa asked the principal.
+« Non, mais avec cette machine, je finirais mon travail à midi. » = “No, but with this machine, I would finish my work at noon.”
+« Elle laverait les couloirs, a dit M. Gagnon, et je mangerais mon sandwich assis. » = “It would wash the hallways,” said Mr. Gagnon, “and I would eat my sandwich sitting down.”
+Sam a fermé les yeux : « Elle préparerait cent crêpes, et personne ne compterait ! » = Sam closed his eyes: “It would make a hundred crêpes, and nobody would count!”
+Selon Léa, elle rangerait tous les dossiers de l’agence. = According to Léa, it would tidy all the agency’s files.
+« Elle utiliserait mon tampon à ma place, a dit Zoé. Non, je garderais mon tampon ! » = “It would use my stamp for me,” said Zoé. “No, I would keep my stamp!”
+Pendant ce temps, Gaston a touché le levier avec son bec. = Meanwhile, Gaston touched the lever with his beak.
+Un engrenage a tourné, et un petit bruit est sorti de la bâche. = A gear turned, and a small noise came out of the tarp.
+Tout le monde a arrêté de parler. = Everybody stopped talking.
+« À ta place, je ne tirerais pas ce levier », a dit Malik doucement. = “In your place, I wouldn’t pull that lever,” said Malik softly.
+Puis Zoé a trouvé un papier, attaché au fil avec un ruban. = Then Zoé found a piece of paper, tied to the wire with a ribbon.
+« Ne touchez pas, s’il vous plaît. Elle ne dort pas, elle pense. » = “Please don’t touch. It isn’t sleeping, it’s thinking.”
+Il n’y avait pas de nom et pas de signature. = There was no name and no signature.
+Alors, j’ai ouvert un nouveau dossier : à qui est cette machine ? = So I opened a new file: whose machine is this?
+@rq What sticks out of the blue tarp? = A red lever = A big wheel = A blue ribbon = *Un levier rouge sortait de la bâche*. = Nobody sees a wheel yet. Listen for a colour after *levier*. = There is a ribbon, but it holds a piece of paper. Listen to the fourth sentence.
+@rq What would Mr. Gagnon do with the machine’s help? = Eat his sandwich sitting down = Finish his work at noon = Wash the hallways twice = *je mangerais mon sandwich assis*. *assis* is sitting down. = That is the principal’s dream. Listen for the sandwich. = The machine would wash the hallways. What would he do himself?
+@rq What does Zoé decide about her stamp? = She would keep it = The machine would use it = She would give it to Léa = First she lets the machine have it, then: *Non, je garderais mon tampon !* = She changes her mind. Listen to the word after *non*. = Léa thinks about her files. Listen for *je garderais*.
+@rq What happens when Gaston touches the lever? = A gear turns and there is a small noise = The tarp falls down = The machine crosses the garage = *Un engrenage a tourné, et un petit bruit est sorti de la bâche*. = The tarp stays where it is. Listen for *un petit bruit*. = Nothing moves away. Listen for the verb after *un engrenage*.
+@rq What does the piece of paper say about the machine? = It is thinking = It is sleeping = It is dangerous = *Elle ne dort pas, elle pense.* = Listen for the *ne … pas* around that verb. = The paper is very polite, and it never says why. Listen to its last word.
+@sound The last consonant, part 2 = You often hear c, r, f and l at the end: *sac*, *moteur*, *neuf*, *fil*. But the r is silent in most words in -ier, like *levier*, and in -er verbs. In the conditional, *-ais*, *-ait* and *-aient* all sound like eh: nothing after the vowel is heard.
+Le chef cherche un sac neuf et du fil. = The chef is looking for a new bag and some thread.
+Le premier papier est sous le levier. = The first piece of paper is under the lever.
+Ils chanteraient, et je danserais. = They would sing, and I would dance.
+@lex
+à ta place | phrase | in your place, if I were you | You give advice: imagine that you stand where the other person stands. The conditional often follows. Say ah tah plahss. | à_ta_place à_votre_place:in_your_place à_ma_place:in_my_place,_for_me | À ta place, je partirais. = In your place, I would leave. ; Parle au juge à ma place ! = Talk to the judge for me!
+@add
+dormir | dormirais:would_sleep dormirait:would_sleep
+laver | laverait:would_wash laverais:would_wash
+manger | mangerions:would_eat mangerais:would_eat
+parler | parlerais:would_speak
+prendre | prendriez:would_take prendrez:will_take
+soulever | soulève:lifts soulèvera:will_lift soulèverai:will_lift soulèverait:would_lift soulèveriez:would_lift
+tourner | tournerait:would_turn
+tirer | tirera:will_pull tireriez:would_pull tirerais:would_pull
+durer | durerait:would_last
+remplacer | remplacera:will_replace
+toucher | toucherais:would_touch
+brancher | brancherons:will_plug_in brancherions:would_plug_in
+aimer | aimerez:will_like aimeriez:would_like
+demander | demanderais:would_ask
+préparer | préparerait:would_prepare
+ranger | rangerait:would_tidy
+attendre | attendrions:would_wait
+partir | partirons:will_leave partirais:would_leave partirions:would_leave
+bizarre | bizarres:strange
+finir | finirais:would_finish
+compter | compterait:would_count
+garder | garderais:would_keep
+utiliser | utiliserait:would_use
+danser | danserais:would_dance
+chanter | chanteraient:would_sing

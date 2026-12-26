@@ -1,0 +1,107 @@
+@title Help wanted
+@intro The mail carrier’s last note was right: the agency needs help. The files have reached the ceiling, and Zoé answers the phone in her sleep. Learn five words for finding a job, review si for things that may really happen, then listen closely to some very big numbers.
+@end Une candidature très polie est arrivée, mais elle n’a pas de nom ! = A very polite application has arrived, but it has no name! = *elle* is *une candidature*, a feminine word. It tells us nothing about the person.
+@after Gaston has applied too. He already works here, but he would like the desk by the window.
+@next the mystery candidate answers three impossible questions, and even finds a mistake. Who knows such things by heart?
+@pins 90,42 316,42 72,250 330,212 200,404
+@tool Review: if it really happens = For something that may really happen, use *si* plus the present. Then the other half takes the future or an order: *si je trouve un emploi, je travaillerai*. The future never comes right after this *si*. Before *il* and *ils*, *si* becomes *s’*, but nowhere else: *s’il pleut*, but *si elle vient*.
+Si Zoé trouve de l’aide, elle dormira mieux. = If Zoé finds help, she will sleep better. = The present after *si*, the future in the other half. English does the same thing.
+S’il pleut demain, nous lirons les lettres à l’intérieur. = If it rains tomorrow, we will read the letters inside. = *si* plus *il* is *s’il*. Even with *demain*, the verb after *si* stays in the present.
+Si elle téléphone, dites-lui que je suis occupé. = If she phones, tell her that I am busy. = *si elle* stays in two full words. The other half is an order with *vous*: *dites-lui*.
+Si vous avez une question, levez la main, s’il vous plaît. = If you have a question, raise your hand, please. = Look at *s’il vous plaît*: it is really if it pleases you, with the same *s’il*.
+Nous ferons une pause si nous finissons avant midi. = We will take a break if we finish before noon. = The *si* half can come second. Then you don’t need a comma.
+@word emploi | un | m | job | chercher | to look for | You employ a person | English employ and French emploi belong to the same family. Un emploi du temps is a schedule: the use of your time. Say ahm-plwah. | a job
+Cet emploi est plus tranquille que le mien, mais il paie moins bien. = This job is quieter than mine, but it doesn’t pay as well. = *cet*, not *ce*, before a vowel. *le mien* is mine, for a masculine thing.
+Est-ce que vous accepteriez un emploi avec une oie, madame ? = Would you accept a job with a goose, madam? = *vous accepteriez* is the conditional: would you accept. It is only an idea for now.
+Mon cousin *cherche* un emploi pour l’été. = My cousin is looking for a job for the summer. = *chercher* already has the for in it. The second for, *pour l’été*, is about time.
+S’il n’aime pas cette place, il *cherchera* un autre emploi. = If he doesn’t like this position, he will look for another job. = After *s’il*, the present. In the other half, the future: *cherchera*.
+@clue La personne qui veut cet emploi n’a pas signé sa lettre. = The person who wants this job didn’t sign the letter. = The person who wants this job signed the letter twice. = The person who offers this job didn’t sign the letter. = Such a polite letter, and nobody to thank. Zoé checked the back of the page too. = Did you see *n’a pas* around the verb? = *veut* comes from *vouloir*. Is that giving or wanting?
+@word candidature | une | f | application | envoyer | to send | What a candidate sends | You know un candidat. Add -ure, and you get the thing that the candidate sends in. It is never the application on your phone. Say kahn-dee-dah-tewr. | an application
+Sa candidature est plus polie qu’une lettre de la reine. = His application is more polite than a letter from the queen. = *polie* agrees with *candidature*, so it takes an e.
+Pourriez-vous lire ma candidature avant vendredi, monsieur ? = Could you read my application before Friday, sir? = *pourriez-vous* plus a whole verb: a very polite question.
+Chaque printemps, ma sœur *envoie* dix candidatures. = Every spring, my sister sends ten applications. = *envoyer* changes its y to i here: *elle envoie*.
+Si tu finis ta lettre ce soir, nous *enverrons* ta candidature demain. = If you finish your letter tonight, we will send your application tomorrow. = The future of *envoyer* is odd: *j’enverrai*, *nous enverrons*, with two r’s.
+@clue Cette candidature est arrivée sans nom, sans adresse et sans photo. = This application arrived with no name, no address and no photo. = This application arrived with no name and no address, but with a photo. = This application left with no name, no address and no photo. = There is only a phone number at the bottom of the page. = Count the word *sans*. How many times do you read it? = *arriver* and *partir* are opposites. Which one do you read?
+@word CV | un | m | resumé, CV | imprimer | to print | A life in two letters | CV is short for curriculum vitae, Latin for the course of a life. Careful: in French, un résumé is only a summary. Say say-vay. | a resumé | CV
+Votre CV est plus long que mon dernier roman, monsieur. = Your resumé is longer than my last novel, sir. = *CV* never changes: *un CV*, *deux CV*. One or two pages are enough.
+Est-ce que je devrais mettre une photo sur mon CV ? = Should I put a photo on my resumé? = *je devrais* is I should. In Canada, the usual answer is no.
+Malik *imprime* son CV sur du papier bleu. = Malik prints his resumé on blue paper. = English prints on blue paper, French on some blue paper: *du papier bleu*.
+Si l’imprimante marche, nous *imprimerons* les CV cet après-midi. = If the printer works, we will print the resumés this afternoon. = *marcher* is also to work, for a machine. After *si*, it stays in the present.
+@clue Le CV a deux pages, mais la ligne du nom est vide. = The resumé has two pages, but the name line is empty. = The resumé has two pages, and the name line is full. = The resumé has ten pages, but the name line is empty. = Did the candidate forget, or was it on purpose? Léa bets on the second one. = *vide* is a glass with no water. Is that full? = *deux* or *dix*? One of them is much shorter.
+@word patron | un | m | boss | rencontrer | to meet | He isn’t your customer | In English, a patron is a customer. In French, le patron is the boss! A woman is la patronne. Say pah-trohn, through your nose at the end. | a boss
+Le patron du restaurant arrive plus tôt que ses cuisiniers. = The restaurant’s boss arrives earlier than his cooks. = *plus tôt* is earlier, for time. *plus vite* is faster, for speed.
+Est-ce que vous aimeriez être votre propre patron ? = Would you like to be your own boss? = Before the noun, *propre* means own. After the noun, it means clean.
+Chaque lundi, Léa *rencontre* le patron de l’épicerie. = Every Monday, Léa meets the boss of the grocery store. = *rencontrer* takes no extra word for with.
+Si vous avez de la chance, vous *rencontrerez* le patron demain. = If you are lucky, you will meet the boss tomorrow. = French has luck: *avoir de la chance*. After *si*, the present: *vous avez*.
+@clue Dans sa lettre, le candidat écrit qu’il ne veut pas devenir patron. = In the letter, the candidate writes that he doesn’t want to become the boss. = In the letter, the candidate writes that he wants to become the boss soon. = In the letter, the candidate writes that he doesn’t want to meet the boss. = He only wants a small desk and a good chair. Our vice-president is relieved. = Read the two small words around *veut* again. = *devenir* is to become. Is that the same as *rencontrer*?
+@word expérience | une | f | experience | avoir | to have | From the job to the lab | It is the same word as English experience, but une expérience is also an experiment in science class. Say ex-pay-ryahnss. | experience
+Son expérience est plus utile qu’un beau costume. = Her experience is more useful than a nice suit. = *son*, not *sa*, before a vowel, even with a feminine word.
+Sans expérience, est-ce que vous auriez peur de cette oie ? = Without experience, would you be afraid of this goose? = French has fear: *avoir peur de*. *vous auriez* is the conditional of *avoir*.
+Mme Tremblay *a* beaucoup d’expérience avec les clients difficiles. = Mrs. Tremblay has a lot of experience with difficult customers. = After *beaucoup*, only *de* or *d’*, never *de l’*.
+Si tu travailles tout l’été, tu *auras* un peu d’expérience. = If you work all summer, you will have a little experience. = *avoir* has a short future stem: *tu auras*.
+@clue Sur la ligne « expérience », le candidat a écrit un seul mot : « beaucoup ». = On the “experience” line, the candidate wrote only one word: “a lot”. = On the “experience” line, the candidate wrote only one word: “nothing”. = On the “experience” line, the candidate wrote a whole page. = Experience of what? He doesn’t say. Léa has underlined it twice. = *beaucoup* or *rien*? They are opposites. = *un seul mot* is only one word. Would that fill a page?
+@talk
+Bonjour, madame. Est-ce que l’emploi est encore libre ? = Hello, madam. Is the job still open? = For a job or a seat, *libre* is available: nobody has taken it yet. = Oui, monsieur. Si vous avez un CV, laissez-le sur le comptoir. = Yes, sir. If you have a resumé, leave it on the counter. = *si* plus the present, then an order. *le* goes after it, with a hyphen. = si vous avez … · laissez-le …
+Qu’est-ce que vous ferez si le patron ne répond pas ? = What will you do if the boss doesn’t answer? = The *si* half comes second here. The present: *ne répond pas*. = S’il ne répond pas, je lui enverrai une autre lettre. = If he doesn’t answer, I will send him another letter. = *s’il* plus the present, then the future. *lui* is to him. = s’il ne répond pas, je lui …
+@model
+Solid = L’agence cherche de l’aide, et cent dix-sept candidatures sont arrivées lundi. Une lettre très polie n’a pas de nom. Si le candidat nous téléphone, Zoé lui posera trois questions. S’il a vraiment de l’expérience, il aura peut-être l’emploi ! = The agency is looking for help, and a hundred and seventeen applications arrived on Monday. One very polite letter has no name. If the candidate phones us, Zoé will ask him three questions. If he really has experience, maybe he will get the job!
+@gap
+Si tu ___ ton CV, je le lirai ce soir. = imprimes / imprimeras / imprimer = After *si*, the present: *tu imprimes*. The future is in the other half. = *imprimeras* is the future. It can’t come right after this *si*. = *imprimer* is the whole verb. *tu* needs an ending.
+S’il fait beau samedi, nous ___ dehors. = mangerons / mangions / manger = *si* plus the present, then the future: *nous mangerons*. = *mangions* is the *imparfait*. Saturday is still ahead of us. = *nous* needs a verb with an ending, not the whole verb.
+Si vous êtes en retard, ___-moi ! = appelez / appeler / appellerez = The other half can be an order: *appelez-moi*. = *appeler* is the whole verb. An order for *vous* ends in -ez. = *appellerez* is a real future. It can’t take *-moi* after it.
+Il travaille ici depuis dix ans : il a beaucoup d’___. = expérience / emploi / patron = Ten years of work give you *de l’expérience*. = *emploi* is a job. Ten years here, and he has only one. = *patron* starts with a p, so you would need *de*, not *d’*.
+@lie
+Si je trouverai un emploi, je serai content. = Si je trouve un emploi, je serai content. = Quand je trouverai un emploi, je serai content. = After this *si*, never the future: *si je trouve*. = This one is true French: the present after *si*. = This one is true French: *quand* does take the future.
+Si il arrive tôt, il fera le café. = S’il arrive tôt, il fera le café. = Si elle arrive tôt, elle fera le café. = *si* plus *il* always becomes *s’il*. = This one is true French: *s’il*. = This one is true French: *si* keeps its i before *elle*.
+Elle a envoyé un candidature. = Elle a envoyé une candidature. = Elle a envoyé un CV. = *candidature* is feminine: *une*. = This one is true French: *une candidature*. = This one is true French: *CV* is masculine.
+@read listen = A hundred and seventeen letters
+Lundi matin, il y avait des dossiers partout, même dans le lit de Gaston. = On Monday morning, there were files everywhere, even in Gaston’s bed.
+Le téléphone a sonné quarante-deux fois avant midi. = The phone rang forty-two times before noon.
+« Si nous ne trouvons pas d’aide, je déménagerai sur la lune ! » a crié Zoé. = “If we don’t find help, I will move to the moon!” shouted Zoé.
+Alors, Léa a accroché une petite annonce sur la porte. = So Léa hung a small ad on the door.
+« L’agence Plume offre un emploi. Si vous êtes curieux, envoyez-nous votre CV ! » = “The Feather Agency is offering a job. If you are curious, send us your resumé!”
+À quatre heures, nous avions déjà reçu cent dix-sept candidatures. = At four o’clock, we had already received a hundred and seventeen applications.
+M. Gagnon voulait l’emploi, mais seulement pendant l’heure du dîner. = Mr. Gagnon wanted the job, but only during the lunch hour.
+Une dame avait même envoyé le CV de son chat. = One lady had even sent her cat’s resumé.
+Son expérience : neuf ans, et trois mille deux cents siestes. = Its experience: nine years, and three thousand two hundred naps.
+Puis Léa a ouvert une enveloppe très propre, sans nom et sans photo. = Then Léa opened a very clean envelope, with no name and no photo.
+« Madame, Monsieur, si vous cherchez une personne sérieuse, lisez cette page, s’il vous plaît. » = “Dear Madam or Sir, if you are looking for a serious person, please read this page.”
+« Je ne veux pas être le patron. J’aimerais seulement être utile. » = “I don’t want to be the boss. I would only like to be useful.”
+« Si vous avez une question, voici mon numéro. » = “If you have a question, here is my number.”
+« C’est le six zéro quatre, cinq cinq cinq, zéro un un neuf. » = “It’s six zero four, five five five, zero one one nine.”
+« Si je ne réponds pas, je vous rappellerai avant le souper. » = “If I don’t answer, I will call you back before supper.”
+« Merci mille fois, et bon courage avec toutes ces lettres. » = “A thousand thanks, and good luck with all these letters.”
+« C’est la lettre la plus polie du monde ! » a dit Sam. = “It’s the most polite letter in the world!” said Sam.
+« Mais qui est-ce ? a demandé Malik. La ligne du nom est vide. » = “But who is it?” asked Malik. “The name line is empty.”
+Gaston a posé son aile sur la lettre : pour lui, c’était oui. = Gaston put his wing on the letter: for him, it was yes.
+« Si nous choisissons trop vite, nous ferons une erreur », a répondu Léa. = “If we choose too fast, we will make a mistake,” answered Léa.
+Alors, j’ai ouvert un nouveau dossier : le candidat parfait. = So I opened a new file: the perfect candidate.
+@rq How many times did the phone ring before noon? = Forty-two times = Twenty-four times = A hundred and seventeen times = *Le téléphone a sonné quarante-deux fois avant midi.* = Those are the same two digits, in the other order. Listen for *quarante*. = That is a bigger number, and it comes at four o’clock. What does it count?
+@rq When would Mr. Gagnon like to work? = Only during the lunch hour = Only in the morning = Only after four o’clock = *mais seulement pendant l’heure du dîner*. His sandwich comes first. = Morning is when the story starts. Listen for the words after *seulement*. = Four o’clock is when they count the letters. Listen for *seulement*.
+@rq What has the cat done three thousand two hundred times? = Taken a nap = Sent a letter = Caught a mouse = *neuf ans, et trois mille deux cents siestes*: that is almost one a day. = The lady did that for the cat, and only once. Listen to the last word of the sentence. = Nobody talks about mice. Listen to the last word of the sentence.
+@rq What is the end of the candidate’s phone number? = zero one one nine = zero one nine one = zero one one six = *cinq cinq cinq, zéro un un neuf*. = Listen again: which digit do you hear twice in a row? = *six* is there, but at the very beginning of the number.
+@rq What does Léa think? = They should not choose too fast = They should choose the polite letter now = They should write another ad = *Si nous choisissons trop vite, nous ferons une erreur.* = That is what Gaston thinks. Listen for *trop vite*. = There is only one ad, and it worked. Listen for *une erreur*.
+@sound Numbers out loud = A year is one big number: 1952 is *mille neuf cent cinquante-deux*. *mille* never takes an s. Alone, *six* and *dix* end in an s sound, but they lose it before a consonant: *dix jours*. In Canada, phone numbers often go one digit at a time.
+Sa grand-mère est née en mille neuf cent cinquante-deux. = Her grandmother was born in nineteen fifty-two.
+La mairie a reçu deux mille trois cents lettres en dix jours. = The town hall got two thousand three hundred letters in ten days.
+Appelez-moi au six zéro quatre, cinq cinq cinq, zéro un deux huit. = Call me at six zero four, five five five, zero one two eight.
+@lex
+imprimer | verb | to print | You know une imprimante, a printer. Say an-pree-may. | imprime:prints imprimes:print imprimé:printed imprimerons:will_print imprimer:to_print | J’imprime mon billet. = I am printing my ticket. ; Elle a imprimé la carte. = She printed the map.
+accepter | verb | to accept, to agree | Two c’s, and you hear the first one as a k. Say ak-sep-tay. | accepte:accepts,_agrees accepté:accepted accepteriez:would_accept accepter:to_accept | J’accepte ton invitation. = I accept your invitation. ; Elle a accepté mon idée. = She accepted my idea.
+annonce | noun, f | ad, announcement | A few lines on a wall or in a newspaper: a job, a lost cat, a bike for sale. Say ah-nohnss. | annonce annonces:ads | J’ai lu ton annonce. = I read your ad. ; Il y a une annonce sur la porte. = There is an ad on the door.
+déménager | verb | to move (house) | You leave one home and live in another. Say day-may-nah-zhay. | déménage:is_moving,_moves déménagent:are_moving déménagé:moved déménagerai:will_move déménager:to_move | Ils déménagent en juin. = They are moving in June. ; Nous avons déménagé hier. = We moved yesterday.
+rappeler | verb | to call back, to remind | Appeler with r- in front: call again. Say rah-play. | rappelle:calls_back,_reminds rappelez:call_back rappellerai:will_call_back rappellera:will_call_back rappelé:called_back rappeler:to_call_back | Je te rappelle ce soir. = I will call you back tonight. ; Il n’a pas rappelé. = He didn’t call back.
+zéro | number | zero | The same word as in English, with an accent. Say zay-roh. | zéro zéros:zeros | Il fait zéro degré. = It is zero degrees. ; Mon numéro finit par un zéro. = My number ends with a zero.
+le mien | pronoun | mine | It replaces my plus a masculine thing. For a feminine thing, la mienne. Say luh myan. | le_mien la_mienne:mine | Ton sac est bleu, et le mien est vert. = Your bag is blue, and mine is green. ; Cette tasse est la mienne. = This cup is mine.
+chance | noun, f | luck | Careful: it is usually luck, not chance. Say shahnss. | chance chances:chances | Bonne chance ! = Good luck! ; Tu as de la chance. = You are lucky.
+@add
+envoyer | envoyez:send enverrons:will_send
+lire | lirons:will_read
+rencontrer | rencontrerez:will_meet
+travailler | travailles:work
+laisser | laissez:leave
+arriver | arrivées:arrived
+poser | posera:will_ask
+trouver | trouvons:find
+imprimer | imprimeras:will_print
+manger | mangions:ate

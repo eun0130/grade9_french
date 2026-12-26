@@ -1,0 +1,6 @@
+@diag
+@title The agency opens
+@intro Inspector You has a new job: head of L’agence Plume, The Feather Agency, in the empty shop beside the school. The doors open tomorrow. While your friends sweep the floor, you answer 30 questions on Grade 10, to see what you remember and what to review. There is no pass mark, so relax. Gaston has made himself vice-president, and he is watching the broom very closely.
+@end La boutique est propre, inspecteur : demain matin, vous ouvrez la porte ! = The shop is clean, inspector: tomorrow morning, you open the door! = *vous ouvrez* is in the present, but *demain matin* puts it in the future. French and English both do this for a plan that is already fixed.
+@after Léa sweeps, Sam washes the window and Malik takes photos. The vice-president sleeps in the only armchair: he says it is a meeting.
+@next a letter arrives under the door, and it is full of crumbs.

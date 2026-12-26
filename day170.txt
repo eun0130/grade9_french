@@ -1,0 +1,22 @@
+@test
+@title Test: who moved the signs?
+@intro Twenty rounds on everything from Days 36 to 39. Get 16 right, and you will turn the last corner. Then speak for two minutes, rewrite your story and talk with a partner.
+@prompt Rewrite your story “Perdus à Québec”, longer. Say where you were and what you saw, and give one person directions with vous. Use que or les with a past verb that agrees, say what you believed with croire, and finish with two sentences about the future.
+@end C’est une équipe de tournage : le film se passe en 1750 ! = It’s a film crew: the film takes place in 1750! = *une équipe* is a team, and *un tournage* is a film shoot. *se passer* is to take place.
+@after In 1750, the streets had no modern signs. So every night, the crew covered the signs or took them down, and every morning, in the fog, they put some of them back in the wrong place. The director is very sorry. He was lost too! He puts every sign back himself and offers Gaston a small part. Gaston keeps the wig.
+@next a small note turns up in a shop, and it talks about Thursday. The problem is that Thursday hasn’t happened yet.
+@speak Qui déplaçait les panneaux à Québec ? = Lundi, nous avons suivi trois panneaux, et nous sommes arrivés trois fois à la même fontaine. Mardi, la rue du Château était dans la rue du Lac ! Les touristes à qui nous avons parlé étaient perdus, eux aussi. Mercredi soir, dans le brouillard, nous avons vu des gens avec des lanternes et de vieux manteaux. Sam a cru que c’étaient des fantômes. Le lendemain, Gaston a trouvé une perruque, et je l’ai montrée au réalisateur. Il a ri, et il a tout expliqué. Son film se passe en 1750, alors son équipe cachait les plaques modernes chaque nuit. Le matin, elle les remettait vite, mais pas toujours dans la bonne rue ! Demain, le réalisateur remettra chaque plaque à sa place. Ensuite, nous prendrons enfin le funiculaire. Gaston jouera un petit rôle dans le film, avec la perruque qu’il a trouvée. Et vous, est-ce que vous aimeriez jouer dans un film ? = On Monday, we followed three signs, and we arrived at the same fountain three times. On Tuesday, Château Street was on Lac Street! The tourists we talked to were lost too. On Wednesday evening, in the fog, we saw people with lanterns and old coats. Sam thought they were ghosts. The next day, Gaston found a wig, and I showed it to the director. He laughed, and he explained everything. His film takes place in 1750, so his crew hid the modern signs every night. In the morning, they put them back quickly, but not always on the right street! Tomorrow, the director will put every sign back in its place. Then we will finally take the funicular. Gaston will play a small part in the film, with the wig he found. And you, would you like to act in a film? = 120
+@rubric I used at least three verbs in the simple future / I put a direct object in front of a past verb and made it agree / I gave clear directions with vous
+@aim 135
+@pair One of you is a lost tourist in Québec City, and the other one lives there and has seen very strange things. Ask and answer with vous, then change roles. = Pardon, est-ce que vous habitez ici ? / Comment est-ce que je vais au funiculaire ? / Quelles rues est-ce que vous avez prises ce matin ? / Où est-ce que je pourrai bien manger ce soir ? / Est-ce que vous croyez aux fantômes ? / Pourquoi est-ce que vous portez une perruque ?
+@lex
+se passer | verb | to take place, to happen | A story or a film se passe somewhere, at some time. Say suh pah-say. | se_passe:takes_place se_passer:to_take_place | L’histoire se passe à Québec. = The story takes place in Québec City. ; Qu’est-ce qui se passe ici ? = What is happening here?
+moderne | adjective | modern | From our time, not from long ago. Say mo-dairn. | moderne modernes:modern | Cette cuisine est moderne. = This kitchen is modern. ; Il aime les maisons modernes. = He likes modern houses.
+remettre | verb | to put back | Mettre with re- in front: put again, put back. Say ruh-metr. | remet:puts_back remis:put_back remettait:put_back remettra:will_put_back remettre:to_put_back | Il remet le livre sur la table. = He puts the book back on the table. ; Je vais remettre mon manteau. = I am going to put my coat back on.
+@add
+déplacer | déplaçait:was_moving
+montrer | montrée:shown
+aimer | aimeriez:would_like
+jouer | jouera:will_play
+porter | portez:are_wearing
+quel | quelles:which

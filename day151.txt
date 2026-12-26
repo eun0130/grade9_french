@@ -1,0 +1,96 @@
+@title The patient in room 12
+@intro A clinic calls the agency about a patient with no name, no file and no visitor. Learn five words for a clinic, learn to say not a single, neither … nor and only, then listen to the quietest case of the year.
+@end Le patient de la chambre douze n’a ni nom, ni dossier, ni visiteur ! = The patient in room twelve has no name, no file and no visitor! = Put *ni* before each missing thing, with no article after it. English just says no three times.
+@after The patient turns over and goes on sleeping. Gaston whispers good night to the door, so loudly that the soup shakes.
+@next the patient finally says something, and sleeps through the whole conversation.
+@pins 70,240 160,392 306,392 322,250 214,304
+@tool Not one, neither, only = You already know *ne … rien*, *ne … jamais* and *personne*. Here are three more. *ne … aucun*, or *aucune* before a feminine noun, is not a single one. *ne … ni … ni* is neither … nor, and *du*, *de la* and *des* disappear after *ni*. *ne … que* takes nothing away: it means only, and *que* stands right before the thing you keep.
+Je n’ai trouvé aucun dossier dans ce tiroir. = I didn’t find a single file in this drawer. = *aucun* does the job of *pas*, so there is no *pas* here. The noun stays singular.
+La clinique n’a aucune chambre libre ce soir. = The clinic has no free room tonight. = *chambre* is feminine, so *aucune*, and you hear the n: oh-kewn.
+Mon grand-père ne boit ni café ni thé. = My grandfather drinks neither coffee nor tea. = You drink *du café*, but after *ni*, the *du* disappears.
+Il ne reste qu’une chaise dans la salle d’attente. = There is only one chair left in the waiting room. = *ne … que* means only. Before a vowel, *que* becomes *qu’*.
+Personne ne parle, et rien ne bouge dans le couloir. = Nobody is speaking, and nothing is moving in the hallway. = *personne* and *rien* can open the sentence. They still need *ne*, but never *pas*.
+@sense que = only (ne … que) = With ne before the verb, que means only: il ne reste qu’une chaise, there is only one chair left. It keeps the thing that comes right after it.
+@word pansement | un | m | bandage | changer | to change | Think of your cut | Panser, to dress a cut, sounds exactly like penser, to think. Think of the cut, and put on un pansement. Say pahns-mahn. | a bandage
+Ce pansement est plus grand que l’aile de Gaston ! = This bandage is bigger than Gaston’s wing! = After *plus grand*, *que* is than. It means only when you see *ne* before the verb.
+Vous n’avez aucun pansement plus petit, monsieur ? = Don’t you have any smaller bandage, sir? = *aucun* goes with *pansement*, a masculine word. The voice goes up at the end: that makes the question.
+Ce matin, l’infirmier *a changé* le pansement de M. Gagnon. = This morning, the nurse changed Mr. Gagnon’s bandage. = *un infirmier* is a man, *une infirmière* is a woman.
+Demain, l’infirmier *changera* le pansement en deux minutes. = Tomorrow, the nurse will change the bandage in two minutes. = *en deux minutes* says how long the job takes.
+@clue Le patient de la chambre douze ne porte aucun pansement. = The patient in room twelve isn’t wearing a single bandage. = The patient in room twelve is wearing only one bandage. = The patient in room two isn’t wearing a single bandage. = No cut and no bandage. So what is this person doing in a clinic? = *aucun* is zero. Is that the same as one? = *douze* is ten plus two. Is it smaller than ten?
+@word comprimé | un | m | pill | avaler | to swallow | Powder, pressed hard | Comprimer is to press together, like English compress. Un comprimé is powder pressed into a small, hard shape. Say kohn-pree-may. | a pill
+Ce comprimé est aussi petit qu’un bouton de chemise. = This pill is as small as a shirt button. = *aussi … que* is as … as. Before *un*, *que* becomes *qu’*.
+Je ne prends aucun comprimé sans parler à mon médecin. = I don’t take any pills without talking to my doctor. = French keeps *aucun comprimé* singular, where English says any pills.
+Hier, ma mère *a avalé* son comprimé avec un verre d’eau. = Yesterday, my mother swallowed her pill with a glass of water. = *son* goes with *comprimé*, not with the mother.
+Ce midi, M. Gagnon *avalera* son comprimé avant son sandwich. = At noon today, Mr. Gagnon will swallow his pill before his sandwich. = *avalera* is the whole verb *avaler* plus *-a*.
+@clue Près du lit, il n’y a ni comprimé ni verre d’eau. = Near the bed, there is no pill and no glass of water. = Near the bed, there is a pill, but no glass of water. = Near the door, there is no pill and no glass of water. = Nothing to swallow, nothing to drink. This is a strange kind of patient. = *ni … ni* takes away both things. Is the pill still there? = *le lit* is where you sleep. Do you open it with a key?
+@word piqûre | une | f | shot, injection | recevoir | to get, to receive | From a bee or from a nurse | Une piqûre is what a needle leaves, and it is also a bee sting or a mosquito bite. Say pee-kewr. | a shot
+Une piqûre est beaucoup plus rapide qu’un examen de maths. = A shot is much quicker than a math exam. = *beaucoup* before *plus rapide* is much. Never say *très plus*.
+Est-ce que la piqûre vous a fait mal, madame ? = Did the shot hurt you, madam? = *faire mal à* is to hurt somebody. Here, the somebody is *vous*.
+Lundi, Zoé *a reçu* une piqûre, et elle n’a rien senti. = On Monday, Zoé got a shot, and she felt nothing. = In the past, *rien* stands between *a* and *senti*.
+La semaine prochaine, toute la classe *recevra* une piqûre à l’école. = Next week, the whole class will get a shot at school. = *recevoir* builds its future on *recevr-*. *toute la classe* is singular.
+@clue Le patient n’a reçu qu’une couverture, et aucune piqûre. = The patient got only a blanket, and no shot. = The patient got only a pillow, and no shot. = The patient got only a blanket, and one shot. = A blanket is the only treatment here. The nurse seems very happy with it. = *une couverture* covers all of you. Does it go under your head? = *aucune* is zero. Is that the same as *une* alone?
+@word stéthoscope | un | m | stethoscope | utiliser | to use | Look inside the chest | It is built from two Greek pieces: chest and look at. French says a plain t for th. Say stay-toh-skop. | a stethoscope
+Ce stéthoscope est plus froid que la glace ! = This stethoscope is colder than ice! = For ice in general, French says *la glace*, with an article.
+Vous n’avez qu’un stéthoscope pour toute la clinique ? = You have only one stethoscope for the whole clinic? = *n’* before the verb and *qu’* before the thing: only one.
+L’infirmier *a utilisé* son stéthoscope pour écouter le cœur de Gaston. = The nurse used his stethoscope to listen to Gaston’s heart. = *écouter* needs no *à*: you listen the heart.
+Un jour, Zoé *utilisera* un vrai stéthoscope, pas un jouet. = One day, Zoé will use a real stethoscope, not a toy. = *un jour* can point to a day in the future.
+@clue L’infirmier range son stéthoscope : le cœur du patient va très bien. = The nurse puts his stethoscope away: the patient’s heart is just fine. = The nurse looks for his stethoscope: the patient’s heart is just fine. = The nurse puts his stethoscope away: the patient’s back is just fine. = A good heart, no cut, no pill. Is this patient really sick? = *ranger* is to put a thing in its place. Is it lost? = *le cœur* beats in your chest. Is it behind you?
+@word blouse | une | f | white coat | porter | to wear | Not a pretty shirt | It’s a false friend. In a clinic, une blouse is the long white coat, not an English blouse. In Québec, many people say un sarrau. Say blooz. | a white coat
+La blouse de l’infirmier est plus blanche que la neige. = The nurse’s white coat is whiter than snow. = *blanc* becomes *blanche* for *blouse*, a feminine word.
+Pourquoi est-ce que personne ne porte de blouse à la réception ? = Why is nobody wearing a white coat at the front desk? = After *personne ne*, *une blouse* becomes *de blouse*, just as it does after *pas*.
+Pour la photo, Gaston *a porté* une blouse beaucoup trop longue. = For the photo, Gaston wore a white coat that was much too long. = *long* becomes *longue*: the u keeps the g hard.
+L’été prochain, Léa *portera* une blouse pendant son stage. = Next summer, Léa will wear a white coat during her internship. = *pendant son stage* is during. The time words *l’été prochain* call for the future.
+@clue Cette semaine, une seule personne porte une blouse : l’infirmier. = This week, only one person is wearing a white coat: the nurse. = This week, only one person is wearing a white coat: the patient. = This week, two people are wearing a white coat: the nurses. = According to the board at the front desk, there is no doctor this week. = *l’infirmier* looks after people. Is he the one in the bed? = *une seule* is just one. Is that two?
+@talk
+Vous n’avez trouvé aucun papier dans ses poches ? = You didn’t find any paper in his or her pockets? = *ses* doesn’t say if the patient is a man or a woman. = Non, aucun. Je n’ai ni nom ni adresse ! = No, none. I have no name and no address! = *aucun* can stand alone in an answer. Then *ni … ni*, with no articles. = non, aucun … · ni nom ni …
+Est-ce que le médecin est là, monsieur ? = Is the doctor in, sir? = *être là* is to be in, or to be here. = Non, il n’y a aucun médecin cette semaine. Je n’ai qu’un patient. = No, there is no doctor this week. I have only one patient. = *aucun* takes everything away, *ne … que* keeps one. = non, il n’y a aucun … · je n’ai qu’…
+@model
+Solid = Dans la chambre douze, personne ne parle. Le patient n’a ni nom, ni dossier, ni visiteur. Il ne porte aucun pansement, et il n’a reçu aucune piqûre. L’infirmier porte une blouse blanche, et il ne dit qu’un mot : « Silence ! » = In room twelve, nobody is speaking. The patient has no name, no file and no visitor. The patient isn’t wearing a single bandage and hasn’t had a single shot. The nurse is wearing a white coat, and he says only one word: “Silence!”
+@gap
+Ce matin, je n’ai vu ___ visiteur dans le couloir. = aucun / aucune / rien = *visiteur* is masculine: *aucun visiteur*, not a single visitor. = *aucune* goes before a feminine noun, like *aucune visite*. = *rien* is nothing, and it never stands right before a noun.
+Zoé ne mange ni viande ___ poisson. = ni / ou / pas = One *ni* for each thing: *ni viande ni poisson*. = *ou* is or, but after a first *ni*, French needs a second one. = *ni* already says no. There is no room for *pas*.
+Dépêchez-vous, madame ! Il ne reste ___ cinq minutes. = que / aucune / ni = *ne … que* is only: five minutes, and no more. = *aucune* is zero, but there are still five minutes. = *ni* comes in pairs, one for each missing thing.
+À la clinique, l’infirmier porte une ___ blanche. = blouse / piqûre / comprimé = You wear *une blouse*: it’s a white coat. = *une piqûre* is a shot. You get one, but you can’t wear it. = *un comprimé* is masculine, and you swallow it.
+@lie
+Je n’ai pas aucun dossier. = Je n’ai aucun dossier. = Je n’ai pas de dossier. = *aucun* already does the job of *pas*. Choose one of them, never both. = This one is true French: *ne … aucun* is not a single one. = This one is true French: after *pas*, *un* becomes *de*.
+Il ne boit ni café et thé. = Il ne boit ni café ni thé. = Il ne boit pas de café. = Two things are missing, so say *ni* twice. = This one is true French: *ni … ni*, with no articles. = This one is true French: a plain *ne … pas*.
+Personne est dans la salle d’attente. = Personne n’est dans la salle d’attente. = Il n’y a personne dans la salle d’attente. = *personne* needs its *ne*, even when it opens the sentence: *personne n’est*. = This one is true French: *personne* plus *n’*. = This one is true French: *il n’y a personne* is there is nobody.
+@read listen = The quietest patient in town
+Lundi, à sept heures, le téléphone a sonné à l’agence. = On Monday, at seven o’clock, the phone rang at the agency.
+« Ici la clinique. Venez vite, mais ne faites aucun bruit ! » a dit une petite voix. = “This is the clinic. Come quickly, but don’t make any noise!” said a small voice.
+La réceptionniste nous attendait devant la porte, très inquiète. = The receptionist was waiting for us at the door, very worried.
+« Hier soir, j’étais encore en vacances », a-t-elle expliqué. = “Last night, I was still on vacation,” she explained.
+« Et ce matin, il y a quelqu’un dans la chambre douze ! » = “And this morning, there is somebody in room twelve!”
+« Je n’ai ni son nom, ni son adresse, ni son dossier. » = “I have no name, no address and no file.”
+Nous avons ouvert la porte très doucement. = We opened the door very gently.
+Le patient dormait, et on ne voyait qu’une couverture et un pied. = The patient was sleeping, and we could see only a blanket and one foot.
+Il ne portait aucun pansement, et il n’y avait aucun comprimé près du lit. = There was no bandage, and there wasn’t a single pill near the bed.
+« Est-ce que ce patient a reçu une piqûre ? » a demandé Léa. = “Did this patient get a shot?” asked Léa.
+L’infirmier est arrivé avec sa blouse blanche et son stéthoscope. = The nurse arrived with his white coat and his stethoscope.
+« Aucune piqûre, a-t-il répondu tout bas. Son cœur va très bien. » = “No shot,” he answered very quietly. “The heart is just fine.”
+« Et le médecin ? » « Il n’y a aucun médecin cette semaine. » = “And the doctor?” “There is no doctor this week.”
+Sam avait apporté de la soupe, mais personne ne s’est réveillé. = Sam had brought soup, but nobody woke up.
+Gaston, lui, voulait un pansement aussi, seulement par politesse. = As for Gaston, he wanted a bandage too, only out of politeness.
+L’infirmier a mis un pansement sur son aile, et notre vice-président était très fier. = The nurse put a bandage on his wing, and our vice-president was very proud.
+Zoé a ouvert un dossier, mais elle n’a écrit que deux mots : « Chambre douze ». = Zoé opened a file, but she wrote only two words: “Room twelve”.
+Puis elle a utilisé son tampon, et ce bruit a réveillé tout l’étage. = Then she used her stamp, and that noise woke up the whole floor.
+Tout le monde est sorti dans le couloir, sauf le patient de la chambre douze ! = Everybody came out into the hallway, except the patient in room twelve!
+@rq Why doesn’t the receptionist know the patient? = She was on vacation until last night = She is new in town = She has lost the file = *Hier soir, j’étais encore en vacances.* The patient was there when she came back. = Nothing about a new town. Listen for *en vacances*. = There never was a file: *ni son dossier*. Listen to what she did yesterday.
+@rq What can you see of the patient? = A blanket and one foot = A bandage and one hand = Only a white coat = *on ne voyait qu’une couverture et un pied*: *ne … que* is only. = There is *aucun pansement*. Listen for the words after *ne … que*. = The nurse wears the white coat. Listen for what is on the bed.
+@rq What does the nurse say about the patient? = The heart is just fine = There was one shot = The doctor is coming tonight = *Son cœur va très bien*, says the nurse, very quietly. = He says *aucune piqûre*, and that is zero. = There is no doctor this week. Listen for the word *cœur*.
+@rq Why does Gaston get a bandage? = He wants one, out of politeness = He hurt his wing at the rink = Zoé stepped on his foot = *Gaston voulait un pansement aussi, seulement par politesse.* He limps for the same reason. = The bandage goes on his wing, but nothing happened to it. Listen for *politesse*. = Nobody steps on him in this text. Listen for what he wants.
+@rq What happens when Zoé uses her stamp? = Everybody wakes up except the patient = The patient sits up = Nobody hears it = *ce bruit a réveillé tout l’étage*, *sauf le patient*. *sauf* is except. = Listen for the little word *sauf* near the end. = The whole floor hears it. Who comes out into the hallway?
+@sound No puff, please = At the start of an English word, p, t and k come with a small puff of air: pie, tea, key. In French, there is almost no puff. Hold a tissue in front of your mouth and read the three sentences: the tissue should stay still.
+Papa prépare une petite portion de poisson. = Dad is making a small portion of fish.
+Ta tante tousse toute la nuit. = Your aunt coughs all night.
+Quel collègue cache les clés du casier ? = Which co-worker is hiding the keys to the locker?
+@lex
+aucun | adjective, pronoun | not a single, no | Goes with ne, and takes the place of pas: ne … aucun. The noun stays singular. Say oh-kuhn, and oh-kewn for aucune. | aucun:not_a_single,_none aucune:not_a_single,_none | Je n’ai aucun problème. = I don’t have a single problem. ; Il n’a aucune idée. = He has no idea.
+ni | connector | neither, nor | One ni for each missing thing: ni … ni. Say nee. | ni | Elle n’a ni chat ni chien. = She has neither a cat nor a dog. ; Ni toi ni moi ! = Neither you nor me!
+infirmier | noun, m | nurse (a man) | You know une infirmière. The man’s word loses the final e and the accent. Say an-feer-myay. | infirmier infirmiers:nurses | L’infirmier est gentil. = The nurse is kind. ; Son père est infirmier. = His father is a nurse.
+réceptionniste | noun, m or f | receptionist | The person at the front desk, la réception. The same form for a man and a woman. Say ray-sep-syoh-neest. | réceptionniste réceptionnistes:receptionists | La réceptionniste répond au téléphone. = The receptionist answers the phone. ; Il est réceptionniste. = He is a receptionist.
+visiteur | noun, m | visitor | From visiter. For a woman, say une visiteuse. Say vee-zee-tuhr. | visiteur visiteurs:visitors visiteuse:visitor | Le musée a beaucoup de visiteurs. = The museum has a lot of visitors. ; Un visiteur attend. = A visitor is waiting.
+cœur | noun, m | heart | You also know it from par cœur, by heart. Say kur, like cur in curl. | cœur cœurs:hearts | Mon cœur bat vite. = My heart is beating fast. ; Elle a bon cœur. = She has a kind heart.
+bouger | verb | to move | You move your arm, or you just can’t sit still. Say boo-zhay. | bouge:moves,_is_moving bougé:moved bouger:to_move | Ne bouge pas ! = Don’t move! ; Il bouge tout le temps. = He moves all the time.
+@add
+avaler | avalera:will_swallow

@@ -1,0 +1,111 @@
+@title It’s everywhere this morning
+@intro Monday, eight in the morning: one sentence is running through the whole town, and it has feathers in it. Learn five words, learn to give an opinion with reasons, then listen carefully: who told whom?
+@end Tout le monde a entendu la rumeur, mais personne ne sait qui l’a lancée ! = Everybody has heard the rumour, but nobody knows who started it! = *lancer une rumeur* is to start a rumour. *lancée* agrees with *l’*, the rumour, in front of the verb.
+@after Gaston reads the headline twice, puts on dark glasses and moves in under the counter, with all his files and all his cookies.
+@next two student papers tell the same story in two very different ways. Which one can you believe?
+@pins 74,194 326,34 74,30 200,128 336,180
+@tool Review: what you think, and why = Open an opinion with *à mon avis*, *selon moi* or *je pense que*. To speak for yourself after somebody else, use *quant à moi*, as for me. Give two reasons that add up with *d’une part … d’autre part*. To turn the other way, use *par contre*, on the other hand. An opinion with a reason becomes an argument.
+À mon avis, cette histoire est fausse, parce que personne n’a de preuve. = In my opinion, this story is false, because nobody has any proof. = Opinion first, then the reason after *parce que*. *fausse* is the feminine of *faux*.
+Selon moi, un robot ne peut pas remplacer une vraie oie. = In my view, a robot can’t replace a real goose. = *selon* plus a person: *selon moi*, *selon vous*, *selon Léa*. No *que* after it.
+Léa est inquiète. Quant à moi, je reste très calme. = Léa is worried. As for me, I am staying very calm. = *quant à* ends in t. *quand*, with a d, is when.
+D’une part, Gaston est drôle ; d’autre part, il connaît toute la ville. = For one thing, Gaston is funny; for another, he knows the whole town. = Two reasons on the same side. The second one makes the first one stronger.
+Ce robot ne mange rien. Par contre, il ne fait rire personne. = This robot eats nothing. On the other hand, it doesn’t make anybody laugh. = *par contre* turns the other way: a good point, then a bad one. *faire rire* is to make people laugh.
+@word rumeur | une | f | rumour | lancer | to start, to throw | Feminine, like couleur | Many French nouns in -eur for things you can’t touch are feminine: une couleur, une odeur, une rumeur. Lancer is to throw, and a rumour flies like a ball. Say rew-muhr. | a rumour
+Cette rumeur est plus rapide que l’autobus de l’école ! = This rumour is faster than the school bus! = *rapide* has the same form for a feminine word like *rumeur*.
+Est-ce que vous avez entendu la rumeur sur Gaston, madame ? = Have you heard the rumour about Gaston, madam? = *une rumeur sur* somebody: French says on, English says about.
+On *lance* parfois une rumeur sans le savoir. = Sometimes, people start a rumour without knowing it. = *sans le savoir*: *le* stands for the whole idea. Nobody has to be mean to start one.
+Demain, quelqu’un *lancera* une autre rumeur, et on oubliera la première. = Tomorrow, somebody will start another rumour, and people will forget the first one. = *la première* alone is the first one. French needs no word for one here.
+@clue M. Gagnon a entendu la rumeur chez la coiffeuse, puis il l’a racontée au chauffeur. = Mr. Gagnon heard the rumour at the hairdresser’s, then he told it to the driver. = Mr. Gagnon heard the rumour at the bakery, then he told it to the driver. = Mr. Gagnon heard the rumour at the hairdresser’s, then he told it to the principal. = Everybody points to somebody else. Léa draws an arrow for each of them. = *une coiffeuse* works with scissors. Does she bake bread? = *un chauffeur* sits behind a wheel. Is he in charge of a school?
+@word opinion | une | f | opinion | partager | to share | Same letters, softer music | It is spelled as in English, but the end goes through your nose. It is feminine, yet you say mon opinion, because it starts with a vowel. Say oh-pee-nyohn. | an opinion
+L’opinion de M. Gagnon est plus longue que le journal ! = Mr. Gagnon’s opinion is longer than the newspaper! = *longue* is the feminine of *long*. The u keeps the g hard.
+Quelle est votre opinion sur les robots, monsieur ? = What is your opinion on robots, sir? = *opinion sur* is opinion on. French keeps *les*, because you mean robots in general.
+Quant à moi, je *partage* l’opinion de Léa : il faut une preuve. = As for me, I share Léa’s opinion: we need proof. = *partager une opinion* is to have the same one. *il faut* plus a noun is we need.
+Demain, vous *partagerez* votre opinion avec toute la classe. = Tomorrow, you will share your opinion with the whole class. = Here, *partager* is to tell others. The word *avec* makes the difference.
+@clue Tout le monde a une opinion, mais personne n’a vu de robot à l’école. = Everybody has an opinion, but nobody has seen a robot at the school. = Everybody has an opinion, but nobody has seen a robot at the station. = Everybody has an opinion, and everybody has seen a robot at the school. = Many voices, no eyes. An opinion is not a witness. = *une école* has classrooms. Do trains stop there? = *personne ne* counts to zero. Is that everybody?
+@word argument | un | m | argument | présenter | to present | Nobody has to shout | Un argument is a reason that supports an idea. When two people shout at each other, French says une dispute. Say ar-gew-mahn, and leave the t silent. | an argument
+Votre deuxième argument est meilleur que le premier, monsieur. = Your second argument is better than the first one, sir. = *meilleur* goes with a noun, *argument*. With a verb, it would be *mieux*.
+Est-ce que le journal a un seul argument sérieux ? = Does the newspaper have a single serious argument? = *un seul* is a single one, and it comes before the noun.
+Léa *présente* deux arguments : d’une part, le prix ; d’autre part, le bruit. = Léa presents two arguments: for one thing, the price; for another, the noise. = Two reasons that add up. A robot is expensive, and it beeps.
+Mercredi, nous *présenterons* nos arguments à la directrice. = On Wednesday, we will present our arguments to the principal. = *présenter* something *à* somebody. *mercredi* alone is this Wednesday.
+@clue La directrice présente un seul argument : elle n’a acheté aucun robot. = The principal presents a single argument: she hasn’t bought any robot. = The principal presents a single argument: she has bought only one robot. = The driver presents a single argument: he hasn’t bought any robot. = No contract, no bill, no robot. So where does the story come from? = *ne … aucun* means not a single one. How many is that? = *la directrice* runs the school. Does she drive the bus?
+@word manchette | une | f | headline | lire | to read | A sleeve on the front page | Manche is a sleeve, and une manchette is the cuff of a shirt. It is also the big title at the top of a newspaper. Say mahn-shet. | a headline
+Cette manchette est plus grosse que l’article ! = This headline is bigger than the article! = *grosse* is about size. Big letters don’t make a story more true.
+Vous n’avez lu que la manchette, monsieur, pas l’article. = You have only read the headline, sir, not the article. = *ne … que* is only. It goes around *avez lu*.
+Chaque matin, M. Gagnon *lit* les manchettes avec son café. = Every morning, Mr. Gagnon reads the headlines with his coffee. = *lit* is *lire* with *il*. The t is silent.
+Demain, vous *lirez* une autre manchette, beaucoup plus calme. = Tomorrow, you will read another headline, a much calmer one. = *beaucoup plus* is much more. French needs no word for one.
+@clue La manchette n’est qu’une question : « Un robot à la place de Gaston ? » = The headline is only a question: “A robot instead of Gaston?” = The headline is only a question: “A robot beside Gaston?” = The headline is only a question: “A dog instead of Gaston?” = A question mark on the front page often means that nobody has checked. = *à la place de* takes somebody’s chair. Does it sit next to it? = *un robot* runs on batteries. Does it bark?
+@word désaccord | un | m | disagreement | exprimer | to express | It undoes accord | You know d’accord. Put dés- in front, and it turns around: un désaccord. When you disagree, you are en désaccord. Say day-zah-kor. | a disagreement
+Un désaccord poli est plus utile qu’une dispute. = A polite disagreement is more useful than an argument. = Here, English argument is *une dispute*. A French *argument* is a reason.
+Est-ce que vous êtes en désaccord avec cet article, madame ? = Do you disagree with this article, madam? = *être en désaccord avec* is to disagree with. No article after *en*.
+Gaston *exprime* son désaccord avec ses deux ailes. = Gaston expresses his disagreement with both wings. = *avec* is the tool here, not the enemy: he uses his wings to say no.
+Au débat, Zoé *exprimera* son désaccord sans crier. = At the debate, Zoé will express her disagreement without shouting. = *sans* plus the whole verb: *sans crier*, without shouting.
+@clue Malgré un petit désaccord, tous les témoins parlent de dimanche soir. = Despite a small disagreement, all the witnesses speak of Sunday evening. = Despite a small disagreement, all the witnesses speak of Saturday evening. = Despite a small disagreement, all the witnesses speak of Sunday morning. = So before Sunday, nobody had heard anything. Write the day in your file. = Is *dimanche* the day before or the day after *samedi*? = *le soir* comes when it gets dark. Is that breakfast time?
+@talk
+À votre avis, est-ce qu’un robot peut remplacer une oie, monsieur ? = In your opinion, can a robot replace a goose, sir? = *à mon avis* becomes *à votre avis* when you ask somebody politely. = À mon avis, non. D’une part, il ne vole pas ; d’autre part, il n’aime personne. = In my opinion, no. For one thing, it can’t fly; for another, it doesn’t love anybody. = Two reasons that add up. French often says *il ne vole pas* where English says can’t. = à mon avis, non · d’une part … · d’autre part …
+Est-ce que vous partagez l’opinion du journal, madame ? = Do you share the newspaper’s opinion, madam? = *partager l’opinion de* somebody: *de* plus *le* makes *du*. = Non, je suis en désaccord avec lui. Par contre, j’aime sa manchette. = No, I disagree with it. On the other hand, I like its headline. = *lui* is *le journal* here. *par contre* turns the other way. = non, je suis en désaccord … · par contre …
+@model
+Solid = Selon moi, cette rumeur est fausse. D’une part, la directrice n’a acheté aucun robot ; d’autre part, personne n’a de preuve. Par contre, tout le monde partage son opinion ! Quant à Gaston, il lit la manchette et il exprime son désaccord sous le comptoir. = In my view, this rumour is false. For one thing, the principal hasn’t bought any robot; for another, nobody has any proof. On the other hand, everybody is sharing their opinion! As for Gaston, he is reading the headline and expressing his disagreement under the counter.
+@gap
+Zoé aime les robots. ___ à moi, je préfère les oies. = Quant / Quand / Selon = *quant à moi*, with a t: as for me. = *quand*, with a d, is when. Look at the little *à* after the gap. = *selon* goes straight to the person: *selon moi*, with no *à*.
+D’une part, il pleut ; d’___ part, je suis fatigué. = autre / une / un = The pair is *d’une part … d’autre part*. = *d’une part* already opened the sentence. Now you need its partner. = *part* is feminine, and you need the word for other.
+Ce café est délicieux. Par ___, il coûte très cher. = contre / avis / part = A good point, then a bad one: *par contre*. = *avis* goes with *à mon*. After *par*, you need the word for against. = *part* goes with *d’une* or *d’autre*. Here, you turn the other way.
+Je n’ai lu que la ___ en grosses lettres, pas l’article. = manchette / rumeur / dispute = Big letters above an article: *la manchette*. = *une rumeur* travels by mouth. It has no letters. = *une dispute* is a quarrel. You hear it, you don’t read it.
+@lie
+À moi avis, c’est une blague. = À mon avis, c’est une blague. = Selon moi, c’est une blague. = *avis* is a noun, so it takes *mon*: *à mon avis*. = This one is true French: *mon* plus *avis*. = This one is true French: *selon* takes *moi*.
+Je suis désaccord avec toi. = Je suis en désaccord avec toi. = Je ne suis pas d’accord avec toi. = You are *en* désaccord. The little *en* is missing. = This one is true French: *en désaccord*. = This one is true French, and it is what people say most.
+Quant à Léa, elle est partage mon opinion. = Quant à Léa, elle partage mon opinion. = Quant à Léa, elle a partagé mon opinion. = Choose one verb form: *elle partage*. *est* has no job here. = This one is true French: the present. = This one is true French: *partager* takes *avoir* in the past.
+@read listen = Who told you that?
+Lundi matin, à huit heures, l’agence était déjà pleine de monde. = On Monday morning, at eight o’clock, the agency was already full of people.
+« C’est vrai, inspecteur ? L’école va remplacer Gaston par un robot ? » a crié la boulangère. = “Is it true, Inspector? Is the school going to replace Gaston with a robot?” cried the baker.
+Sur le comptoir, la manchette du journal était énorme. = On the counter, the newspaper’s headline was enormous.
+Gaston l’a lue deux fois, puis il a disparu sous le comptoir. = Gaston read it twice, then he disappeared under the counter.
+« Qui vous a dit ça, madame ? » a demandé Léa en ouvrant son cahier. = “Who told you that, madam?” asked Léa, opening her notebook.
+« Tout le monde ! La factrice, par exemple », a répondu la boulangère. = “Everybody! The mail carrier, for example,” answered the baker.
+J’ai téléphoné à la factrice, et elle m’a envoyé chez le chauffeur d’autobus. = I phoned the mail carrier, and she sent me to the bus driver.
+C’est M. Gagnon qui avait raconté la rumeur au chauffeur, et il l’avait entendue chez la coiffeuse. = It was Mr. Gagnon who had told the driver the rumour, and he had heard it at the hairdresser’s.
+« Et vous, madame, qui vous l’a dit ? » ai-je demandé à la coiffeuse. = “And you, madam, who told you?” I asked the hairdresser.
+« Moi ? Mais c’est la boulangère ! » = “Me? Well, the baker did!”
+Léa a regardé son dessin : les flèches faisaient un cercle parfait. = Léa looked at her drawing: the arrows made a perfect circle.
+« À mon avis, cette histoire est fausse, a dit Malik. Personne n’a vu ce robot à l’école. » = “In my opinion, this story is false,” said Malik. “Nobody has seen this robot at the school.”
+« Je suis en désaccord avec toi, a répondu Zoé. D’une part, Noah a construit une oie robot ; d’autre part, elle roule très bien. » = “I disagree with you,” answered Zoé. “For one thing, Noah built a robot goose; for another, it rolls very well.”
+« C’est un bon argument, a dit Léa. Par contre, ce robot était un cadeau pour Gaston. » = “That’s a good argument,” said Léa. “On the other hand, that robot was a present for Gaston.”
+L’inspecteur Roy, notre stagiaire, servait du café aux témoins. = Inspector Roy, our trainee, was serving coffee to the witnesses.
+« Quant à moi, je n’ai pas d’opinion, a-t-il dit. J’attends une preuve. » = “As for me, I have no opinion,” he said. “I am waiting for proof.”
+À neuf heures, la directrice nous a appelés. = At nine o’clock, the principal called us.
+« Je n’ai rien acheté ! Gaston reste avec nous, bien sûr. » = “I haven’t bought anything! Gaston is staying with us, of course.”
+Une aile est sortie de sous le comptoir, puis elle a pris un biscuit. = A wing came out from under the counter, then it took a cookie.
+Dehors, trois élèves racontaient déjà la rumeur à un chien. = Outside, three students were already telling the rumour to a dog.
+J’ai ouvert un nouveau dossier, et j’ai écrit : « Qui a parlé le premier ? » = I opened a new file, and I wrote: “Who spoke first?”
+@rq What does Gaston do after reading the headline? = He disappears under the counter = He tears up the newspaper = He phones the principal = *Gaston l’a lue deux fois, puis il a disparu sous le comptoir.* = The newspaper survives. Listen for what happens after *deux fois*. = The principal calls later, and she calls everybody. Listen for the words after *il a disparu*.
+@rq What is special about Léa’s drawing? = The arrows make a circle = One arrow has no name = All the arrows go to the principal = *Les flèches faisaient un cercle parfait*: they lead back to the person who came in first that morning. = Every arrow has a person here. Who told the hairdresser? = The principal isn’t in the drawing. Listen for the shape after *les flèches faisaient*.
+@rq What is Léa’s argument about the robot? = It was a present for Gaston = It is too expensive = It can’t roll = *Par contre, ce robot était un cadeau pour Gaston.* = Nobody gives a price in this text. Listen for the words after *par contre*. = Zoé says the opposite. Listen for Léa’s answer to her.
+@rq What is Inspector Roy waiting for? = Proof = Coffee = A phone call from the baker = *Je n’ai pas d’opinion. J’attends une preuve.* = He is the one who serves it. Listen for the word after *j’attends*. = The baker is already in the room. Listen for the word after *j’attends*.
+@rq What does the principal say? = She hasn’t bought anything = She has bought a cheap robot = Gaston needs a holiday = *Je n’ai rien acheté ! Gaston reste avec nous.* = Listen for the little word *rien* between *ai* and *acheté*. = Gaston isn’t going anywhere. Listen for the verb after his name.
+@sound Where the strong word goes = English hits one word harder: SHE said it. French usually moves the words instead: *c’est elle qui l’a dit*. Or it adds a pronoun: *moi, je pense que non*. The voice still rests on the end of each group of words.
+C’est la directrice qui nous a téléphoné. = It was the principal who phoned us.
+Moi, je pense que cette histoire est fausse. = As for me, I think that this story is false.
+Ce n’est pas un robot, c’est une oie ! = It’s not a robot, it’s a goose!
+@lex
+quant à | phrase | as for | Quant ends in t, and it always has à after it. Say kahn-tah. | quant_à quant:as_for | Quant à lui, il dort encore. = As for him, he is still sleeping. ; Quant à Zoé, elle rit. = As for Zoé, she is laughing.
+d’une part | phrase | for one thing, on the one hand | It opens a pair. Its partner is d’autre part. Say dewn par. | d’une_part | D’une part, c’est trop loin. = For one thing, it’s too far. ; D’une part, elle est drôle, et d’autre part, elle est gentille. = For one thing, she is funny, and for another, she is kind.
+d’autre part | phrase | for another, on the other hand | The second half of the pair, after d’une part. Say doh-truh par. | d’autre_part | D’autre part, je n’ai pas d’argent. = For another thing, I have no money. ; D’autre part, le musée est fermé. = For another thing, the museum is closed.
+article | noun, m | article | A text in a newspaper. Say ar-teekl. | article articles:articles | J’ai lu ton article. = I read your article. ; Cet article est trop long. = This article is too long.
+à la place de | phrase | instead of, in the place of | You take somebody’s seat, la place. Say ah lah plahss duh. | à_la_place_de | Je prends du thé à la place de mon café. = I am having tea instead of my coffee. ; Il joue à la place de Malik. = He is playing instead of Malik.
+malgré | preposition | despite | The noun comes right after it. Say mahl-gray. | malgré | Elle sort malgré la pluie. = She goes out despite the rain. ; Malgré le bruit, il dort. = Despite the noise, he is sleeping.
+flèche | noun, f | arrow | It flies from a bow, or it points the way on a drawing. Say flesh. | flèche flèches:arrows | Suivez les flèches. = Follow the arrows. ; La flèche montre la sortie. = The arrow shows the exit.
+cercle | noun, m | circle | A round line with no beginning and no end. Say sairkl. | cercle cercles:circles | Dessine un cercle. = Draw a circle. ; Les élèves sont en cercle. = The students are in a circle.
+par exemple | phrase | for example | Exemple has an e where English has an a. Say par eg-zahmpl. | par_exemple | J’aime les fruits, par exemple les pommes. = I like fruit, for example apples. ; Mets un chapeau, par exemple. = Wear a hat, for example.
+stagiaire | noun, m/f | trainee, intern | A person who does un stage. Say stah-zhyair. | stagiaire stagiaires:trainees | Le stagiaire apprend vite. = The trainee learns fast. ; Elle est stagiaire dans un journal. = She is an intern at a newspaper.
+lancer | verb | to start, to throw | You can throw a ball or start a rumour. Say lahn-say. | lance:starts,_throws lancé:started,_thrown lancée:started lancera:will_start lancer:to_start,_to_throw | Lance le ballon ! = Throw the ball! ; Elle a lancé son chapeau. = She threw her hat.
+exprimer | verb | to express | To put a feeling or an idea into words. Say ex-pree-may. | exprime:expresses exprimé:expressed exprimera:will_express exprimer:to_express | Gaston exprime son plaisir. = Gaston expresses his pleasure. ; J’ai exprimé mon opinion. = I expressed my opinion.
+faux | adjective | false, wrong | The x is silent. The feminine is fausse, and there you hear the s. Say foh, fohss. | faux fausse:false,_wrong fausses:false | Cette réponse est fausse. = This answer is wrong. ; C’est faux ! = That’s false!
+@add
+à mon avis | à_votre_avis:in_your_opinion
+appeler | appelés:called
+entendre | entendue:heard
+lire | lue:read
+raconter | racontée:told racontaient:were_telling
+partager | partagerez:will_share partagez:share
+présenter | présenterons:will_present
+gros | grosses:big
+oublier | oubliera:will_forget

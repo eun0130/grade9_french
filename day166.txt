@@ -1,0 +1,113 @@
+@title Lost in Québec City
+@intro The class trip starts today, and Mme Tremblay’s hotel is waiting for you. Learn five words for an old city, review the whole simple future, then follow a sign and see where it takes you. Take comfortable shoes.
+@end Nous avons suivi trois panneaux, et nous sommes arrivés trois fois à la même fontaine ! = We followed three signs, and we arrived at the same fountain three times! = *arriver* takes *être*, so *arrivés* agrees with *nous*. *la même* is the same.
+@after Gaston doesn’t see a problem. Three walks, three baths: he calls it the best tour in town.
+@next somebody gives you perfect directions to a bakery. The street is there, but the bakery is not.
+@pins 316,100 82,46 83,206 240,246 346,254
+@tool Review: the simple future, all of it = Take the whole verb and add *-ai, -as, -a, -ons, -ez, -ont*. Verbs in -re lose their last e: *je prendrai*. Some common verbs change the front part, never the ending: *être* gives *ser-*, *avoir* *aur-*, *aller* *ir-*, *faire* *fer-*, *voir* *verr-*, *venir* *viendr-*, *pouvoir* *pourr-*, *devoir* *devr-*, *savoir* *saur-*, *envoyer* *enverr-*.
+Demain, nous prendrons le train, et nous choisirons un bon hôtel. = Tomorrow, we will take the train, and we will choose a good hotel. = Two regular futures. *prendre* loses its last e, and *choisir* keeps everything.
+Vous serez fatigués, mais vous aurez de belles photos. = You will be tired, but you will have beautiful photos. = *être* gives *serez*, *avoir* gives *aurez*. The s in *fatigués* shows that *vous* is several people.
+Quand il pleuvra, nous irons au musée, et nous ferons un dessin. = When it rains, we will go to the museum, and we will make a drawing. = After *quand*, French uses the future too: *il pleuvra*. English stays in the present.
+Tu devras courir, ou tu pourras prendre l’autobus. = You will have to run, or you will be able to take the bus. = *devoir* gives *devras*, one r. *pouvoir* gives *pourras*, two r.
+Ce soir, Zoé saura la réponse, et elle enverra un message. = This evening, Zoé will know the answer, and she will send a message. = *savoir* gives *saura*. *envoyer* gives *enverra*, so you can see *verra* at the end of it.
+@word rempart | un | m | rampart, city wall | longer | to walk along | Rampart with an e | Take the English word rampart and change the first a to an e. It is a thick wall around a city. The t is silent. Say rahn-par. | a rampart
+Ce rempart est plus vieux que toutes les maisons de ma rue. = This rampart is older than all the houses on my street. = *plus vieux que* compares two ages. *vieux* already ends in x, so it can’t take an s.
+Est-ce que vous voyez le rempart derrière les arbres ? = Do you see the rampart behind the trees? = *voir* takes a y with *vous*: *vous voyez*.
+Chaque matin, Mme Tremblay *longe* le rempart avec son café. = Every morning, Mme Tremblay walks along the rampart with her coffee. = *longer* already means walk along, so no word for along is needed.
+Demain, nous *longerons* le rempart jusqu’à l’hôtel. = Tomorrow, we will walk along the rampart as far as the hotel. = The whole verb plus -ons. *jusqu’à* is as far as, or until.
+@clue Le premier panneau dit : « Longez le rempart et tournez à droite. » = The first sign says: “Walk along the rampart and turn right.” = The first sign says: “Walk along the rampart and turn left.” = The first sign says: “Cross the rampart and turn right.” = A clear sign, a clear arrow. What could go wrong? = *à droite* is one side, *à gauche* is the other. Which one is on the sign? = *longer* comes from *long*. Do you go beside the wall or over it?
+@word funiculaire | un | m | funicular, cliff railway | prendre | to take | It starts with fun | The first three letters are fun, and it is: a small cabin climbs a steep hill on rails. Say few-nee-kew-lair. | a funicular
+Le funiculaire est plus rapide que l’escalier, et mes jambes sont contentes. = The funicular is faster than the stairs, and my legs are happy. = *contentes* agrees with *jambes*: feminine and plural. *l’escalier* is singular in French.
+Est-ce que ce funiculaire descend jusqu’au fleuve ? = Does this funicular go down as far as the river? = *un fleuve* is a big river that runs to the sea, like the Saint-Laurent.
+Chaque soir, ma tante *prend* le funiculaire pour rentrer. = Every evening, my aunt takes the funicular to go home. = *prendre* works for anything you ride: *le train, l’autobus, le funiculaire*.
+Samedi, vous *prendrez* le funiculaire, et vous verrez tout le fleuve. = On Saturday, you will take the funicular, and you will see the whole river. = One regular future, *prendrez*, and one rule-breaker, *verrez*.
+@clue Un panneau montre le chemin du funiculaire, mais il n’y a pas de funiculaire ici. = A sign shows the way to the funicular, but there is no funicular here. = A sign shows the way to the museum, but there is no museum here. = A sign shows the way to the funicular, but the funicular is closed today. = The sign is certain, and the sign is wrong. Interesting. = *le musée* is full of paintings. Do you see that word? = *il n’y a pas de* is there is no. Does it say anything about closed doors?
+@word ruelle | une | f | alley | explorer | to explore | A little rue | Rue is a street, and the ending -elle makes it small: a little street between two rows of houses. Say rew-el. | an alley
+Cette ruelle est plus calme que la grande rue. = This alley is quieter than the main street. = *la grande rue* is the big street, so the main one.
+Je ne vois personne dans la ruelle, seulement un gros chat. = I don’t see anybody in the alley, only a big cat. = *ne … personne* is not anybody. There is no *pas* with it.
+Avec son appareil, Malik *explore* chaque ruelle du quartier. = With his camera, Malik explores every alley in the neighbourhood. = *chaque* is always followed by a singular word. *un appareil* is a camera here.
+Après le dîner, nous *explorerons* la ruelle derrière l’hôtel. = After lunch, we will explore the alley behind the hotel. = Two r in *explorerons*, so say both: eks-ploh-ruh-rohn. In Canada, *le dîner* is lunch.
+@clue Nous avons pris trois ruelles différentes, et voilà la même fontaine ! = We took three different alleys, and here is the same fountain! = We took two different alleys, and here is the same fountain! = We took three different alleys, and here is another fountain! = Three ways, one place. The signs send everybody in a circle. = *trois* rhymes with *moi*. What number is that? = *la même* is the same. Is it a new fountain?
+@word fontaine | une | f | fountain | admirer | to admire | Fountain loses its u | Drop the u of fountain and add an e at the end. Say fohn-ten. | a fountain
+La fontaine de la place est plus haute que notre autobus. = The fountain in the square is taller than our bus. = *la place* is a square in a town. It isn’t a place in general.
+Ne buvez pas l’eau de la fontaine, monsieur ! = Don’t drink the water from the fountain, sir! = An order with *ne … pas*: the two parts go around *buvez*, from *boire*.
+Gaston *admire* la fontaine, mais surtout son visage dans l’eau. = Gaston admires the fountain, but above all his face in the water. = *surtout* is above all. Write it as one word.
+Ce soir, vous *admirerez* la fontaine avec toutes ses lumières. = This evening, you will admire the fountain with all its lights. = *admirer* plus -ez. *ses* is its here, for one fountain and several lights.
+@clue Nous passons devant cette fontaine pour la troisième fois. = We are walking past this fountain for the third time. = We are walking past this fountain for the second time. = We are walking behind this fountain for the third time. = Gaston knows the way by heart now. He brings his own towel. = *troisième* starts like *trois*. Is that two? = *devant* is in front of. Are you hidden behind the water?
+@word touriste | un | b | tourist | guider | to guide | Tourist with an e | The same word with an e at the end, for a man and for a woman: un touriste, une touriste. Say too-reest. | - | touristes
+Ce touriste est encore plus perdu que nous ! = This tourist is even more lost than we are! = *encore plus* is even more. After *que*, use *nous*, just as after *avec*.
+Est-ce que vous êtes touriste, ou est-ce que vous habitez ici ? = Are you a tourist, or do you live here? = Like a job, *touriste* takes no article after *vous êtes*.
+Le dimanche, ma voisine *guide* des touristes sur les remparts. = On Sundays, my neighbour guides tourists on the ramparts. = *le dimanche* is every Sunday. The ramparts are so thick that you can walk on top.
+L’été prochain, Léa *guidera* des touristes dans sa propre ville. = Next summer, Léa will guide tourists in her own city. = Before the noun, *propre* means own. After it, *propre* means clean.
+@clue Une touriste cherche le funiculaire depuis deux heures. = A tourist has been looking for the funicular for two hours. = A tourist has been looking for the funicular for ten minutes. = A tourist has been looking for her hotel for two hours. = So you aren’t the only ones. Everybody in this street is lost. = *heures* are longer than *minutes*. Which word do you read? = Look right after *cherche*. Does it go up a cliff, or can you sleep in it?
+@talk
+Pardon, monsieur, où est-ce que je trouverai le funiculaire ? = Excuse me, sir, where will I find the funicular? = To stop a stranger, *Pardon, monsieur* or *Excusez-moi, madame*. Then *vous*. = Vous longerez le rempart, puis vous verrez un petit escalier. = You will walk along the rampart, then you will see a small staircase. = The future makes directions sound gentle, like a promise. = vous longerez … · vous verrez …
+Qu’est-ce que vous ferez demain, s’il pleut toute la journée ? = What will you do tomorrow if it rains all day? = After *si*, the present: *s’il pleut*. The future is in the other half: *vous ferez*. = Nous irons au musée, et il faudra courir jusqu’à l’hôtel ! = We will go to the museum, and we will have to run to the hotel! = *il faut* becomes *il faudra*. It never changes its *il*. = nous irons … · il faudra …
+@model
+Solid = Demain, nous longerons les remparts, et nous prendrons enfin le funiculaire. Mme Tremblay viendra avec nous, et elle guidera tout le groupe. Nous éviterons les petites ruelles. S’il y a une fontaine, Gaston sera très content, mais les autres voudront rentrer. = Tomorrow, we will walk along the ramparts, and we will finally take the funicular. Mme Tremblay will come with us, and she will guide the whole group. We will avoid the little alleys. If there is a fountain, Gaston will be very happy, but the others will want to go home.
+@gap
+Demain, vous ___ le fleuve du haut des remparts. = verrez / voirez / verrons = *voir* changes its front part: *verr-*, plus -ez for *vous*. = It looks logical, but *voir* breaks the rule in the future. = -ons goes with *nous*. Who is the subject?
+Samedi, Sam ___ des sandwichs à toute l’équipe. = enverra / envoyera / enverrai = *envoyer* follows *voir*: *enverra*, with two r. = The whole verb doesn’t work here: *envoyer* is a rule-breaker. = -ai goes with *je*. The subject is *Sam*.
+Quand nous ___ à Québec, il fera froid. = serons / sommes / étions = Both halves look ahead, so the future after *quand* too: *serons*. = English says when we are, but French needs the future here. = *étions* is the past, and *il fera* looks ahead.
+Prenez la petite ___ entre les deux maisons : l’autobus n’y passe pas. = ruelle / fontaine / touriste = Too small for a bus: *une ruelle*. = *une fontaine* gives water. A bus doesn’t drive through it anyway. = *un touriste* is a person, not a way between two houses.
+@lie
+Demain, nous allerons à la gare. = Demain, nous irons à la gare. = Demain, nous marcherons jusqu’à la gare. = *aller* gives *ir-*: *nous irons*. = This one is true French: *aller* breaks the rule. = This one is true French: *marcher* is regular.
+Quand tu arriveras, je suis à l’hôtel. = Quand tu arriveras, je serai à l’hôtel. = Si tu arrives tard, je serai à l’hôtel. = It hasn’t happened yet, so both verbs look ahead: *je serai*. = This one is true French: the future in both halves after *quand*. = This one is true French: after *si*, the present, then the future.
+Léa pouvra guider les touristes. = Léa pourra guider les touristes. = Léa devra guider les touristes. = *pouvoir* gives *pourr-*, so *pourra*. The v disappears. = This one is true French: *pourra* has two r. = This one is true French: *devoir* keeps its v.
+@read listen = Three times the same fountain
+Lundi, notre train est arrivé à Québec, et Mme Tremblay nous attendait à la gare. = On Monday, our train arrived in Québec City, and Mme Tremblay was waiting for us at the station.
+« Vous verrez, inspecteur, la ville est facile. Vous suivrez les panneaux, et vous trouverez tout ! » = “You will see, Inspector, the city is easy. You will follow the signs, and you will find everything!”
+Malik avait étudié la carte dans le train, alors il a guidé le groupe. = Malik had studied the map on the train, so he guided the group.
+« D’abord, nous longerons les remparts, puis nous prendrons le funiculaire. » = “First, we will walk along the ramparts, then we will take the funicular.”
+Un panneau montrait le chemin du funiculaire : à droite, dans une ruelle. = A sign showed the way to the funicular: on the right, in an alley.
+Nous avons suivi le panneau, et nous sommes arrivés devant une belle fontaine. = We followed the sign, and we arrived in front of a beautiful fountain.
+« Ce n’est pas un funiculaire, a dit Sam. Ça ne monte pas. » = “That isn’t a funicular,” said Sam. “It doesn’t go up.”
+Un deuxième panneau montrait une autre ruelle, à gauche. = A second sign pointed to another alley, on the left.
+Nous avons marché pendant vingt minutes, et voilà : la même fontaine ! = We walked for twenty minutes, and there it was: the same fountain!
+Gaston a pris un petit bain, très content. = Gaston took a little bath, very happy.
+« Cette fois, je choisirai moi-même », a dit Zoé. = “This time, I will choose myself,” said Zoé.
+Elle a choisi un escalier, une ruelle et encore une ruelle. = She chose a staircase, an alley and one more alley.
+Dix minutes plus tard, Gaston a commencé à courir : il avait reconnu sa fontaine ! = Ten minutes later, Gaston started to run: he had recognized his fountain!
+Une touriste avec un gros sac s’est approchée. = A tourist with a big bag came closer.
+« Pardon, est-ce que vous connaissez le quartier ? » = “Excuse me, do you know the neighbourhood?”
+« Non, madame, a répondu Léa, mais nous connaissons très bien cette fontaine. » = “No, madam,” answered Léa, “but we know this fountain very well.”
+« C’est le plus beau bain de Québec », a dit Malik, et il a pris une photo. = “It’s the most beautiful bath in Québec City,” said Malik, and he took a photo.
+À six heures, Mme Tremblay est arrivée avec des sandwichs. = At six o’clock, Mme Tremblay arrived with sandwiches.
+« Alors, comment était le funiculaire ? » = “So, how was the funicular?”
+« Très mouillé », a dit Sam. = “Very wet,” said Sam.
+Moi, je regardais les trois panneaux avec ma loupe. = As for me, I was looking at the three signs with my magnifying glass.
+Trois panneaux, trois chemins, une seule fontaine : ce n’était pas une simple erreur. = Three signs, three ways, only one fountain: it wasn’t a simple mistake.
+@rq Who guides the group first, and why? = Malik, because he had studied the map = Mme Tremblay, because she lives there = Zoé, because she likes alleys = *Malik avait étudié la carte dans le train, alors il a guidé le groupe.* = She waits at the station, but listen for *il a guidé*. = Zoé chooses later. Who starts?
+@rq What does Sam notice about the fountain? = It doesn’t go up = It has no water = It is very old = *Ce n’est pas un funiculaire. Ça ne monte pas.* Sam is hard to fool. = Gaston takes a bath in it, so there is water. Listen for *ça ne …* = Nobody talks about its age. Listen for the verb *monter*.
+@rq Why does Gaston start to run? = He recognizes the fountain = He sees a sandwich = He is afraid of a tourist = *il avait reconnu sa fontaine !* It is already his. = The sandwiches come at six o’clock. Listen to the sentence before the tourist. = The tourist comes after that. Listen for *il avait …*
+@rq What does Léa tell the tourist? = They only know the fountain well = They know the whole neighbourhood = They don’t speak French = *nous connaissons très bien cette fontaine*, and nothing else. = Her answer starts with *non*. What does she know well? = She answers in very good French. Listen for *nous connaissons*.
+@rq What do you think at the end? = It is more than a simple mistake = Malik can’t read a map = The hotel is too far away = *ce n’était pas une simple erreur*: so somebody is behind it. = Nobody says that about Malik. Listen to the last sentence. = The hotel isn’t in the last sentence. Listen for *erreur*.
+@sound Two kinds of h = The French h is never heard. But some h block the word before them, like a wall: *le héros, le hockey, le hibou, la hanche*. Others let it through: *l’hôtel, l’heure, l’hiver, l’histoire*. The dictionary marks the first kind, and you learn those words with *le* or *la*.
+Les héros dorment à l’hôtel. = The heroes are sleeping at the hotel.
+En hiver, le hockey est à huit heures. = In winter, hockey is at eight o’clock.
+À minuit, le hibou regarde l’horloge. = At midnight, the owl looks at the clock.
+@lex
+longer | verb | to walk along, to go along | It comes from long: you stay beside a wall, a river or a street. Say lohn-zhay. | longe:walks_along longez:walk_along longerez:will_walk_along longerons:will_walk_along longer:to_walk_along | Le chemin longe la rivière. = The path goes along the river. ; Longez le mur, madame. = Walk along the wall, madam.
+guider | verb | to guide | You show the way to somebody. Say ghee-day, with a hard g. | guide:guides guidé:guided guidera:will_guide guider:to_guide | Elle guide les voyageurs. = She guides the travellers. ; Il a guidé notre groupe. = He guided our group.
+hibou | noun, m | owl | A bird that is awake at night. The h blocks the link: le hibou, never l’. The plural takes x. Say ee-boo. | hibou hiboux:owls | Le hibou dort le jour. = The owl sleeps during the day. ; Il y a deux hiboux dans l’arbre. = There are two owls in the tree.
+bain | noun, m | bath | You take it in a bathtub, or in a fountain if you are a goose. Say ban, through your nose. | bain bains:baths | Je prends un bain chaud. = I am taking a hot bath. ; Le bain est prêt. = The bath is ready.
+moi-même | pronoun | myself | Moi plus même: me and nobody else. Say mwah-mem. | moi-même toi-même:yourself | Je le ferai moi-même. = I will do it myself. ; J’ai préparé ce gâteau moi-même. = I made this cake myself.
+@add
+pleuvoir | pleuvra:will_rain
+devoir | devras:will_have_to devra:will_have_to
+savoir | saura:will_know
+envoyer | enverra:will_send
+il faut | il_faudra:it_will_be_necessary_to faudra:will_be_necessary
+voir | voyez:see
+vouloir | voudront:will_want
+arriver | arrives:arrive
+content | contentes:happy
+dormir | dorment:are_sleeping
+explorer | explorerons:will_explore
+admirer | admirerez:will_admire
+prendre | prendrez:will_take
+être | serons:will_be
+tourner | tournez:turn
+trouver | trouverai:will_find
+s’approcher | approchée:came_closer
+jusqu’à | jusqu’au:as_far_as_the

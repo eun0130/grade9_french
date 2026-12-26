@@ -1,0 +1,120 @@
+@title The place where he worked
+@intro Today, the guests are on a screen: they live in Morocco, Algeria and Tunisia. Learn five words for places and work, learn to choose between que and où, then read what was in the white envelope.
+@end L’endroit où l’invité travaillait n’avait ni murs ni fenêtres ! = The place where the guest worked had no walls and no windows! = *où* follows a place. After *ni … ni*, French uses no article here.
+@after Sam says it is a field. Malik says it is a boat. Gaston says it is a box with no lid, full of cookies, and he offers to go and check.
+@next people in town start to remember somebody, but nobody remembers a name. What was so special about that person?
+@pins 86,24 70,228 316,24 318,408 206,212
+@tool Que or où? = *que* is the object: *le casque que je porte*, the helmet that I wear. English often drops that, but French never drops *que*. Before a vowel, it is *qu’*. After *que*, a participle agrees: *la clé que j’ai trouvée*. *où* is for a place, and also for a time: *le jour où*, the day when.
+La clé que j’ai trouvée ouvre la porte de l’atelier. = The key I found opens the door of the workshop. = *que* stands for *la clé*, in front of the verb, so *trouvée* takes an e.
+Le pompier qui parle est l’homme que j’ai vu hier. = The firefighter who is speaking is the man I saw yesterday. = *qui* plus a verb, *que* plus a person who acts: *je*.
+Voici la rue où j’habite depuis cinq ans. = Here is the street where I have lived for five years. = *où* has an accent. Without it, *ou* means or.
+Le jour où Gaston est arrivé, tout a changé. = The day Gaston arrived, everything changed. = For a time, French uses *où* too. Never say *le jour quand*.
+Est-ce que c’est la dame que vous cherchez, monsieur ? = Is this the lady you are looking for, sir? = English can leave out the small word. French keeps *que* every time.
+@word chantier | un | m | construction site | visiter | to visit | Mud, cranes and noise | It is the place where people build a house, a bridge or a road. A messy room can be called un chantier too. Say shahn-tyay. | a construction site
+Le chantier que vous voyez est plus grand que le parc. = The construction site you see is bigger than the park. = Two different *que*: the first one is that, the second one is than.
+Est-ce que c’est le chantier où votre sœur travaille, monsieur ? = Is this the construction site where your sister works, sir? = A place, so *où*. The French say on a site: *sur un chantier*.
+L’année dernière, les ingénieures *visitaient* ce chantier chaque lundi. = Last year, the engineers used to visit this construction site every Monday. = *chaque lundi* is a habit. These engineers are all women: *ingénieures*.
+Hier, nous *avons visité* un chantier où il y avait plus de boue que de murs. = Yesterday, we visited a construction site where there was more mud than walls. = *plus de … que de* compares two nouns.
+@clue L’endroit que l’invité décrit n’est pas un chantier. = The place the guest describes isn’t a construction site. = The place the guest describes is a construction site. = The place the guest describes isn’t a field. = A construction site gets its walls sooner or later. This place never did. = Look at the small words around *est*. = *un chantier* is full of builders. Do cows eat there?
+@word casque | un | m | helmet | porter | to wear | A hat that says no | It protects your head on a bike or on a building site. The headphones that go over your head are un casque too. Say kask. | a helmet
+Le casque que Malik porte est plus propre que le mien. = The helmet Malik is wearing is cleaner than mine. = *le mien* is mine, for a masculine thing.
+Pourquoi est-ce que vous ne portez pas votre casque, madame ? = Why aren’t you wearing your helmet, madam? = *porter* is to wear and to carry. Here, it had better be on your head.
+Quand il visitait le chantier, Gaston *portait* un casque beaucoup trop grand. = When he visited the construction site, Gaston used to wear a helmet that was much too big. = Two actions that happened again and again: two verbs in the imparfait.
+Dimanche, Sam *a porté* un casque dans la cuisine où Noah faisait des crêpes. = On Sunday, Sam wore a helmet in the kitchen where Noah was making crêpes. = *où* for the kitchen. Noah was throwing the crêpes very high.
+@clue L’invité n’a jamais porté de casque à son travail. = The guest never wore a helmet at work. = The guest always wore a helmet at work. = The guest never wore gloves at work. = No helmet. So the job wasn’t dangerous. Or was it? = *ne … jamais* is never. Is that always? = *un casque* goes on your head. Do your hands fit in it?
+@word atelier | un | m | workshop | ranger | to tidy up | Where hands work | A painter, a carpenter and a person who repairs bikes can all have un atelier. English borrowed the word for an artist’s studio. Say ah-tuh-lyay. | a workshop
+L’atelier où Malik répare ses vélos est plus propre que sa chambre. = The workshop where Malik repairs his bikes is cleaner than his bedroom. = *où* joins the place and what happens there.
+Est-ce que les outils que vous cherchez sont dans l’atelier ? = Are the tools you are looking for in the workshop? = *que* stands for *les outils*, the things you are looking for.
+Mon père *rangeait* son atelier les jours où ma grand-mère arrivait. = My father used to tidy up his workshop on the days when my grandmother arrived. = *rangeait* keeps its e, so that the g sounds soft.
+Samedi, Noah *a rangé* l’atelier, et maintenant, personne ne trouve rien. = On Saturday, Noah tidied up the workshop, and now nobody can find anything. = *personne ne … rien* is nobody and nothing together. That is fine in French.
+@clue Personne n’a vu l’invité mystère dans l’atelier de l’école. = Nobody saw the mystery guest in the school workshop. = Everybody saw the mystery guest in the school workshop. = Nobody saw the mystery guest in the school kitchen. = Three friends looked, and Gaston looked twice, because it is warm in there. = *personne ne* is nobody. Is the room full? = *un atelier* has hammers and screws. Do you cook there?
+@word laboratoire | un | m | laboratory | fermer | to close | Labour is hiding in it | The start is the same as in labour: a laboratory is a place to work. Most people just say le labo. Say lah-boh-rah-twahr. | a laboratory
+Le laboratoire où elle travaille est plus calme que notre cafétéria. = The laboratory where she works is quieter than our cafeteria. = *calme* never changes for masculine or feminine.
+Qu’est-ce que vous étudiez dans votre laboratoire, monsieur ? = What do you study in your laboratory, sir? = *vous étudiez* is the present. *étudier* fits a scientist as well as a student.
+À l’université, on *fermait* le laboratoire à minuit. = At the university, they used to close the laboratory at midnight. = *on* is they here: the people who worked there.
+Hier, la directrice *a fermé* le laboratoire où Gaston préparait du thé. = Yesterday, the principal closed the laboratory where Gaston was making tea. = One event, *a fermé*, and what was going on: *préparait*.
+@clue Un laboratoire a des murs, alors Léa a effacé ce mot de sa liste. = A laboratory has walls, so Léa erased that word from her list. = A laboratory has walls, so Léa added that word to her list. = A laboratory has windows, so Léa erased that word from her list. = Read the guest’s answer again. The list is getting shorter. = *effacer* is to make something disappear. Is the list longer now? = *un mur* holds up the roof. Can you open it to get some air?
+@word agriculteur | un | m | farmer | aider | to help | Agriculture with -eur | The ending -eur often names the person who does the work. A woman is une agricultrice, like acteur and actrice. Say ah-gree-kewl-tuhr. | a farmer
+Cette agricultrice se lève plus tôt que le soleil. = This farmer gets up earlier than the sun. = The ending -teur becomes -trice for a woman. The sun could learn from her.
+Est-ce que vous êtes l’agriculteur que nous avons appelé hier ? = Are you the farmer we called yesterday? = *que* stands for one man, so *appelé* takes no e.
+Chaque automne, nous *aidions* une agricultrice qui vendait des pommes. = Every fall, we used to help a farmer who sold apples. = *aidions* is the *nous* form of the imparfait. The i makes it past.
+L’été où il a eu quinze ans, Malik *a aidé* un agriculteur. = The summer he turned fifteen, Malik helped a farmer. = *l’été où* is the summer when. *avoir quinze ans*, so *a eu*.
+@clue Sam croit que l’invité est agriculteur, mais Léa n’est pas sûre. = Sam thinks the guest is a farmer, but Léa isn’t sure. = Sam thinks the guest is a farmer, and Léa is sure of it. = Malik thinks the guest is a farmer, but Léa isn’t sure. = A field has no walls and no windows. It isn’t a bad idea, for once. = *n’est pas sûre*: what do *n’* and *pas* do? = Which friend is always thinking about food?
+@talk
+Est-ce que vous aimez l’endroit où vous travaillez, madame ? = Do you like the place where you work, madam? = *l’endroit où* is the place where. = Oui, mais les bottes que je porte sont toujours pleines de boue. = Yes, but the boots I wear are always full of mud. = *que* stands for *les bottes*. *pleines* agrees with them too. = oui, mais les bottes que je porte …
+Qu’est-ce que vous faisiez le jour où le tramway a ouvert ? = What were you doing the day the tramway opened? = *le jour où* is the day when. The scene is in the imparfait: *faisiez*. = J’étais sur le chantier, et j’ai pleuré dans mon casque. = I was on the construction site, and I cried in my helmet. = The scene, *j’étais*, then the event, *j’ai pleuré*. = j’étais … · et j’ai …
+@model
+Solid = Mardi, nous avons parlé avec une ingénieure sur un chantier, un homme dans un laboratoire et une agricultrice sous ses arbres. Puis nous avons lu la réponse que l’invité mystère avait écrite. L’endroit où il travaillait n’avait ni murs ni fenêtres. = On Tuesday, we talked with an engineer on a construction site, a man in a laboratory and a farmer under her trees. Then we read the answer the mystery guest had written. The place where the guest worked had no walls and no windows.
+@gap
+La ville ___ j’habite est au bord de la mer. = où / que / qui = You live in a place: *la ville où j’habite*. = *que* is for a thing you see or like. You live in a town, so think of the place. = After *qui*, you need a verb. Here, *je* comes next.
+Le casque ___ tu portes est à moi ! = que / qui / où = You wear it: it is the object, and *tu* comes next, so *que*. = *qui* does the action. Is the helmet wearing somebody? = *où* is for a place or a time. A helmet is a thing.
+Les photos que Léa a ___ sont très belles. = prises / pris / prendre = *que* stands for *les photos*, in front of the verb: *prises*. = *pris* is for something masculine. Look at *les photos* in front. = After *a*, you need the past form, not the whole verb.
+Il y a des murs, mais pas encore de toit : c’est un ___. = chantier / casque / laboratoire = They are still building: it is *un chantier*. = *un casque* is small, and it goes on your head. = *un laboratoire* without a roof would be very wet on Mondays.
+@lie
+Le jour quand je suis arrivé, il neigeait. = Le jour où je suis arrivé, il neigeait. = Quand je suis arrivé, il neigeait. = After a noun like *le jour*, French uses *où*, not *quand*. = This one is true French: *le jour où*. = This one is true French: *quand* alone, with no noun before it.
+C’est le livre j’ai lu hier. = C’est le livre que j’ai lu hier. = J’ai lu ce livre hier. = English can say the book I read. French needs *que*. = This one is true French: *que* is there. = This one is true French: a simple sentence with nothing to join.
+La clé que j’ai trouvé est très vieille. = La clé que j’ai trouvée est très vieille. = J’ai trouvé une très vieille clé. = *la clé* is in front of the verb, so *trouvée* takes an e. = This one is true French: *trouvée* agrees with *la clé*. = This one is true French: the key comes after the verb, so nothing changes.
+@read read = Three countries on one screen
+Mardi matin, nous avons rencontré trois invités qui étaient très loin de l’école. = On Tuesday morning, we met three guests who were very far from the school.
+Malik avait installé un grand écran dans la bibliothèque. = Malik had set up a big screen in the library.
+D’abord, une ingénieure, Salma, nous a parlé de Casablanca, au Maroc. = First, an engineer, Salma, told us about Casablanca, in Morocco.
+Elle portait un casque jaune, et derrière elle, on voyait un chantier immense. = She was wearing a yellow helmet, and behind her, we could see a huge construction site.
+« Le tramway que nous construisons ira jusqu’à mon ancienne école », a-t-elle dit. = “The tramway we are building will go all the way to my old school,” she said.
+Gaston a voulu y monter, et il a touché l’écran avec son bec. = Gaston wanted to get on it, and he touched the screen with his beak.
+Ensuite, Yacine nous a montré le laboratoire où il travaille, à Alger, en Algérie. = Next, Yacine showed us the laboratory where he works, in Algiers, in Algeria.
+Il étudie l’eau de mer, et il en enlève le sel avec l’énergie du soleil. = He studies sea water, and he takes the salt out of it with energy from the sun.
+« Je me rappelle le jour où j’ai choisi ce métier, a-t-il dit. J’avais dix ans. » = “I remember the day I chose this job,” he said. “I was ten.”
+« Est-ce que vous nagez après le travail, monsieur ? » a demandé Sam. = “Do you swim after work, sir?” asked Sam.
+« Bien sûr ! La plage que je préfère est à dix minutes d’ici. » = “Of course! My favourite beach is ten minutes from here.”
+Enfin, une agricultrice, Inès, nous a fait visiter ses champs près de Sfax, en Tunisie. = Finally, a farmer, Inès, showed us around her fields near Sfax, in Tunisia.
+« Les arbres que mon arrière-grand-mère a plantés donnent encore des olives », a-t-elle expliqué. = “The trees my great-grandmother planted still give olives,” she explained.
+Mais l’outil qu’elle utilise chaque matin est très moderne : c’est un drone. = But the tool she uses every morning is very modern: it’s a drone.
+Il vole au-dessus des arbres, et il cherche les feuilles malades pendant qu’elle boit son café. = It flies above the trees, and it looks for sick leaves while she drinks her coffee.
+Zoé, qui voulait tout savoir, a rempli trois pages de son carnet. = Zoé, who wanted to know everything, filled three pages of her notebook.
+À midi, nous leur avons dit merci, et la directrice nous a apporté une enveloppe blanche. = At noon, we said thank you to them, and the principal brought us a white envelope.
+C’était la réponse de l’invité mystère à la question que nous avions posée. = It was the mystery guest’s answer to the question we had asked.
+« Où est-ce que vous travailliez ? » = “Where did you work?”
+« L’endroit où je travaillais n’avait ni murs ni fenêtres. » = “The place where I worked had no walls and no windows.”
+« C’est un champ ! a crié Sam. L’invité est agriculteur, comme Inès ! » = “It’s a field!” shouted Sam. “The guest is a farmer, like Inès!”
+« Ou c’est un bateau », a dit Malik. = “Or it’s a boat,” said Malik.
+Léa a écrit les deux idées dans le dossier, avec deux points d’interrogation. = Léa wrote both ideas in the file, with two question marks.
+Gaston, lui, dormait déjà dans l’atelier, l’endroit où il fait le plus chaud. = As for Gaston, he was already sleeping in the workshop, the place where it is warmest.
+Il rêvait d’un pays où les arbres donnent des biscuits. = He was dreaming of a country where the trees give cookies.
+@rq What is Salma helping to build? = A tramway = A school = A bridge = *Le tramway que nous construisons ira jusqu’à mon ancienne école.* = The school is already there. What will go all the way to it? = The bridge was on Monday. Read the words after *le tramway que*.
+@rq What does Yacine take out of sea water? = Salt = Sand = Fish = *il en enlève le sel avec l’énergie du soleil*: *en* is out of the water. = Sand stays on his favourite beach. Look for the verb *enlève*. = The fish are safe. Read the word after *enlève*.
+@rq How does Inès find the sick leaves? = With a drone = With a dog = With old photos = *c’est un drone*, and it flies above the trees every morning. = No dog in this text. Look for *l’outil qu’elle utilise*. = Her trees are old, but her tool isn’t. Look for *très moderne*.
+@rq What did the friends ask the mystery guest? = Where he or she worked = What his or her name is = When he or she was born = *Où est-ce que vous travailliez ?* The answer talks about a place. = They would love that! But look at the first word of the question. = The question begins with *où*. Is that about a time?
+@rq What does Sam think after reading the answer? = The guest is a farmer = The guest works on a boat = The guest is an engineer = *C’est un champ !* A field has no walls and no windows. = That is another friend’s idea. Check who says it. = Salma is the engineer. Read what Sam shouts.
+@culture Arabic is the main language of Algeria, Morocco and Tunisia. Many people there also speak Amazigh languages, above all in Algeria and Morocco, and French is widely used in schools and at work. In 2020, these three countries and Mauritania put couscous on UNESCO’s heritage list together.
+@source UNESCO, Intangible Cultural Heritage; Organisation internationale de la Francophonie
+@cognate laboratoire = laboratory = labour = lavatory
+@cognate énergie = energy = enemy = engine
+@cognate olives = olives = alive = oils
+@lex
+endroit | noun, m | place, spot | A place where you are or where something happens. In French, une place is a town square or a seat. Say ahn-drwah. | endroit endroits:places | C’est un bel endroit. = It’s a beautiful place. ; Je cherche un endroit calme. = I am looking for a quiet place.
+tramway | noun, m | tramway, streetcar | An electric train in the street. French borrowed the word from English. Say tram-way. | tramway tramways:tramways | Je prends le tramway. = I take the tramway. ; Le tramway est rapide. = The tramway is fast.
+Maroc | name | Morocco | A country in North Africa, with two coasts. In Morocco is au Maroc. Say mah-rok. | maroc | Elle habite au Maroc. = She lives in Morocco. ; Le Maroc est un pays magnifique. = Morocco is a magnificent country.
+Algérie | name | Algeria | A country in North Africa, on the Mediterranean Sea. Say al-zhay-ree. | algérie | Il est né en Algérie. = He was born in Algeria. ; L’Algérie est un grand pays. = Algeria is a big country.
+Tunisie | name | Tunisia | A country in North Africa, between Algeria and Libya. Say tew-nee-zee. | tunisie | Mon ami vient de Tunisie. = My friend comes from Tunisia. ; La Tunisie a de belles plages. = Tunisia has beautiful beaches.
+Casablanca | name | Casablanca | The largest city in Morocco, on the Atlantic coast. Say kah-zah-blahn-kah. | casablanca | Casablanca est une grande ville. = Casablanca is a big city. ; Il travaille à Casablanca. = He works in Casablanca.
+Alger | name | Algiers | The capital of Algeria, on the sea. The French name has no s. Say al-zhay. | alger | Alger est une capitale. = Algiers is a capital. ; Elle étudie à Alger. = She studies in Algiers.
+Sfax | name | Sfax | A big port city in Tunisia, known for its olive oil. Say sfaks. | sfax | Sfax est en Tunisie. = Sfax is in Tunisia. ; Nous visitons Sfax. = We are visiting Sfax.
+se rappeler | verb | to remember | You call it back to your mind. Say suh rah-play. | se_rappeler:to_remember | Je me rappelle son nom. = I remember his name. ; Elle se rappelle tout. = She remembers everything.
+planter | verb | to plant | You put a tree or a flower in the ground. Say plahn-tay. | plante planté:planted plantés:planted planter:to_plant | Il a planté un arbre. = He planted a tree. ; Je veux planter des fleurs. = I want to plant flowers.
+olive | noun, f | olive | A small green or black fruit. People press it to make oil. Say oh-leev. | olive olives:olives | J’adore les olives noires. = I love black olives. ; Il y a une olive dans ma salade. = There is an olive in my salad.
+salade | noun, f | salad | Green leaves in a bowl, often with other vegetables. Say sah-lad. | salade salades:salads | Je prends une salade. = I’ll have a salad. ; Cette salade est délicieuse. = This salad is delicious.
+drone | noun, m | drone | A small flying machine with no pilot in it. The word came from English. Say drohn. | drone drones:drones | Le drone vole bien. = The drone flies well. ; Elle a deux drones. = She has two drones.
+@add
+agriculteur | agricultrice:farmer
+ingénieur | ingénieures:engineers
+visiter | visitaient:used_to_visit
+ranger | rangeait:used_to_tidy_up
+aider | aidions:used_to_help
+vendre | vendait:sold
+travailler | travaillez:work travaillais:worked travailliez:worked
+étudier | étudiez:study
+construire | construisons:are_building
+donner | donnent:give
+nager | nagez:swim
+faire | faisiez:were_doing
+poser | posée:asked

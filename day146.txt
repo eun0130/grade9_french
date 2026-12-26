@@ -1,0 +1,101 @@
+@title The team that limps
+@intro A worried coach pushes the agency door open, and twelve hockey players limp in behind him. Learn five words for the body, learn to say what you think about and what you talk about, then listen to the strangest line of clients in town.
+@end Toute l’équipe boite, mais il n’y a pas eu de match cette semaine ! = The whole team is limping, but there was no game this week! = *il n’y a pas eu* is there was no: *il y a* in the *passé composé*. After *pas*, *un match* becomes *de match*.
+@after Gaston limps all the way home too. He says it is teamwork.
+@next the players show you exactly where it hurts, and one part of the body is never on the list.
+@pins 345,146 280,374 250,138 48,238 66,70
+@tool Think about it, talk about it = *penser à* is to think about, and *parler de* is to talk about. For a thing, *à* plus the thing becomes *y*, and *de* plus the thing becomes *en*: *j’y pense*, *j’en parle*. For a person, keep the little word and finish with *lui, elle, eux* or *elles*: *je pense à lui*, *je parle d’elle*.
+Ton examen est demain. Est-ce que tu y penses ? = Your exam is tomorrow. Are you thinking about it? = *penser à* plus a thing: *à ton examen* becomes *y*, right before the verb.
+Gaston a un nouveau chapeau, et il en parle chaque jour. = Gaston has a new hat, and he talks about it every day. = *parler de* plus a thing: *de son chapeau* becomes *en*.
+Mon grand-père habite loin, mais je pense souvent à lui. = My grandfather lives far away, but I often think about him. = A person, so no *y*: say *à lui*, after the verb.
+Notre capitaine est drôle, et tout le monde parle d’elle. = Our captain is funny, and everybody talks about her. = A person, so no *en*: *de* plus *elle* makes *d’elle*. The captain is a girl.
+C’est fini maintenant. N’y pense plus ! = It’s over now. Don’t think about it anymore! = In an order with *ne … plus*, *y* stays in front of the verb.
+@word muscle | un | m | muscle | étirer | to stretch | A little mouse under your skin | Muscle comes from a Latin word for little mouse. Bend your arm, and watch the mouse move under the skin. Say mews-kluh. | a muscle
+Ce muscle est plus petit que mon doigt. = This muscle is smaller than my finger. = *ce* goes with *muscle*, a masculine word. The c in the middle sounds like k.
+Docteur, est-ce que vous connaissez le nom de ce muscle ? = Doctor, do you know the name of this muscle? = *connaître* is to know a person, a place or a name.
+Avant chaque match, la capitaine *étire* tous ses muscles. = Before every game, the captain stretches all her muscles. = *tous ses* is all her here. *ses* matches *muscles*, not the captain.
+Ce matin, le gardien *a étiré* ses muscles devant la télé. = This morning, the goalie stretched his muscles in front of the TV. = *étirer* is a regular -er verb: *étiré*.
+@clue Toute l’équipe boite, mais les muscles des bras vont bien. = The whole team is limping, but their arm muscles are fine. = Half of the team is limping, but their arm muscles are fine. = The whole team is limping, but their leg muscles are fine. = Hockey players use their arms a lot. So why is the trouble somewhere else? = *toute l’équipe* is the whole team. Is that only six players? = *les bras* are what you raise to say hello. Do you walk on them?
+@word cheville | une | f | ankle | examiner | to examine | The peg that holds your foot | Une cheville is also a small peg that joins two pieces of wood. Your ankle joins your foot to your leg. Say shuh-veey. | an ankle
+Ma cheville droite est plus forte que la gauche. = My right ankle is stronger than the left one. = *la gauche* is the left one: French doesn’t repeat *cheville*.
+Madame, est-ce que votre cheville va mieux aujourd’hui ? = Madam, is your ankle better today? = *aller mieux* is to be better, after being hurt or sick.
+L’infirmière *examine* la cheville du gardien, mais il ne dit rien. = The nurse examines the goalie’s ankle, but he says nothing. = *ne … rien* is nothing. It goes around *dit*.
+Hier, j’*ai examiné* douze chevilles avec ma loupe. = Yesterday, I examined twelve ankles with my magnifying glass. = After a number, there is no *des*: *douze chevilles*.
+@clue J’ai examiné douze chevilles : personne n’est tombé sur la glace. = I examined twelve ankles: nobody fell on the ice. = I examined two ankles: nobody fell on the ice. = I examined twelve ankles: nobody fell on the stairs. = No fall, no accident. Something else is making them limp. = *douze* is twelve. Is that one player or a whole team? = *la glace* is ice. Would you find it on the stairs at home?
+@word épaule | une | f | shoulder | lever | to raise | The epaulettes on a uniform | English epaulettes are the decorations on the shoulders of a uniform. The word comes from épaule. Say ay-pohl. | a shoulder
+Sur la photo, cette épaule est plus haute que l’autre. = In the photo, this shoulder is higher than the other one. = *haute* has an e for *épaule*. The h is silent.
+Je n’ai pas mal à l’épaule, j’ai mal au pied. = My shoulder doesn’t hurt, my foot hurts. = French says I have pain at: *avoir mal à*. *à* plus *le* makes *au*.
+Chaque matin, mon père *lève* les épaules dix fois. = Every morning, my father raises his shoulders ten times. = French says *les épaules*, not his shoulders: we know whose they are.
+Ce matin, toute la classe *a levé* les épaules en même temps. = This morning, the whole class raised their shoulders at the same time. = *toute la classe* is singular, so *a levé*. English says their here.
+@clue Tout le monde peut lever les épaules sans problème. = Everybody can raise their shoulders without any trouble. = Everybody can raise their feet without any trouble. = Nobody can raise their shoulders without any trouble. = One more part of the body that is just fine. The list gets shorter. = *les épaules* are near your head. Are they near the floor? = *tout le monde* is everybody. Is that the same as *personne*?
+@word coude | un | m | elbow | plier | to bend | Squeeze your elbows | French people say se serrer les coudes, to squeeze elbows, for a group that sticks together. A good team does it. Say kood. | an elbow
+Son coude est plus sale que ses chaussures ! = His elbow is dirtier than his shoes! = *son* goes with *coude*, not with the person: it can be his or her.
+Est-ce que tu mets souvent les coudes sur la table ? = Do you often put your elbows on the table? = *les coudes*, not your elbows: *tu* already says whose they are.
+Pour jouer du violon, Zoé *plie* le coude gauche. = To play the violin, Zoé bends her left elbow. = *jouer du* for an instrument, *jouer au* for a sport.
+Hier, Sam *a plié* le coude, et toute la soupe est tombée. = Yesterday, Sam bent his elbow, and all the soup fell. = *tomber* takes *être*, so *tombée* agrees with *la soupe*.
+@clue La capitaine plie les deux coudes : elle n’a pas mal aux bras. = The captain bends both elbows: her arms don’t hurt. = The captain bends both elbows: her legs don’t hurt. = The goalie bends both elbows: his arms don’t hurt. = She smiles, bends her arms, and then limps back to her chair. = *les bras* have elbows in the middle. Do legs? = *la capitaine* leads the team. Does she stand in front of the net?
+@word poignet | un | m | wrist | plier | to bend | Next to your fist | Poing is a fist in French, and le poignet is the part just behind it. Close your hand, and you see both. Say pwah-nyay. | a wrist
+Le poignet est plus petit que le genou. = The wrist is smaller than the knee. = For parts of the body in general, French uses *le* and *la*.
+Monsieur, est-ce que vous avez mal au poignet ? = Sir, does your wrist hurt? = *avoir mal à* plus *le poignet* gives *au poignet*.
+Quand elle a trop écrit, Léa *plie* le poignet dix fois. = When she has written too much, Léa bends her wrist ten times. = *plie* sounds like plee. The e at the end is silent.
+Le musicien *a plié* le poignet, puis il a joué du piano. = The musician bent his wrist, then he played the piano. = Two events in a row, so two *passé composé*.
+@clue Les poignets vont bien aussi : le problème est plus bas. = The wrists are fine too: the problem is lower down. = The wrists are fine too: the problem is higher up. = The elbows are fine too: the problem is lower down. = Arms, shoulders, elbows, wrists: all fine. Look down, inspector. = *plus bas* is lower. Which way do your eyes go? = *le poignet* is beside the hand. Is it in the middle of the arm?
+@talk
+Monsieur, est-ce que vous pensez souvent à vos joueurs ? = Sir, do you often think about your players? = *penser à* plus people. Get ready for *à eux* in the answer. = Oui, je pense à eux jour et nuit, et je dors mal. = Yes, I think about them day and night, and I sleep badly. = People, so *à eux*, not *y*. = oui, je pense à eux …
+Est-ce que vous avez joué un match cette semaine ? = Did you play a game this week? = *vous* is the whole team here. = Non, nous n’avons pas joué, et nous n’aimons pas en parler. = No, we didn’t play, and we don’t like talking about it. = *en* is about it, right before *parler*. = non, nous n’avons pas … · en parler
+@model
+Solid = Hier, j’ai examiné toute l’équipe de hockey. Les épaules, les coudes et les poignets vont bien, mais tout le monde boite. Le coach est inquiet, et il pense à ses joueurs jour et nuit. Les joueurs ont un secret, mais ils ne veulent pas en parler. = Yesterday, I examined the whole hockey team. The shoulders, the elbows and the wrists are fine, but everybody is limping. The coach is worried, and he thinks about his players day and night. The players have a secret, but they don’t want to talk about it.
+@gap
+Le concert est samedi, et Zoé ___ pense tout le temps. = y / en / lui = *penser à* plus a thing: *au concert* becomes *y*. = *en* replaces *de* plus a thing, but the verb here is *penser à*. = *lui* is for a person, and a concert is a thing.
+Le gardien a un secret, et il ___ parle à son chien. = en / y / le = *parler de* plus a thing: *de son secret* becomes *en*. = *y* replaces *à* plus a thing. You talk *de* a secret. = *le* can’t replace a word that comes with *de*.
+Ma sœur est en voyage, et je pense à ___. = elle / lui / y = A sister is a person, so *à elle*. = *lui* after *à* is him. This is a sister. = *y* already has *à* inside, and it never comes after the verb here.
+Le ___ est entre la main et le bras. = poignet / coude / muscle = Your hand turns on it: *le poignet*. = *le coude* is in the middle of the arm. = *un muscle* is inside the arm. It doesn’t stand between two parts here.
+@lie
+Mon secret ? Je ne veux pas y parler. = Mon secret ? Je ne veux pas en parler. = Mon examen ? Je ne veux pas y penser. = You talk *de* something, so the small word is *en*. = This one is true French: *parler de* gives *en*. = This one is true French: *penser à* gives *y*.
+Mon frère est loin, et j’en pense souvent. = Mon frère est loin, et je pense souvent à lui. = Mon frère est loin, et je parle souvent de lui. = *penser à* plus a person: *je pense à lui*. = This one is true French: *penser à* keeps *à* and adds *lui*. = This one is true French: *parler de* keeps *de* and adds *lui*.
+J’ai mal à le coude. = J’ai mal au coude. = J’ai mal à l’épaule. = *à* plus *le* always becomes *au*. = This one is true French: *au* before a masculine noun. = This one is true French: *à l’* before a vowel.
+@read listen = Twelve players and one worried coach
+Lundi, après l’école, le coach de l’équipe de hockey est entré à l’agence. = On Monday, after school, the hockey team’s coach came into the agency.
+« Inspecteur, toute mon équipe boite, et personne ne m’explique pourquoi ! » = “Inspector, my whole team is limping, and nobody explains to me why!”
+Derrière lui, douze joueurs marchaient très lentement, un par un. = Behind him, twelve players were walking very slowly, one by one.
+Gaston a commencé à boiter aussi, seulement par politesse. = Gaston started to limp too, only out of politeness.
+« Est-ce qu’ils se sont blessés pendant un match ? » a demandé Léa. = “Did they get hurt during a game?” asked Léa.
+« Non, il n’y a pas eu de match cette semaine. » = “No, there was no game this week.”
+J’ai examiné une cheville, un poignet et deux coudes, mais je n’ai rien trouvé. = I examined an ankle, a wrist and two elbows, but I found nothing.
+« Levez les épaules, s’il vous plaît. » Tout le monde a levé les épaules sans problème. = “Raise your shoulders, please.” Everybody raised their shoulders without any trouble.
+« Vos patins sont peut-être trop petits ? » a demandé Malik. = “Maybe your skates are too small?” asked Malik.
+« Non, nous y avons déjà pensé, a répondu la capitaine. Ils sont parfaits. » = “No, we already thought of that,” answered the captain. “They are perfect.”
+« Alors, parlez-moi de votre semaine. » « Non merci, nous n’aimons pas en parler. » = “Then tell me about your week.” “No thank you, we don’t like talking about it.”
+Le gardien a regardé ses pieds, et la capitaine a regardé le plafond. = The goalie looked at his feet, and the captain looked at the ceiling.
+Ils avaient un secret, et personne ne voulait parler le premier. = They had a secret, and nobody wanted to speak first.
+Puis Sam a ouvert une boîte de biscuits près de la fenêtre. = Then Sam opened a box of cookies near the window.
+Les douze joueurs ont traversé la salle en trois secondes. = The twelve players crossed the room in three seconds.
+« C’est bizarre, a dit Sam. Ils boitent très vite ! » = “It’s strange,” said Sam. “They limp very fast!”
+Mais le coach était inquiet, et il n’a pas ri. = But the coach was worried, and he didn’t laugh.
+« Je pense à eux jour et nuit, inspecteur. Aidez-nous ! » = “I think about them day and night, Inspector. Help us!”
+Moi aussi, je pense à eux, et j’ai ouvert un nouveau dossier. = I think about them too, and I opened a new file.
+@rq Why does the coach come to the agency? = His whole team is limping = His team has lost a game = He has lost his skates = *toute mon équipe boite, et personne ne m’explique pourquoi !* = There was no game at all this week. Listen to his first words. = The skates belong to the players, and they are perfect. Listen for the word *équipe*.
+@rq What do you find when you examine the players? = Nothing at all = A hurt wrist = Two hurt elbows = *je n’ai rien trouvé*: I found nothing. = You looked at a wrist, but listen to the end of that sentence. = You looked at two elbows, but listen for *ne … rien*.
+@rq What does the captain say about the skates? = They are perfect = They are too small = They are too old = *Nous y avons déjà pensé. Ils sont parfaits.* = That was Malik’s idea. Listen to the answer that starts with *non*. = Nobody talks about their age. Listen for the word after *ils sont*.
+@rq What happens when Sam opens the cookies? = The players cross the room very fast = The players leave the agency = The coach starts to laugh = *Les douze joueurs ont traversé la salle en trois secondes.* = They move, but not toward the door. Where is the box? = Listen again: *il n’a pas ri*.
+@rq What does the captain do when you ask about the week? = She looks at the ceiling = She looks at her feet = She opens a file = *la capitaine a regardé le plafond*. People do that when they hide something. = That is the goalie. Listen for who looks where. = You open the file yourself at the end. Listen for *la capitaine a regardé …*
+@sound Three pairs with an h = In French, *ch* usually sounds like English sh: *cheville* is shuh-veey. *ph* sounds like f, as in *photo*. *th* is just a t: French has no English th sound, so *thé* is tay. In a few words, *ch* sounds like k: *écho*, *technologie*.
+Elle cherche ses chaussures dans la chambre. = She is looking for her shoes in the bedroom.
+Le téléphone sonne dans la pharmacie. = The phone is ringing in the pharmacy.
+Il boit du thé à la bibliothèque. = He is drinking tea at the library.
+@lex
+boiter | verb | to limp | To walk badly because one foot or leg hurts. Say bwah-tay. | boite:limps,_is_limping boites:limp boitez:limp,_are_limping boitent:limp boitait:was_limping boitaient:were_limping boité:limped boiter:to_limp | Mon chien boite ce matin. = My dog is limping this morning. ; Pourquoi est-ce que tu boites ? = Why are you limping?
+étirer | verb | to stretch | You stretch a muscle or an elastic. Say ay-tee-ray. | étire:stretches étiré:stretched étirer:to_stretch | Le chat étire son dos. = The cat stretches its back. ; J’étire mes bras. = I stretch my arms.
+coach | noun, m | coach | A word from English that you hear every day in a rink. Day 18 gives you the French word. Say kohtch. | coach coachs:coaches | Le coach a un sifflet. = The coach has a whistle. ; Notre coach est patient. = Our coach is patient.
+joueur | noun, m | player | It comes from jouer, to play. For a girl, say une joueuse. Say zhoo-uhr. | joueur joueurs joueuse:player joueuses:players | Ce joueur est rapide. = This player is fast. ; Elle est la meilleure joueuse. = She is the best player.
+capitaine | noun, m or f | captain | The person who leads a team or a ship. Say un capitaine or une capitaine. Say kah-pee-ten. | capitaine capitaines | La capitaine parle à l’équipe. = The captain is talking to the team. ; Où est le capitaine du bateau ? = Where is the captain of the boat?
+gardien | noun, m | goalie, guard | From garder, to keep: the goalie keeps the net. For a girl, say une gardienne. Say gar-dyan, the end through your nose. | gardien gardiens gardienne:goalie | Le gardien porte un masque. = The goalie wears a mask. ; Notre gardienne est géniale. = Our goalie is great.
+inquiet | adjective | worried | You know s’inquiéter, to worry. A woman is inquiète, and then you hear the t. Say an-kyay. | inquiet inquiets:worried inquiète:worried | Mon père est inquiet. = My father is worried. ; Pourquoi es-tu inquiète ? = Why are you worried?
+plafond | noun, m | ceiling | The top of a room, over your head. The d is silent. Say plah-fohn. | plafond plafonds | Le plafond est blanc. = The ceiling is white. ; Il y a une tache au plafond. = There is a stain on the ceiling.
+@add
+penser | pensez:think pensé:thought
+aimer | aimons:like
+marcher | marchaient:were_walking
+blesser | blessés:hurt
+parfait | parfaits:perfect
+aider | aidez:help

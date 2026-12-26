@@ -1,0 +1,124 @@
+@title Sleeping while walking
+@intro Somebody in room twelve has started to talk, and that somebody is still asleep. Learn three words for an emergency, learn to say what you do while you do something else, then read the strangest interview in the agency’s files.
+@end Le patient répond à toutes nos questions en dormant ! = The patient answers all our questions while sleeping! = *en dormant* is while sleeping. The same person answers and sleeps. With *répondre*, use *à* before the question.
+@after Every answer is clear, polite and correct. Gaston tries it too: he closes his eyes, and he answers “fries” three times.
+@next before falling asleep, the patient did one small thing, and it took two whole minutes.
+@pins 100,38 331,48 216,422
+@tool While doing, by doing = *en* plus a verb in *-ant* says that two actions happen together, or how you do something: *en parlant* is while speaking, or by speaking. Take the *nous* form of the present, and change *-ons* to *-ant*: *nous parlons*, *en parlant*. The same person must do both actions. Three verbs don’t follow the rule. Just recognize them: *étant*, *ayant*, *sachant*.
+Léa prend des notes en marchant. = Léa takes notes while walking. = *nous marchons* gives *marchant*. Léa does both things.
+En rentrant, M. Gagnon a perdu ses clés. = On his way home, Mr. Gagnon lost his keys. = *en* plus *-ant* can open the sentence. It never agrees with the person.
+En faisant moins de bruit, nous avons entendu une petite voix. = By making less noise, we heard a small voice. = Here it says how. *nous faisons* gives *faisant*.
+En se levant, Zoé a entendu une ambulance. = As she got up, Zoé heard an ambulance. = With a reflexive verb, *se* stands between *en* and the verb.
+Vous apprendrez ces mots en les répétant chaque soir. = You will learn these words by repeating them every evening. = The small word *les* stands between *en* and *répétant*.
+@sense en = while, by (en + a verb in -ant) = Before a verb in -ant, en means while or by: en marchant, while walking. The same person does both actions.
+@word ambulance | une | f | ambulance | conduire | to drive | A hospital that walks | The word comes from hôpital ambulant, a walking hospital that followed an army. Later, it became the name of the vehicle. Say ahn-bew-lahnss. | an ambulance
+Cette ambulance est plus rapide que notre autobus d’école. = This ambulance is faster than our school bus. = *rapide* doesn’t change in the feminine: it already ends in e.
+Est-ce que l’ambulance est arrivée en faisant du bruit, madame ? = Did the ambulance arrive making noise, madam? = *arrivée* agrees with *l’ambulance*, but *faisant* never changes.
+Cette nuit, ma tante *a conduit* l’ambulance en restant très calme. = Last night, my aunt drove the ambulance while staying very calm. = With the *passé composé*, *cette nuit* is last night.
+Un jour, Zoé *conduira* une ambulance avec une oie comme collègue. = One day, Zoé will drive an ambulance with a goose for a co-worker. = *conduire* drops its e before the ending: *conduira*.
+@clue Le patient n’est pas arrivé en ambulance : il est arrivé en marchant et en dormant ! = The patient didn’t arrive by ambulance: this person arrived walking and sleeping! = The patient didn’t arrive by bus: this person arrived walking and sleeping! = The patient didn’t arrive by ambulance: this person arrived walking and singing! = The nurse saw it himself. No hurry, no noise, and two closed eyes. = *une ambulance* takes people to the hospital. Do you wait for it at a bus stop? = *dormir* is what you do at night. Does it need music?
+@word urgence | une | f | emergency | annoncer | to announce | Urgent becomes a thing | You know urgent. Une urgence is something that can’t wait. In Québec, l’urgence is also the emergency room of a hospital. Say ewr-zhahnss. | an emergency
+Une vraie urgence est plus sérieuse qu’un petit rhume. = A real emergency is more serious than a small cold. = *vrai* becomes *vraie*, and *sérieux* becomes *sérieuse*, for *urgence*.
+Ce n’est pas une urgence, monsieur : vous n’avez qu’une miette dans l’œil ! = It isn’t an emergency, sir: you only have a crumb in your eye! = *ne … que* from Day 21: only a crumb.
+Mardi matin, la réceptionniste *a annoncé* une urgence en courant. = On Tuesday morning, the receptionist announced an emergency while running. = *nous courons* gives *courant*. She runs and she announces.
+Bientôt, une lumière rouge *annoncera* chaque urgence. = Soon, a red light will announce every emergency. = *chaque* is always followed by a singular noun.
+@clue Selon l’infirmier, la chambre douze n’est pas une urgence. = According to the nurse, room twelve isn’t an emergency. = According to the nurse, room twelve is an emergency. = According to the receptionist, room twelve isn’t an emergency. = He says it with a big smile, and he closes the curtains. = Look around the verb: *n’est pas*. Is that yes or no? = *l’infirmier* wears the white coat. Is he the one at the front desk?
+@word civière | une | f | stretcher | pousser | to push | A bed on a river | Civière rhymes with rivière. Picture a bed on wheels floating down a river, with a very calm patient on it. Say see-vyair. | a stretcher
+Cette civière est plus longue que mon lit. = This stretcher is longer than my bed. = *long* becomes *longue* for *civière*, a feminine word.
+Est-ce que vous dormez sur cette civière, monsieur Gagnon ? = Are you sleeping on this stretcher, Mr. Gagnon? = *cette* goes before a feminine noun. With *vous*, the verb is *dormez*.
+L’infirmier *a poussé* la civière en chantant tout bas. = The nurse pushed the stretcher while singing very softly. = *nous chantons* gives *chantant*. *tout bas* is very quietly.
+Demain, Sam *poussera* la civière, et Gaston saluera la foule. = Tomorrow, Sam will push the stretcher, and Gaston will wave to the crowd. = Two different people, two verbs in the future: *en saluant* would be wrong here.
+@clue Personne n’a utilisé la civière : elle est encore propre. = Nobody used the stretcher: it is still clean. = Nobody used the stretcher: it is still dirty. = Somebody used the stretcher: it is still clean. = So nobody carried this patient. The bed was the end of a short walk. = *propre* is how your hands look after some soap. Is that dirty? = *personne ne* is nobody. Is that the same as *quelqu’un*?
+@talk
+Est-ce que vous parlez parfois en dormant, madame ? = Do you sometimes talk in your sleep, madam? = Literally while sleeping: *nous dormons* gives *dormant*. = Non, mais mon frère chante en se brossant les dents. = No, but my brother sings while brushing his teeth. = *se* stands between *en* and *brossant*. = non, mais … · en se brossant …
+Comment est-ce que vous avez trouvé la clinique ? = How did you find the clinic? = *comment* asks how, and *en* plus *-ant* is a perfect answer. = En suivant l’ambulance, monsieur. Elle est passée trois fois devant chez moi ! = By following the ambulance, sir. It went past my house three times! = *nous suivons* gives *suivant*. *chez moi* is my place. = en suivant … · elle est passée …
+@model
+Solid = Mardi matin, l’infirmier a poussé une civière en chantant, et la réceptionniste a annoncé une urgence en courant. Gaston a suivi l’ambulance en criant. Mais dans la chambre douze, quelqu’un a répondu à nos questions en dormant. = On Tuesday morning, the nurse pushed a stretcher while singing, and the receptionist announced an emergency while running. Gaston followed the ambulance, shouting. But in room twelve, somebody answered our questions while sleeping.
+@gap
+Malik écoute de la musique en ___. = dessinant / dessiner / dessine = After *en*, the verb ends in *-ant*: *en dessinant*. = After *en*, French never uses the whole verb. = *dessine* needs a subject, like *il dessine*. After *en*, use *-ant*.
+En ___ le ménage, Léa a trouvé une vieille clé. = faisant / fairant / fait = Start from *nous faisons*: *faisant*. = *fairant* doesn’t exist. Start from *nous faisons*, not from *faire*. = *fait* can’t follow *en* here. You need the form in *-ant*.
+En ___ couchant, Zoé a mis son toutou sous l’oreiller. = se / me / elle = *se coucher* keeps its pronoun, and for Zoé it is *se*. = *me* goes with *je*, but this sentence is about Zoé. = *elle* is a subject. It never stands between *en* and the verb.
+Dans le couloir, l’infirmier pousse une ___ vide. = civière / urgence / ambulance = It has wheels and it fits in a hallway: *une civière*. = *une urgence* is a situation. You can’t push it. = *une ambulance* is far too big for a hallway.
+@lie
+Elle chante en se laver. = Elle chante en se lavant. = Elle se lave en chantant. = After *en*, the verb ends in *-ant*: *en se lavant*. = This one is true French: *se* stands between *en* and *lavant*. = This one is true French: *nous chantons* gives *chantant*.
+Je lis en mangant. = Je lis en mangeant. = Je mange en lisant. = *nous mangeons* keeps an e after the g, so *mangeant* does too. = This one is true French: the e keeps the g soft. = This one is true French: *nous lisons* gives *lisant*.
+Nous avons ri en regarder le film. = Nous avons ri en regardant le film. = Nous avons regardé le film en riant. = *en* never comes before a whole verb: *en regardant*. = This one is true French: *en* plus *-ant*. = This one is true French: *nous rions* gives *riant*.
+@read read = Twenty questions for a sleeping patient
+Mardi matin, nous sommes arrivés à la clinique en suivant une ambulance. = On Tuesday morning, we got to the clinic by following an ambulance.
+« Urgence ! » a crié la réceptionniste en ouvrant la porte. = “Emergency!” shouted the receptionist, opening the door.
+M. Gagnon était sur une civière, avec une miette de sandwich dans l’œil. = Mr. Gagnon was on a stretcher, with a crumb from his sandwich in his eye.
+L’infirmier a poussé la civière en chantant, et tout était fini en deux minutes. = The nurse pushed the stretcher while singing, and it was all over in two minutes.
+Ensuite, nous sommes entrés dans la chambre douze en marchant sur la pointe des pieds. = Then we went into room twelve, walking on tiptoe.
+Le patient dormait encore, complètement caché sous la couverture. = The patient was still sleeping, completely hidden under the blanket.
+« Bonjour ! Est-ce que vous m’entendez ? » a demandé Léa en ouvrant son carnet. = “Hello! Can you hear me?” asked Léa, opening her notebook.
+« Oui, je vous entends très bien », a murmuré une voix sous la couverture. = “Yes, I can hear you very well,” murmured a voice under the blanket.
+Mais on entendait aussi une respiration très lente : le patient parlait en dormant ! = But we could also hear very slow breathing: the patient was talking in his or her sleep!
+« Comment est-ce que vous vous appelez ? » Aucune réponse. = “What is your name?” No answer.
+Alors Sam a montré son genou en s’approchant du lit. = So Sam showed his knee as he came closer to the bed.
+« J’ai mal ici depuis samedi. » « Est-ce que vous êtes tombé en courant ? » a demandé la voix. = “It has been hurting here since Saturday.” “Did you fall while running?” asked the voice.
+« Non, en descendant l’escalier avec un gâteau. » = “No, while going down the stairs with a cake.”
+« Ce n’est pas grave. Reposez-vous, et mangez le gâteau en restant assis. » = “It isn’t serious. Get some rest, and eat the cake sitting down.”
+L’infirmier a écouté en souriant, et il n’a rien dit. = The nurse listened with a smile, and he said nothing.
+Malik a préparé des questions médicales beaucoup plus difficiles. = Malik prepared medical questions that were much more difficult.
+« Où est le plus petit muscle du corps ? » « Dans l’oreille », a répondu la voix tout de suite. = “Where is the smallest muscle in the body?” “In the ear,” answered the voice right away.
+Vingt questions, vingt bonnes réponses, et pas un seul œil ouvert ! = Twenty questions, twenty right answers, and not a single open eye!
+Gaston a montré son pansement en levant l’aile très haut. = Gaston showed his bandage by raising his wing very high.
+« Cette aile va très bien, a dit la voix. Elle n’a besoin que d’un biscuit. » = “This wing is just fine,” said the voice. “It only needs a cookie.”
+Zoé a écrit toutes les réponses en riant, et elle a oublié son tampon. = Zoé wrote down all the answers, laughing, and she forgot about her stamp.
+En sortant, j’ai demandé à l’infirmier : « Est-ce qu’il faut réveiller ce patient ? » = On my way out, I asked the nurse, “Should we wake this patient?”
+« Surtout pas ! » a-t-il répondu en fermant doucement la porte. = “Definitely not!” he answered, gently closing the door.
+Le soir, Léa a lu les vingt réponses en buvant un thé. = In the evening, Léa read the twenty answers while drinking a cup of tea.
+« Aucune faute, a-t-elle dit. Moi, je fais des fautes avec les yeux ouverts ! » = “Not a single mistake,” she said. “I make mistakes with my eyes open!”
+@rq How did you get to the clinic on Tuesday? = By following an ambulance = On a stretcher = By running through the park = *en suivant une ambulance*: *en* plus *-ant* says how. = Mr. Gagnon is the one on the stretcher. Read the first sentence. = Nobody goes through a park here. Look for *en* plus *-ant* in the first sentence.
+@rq What was Mr. Gagnon’s emergency? = A crumb in his eye = A sore knee = A lost sandwich = *avec une miette de sandwich dans l’œil*. It was all over in two minutes. = The knee belongs to Sam. Read what comes after *civière*. = The sandwich isn’t lost. One small piece of it is in the wrong place.
+@rq How did Sam hurt his knee? = Going down the stairs with a cake = Playing hockey = Running for the bus = *en descendant l’escalier avec un gâteau*. = There is no hockey this week. Read Sam’s answer, just after *Non*. = The voice asks if he was running, and Sam says no.
+@rq Which question gets no answer? = The one about the patient’s name = The one about the smallest muscle = The one about Sam’s knee = *« Comment est-ce que vous vous appelez ? » Aucune réponse.* = That answer comes right away: *Dans l’oreille*. = The voice even gives advice about the knee. Look for *aucune réponse*.
+@rq What does the voice say about Gaston’s wing? = It only needs a cookie = It needs a new bandage = It needs a long rest = *Elle n’a besoin que d’un biscuit*: *ne … que* is only. = Gaston shows his bandage, but the voice doesn’t ask for a new one. = Rest is for Sam. Read the words after *n’a besoin que*.
+@culture In Canada, each province and territory runs its own public health insurance plan. A federal law, the Canada Health Act (Loi canadienne sur la santé), sets the rules they all share, so that residents can get medically necessary hospital and doctor care without paying for it directly.
+@source Government of Canada, Health Canada, Canada Health Act
+@cognate complètement = completely = complaint = competently
+@cognate médicales = medical = magical = metallic
+@cognate murmuré = murmured = measured = married
+@lex
+conduire | verb | to drive | You drive a car or a bus. It also means to lead somewhere. Say kohn-dweer. | conduit:drives,_driven conduire:to_drive conduira:will_drive | Ma mère conduit l’autobus. = My mother drives the bus. ; J’apprends à conduire. = I am learning to drive.
+corps | noun, m | body | It looks like English corpse, but this one is alive. The p and the s are silent: say kor. | corps | Le corps a besoin d’eau. = The body needs water. ; J’ai mal dans tout le corps. = My whole body hurts.
+faute | noun, f | mistake | Close to erreur. You make one in a dictation or on a keyboard: faire une faute. Say foht. | faute fautes:mistakes | Il y a une faute ici. = There is a mistake here. ; J’ai fait deux fautes. = I made two mistakes.
+œil | noun, m | eye | One eye is un œil, but two are des yeux. Say uh-y, one short sound. | œil | Il ferme un œil. = He closes one eye. ; J’ai mal à l’œil. = My eye hurts.
+respiration | noun, f | breathing | The air that goes in and out. English respiration is the same word. Say ress-pee-rah-syohn. | respiration | J’entends ta respiration. = I can hear your breathing. ; Sa respiration est calme. = Her breathing is calm.
+médical | adjective | medical | It has four forms: médical, médicale, médicaux, médicales. Say may-dee-kahl. | médical médicale:medical médicaux:medical médicales:medical | C’est une question médicale. = It’s a medical question. ; J’ai un rendez-vous médical. = I have a medical appointment.
+murmurer | verb | to murmur | To speak very, very quietly. Say mewr-mew-ray. | murmure:murmurs murmuré:murmured murmurer:to_murmur | Il murmure mon nom. = He murmurs my name. ; Elle a murmuré un secret. = She murmured a secret.
+sur la pointe des pieds | phrase | on tiptoe | La pointe is the tip: you walk on the tips of your feet. Say sewr lah pwant day pyay. | sur_la_pointe_des_pieds | Il marche sur la pointe des pieds. = He is walking on tiptoe. ; Entre sur la pointe des pieds ! = Come in on tiptoe!
+complètement | adverb | completely | One hundred percent. Say kohn-plet-mahn. | complètement | J’ai complètement oublié. = I completely forgot. ; Le verre est complètement vide. = The glass is completely empty.
+@add
+dormir | dormant:sleeping dormez:sleep,_are_sleeping
+marcher | marchant:walking
+rentrer | rentrant:coming_home
+faire | faisant:doing,_making
+lever | levant:getting_up,_raising
+répéter | répétant:repeating
+apprendre | apprendrez:will_learn
+rester | restant:staying
+annoncer | annoncera:will_announce
+courir | courant:running
+chanter | chantant:singing
+saluer | saluera:will_wave_to
+brosser | brossant:brushing
+suivre | suivant:following
+crier | criant:shouting
+dessiner | dessinant:drawing
+se coucher | couchant:going_to_bed
+laver | lavant:washing
+lire | lisant:reading
+manger | mangeant:eating mangez:eat
+regarder | regardant:looking_at,_watching
+rire | riant:laughing
+ouvrir | ouvrant:opening ouverts:open
+entendre | entendez:hear
+s’appeler | appelez:call
+s’approcher | approchant:coming_closer
+descendre | descendant:going_down
+sourire | souriant:smiling
+bon | bonnes:good
+sortir | sortant:going_out
+fermer | fermant:closing
+boire | buvant:drinking

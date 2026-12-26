@@ -1,0 +1,71 @@
+@title Dear patient
+@intro This morning, there is a note on the door of room twelve, and nobody can read it. Learn five words for looking after yourself, review how to give polite advice, then write a health article for the school newspaper.
+@prompt Write a short health article for the school newspaper. Choose one subject: sleep, clean hands or good meals. Open with a question, then give four pieces of advice with vous. Use at least three openers: il faut, vous devez, évitez de, n’oubliez pas de, il est important de. Finish with a sentence that makes people smile.
+@end Personne ne peut lire la note, mais l’infirmier dit : « Ordre du médecin ! » = Nobody can read the note, but the nurse says, “Doctor’s orders!” = *du* is *de* plus *le*. French says it in the singular: *ordre du médecin*.
+@after The note has three words, or maybe seven. Gaston turns it upside down, and he says that it is much clearer that way.
+@next test: no name, no bandage, twenty good answers, two very clean hands and a note that nobody can read. Who is the patient in room 12?
+@pins 60,290 70,90 334,72 316,272 206,46
+@tool Review: advice with good manners = To give advice with *vous*, choose an opener: *il faut*, *vous devez*, *évitez de*, *n’oubliez pas de* or *il est important de*. A whole verb comes after each one. To advise against something, put both halves of the negative before that verb: *il est important de ne pas courir*. Careful: *il ne faut pas* means you must not.
+Il faut boire de l’eau après le sport. = You need to drink water after sports. = *il faut* names nobody: it is advice for everybody. No *de* after it.
+Vous devez dormir assez avant un examen. = You must sleep enough before an exam. = *devoir* goes straight to the whole verb, with no *de*.
+Évitez de manger trop vite le midi. = Avoid eating too fast at noon. = *éviter* needs *de* before a verb. English uses -ing here.
+N’oubliez pas de vous laver les mains. = Don’t forget to wash your hands. = *se laver* becomes *vous laver*, because you are talking to *vous*.
+Il est important de ne pas regarder un écran au lit. = It’s important not to look at a screen in bed. = *ne pas* stays together before the whole verb.
+@word régime | un | m | diet | suivre | to follow | A diet or some bananas | Un régime is the way a person eats, but un régime de bananes is a whole bunch of bananas. Say ray-zheem. | a diet
+Le régime de Gaston est plus simple que le menu de l’école. = Gaston’s diet is simpler than the school menu. = *plus simple que* is simpler than. Bread, fries, cookies: very simple.
+Est-ce que votre régime est sans sel, monsieur Gagnon ? = Is your diet salt-free, Mr. Gagnon? = *sans sel* is without salt, with no article.
+Pendant un mois, mon grand-père *a suivi* un régime sans sucre. = For a month, my grandfather followed a sugar-free diet. = The month is over: *pendant* plus the *passé composé*.
+La semaine prochaine, M. Gagnon *suivra* un régime avec plus de légumes. = Next week, Mr. Gagnon will follow a diet with more vegetables. = *suivre* drops its e before the ending: *suivra*.
+@clue Le patient ne suit aucun régime : il finit toute la soupe de Sam ! = The patient isn’t on any diet, and finishes all of Sam’s soup! = The nurse isn’t on any diet, and finishes all of Sam’s soup! = The patient isn’t on any diet, and finishes all of Sam’s bread! = According to Sam, this is the best patient in the world. = *le patient* is in the bed. Does he push the stretcher? = You need a spoon for *la soupe*. Do you need one for bread?
+@word hygiène | l’ | f | hygiene | améliorer | to improve | A goddess with clean hands | In Greek stories, Hygieia is the goddess of health, and her name is close to our word. Say ee-zhyen. | -
+L’hygiène est plus importante dans une cuisine que dans un garage. = Hygiene is more important in a kitchen than in a garage. = The h is silent, so *l’hygiène*. The word is feminine: *importante*.
+Est-ce que l’hygiène est bonne dans votre restaurant, madame ? = Is hygiene good in your restaurant, madam? = French keeps the article *l’* for hygiene in general.
+Après avoir acheté du savon, notre équipe *a amélioré* son hygiène. = After buying soap, our team improved its hygiene. = *son*, not *sa*, before a feminine word that starts with a vowel sound.
+L’année prochaine, l’école *améliorera* l’hygiène de la cafétéria. = Next year, the school will improve the hygiene of the cafeteria. = *améliorer* plus *-a*. Say all the parts: ah-may-lyoh-ruh-rah.
+@clue L’hygiène du patient est parfaite : il ne dort jamais sans se laver les mains. = The patient’s hygiene is perfect: he or she never sleeps without washing his or her hands. = The patient’s hygiene is perfect: he or she never sleeps without washing his or her feet. = The patient’s hygiene is terrible: he or she never sleeps without washing his or her hands. = Two minutes each time, and the sink shines. = *les mains* are at the end of your arms. Do you put socks on them? = *parfaite* is the top mark. Is that bad?
+@word santé | la | f | health | protéger | to protect | Raise your glass | People raise their glasses and say « Santé ! », to your health! Say sahn-tay. | -
+La santé est plus importante que l’argent. = Health is more important than money. = French puts *la* and *l’* before health and money in general.
+Est-ce que le bruit est mauvais pour la santé, docteur ? = Is noise bad for your health, doctor? = French says for the health. *votre* isn’t needed.
+L’année dernière, ce projet *a protégé* la santé de tout le quartier. = Last year, this project protected the health of the whole neighbourhood. = *tout le quartier* is the whole neighbourhood.
+L’hiver prochain, un bon sommeil *protègera* votre santé. = Next winter, good sleep will protect your health. = Watch the accent: *protéger*, but *protègera*. You will also see the older spelling, with é.
+@clue Selon l’infirmier, le patient est en bonne santé, mais très fatigué. = According to the nurse, the patient is in good health, but very tired. = According to the nurse, the patient is in good health, but very worried. = According to the receptionist, the patient is in good health, but very tired. = Not hurt, not sick: just tired. Gaston says that he is tired too. = *fatigué* is how you feel after a very long day. Is that afraid? = *l’infirmier* listened to the heart. Does he answer the phone?
+@word guérison | une | f | recovery | attendre | to wait for | Goodbye, sore throat | Guérir is to get better after being sick, and la guérison is the road back to health. Say geh-ree-zohn. | a recovery
+Une bonne guérison est plus importante qu’un match de hockey. = A good recovery is more important than a hockey game. = *importante* agrees with *guérison*, a feminine word.
+Est-ce que la guérison de mon chat sera longue, monsieur ? = Will my cat’s recovery take long, sir? = French says will be long. *longue* agrees with *guérison*.
+Toute l’équipe *a attendu* la guérison du gardien avant de jouer. = The whole team waited for the goalie’s recovery before playing. = *attendre* already means to wait for: no *pour*.
+Cet été, nous *attendrons* votre guérison avant de partir en voyage. = This summer, we will wait for your recovery before leaving on our trip. = We wait and we leave: one subject, so *avant de partir*.
+@clue L’infirmier attend une guérison complète avant de réveiller le patient. = The nurse is waiting for a complete recovery before waking the patient. = The nurse is waiting for a complete recovery before leaving the patient. = The receptionist is waiting for a complete recovery before waking the patient. = A recovery from what? He smiles, and he puts a finger on his lips. = *réveiller* is what an alarm clock does. Does it go away? = *l’infirmier* is the man in the white coat. Is that the woman at the front desk?
+@word ordre | un | m | order | suivre | to follow | Two orders, like English | Un ordre tells you what to do, and en ordre is neat and tidy. But careful: what you order in a restaurant is une commande. Say ordr. | an order
+Cet ordre est plus court que ma liste d’épicerie. = This order is shorter than my grocery list. = *cet*, not *ce*, before a masculine word that starts with a vowel.
+Est-ce que vous suivez toujours les ordres, madame ? = Do you always follow orders, madam? = French needs *les* here, but English doesn’t need the.
+Pour une fois, Gaston *a suivi* un ordre sans discuter. = For once, Gaston followed an order without arguing. = *sans* plus the whole verb is without doing something.
+Demain, je *suivrai* tous vos ordres, monsieur. = Tomorrow, I will follow all your orders, sir. = *tous* before *vos ordres* has a silent s. *suivrai* ends in the sound ay.
+@clue « Ordre du médecin ! » dit l’infirmier en montrant la note sur la porte. = “Doctor’s orders!” says the nurse, pointing at the note on the door. = “Coach’s orders!” says the nurse, pointing at the note on the door. = “Doctor’s orders!” says the nurse, pointing at the note on the bed. = Zoé adds her stamp, and now it is the only word that people can read. = *le médecin* works in a clinic. Is that the person at the rink? = *la porte* opens and closes. Do you sleep on it?
+@talk
+Qu’est-ce qu’il faut faire pour mieux dormir, monsieur ? = What should you do to sleep better, sir? = *il faut* asks about everybody. *mieux* goes before *dormir*. = Évitez de boire du café le soir, et n’oubliez pas de vous reposer. = Avoid drinking coffee in the evening, and don’t forget to rest. = Two openers with *de*. *se reposer* becomes *vous reposer*. = évitez de … · n’oubliez pas de …
+Est-ce que vous pouvez lire cette note ? = Can you read this note? = *pouvoir* plus the whole verb *lire*. = Non, mais il est important de ne pas faire de bruit. = No, but it’s important not to make any noise. = *ne pas* together before *faire*, then *de bruit*. = non, mais il est important de …
+@model
+Solid = Est-ce que vous dormez assez ? Le sommeil est très important pour la santé. D’abord, il faut se coucher à la même heure chaque soir. Ensuite, évitez de regarder un écran au lit, et n’oubliez pas d’éteindre la lumière. Vous devez aussi bouger pendant la journée, mais il est important de ne pas courir juste avant de dormir. Pour une bonne hygiène, lavez-vous les mains avant de manger, et suivez un régime avec beaucoup de légumes. Après un rhume, reposez-vous jusqu’à la guérison. Enfin, si votre oie ronfle, fermez la porte. C’est un ordre ! = Do you sleep enough? Sleep is very important for your health. First, you need to go to bed at the same time every evening. Then, avoid looking at a screen in bed, and don’t forget to turn off the light. You must also move during the day, but it’s important not to run just before sleeping. For good hygiene, wash your hands before eating, and follow a diet with a lot of vegetables. After a cold, rest until you recover. Finally, if your goose snores, close the door. That’s an order!
+@gap
+Il est important ___ dormir assez. = de / à / pour = *il est important* takes *de* before a whole verb. = *à* doesn’t follow *il est important*. Say *il est important de*. = *pour* is in order to. Here, the opener needs *de*.
+Évitez de ___ du café le soir. = boire / buvez / buvant = After *de*, use the whole verb: *boire*. = *buvez* is already an order. *évitez* gives the order here. = *buvant* goes after *en*, not after *de*.
+N’oubliez pas de ___ laver les mains, monsieur. = vous / se / votre = You are talking to *vous*, so *se laver* becomes *vous laver*. = *se* goes with *il*, *elle* or *on*. Here, you say *vous*. = *votre* is your, and it needs a noun after it.
+Silence, s’il vous plaît ! C’est un ___ du médecin. = ordre / régime / santé = Somebody tells you what to do: *un ordre*. = *un régime* is about food, and this is about noise. = *santé* is feminine, so *un* can’t go with it.
+@lie
+Il est important dormir assez. = Il est important de dormir assez. = Il faut dormir assez. = *il est important* needs *de* before the verb. = This one is true French: *il est important de*. = This one is true French: *il faut* takes no *de*.
+Vous devez de manger des légumes. = Vous devez manger des légumes. = N’oubliez pas de manger des légumes. = *devoir* goes straight to the verb: *vous devez manger*. = This one is true French: no *de* after *devez*. = This one is true French: *oublier* takes *de* before a verb.
+Évitez de ne pas courir : le sol est mouillé ! = Évitez de courir : le sol est mouillé ! = Il ne faut pas courir : le sol est mouillé ! = *éviter* already says no. With *ne pas*, it tells people to run! = This one is true French: *évitez de* plus the whole verb. = This one is true French: *il ne faut pas* is you must not.
+@aim 84
+@check I gave advice with il faut or vous devez = \b(il (ne )?faut|vous (ne )?devez) ([\w'’]+ ){0,3}[\w'’]+(er|ir|re|oir)\b = Vous devez un dollar a Sam.
+@check I used évitez de or n’oubliez pas de = \b(evitez|n.oubliez pas) d(e |['’])\w+ = N’oubliez pas votre sac.
+@check I used il est important de = \bil est (\w+ )?important d(e |['’])\w+ = Le sommeil est tres important.
+@rubric I used vous from the first line to the last / I used three different openers, each one with a whole verb / I said one thing that people should not do
+@lex
+complet | adjective | complete, full | In the feminine, complet becomes complète, and you hear the t. Say kohn-play. | complet complète:complete complets:complete complètes:complete | La liste est complète. = The list is complete. ; L’hôtel est complet. = The hotel is full.
+juste | adverb | just, right | It makes a place or a time more exact: juste avant, juste ici. Say zhewst. | juste | Il est parti juste avant toi. = He left just before you. ; La clé est juste ici. = The key is right here.
+@add
+s’améliorer | amélioré:improved améliorera:will_improve
+éviter | évitez:avoid
+suivre | suivez:follow suivra:will_follow suivrai:will_follow
+montrer | montrant:showing,_pointing_at
+protéger | protègera:will_protect

@@ -1,0 +1,115 @@
+@title Turn left at the wrong sign
+@intro Mme Tremblay sends you to the best bakery in Québec City, and her directions are perfect. Learn five words for the street, learn to show somebody the way, then read about a street that seems to have moved. Bring your appetite.
+@end Le panneau de la rue du Château est dans la rue du Lac ! = The sign for Château Street is on Lac Street! = *dans la rue* is on the street: French says in the street.
+@after A street can’t walk. Gaston checks under two of them anyway.
+@next fog comes down on the old city, and small lights are moving in the dark.
+@pins 200,214 106,346 320,262 70,32 322,26
+@tool Show somebody the way = For a polite order, use *vous* without *vous*: *tournez, prenez, suivez, continuez tout droit*. For gentler directions, use the future: *vous tournerez à gauche*. Then add a place: *jusqu’au carrefour* (as far as), *au bout de la rue* (at the end of), *en face du parc* (across from), *au coin de la rue* (at the corner of).
+Continuez tout droit, puis tournez à droite au feu. = Go straight ahead, then turn right at the light. = A famous trap: *tout droit* is straight ahead, and *à droite* is to the right. The t of *droite* is the only difference you hear.
+Le musée est au bout de la rue, en face du parc. = The museum is at the end of the street, across from the park. = *de* plus *le* gives *du*: *en face du parc*. But *de la* stays: *au bout de la rue*.
+Vous traverserez le pont, et vous tournerez à gauche. = You will cross the bridge, and you will turn left. = Two futures instead of two orders. It sounds calm and friendly.
+Marchez jusqu’au feu, et vous verrez la gare devant vous. = Walk as far as the light, and you will see the station in front of you. = *jusqu’à* plus *le* gives *jusqu’au*. An order first, then what will happen.
+L’hôtel est à trois coins de rue d’ici, madame. = The hotel is three blocks from here, madam. = In Québec, you count blocks in *coins de rue*, street corners. *à* gives the distance.
+@word carrefour | un | m | intersection | traverser | to cross | Cars from four roads | You can hear car and four in it: cars come from four roads and meet here. The word really comes from a Latin word for four-forked. Say kar-foor. | an intersection
+Ce carrefour est plus dangereux que la patinoire en avril. = This intersection is more dangerous than the rink in April. = *dangereux* ends in x already: one form for *un* and for several.
+Est-ce que je tourne à gauche au prochain carrefour, madame ? = Do I turn left at the next intersection, madam? = *prochain* comes before the noun when things come one after another.
+Gaston *traverse* le carrefour comme un roi, et les voitures attendent. = Gaston crosses the intersection like a king, and the cars wait. = *traverser* already means go across. No extra word for across.
+Vous *traverserez* le carrefour, puis vous tournerez à droite. = You will cross the intersection, then you will turn right. = Directions in the future. Each r counts: trah-vair-suh-ray.
+@clue Au carrefour, deux panneaux portent le nom de la même rue. = At the intersection, two signs carry the name of the same street. = At the intersection, three signs carry the name of the same street. = At the intersection, two signs carry the names of two different streets. = One street can’t be in two places. One of these signs is lying. = *deux* is a pair. How many signs would that be? = *la même rue* is the same street. Is that one name or two?
+@word trottoir | un | m | sidewalk | suivre | to follow | Trot along the trottoir | It comes from trotter, to trot. The horses run in the street, and you trot along the trottoir. Say troh-twahr. | a sidewalk
+Le trottoir de gauche est plus propre que le trottoir de droite. = The left sidewalk is cleaner than the right one. = After the noun, *propre* is clean. *de gauche* tells you which sidewalk.
+Ne marchez pas dans la rue, prenez le trottoir ! = Don’t walk in the street, use the sidewalk! = *prendre* a way is to use it: *prendre le trottoir, prendre un sentier*.
+Nous *suivons* le trottoir, et Sam suit l’odeur du pain. = We are following the sidewalk, and Sam is following the smell of bread. = *suivre*: *nous suivons*, but *il suit*. The v disappears in the short forms.
+Demain, vous *suivrez* ce trottoir jusqu’au bout de la rue. = Tomorrow, you will follow this sidewalk to the end of the street. = *suivre* loses its last e before the future ending: *suivrez*.
+@clue Nous avons suivi le bon trottoir, mais la boulangerie n’est pas là. = We followed the right sidewalk, but the bakery isn’t there. = We followed the wrong sidewalk, but the bakery isn’t there. = We followed the right sidewalk, but the pharmacy isn’t there. = You did nothing wrong. So something else is wrong. = *le bon* is the right one here. Did you make a mistake? = *la boulangerie* sells bread. Is that where you buy medicine?
+@word rond-point | un | m | roundabout | éviter | to avoid | A round point | Rond is round and point is point: the cars go round and round one point. Say rohn-pwan. | a roundabout | ronds-points
+Ce rond-point est plus grand que la cour de notre école. = This roundabout is bigger than our schoolyard. = *plus grand que* is bigger than. *grand* has no e: *rond-point* is masculine.
+Pardon, monsieur, est-ce qu’il y a un rond-point près d’ici ? = Excuse me, sir, is there a roundabout near here? = *près de* plus *ici* gives *près d’ici*.
+Ma grand-mère *évite* toujours les ronds-points. = My grandmother always avoids roundabouts. = *toujours* comes after the verb. In the plural, both parts take an s: *ronds-points*.
+La prochaine fois, le chauffeur *évitera* ce rond-point. = Next time, the driver will avoid this roundabout. = *la prochaine fois* looks ahead, so *évitera*.
+@clue Un autobus fait le tour du rond-point pour la cinquième fois. = A bus is going around the roundabout for the fifth time. = A bus is going around the roundabout for the fourth time. = A bicycle is going around the roundabout for the fifth time. = The driver reads every sign, and every sign sends him around again. = *cinquième* starts like *cinq*. What number is that? = *un autobus* carries many people. How many can sit on a bicycle?
+@word sens unique | un | m | one-way street | respecter | to respect | Only one direction | Sens is a direction here, and unique is only one: everybody drives the same way. You hear both s in sens. Say sahnss ew-neek. | a one-way street | sens uniques
+Ce sens unique est plus court que notre autobus ! = This one-way street is shorter than our bus! = *court* is short for a thing. The word *rue* is feminine, but *un sens unique* is masculine.
+N’entrez pas ici, madame, c’est un sens unique ! = Don’t go in here, madam, it’s a one-way street! = *ne* becomes *n’* before a vowel. An order with *vous*, and still polite with *madame*.
+Un bon chauffeur *respecte* toujours les sens uniques. = A good driver always respects one-way streets. = In the plural, only the second word takes an s: *les sens uniques*.
+Demain, tout le monde *respectera* ce sens unique, et les oies aussi. = Tomorrow, everybody will respect this one-way street, and geese too. = *tout le monde* is singular in French: *respectera*.
+@clue Au bout de la rue, un panneau de sens unique montre un mur. = At the end of the street, a one-way sign points to a wall. = At the end of the street, a one-way sign points to a park. = At the beginning of the street, a one-way sign points to a wall. = Nobody can drive that way, not even in Québec City. This sign doesn’t belong here. = *un mur* stops you. Would you play soccer in it? = *au bout de* is at the end of. Is that where the street starts?
+@word direction | une | f | direction | indiquer | to show, to point out | Direction, the French way | The same word as in English, with a French sound: the end is syohn, through your nose. Say dee-rek-syohn. | a direction
+Cette direction est meilleure que l’autre : je sens le pain ! = This direction is better than the other one: I smell bread! = *meilleure* is the feminine of *meilleur*. Never say *plus bonne*.
+Est-ce que c’est la bonne direction pour le musée ? = Is this the right way to the museum? = *la bonne direction* is the right one. *pour* gives the place you want to reach.
+Ce panneau *indique* la direction du fleuve. = This sign shows the way to the river. = *indiquer* is polite and exact, and signs do it all day. *de* plus *le* gives *du*.
+Au bout du pont, un panneau *indiquera* la bonne direction. = At the end of the bridge, a sign will show the right direction. = The whole verb plus -a: *indiquera*. The q always keeps its u.
+@clue Le panneau indique une direction, et ma carte en indique une autre. = The sign shows one direction, and my map shows another one. = The sign shows one direction, and my phone shows another one. = The sign shows one direction, and my map shows the same one. = The map was right yesterday, and it hasn’t moved. Has the sign? = *une carte* is made of paper. Does it ring? = *une autre* is another one. Do they agree?
+@talk
+Excusez-moi, madame, comment est-ce que je vais au musée ? = Excuse me, madam, how do I get to the museum? = *je vais* is enough here: French doesn’t need get to. = Vous continuerez tout droit, et vous tournerez à gauche au carrefour. = You will go straight ahead, and you will turn left at the intersection. = Two calm futures. *à gauche* takes no article. = vous continuerez … · à gauche …
+Est-ce que la gare est loin d’ici, monsieur ? = Is the station far from here, sir? = *loin de* is far from, and *près de* is near. = Non, elle est au bout de la rue, en face de la pharmacie. = No, it is at the end of the street, across from the pharmacy. = *elle* is *la gare*. Two places, so nobody gets lost. In theory. = non, elle est … · en face …
+@model
+Solid = Vous sortirez de l’hôtel, et vous tournerez à droite. Continuez tout droit jusqu’au carrefour, mais évitez le rond-point ! Suivez le trottoir de gauche. La boulangerie est au bout de la rue, en face d’une petite place. Si vous voyez une fontaine, c’est la mauvaise direction. = You will leave the hotel, and you will turn right. Go straight ahead as far as the intersection, but avoid the roundabout! Follow the left sidewalk. The bakery is at the end of the street, across from a small square. If you see a fountain, it is the wrong direction.
+@gap
+Ne tournez pas, monsieur ! Continuez tout ___ jusqu’au parc. = droit / droite / gauche = Straight ahead is *tout droit*, without an e. = *droite* is the right side: *à droite*. Here nobody turns. = *gauche* is the left side, and it never goes with *tout*.
+Marchez jusqu’___ carrefour, puis traversez la rue. = au / à / le = *jusqu’à* plus *le carrefour* gives *jusqu’au*. = *à* alone isn’t enough: *carrefour* keeps its *le*, and *à* plus *le* gives *au*. = Something is missing: before *le carrefour*, you need *à*, and the two melt together.
+La pharmacie est ___ face de la gare. = en / à / sur = Across from is a fixed phrase: *en face de*. = English says across, French says *en face*. No *à* here. = *sur* is on top of. The pharmacy isn’t on the station.
+Les voitures vont dans la rue, et les gens marchent sur le ___. = trottoir / carrefour / rond-point = People walk on *le trottoir*. Cars don’t, we hope. = *un carrefour* is where streets meet, and it is full of cars. = *un rond-point* is round and full of cars. Bad place for a walk.
+@lie
+Au feu, tournez à la gauche. = Au feu, tournez à gauche. = Au feu, prenez la rue de gauche. = No article after *tourner*: *à gauche, à droite*. = This one is true French: *à gauche* is complete. = This one is true French: *de gauche* describes the street.
+L’hôtel est au bout la rue. = L’hôtel est au bout de la rue. = L’hôtel est au coin de la rue. = *au bout* always needs *de* before the place. = This one is true French: *au bout de la rue*. = This one is true French: *au coin de la rue*.
+Vous tournera à droite, et vous verrez la gare. = Vous tournerez à droite, et vous verrez la gare. = Tournez à droite, et vous verrez la gare. = *vous* takes -ez: *vous tournerez*. The ending -a goes with *il* or *elle*. = This one is true French: two futures in a row. = This one is true French: an order, then a future.
+@read read = The street that moved
+Mardi matin, Mme Tremblay nous a donné une mission très importante : acheter des croissants. = On Tuesday morning, Mme Tremblay gave us a very important mission: buying croissants.
+« Vous sortirez de l’hôtel, et vous tournerez à gauche, a-t-elle expliqué. = “You will leave the hotel, and you will turn left,” she explained.
+Vous continuerez tout droit jusqu’au carrefour, puis vous prendrez la rue du Château. = “You will go straight ahead as far as the intersection, then you will take Château Street.
+La boulangerie est au bout de la rue, en face d’une petite place. » = The bakery is at the end of the street, across from a small square.”
+Sam a écrit chaque mot dans son carnet, parce qu’il respecte beaucoup les croissants. = Sam wrote every word in his notebook, because he has great respect for croissants.
+Au carrefour, Malik a lu le panneau : « Rue du Château. C’est exactement ici ! » = At the intersection, Malik read the sign: “Château Street. It’s exactly here!”
+Nous avons suivi le trottoir jusqu’au bout, mais il n’y avait pas de boulangerie. = We followed the sidewalk to the end, but there was no bakery.
+Il y avait seulement un mur, et un panneau de sens unique devant le mur. = There was only a wall, and a one-way sign in front of the wall.
+« Pardon, monsieur, où est la boulangerie ? » a demandé Sam à un vieil homme. = “Excuse me, sir, where is the bakery?” Sam asked an old man.
+« Dans la rue du Château, jeune homme, à trois coins de rue d’ici. » = “On Château Street, young man, three blocks from here.”
+« Mais nous sommes dans la rue du Château ! » = “But we are on Château Street!”
+« Mais non ! Vous êtes dans la rue du Lac. J’y habite depuis soixante ans. » = “Not at all! You are on Lac Street. I have been living here for sixty years.”
+Il a regardé le panneau, et il est resté la bouche ouverte. = He looked at the sign, and he stood there with his mouth open.
+« Ça alors ! Samedi, ce panneau n’était pas là ! » = “Well, I never! On Saturday, that sign wasn’t there!”
+Au rond-point, un autobus de touristes tournait pour la cinquième fois. = At the roundabout, a bus full of tourists was going around for the fifth time.
+« Excusez-moi, est-ce que le musée est à droite ? » a crié le chauffeur. = “Excuse me, is the museum on the right?” shouted the driver.
+« N’allez pas à droite, monsieur, c’est un sens unique ! » a répondu Léa. = “Don’t go right, sir, it’s a one-way street!” answered Léa.
+« À gauche aussi », a dit le chauffeur, très calme, et il a mangé son deuxième sandwich. = “So is the left,” said the driver, very calm, and he ate his second sandwich.
+Alors, Gaston a levé le bec, et il a indiqué une direction avec son aile. = Then Gaston lifted his beak, and he pointed in one direction with his wing.
+Tout le monde a suivi l’oie : l’agence, le vieil homme et un immense autobus. = Everybody followed the goose: the agency, the old man and a huge bus.
+Cinq minutes plus tard, nous étions devant la boulangerie ! = Five minutes later, we were in front of the bakery!
+Gaston ne sait pas lire les panneaux, mais il reconnaît toujours l’odeur du beurre. = Gaston can’t read signs, but he always recognizes the smell of butter.
+« Enfin des clients ! a crié la boulangère. Personne ne trouve ma rue depuis lundi. » = “Customers at last!” shouted the baker. “Nobody has been able to find my street since Monday.”
+Elle nous a donné sa spécialité, un croissant aux pommes, et Gaston en a mangé quatre. = She gave us her specialty, an apple croissant, and Gaston ate four of them.
+Le soir, j’ai écrit dans mon carnet : « Une rue ne voyage pas. Un panneau, oui. » = In the evening, I wrote in my notebook: “A street doesn’t travel. A sign does.”
+@rq What is at the end of the street with the sign “Rue du Château”? = A wall = A bakery = A small square = *Il y avait seulement un mur.* The one-way sign points right at it. = The bakery should be there, but read what comes after *mais*. = The square is in Mme Tremblay’s directions. What do they really find?
+@rq How does the old man know that the sign is wrong? = He has lived there for sixty years = He has a map of the city = He made the sign = *Vous êtes dans la rue du Lac. J’y habite depuis soixante ans.* = Nobody opens a map here. Read what he says after *mais non*. = He is very surprised by the sign. Look for *depuis*.
+@rq What is the bus driver’s problem? = Both ways out are one-way streets = He has no more sandwiches = His bus is too big for the street = Léa says it for the right, and he says it for the left: *À gauche aussi*. = He is eating his second one. Read what Léa tells him. = The bus is huge, but he doesn’t complain about that. Look for *sens unique*.
+@rq How does Gaston find the bakery? = He recognizes the smell of butter = He reads the right sign = He follows the old man = *il reconnaît toujours l’odeur du beurre*: his beak is better than a map. = The text says the opposite: *Gaston ne sait pas lire les panneaux*. = Look again: who follows whom?
+@rq Why is the baker so happy to see them? = Nobody has found her street since Monday = It is her birthday = She needs help with the croissants = *Personne ne trouve ma rue depuis lundi.* Two days of croissants without customers would make anybody cry. = No birthday in this text. Read what she shouts. = She gives them croissants. Look for *personne ne*.
+@culture The historic district of Old Québec has been on the UNESCO World Heritage List since 1985. You can still walk along the ramparts of the Upper Town, and a funicular goes down the cliff to the Lower Town, near the river.
+@source UNESCO World Heritage Centre, Historic District of Old Québec
+@cognate exactement = exactly = in fact = carefully
+@cognate immense = huge = immediate = important
+@cognate spécialité = specialty = species = spices
+@lex
+indiquer | verb | to show, to point out | Like indicate: a sign or a finger shows you something. Say an-dee-kay. | indique:shows indiqué:pointed indiquera:will_show indiquer:to_show | L’horloge indique midi. = The clock shows noon. ; Elle m’a indiqué le chemin. = She showed me the way.
+tout droit | phrase | straight ahead | No turning. Don’t mix it up with à droite, to the right. Say too drwah. | tout_droit | Allez tout droit. = Go straight ahead. ; Le chien court tout droit vers la viande. = The dog runs straight toward the meat.
+au bout de | phrase | at the end of | The far end of a street, a table or a rope. Say oh boo duh. | au_bout_de au_bout_du:at_the_end_of bout:end | Il y a un lac au bout du sentier. = There is a lake at the end of the trail. ; Elle est au bout de la table. = She is at the end of the table.
+coin de rue | noun, m | city block | In Québec, people count distances in street corners. Say kwan duh rew. | coin_de_rue coins_de_rue:blocks | C’est à un coin de rue. = It’s one block away. ; J’ai marché dix coins de rue. = I walked ten blocks.
+cinquième | adjective | fifth | Cinq plus -ième. Remember the u after the q. Say san-kyem. | cinquième | C’est ma cinquième tasse de thé. = It’s my fifth cup of tea. ; Elle est en cinquième place. = She is in fifth place.
+croissant | noun, m | croissant | A buttery pastry in the shape of a crescent moon. The word means crescent, too. Say krwah-sahn. | croissant croissants | Ce croissant est encore chaud. = This croissant is still warm. ; Je voudrais deux croissants. = I would like two croissants.
+exactement | adverb | exactly | Exact plus -ment, the French -ly. Say eg-zak-tuh-mahn. | exactement | C’est exactement ma couleur. = It’s exactly my colour. ; Il est exactement midi. = It is exactly noon.
+homme | noun, m | man | The h is silent and lets the link through: l’homme, un homme. Say om. | homme hommes:men | Cet homme est poli. = This man is polite. ; Deux hommes attendent dehors. = Two men are waiting outside.
+ça alors | phrase | well, I never! | You say it when something really surprises you. Say sah ah-lor. | ça_alors | Ça alors, il neige en mai ! = Well, I never, it’s snowing in May! ; Ça alors ! Tu es ici ? = Well, I never! You are here?
+immense | adjective | huge | Even bigger than énorme for many people. Say ee-mahnss. | immense immenses:huge | Le Canada est immense. = Canada is huge. ; Ils ont un jardin immense. = They have a huge garden.
+boulangère | noun, f | baker (woman) | A man is un boulanger. She works in la boulangerie. Say boo-lahn-zhair. | boulangère boulangères:bakers | La boulangère se lève tôt. = The baker gets up early. ; Merci, madame la boulangère ! = Thank you, madam baker!
+spécialité | noun, f | specialty | The best thing a restaurant or a person makes. Say spay-syah-lee-tay. | spécialité spécialités:specialties | La soupe est sa spécialité. = Soup is his specialty. ; Quelle est votre spécialité ? = What is your specialty?
+@add
+tourner | tournerez:will_turn tournait:was_turning
+continuer | continuerez:will_continue continuez:continue
+traverser | traversez:cross traverserez:will_cross
+marcher | marchez:walk
+sortir | sortirez:will_leave
+suivre | suivez:follow
+respecter | respectera:will_respect
+éviter | évitera:will_avoid évitez:avoid
+en face de | en_face_du:across_from_the en_face_d’:across_from en_face:across

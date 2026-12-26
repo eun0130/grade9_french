@@ -1,0 +1,72 @@
+@title Questions, questions
+@intro The doorbell rings, Zoé opens, and there is nobody at the door. While she looks for the client, learn five words for the agency, review questions that make people talk, then write your own interview with a client.
+@prompt Write an interview with a client who has lost something. Ask at least two open questions with vous (comment, pourquoi, décrivez), put the exact words in « », and describe the object with three adjectives that match it.
+@end Dans le dossier, on lit : le client a perdu quelque chose de doux et de rose ! = In the file, we read: the client has lost something soft and pink! = After *quelque chose*, French puts *de* before each adjective, and the adjective stays masculine: *quelque chose de doux*.
+@after Zoé says hello to an empty street four times. The street does not answer, but a neighbour waves back.
+@next test: crumbs, mud, small wet steps, and something soft and pink. Who is our first client?
+@pins 104,30 234,74 200,380 84,206 226,212
+@tool Review: open questions and matching words = A yes-or-no question gets a tiny answer. To make a client talk, ask *comment*, *pourquoi* or *qu’est-ce qui*, or say *décrivez*. Then check the words around each noun: adjectives match it (*une boîte blanche*), and so do *mon, ma, mes* and *ce, cet, cette, ces*.
+Comment est-ce que vous avez perdu votre parapluie ? = How did you lose your umbrella? = *comment* asks how, so the client has to tell a story.
+Pourquoi est-ce que cette petite boîte est importante pour vous ? = Why is this little box important to you? = *cette*, *petite* and *importante* all match *boîte*, which is feminine.
+Qu’est-ce qui est arrivé hier soir dans la boutique ? = What happened in the shop last night? = *qu’est-ce qui* asks for the subject: what happened. *arriver* also means to happen.
+Décrivez cet objet en trois mots, s’il vous plaît. = Describe this object in three words, please. = *décrivez* is an order with *vous*. *cet*, not *ce*, because *objet* starts with a vowel.
+Mon vieux sac est noir, mais mes nouvelles bottes sont blanches. = My old bag is black, but my new boots are white. = *blanc* becomes *blanches* for *bottes*, feminine and plural. *mes* goes with every plural.
+@word enseigne | une | f | shop sign | accrocher | to hang (up) | The sign with the shop’s name | Une enseigne hangs outside a shop and shows its name. Une pancarte gives a message, une enseigne says who you are. Say ahn-sen-yuh. | a shop sign
+Notre enseigne est plus jolie que la vieille pancarte. = Our shop sign is prettier than the old sign. = *vieille* is the feminine of *vieux*. Both adjectives match their nouns.
+Madame, est-ce que vous aimez notre nouvelle enseigne ? = Madam, do you like our new shop sign? = *nouvelle* is the feminine of *nouveau*, and it goes before the noun.
+Avant, la boulangerie *accrochait* une enseigne en bois au-dessus de la porte. = The bakery used to hang a wooden shop sign above the door. = *en bois* says what it is made of: wood.
+Samedi, Malik *a accroché* notre enseigne : une grande plume dorée. = On Saturday, Malik hung up our shop sign: a big golden feather. = *dorée* and *grande* match *plume*, which is feminine.
+@clue Il n’y a personne sous l’enseigne, mais la sonnette sonne ! = There is nobody under the shop sign, but the doorbell is ringing! = There is nobody under the shop sign, but the phone is ringing! = There is nobody behind the counter, but the doorbell is ringing! = *il n’y a personne* is there is nobody. So who is pressing the button? = *la sonnette* is at the door. Is it a phone? = *sous l’enseigne* is under the shop sign. Is that inside or outside?
+@word sonnette | une | f | doorbell | réparer | to repair | The small thing that rings | You know sonner, to ring. The ending -ette often makes a small thing, so une sonnette is a small bell at a door. Say so-net. | a doorbell
+Cette sonnette est plus forte que mon réveil ! = This doorbell is louder than my alarm clock! = *forte* is strong, and for a sound it means loud.
+La sonnette ne marche pas quand il pleut. = The doorbell doesn’t work when it rains. = For a machine, *marcher* means to work, not to walk.
+Avant, M. Gagnon *réparait* la sonnette chaque mois. = Mr. Gagnon used to repair the doorbell every month. = *chaque mois* is every month: a habit, so *imparfait*.
+Hier, Zoé *a réparé* la sonnette avec un ruban bleu. = Yesterday, Zoé repaired the doorbell with a blue ribbon. = One repair, finished: *passé composé*. *bleu* comes after the noun.
+@clue Sous la sonnette, il y a une tache de boue, tout près du sol. = Under the doorbell, there is a mud stain, very close to the ground. = Under the doorbell, there is a mud stain, very close to the roof. = Under the doorbell, there is a crumb, very close to the ground. = *tout près de* is very close to. You looked straight ahead. Did you look down? = *le sol* is the ground. Is that high or low? = *une tache de boue* is a mud stain. Can you eat it?
+@word comptoir | un | m | counter | nettoyer | to clean | The place where you count | Compter is to count. In old shops, people counted the money on the comptoir. Say kohn-twahr. | a counter
+Ce comptoir est plus haut que le petit Noah. = This counter is taller than little Noah. = *haut* is high or tall for a thing. The h and the t are silent.
+Monsieur, est-ce que vous pouvez attendre près du comptoir ? = Sir, can you wait near the counter? = *près du* is *près de* plus *le*. *attendre* stays a whole verb after *pouvez*.
+Avant, un vieux monsieur *nettoyait* ce comptoir chaque soir. = An old gentleman used to clean this counter every evening. = *vieux* comes before the noun. *ce* matches *comptoir*, masculine.
+Ce matin, Sam *a nettoyé* le comptoir, parce qu’il y avait des miettes. = This morning, Sam cleaned the counter, because there were crumbs. = The event is *a nettoyé*. The reason describes the scene, so *il y avait*.
+@clue Du comptoir, Zoé ne voit personne devant la porte. = From the counter, Zoé sees nobody in front of the door. = From the window, Zoé sees nobody in front of the door. = From the counter, Zoé sees somebody in front of the door. = *du comptoir* is from the counter. She is sitting, and the counter is high. = *la fenêtre* is the window. Where is Zoé? = *ne … personne* is nobody. Does she see someone?
+@word dossier | un | m | file | classer | to file, to sort | It has a back | Dos is the back. The papers of a case were tied together with a label on the back, and that made un dossier. Say doh-syay. | a file
+Ce dossier est plus lourd que mon sac d’école. = This file is heavier than my school bag. = *mon sac d’école* is my school bag: the kind comes after *de*.
+Je ne trouve pas le dossier de cette cliente. = I can’t find this client’s file. = *cette cliente* tells you the client is a woman. French says I don’t find.
+Avant, Léa *classait* ses dossiers par couleur. = Léa used to sort her files by colour. = *par couleur* has no article: by colour, by date.
+Hier soir, Léa *a classé* tous les dossiers par date. = Last night, Léa sorted all the files by date. = *tous les* plus a plural noun is all the. The s of *tous* is silent here.
+@clue Dans le dossier, Léa a écrit : « Objet perdu, doux et rose. » = In the file, Léa wrote: “Lost object, soft and pink.” = In the file, Léa wrote: “Lost object, soft and grey.” = In the file, Léa wrote: “Lost object, heavy and pink.” = *doux* and *rose* describe *un objet*. Think of something nice to hold. = *rose* is a colour and a flower. Is it a dark colour? = *doux* is soft. Does it say anything about weight?
+@word tampon | un | m | rubber stamp | utiliser | to use | Stamp the paper, not the letter | Un tampon marks a paper with ink. The stamp that you stick on an envelope is un timbre. Say tahn-pohn, both parts through your nose. | a rubber stamp
+Ce tampon est plus vieux que notre agence. = This rubber stamp is older than our agency. = *plus vieux que* is older than. *vieux* already ends in x.
+Est-ce que le tampon rouge marche encore ? = Does the red rubber stamp still work? = *encore* is still here. *rouge* never changes for masculine or feminine.
+Avant, le directeur *utilisait* un tampon pour chaque lettre. = The principal used to use a rubber stamp for every letter. = English says used to use. In French, *utilisait* says it all in one word.
+Ce matin, Zoé *a utilisé* le tampon vingt fois : elle l’adore ! = This morning, Zoé used the rubber stamp twenty times: she loves it! = *l’* stands for *le tampon*, right before *adore*.
+@clue Sur le dossier, Zoé a mis un tampon : « Client inconnu ». = On the file, Zoé put a stamp: “Unknown client”. = On the file, Zoé put a stamp: “Happy client”. = On the contract, Zoé put a stamp: “Unknown client”. = *inconnu* is unknown. The file has an object, but still no name. = *connu* is known, and in- turns it around. Does the word talk about feelings? = *le dossier* is the file. Which paper has the stamp?
+@talk
+Bonjour, madame. Comment est-ce que je peux vous aider ? = Hello, madam. How can I help you? = The best first question at a counter. *vous* goes before *aider*. = J’ai perdu un objet important, et je voudrais engager un détective. = I have lost an important object, and I would like to hire a detective. = *je voudrais* plus a whole verb: a polite wish. = j’ai perdu … · je voudrais …
+Décrivez-moi cet objet, s’il vous plaît. = Describe this object to me, please. = In an order, *me* becomes *moi* and goes after the verb. = Il est petit, vert et très léger. = It is small, green and very light. = *il* stands for *un objet*, so all three adjectives are masculine. = il est … · et très …
+@model
+Solid = Ce matin, la sonnette a sonné. Une dame avait vu notre enseigne, et elle est venue au comptoir. « Bonjour, madame. Comment est-ce que je peux vous aider ? » « J’ai perdu mon parapluie. » « Décrivez cet objet, s’il vous plaît. » « Il est vieux, vert et très joli. » « Pourquoi est-ce qu’il est important pour vous ? » « C’était un cadeau de ma mère. » J’ai ouvert un dossier, et j’ai mis le tampon « Urgent ». Demain, nous le chercherons dans l’autobus. = This morning, the doorbell rang. A lady had seen our shop sign, and she came to the counter. “Hello, madam. How can I help you?” “I have lost my umbrella.” “Describe this object, please.” “It is old, green and very pretty.” “Why is it important to you?” “It was a present from my mother.” I opened a file, and I put the stamp “Urgent” on it. Tomorrow, we will look for it on the bus.
+@gap
+___ est-ce que vous cherchez ce vieux sac ? Parce qu’il est à ma mère ! = Pourquoi / Comment / Quand = The answer starts with *parce que*, so the question asks *pourquoi*. = *comment* asks how. The answer gives a reason. = *quand* asks for a time. The answer gives a reason.
+___ est arrivé devant la porte hier soir ? = Qu’est-ce qui / Qu’est-ce que / Comment = The question word is the subject of *est arrivé*: *qu’est-ce qui*. = After *qu’est-ce que* you need a subject, like *tu* or *vous*. = *comment* needs a subject too: *comment est-ce que le client est arrivé ?*
+J’ai perdu une boîte ___ et très légère. = blanche / blanc / blanches = *boîte* is feminine and singular: *blanche*. = *blanc* is masculine, but it is *une boîte*. = *blanches* is plural. There is only one box.
+La ___ a sonné, mais il n’y avait personne. = sonnette / enseigne / récompense = The thing that rings at the door is *la sonnette*. = *une enseigne* shows the name of a shop. It makes no noise. = *une récompense* is what you get for helping. It doesn’t ring.
+@lie
+Qu’est-ce que est tombé ? = Qu’est-ce qui est tombé ? = Qu’est-ce que tu as trouvé ? = Here the question word is the subject: *qu’est-ce qui*. = This one is true French: *qu’est-ce qui* plus a verb. = This one is true French: *qu’est-ce que* plus a subject and a verb.
+Décrivez cet boîte, s’il vous plaît. = Décrivez cette boîte, s’il vous plaît. = Décrivez cet objet, s’il vous plaît. = *boîte* is feminine: *cette boîte*. = This one is true French: *cette* with a feminine noun. = This one is true French: *cet* before a masculine noun with a vowel.
+C’est une gros dossier. = C’est un gros dossier. = C’est une grande enseigne. = *dossier* is masculine: *un gros dossier*. = This one is true French: *un* and *gros* match. = This one is true French: *enseigne* is feminine.
+@around a doorbell = C’est un petit bouton à côté de la porte. On le touche, et ça sonne dans la maison. = It’s a small button beside the door. You touch it, and it rings in the house.
+@around a rubber stamp = C’est un truc pour marquer les papiers. Ça ressemble à un gros bouton, et on le pose sur la feuille. = It’s a thing for marking papers. It looks like a big button, and you put it down on the sheet.
+@aim 72
+@check I asked open questions (comment, pourquoi, décrivez) = \b(comment|pourquoi|decrivez|qu['’]est-ce qui)\b = Est-ce que vous avez perdu votre sac ?
+@check I spoke to the client with vous = \bvous\b(?! plait)|\b(votre|vos)\b = Comment est-ce que tu as perdu ton sac ?
+@check I put the exact words in « » = «[^»]+» = La dame dit qu’elle a perdu son parapluie.
+@rubric I asked at least two open questions / I described the object with three adjectives that match it / I put the exact words between « and »
+@lex
+accrocher | verb | to hang (up) | You hang a picture, a coat or a sign. Say ah-kro-shay. | accroche:hangs accrochait:used_to_hang accroché:hung accrocher:to_hang | J’accroche mon manteau. = I hang up my coat. ; Elle a accroché la photo au mur. = She hung the photo on the wall.
+rose | adjective | pink | The colour of the flower with the same name. The same form for masculine and feminine. Say rohz. | rose roses:pink | Mon chandail est rose. = My sweater is pink. ; Elle aime les fleurs roses. = She likes pink flowers.
+cliente | noun, f | client, customer (woman) | A woman who pays for something. A man is un client. Say klee-ahnt, and you hear the t. | cliente clientes:clients | La cliente est contente. = The client is happy. ; Une cliente attend. = A client is waiting.
+urgent | adjective | urgent | The same spelling as in English, but the t is silent. Say ewr-zhahn. | urgent urgente:urgent urgents:urgent | C’est urgent ! = It’s urgent! ; J’ai une question urgente. = I have an urgent question.
+@add
+nouveau | nouvelles:new
+classer | classait:used_to_sort classé:sorted

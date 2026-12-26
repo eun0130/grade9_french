@@ -1,0 +1,110 @@
+@title A call from far away
+@intro The agency phone rings in the middle of the night, and Gaston answers it. Learn five words, meet some of the peoples and languages of this land, then listen to the strangest night of the year.
+@end À quatre heures du matin, une voix joyeuse a dit : « Ici, c’est déjà le matin ! » = At four in the morning, a cheerful voice said: “Here, it’s already morning!” = *du matin* is in the morning, after an hour. *déjà* is already: over there, the sun is up.
+@after Gaston has asked for a night bonus. He would like it in cookies, before breakfast.
+@next a drawing arrives, with a story and some words that you know but don’t understand. Since when does a corner store repair a bus?
+@pins 72,192 200,34 342,34 206,404 338,250
+@tool Review: qui, que, où, dont = Four small words join two sentences. *qui* does the action, *que* receives it, *où* is a place, and *dont* hides a *de*. The lines below use them for peoples and languages of this land. Two good habits: use the name that a people uses, and use the present tense. They live, speak and create today.
+Le michif est une langue dont beaucoup de noms viennent du français. = Michif is a language in which many nouns come from French. = *dont* hides *de*: many nouns *de* this language. *un nom* is a name, and also a noun. Most of its verbs come from Cree.
+C’est une langue que des Métis enseignent aujourd’hui. = It is a language that some Métis teach today. = *que* is the thing they teach. *des Métis* does the action, after *que*.
+Je connais une musicienne innue qui chante dans sa langue. = I know an Innu musician who sings in her language. = *qui* does the singing. *innue* takes an e for a woman.
+La Côte-Nord est une région où il y a plusieurs communautés innues. = The Côte-Nord is a region where there are several Innu communities. = *où* is a place. The Côte-Nord is the north shore of the St. Lawrence, in Québec.
+Cet aîné connaît de vieilles chansons, et il nous les apprend. = This Elder knows some old songs, and he teaches them to us. = Two pronouns: *nous*, then *les*. *apprendre* is to learn, and with a person, to teach.
+@word aîné | un | m | Elder, oldest child | écouter | to listen to | The one who came before | In a family, it is the oldest child. In many First Nations, Inuit and Métis communities, an Elder is a person respected for what they know, and age alone is not enough. A woman is une aînée. Say ay-nay. | an Elder
+L’aîné de la famille est plus calme que ses trois sœurs. = The oldest child in the family is calmer than his three sisters. = Same word, family meaning. *l’aîné* is a boy here. A girl is *l’aînée*, with exactly the same sound.
+Est-ce que vous connaissez un aîné de votre communauté, madame ? = Do you know an Elder from your community, madam? = *connaître* is to know a person. *savoir* would be wrong here.
+Vendredi, nous *avons écouté* un aîné à la bibliothèque. = On Friday, we listened to an Elder at the library. = *écouter* takes no small word for to.
+Quand l’aîné parlera, nous l’*écouterons* sans prendre de photos. = When the Elder speaks, we will listen to him without taking photos. = Two futures after *quand*. Ask before you take a photo or record a voice.
+@clue Au téléphone, ce n’était pas la voix d’un aîné : c’étaient des voix de jeunes. = On the phone, it wasn’t the voice of an Elder: it was the voices of young people. = On the phone, it wasn’t the voice of an Elder: it was the voice of one child. = On the radio, it wasn’t the voice of an Elder: it was the voices of young people. = Several voices, and all of them were laughing. That is not one lonely person. = *des voix* is plural. How many people is that? = *au téléphone* is where we heard them. Did you turn on a radio?
+@word jargon | un | m | jargon, trade language | apprendre | to learn | Words for getting things done | Doctors have their jargon, and so do gamers. Chinook Jargon, also called Chinuk Wawa, is something bigger: a language that many peoples of the Pacific coast shared for trade. Say zhar-gohn. | a jargon
+Le jargon des médecins est plus difficile que la langue de Gaston. = Doctors’ jargon is more difficult than Gaston’s language. = *difficile* works for both. *des* is of the, for all doctors.
+Est-ce que vous comprenez le jargon de votre garagiste, monsieur ? = Do you understand your mechanic’s jargon, sir? = *comprendre* needs nothing between the verb and the thing.
+Il y a cent cinquante ans, beaucoup de gens *ont appris* le jargon chinook. = A hundred and fifty years ago, many people learned Chinook Jargon. = *il y a* plus a time is ago. *beaucoup de gens* takes a plural verb.
+Un jour, j’*apprendrai* quelques mots de ce jargon avec un professeur. = One day, I will learn a few words of this jargon with a teacher. = Some people teach it today. *quelques* is a few.
+@clue Ce n’était pas un jargon : c’était du français, avec un autre accent. = It wasn’t a jargon: it was French, with a different accent. = It wasn’t a jargon: it was English, with a different accent. = It wasn’t a jargon: it was French, with our accent. = French speakers live on five continents. Léa is looking for a bigger map. = *du français* is the language of this page. Is it English? = *un autre* is another one. Is that ours?
+@word nation | une | f | nation | représenter | to represent | One word, a precise name | Same spelling as in English, but say nah-syohn. For Indigenous peoples, give the exact name when you know it: la nation innue, la nation métisse. It can also be a country. | a nation
+La nation innue est plus ancienne que le Québec et le Canada. = The Innu nation is older than Québec and Canada. = *ancienne* is the feminine of *ancien*. *plus … que* compares.
+Toutes les nations n’ont pas la même langue, madame. = Not all nations have the same language, madam. = Careful: *toutes … ne … pas* is not all, not none.
+Samedi, deux jeunes *ont représenté* leur nation à Ottawa. = On Saturday, two young people represented their nation in Ottawa. = *deux jeunes* is two young people: the adjective becomes a noun.
+En août, une musicienne *représentera* sa nation au festival. = In August, a musician will represent her nation at the festival. = *sa nation* takes *sa* because *nation* is feminine.
+@clue Ce numéro vient d’une autre nation : il a trop de chiffres. = This number comes from another nation: it has too many digits. = This number comes from another nation: it has too few digits. = This number comes from our nation: it has too many digits. = Here, a phone number has ten digits. This one doesn’t stop at ten. = *trop de* is too many. Is that a small number? = *une autre* is another one. Is that ours?
+@word canot | un | m | canoe | construire | to build | Canoe without the e | In Canada, un canot is a canoe that you move with a paddle. The t is silent, so it rhymes with bateau. Say kah-noh. | a canoe
+Ce canot est plus long que deux voitures ! = This canoe is longer than two cars! = *long* stays masculine for *canot*, even with *voitures* next to it.
+Est-ce que vous avez déjà voyagé en canot, monsieur Gagnon ? = Have you ever travelled by canoe, Mr. Gagnon? = *en canot*, like *en train*. In a question, *déjà* is ever.
+En 2016, les Musqueam *ont construit* un canot dans un vieux cèdre. = In 2016, the Musqueam built a canoe from an old cedar. = French says in a cedar: *dans un vieux cèdre*. Musqueam land includes part of Vancouver.
+L’été prochain, mon oncle *construira* un canot dans son garage. = Next summer, my uncle will build a canoe in his garage. = *construire* drops its e before the future ending: *construira*.
+@clue Gaston rêvait d’un canot, mais le téléphone a sonné à quatre heures du matin. = Gaston was dreaming of a canoe, but the phone rang at four in the morning. = Gaston was dreaming of a canoe, but the phone rang at four in the afternoon. = Gaston was dreaming of a sandwich, but the phone rang at four in the morning. = Nobody calls at four in the morning, unless it isn’t four for them. = *du matin* is before the sun gets up. Is that after lunch? = *un canot* floats. A sandwich doesn’t, or not for long.
+@word tambour | un | m | drum | entendre | to hear | Think of a tambourine | A tambourine is a small cousin of le tambour. The word can also mean the person who plays it. Say tahn-boor. | a drum
+Ce tambour fait plus de bruit que mon petit frère ! = This drum makes more noise than my little brother! = *plus de* plus a noun: *plus de bruit*.
+Pourquoi est-ce que vous jouez du tambour à minuit, monsieur ? = Why do you play the drum at midnight, sir? = For music, French uses *jouer de*, so *de* plus *le* becomes *du*.
+Au concert, nous *avons entendu* deux tambours et un violon. = At the concert, we heard two drums and a violin. = *entendu* ends in -u, like *perdu* and *attendu*.
+Demain, vous *entendrez* Sam au tambour, avec le groupe de l’école. = Tomorrow, you will hear Sam on the drum, with the school band. = French says at the drum: *au tambour*.
+@clue Ce bruit n’est pas un tambour : c’est la sonnerie d’une école. = That noise isn’t a drum: it’s the bell of a school. = That noise isn’t a drum: it’s the bell of a hotel. = That noise isn’t a piano: it’s the bell of a school. = After the bell, somebody shouted that recess was over. Then the line went dead. = *une école* is where you learn. Can you book a room there? = *un tambour* is round, and you hit it. Does it have black and white keys?
+@talk
+Bonjour, madame. Est-ce que nous pouvons enregistrer votre voix pour notre balado ? = Hello, madam. May we record your voice for our podcast? = Ask first, record after. *pour* tells what the recording is for. = Oui, mais vous me l’enverrez avant de le publier. = Yes, but you will send it to me before publishing it. = *me l’* is it to me: the podcast. *vous enverrez* is the future of *envoyer*. = oui, mais vous me l’enverrez …
+Qui est-ce qui vous a appelé à quatre heures du matin, monsieur ? = Who called you at four in the morning, sir? = *qui est-ce qui* asks who does the action. = Des gens que je ne connais pas, et dont la voix était joyeuse ! = People whom I don’t know, and whose voice was cheerful! = *dont* is whose here: the voice *de* these people. = des gens que … · et dont …
+@model
+Solid = Cette nuit, Gaston a répondu au téléphone. Une voix qui riait nous a dit : « Ici, c’est déjà le matin ! » Au bureau, nous préparons un balado sur les mots qui voyagent. Une aînée métisse, que nous avons écoutée vendredi, nous a parlé de sa langue. = Last night, Gaston answered the phone. A laughing voice told us: “Here, it’s already morning!” At the office, we are preparing a podcast about words that travel. A Métis Elder, whom we listened to on Friday, talked to us about her language.
+@gap
+C’est la langue ___ cette aînée nous a parlé. = dont / que / qui = *parler de* hides a *de*, so *dont*. = *que* takes no *de*. But we say *parler d’une langue*. = *qui* does the action. Here, *cette aînée* does it.
+Voici le canot ___ les jeunes ont construit. = que / qui / dont = The young people built it, so *que*. = *qui* would build something itself. A canoe can’t. = *dont* needs a *de*. We say *construire un canot*, with no *de*.
+Je connais une école ___ on apprend le michif. = où / qui / dont = A school is a place, so *où*. = *qui* does the action, but *on* is already there. = *dont* needs a *de*. Where do people learn? In the school.
+Écoute bien : c’est Sam qui joue du ___ ! = tambour / canot / jargon = You play *du tambour*. = *un canot* goes on the water. The music would be very wet. = *un jargon* is made of words. You can’t hit it with a stick.
+@lie
+C’est une nation qui je connais bien. = C’est une nation que je connais bien. = C’est une nation qui a sa langue. = *je* already does the action, so *que*. = This one is true French: *que*, then *je connais*. = This one is true French: *qui* does the action.
+Voici la langue que je t’ai parlé. = Voici la langue dont je t’ai parlé. = Voici la langue que j’apprends. = We say *parler de*, so *dont*. = This one is true French: *dont* hides the *de*. = This one is true French: *apprendre* takes no *de*, so *que*.
+Il a construit une canot. = Il a construit un canot. = Il a représenté une nation. = *canot* is masculine: *un canot*. = This one is true French: *un canot*. = This one is true French: *nation* is feminine.
+@read listen = Four in the morning
+Cette semaine, Gaston garde le téléphone de l’agence, même la nuit. = This week, Gaston is looking after the agency phone, even at night.
+À quatre heures du matin, le téléphone a sonné, et Gaston est tombé de son coussin. = At four in the morning, the phone rang, and Gaston fell off his cushion.
+Il a répondu dans sa langue, puis il a traversé la rue pour me réveiller. = He answered in his own language, then he crossed the street to wake me up.
+« Bonjour ! Ici, c’est déjà le matin ! » a crié une voix joyeuse. = “Hello! Here, it’s already morning!” shouted a cheerful voice.
+Derrière elle, beaucoup de personnes riaient en même temps. = Behind it, a lot of people were laughing at the same time.
+Puis j’ai entendu la sonnerie d’une école, et quelqu’un a dit : « Vite, la récréation est finie ! » = Then I heard a school bell, and somebody said: “Quick, recess is over!”
+Après ça, il n’y avait plus personne au téléphone. = After that, there was nobody on the phone anymore.
+À neuf heures, nous avons ouvert un dossier, et Gaston dormait dessus. = At nine o’clock, we opened a file, and Gaston was sleeping on it.
+Mais nous avions aussi notre balado du vendredi à finir : il parle des mots qui voyagent. = But we also had our Friday podcast to finish: it is about words that travel.
+Vendredi, nous avions écouté une aînée métisse qui enseigne le michif. = On Friday, we had listened to a Métis Elder who teaches Michif.
+« Dans ma langue, beaucoup de noms viennent du français, et beaucoup de verbes viennent du cri. » = “In my language, many nouns come from French, and many verbs come from Cree.”
+Elle envoie des textos en michif à toute sa famille, et ils sont très drôles. = She sends texts in Michif to her whole family, and they are very funny.
+Nous lui avons demandé la permission d’enregistrer sa voix, et elle nous l’a donnée. = We asked her for permission to record her voice, and she gave it to us.
+Ensuite, Léa nous a parlé des Innus. Beaucoup parlent deux langues : l’innu et le français. = Next, Léa told us about the Innu. Many speak two languages: Innu and French.
+Malik a trouvé une photo du canot que les Musqueam ont construit en 2016. = Malik found a photo of the canoe that the Musqueam built in 2016.
+Sam a découvert le jargon chinook, une langue de commerce sur la côte du Pacifique. = Sam discovered Chinook Jargon, a trade language on the Pacific coast.
+« Écoutez ça ! Dans ce jargon, un mot pour la tête vient du français ! » = “Listen to this! In this jargon, a word for the head comes from French!”
+Gaston s’est réveillé, et il a touché sa tête avec son aile. = Gaston woke up, and he touched his head with his wing.
+Léa a noté nos sources, parce que ces mots ne sont pas à nous. = Léa wrote down our sources, because these words don’t belong to us.
+Mais qui nous avait appelés de si loin, en riant ? = But who had called us from so far away, laughing?
+@rq What did Gaston do after he answered? = He crossed the street to wake you up = He went back to sleep at once = He wrote down the number = *il a traversé la rue pour me réveiller*. That is what a vice-president is for. = He sleeps much later, on the file. Listen for the words after *puis*. = Nobody writes anything at four in the morning. Listen for the words after *puis*.
+@rq What did you hear before the call ended? = A school bell = A drum = A train = *j’ai entendu la sonnerie d’une école*. = There is a drum in today’s words, but not in this call. Listen for the words after *j’ai entendu*. = Nobody is travelling. Listen for the words after *j’ai entendu*.
+@rq What does the Métis Elder say about Michif? = Many of its nouns come from French = Many of its verbs come from French = It has no verbs = *beaucoup de noms viennent du français*, and many verbs come from Cree. = Two kinds of words, two languages. Which kind comes *du français*? = She talks about its verbs too. Listen to the end of her sentence.
+@rq What did the friends ask her for? = Permission to record her voice = A photo of her family = A text message = *Nous lui avons demandé la permission d’enregistrer sa voix.* = Her family gets her messages. Listen for the words after *demandé*. = She sends those to her family. Listen for the words after *demandé*.
+@rq Why did Léa write down the sources? = Because the words don’t belong to the friends = Because she had forgotten the words = Because the Elder is a journalist = *parce que ces mots ne sont pas à nous*: *être à* is to belong to. = Léa forgets very little. Listen for the words after *parce que*. = The Elder is a teacher. Listen for the words after *parce que*.
+@sound Dress rehearsal, part 1 = Three sentences, all the sounds of the year. In the first, words hold hands: *un aîné* has an n sound in the middle, *nous attend* a z sound. In the second, keep *tu* and *tout* apart. In the third, count the vowels that go through your nose.
+Un aîné nous attend au bord de l’eau. = An Elder is waiting for us by the water.
+Tu entends tout : le tambour, la rue et la roue. = You hear everything: the drum, the street and the wheel.
+Demain, mon cousin prend un grand canot blanc. = Tomorrow, my cousin is taking a big white canoe.
+@culture The Innu, the Métis and the Musqueam are three different peoples, and each has its own language or languages. Michif grew from French and Cree, and Métis people teach it today. Chinook Jargon took many words from Chinook, and also some from French: one word for head comes from la tête.
+@source The Canadian Encyclopedia, Michif and Chinook Jargon; Gabriel Dumont Institute, Michif resources; Gouvernement du Québec, Profile of the Nations: Innu; UBC News, 2016, Musqueam journey canoe
+@lex
+enseigner | verb | to teach | You show somebody how to do something, often at school. Say ahn-say-nyay. | enseigne:teaches enseignent:teach enseigné:taught enseigner:to_teach | Elle enseigne la musique. = She teaches music. ; Il a enseigné à Moncton. = He taught in Moncton.
+région | noun, f | region | The same word with an accent. Say ray-zhyohn. | région régions:regions | J’aime cette région. = I like this region. ; Il connaît bien la région. = He knows the region well.
+Innu | noun and adjective | Innu | An Indigenous people of Québec and Labrador, and the name of their language. They are not the Inuit, who are another people. Say in-noo. | innu innue:Innu innus:Innu innues:Innu | Il parle innu avec sa mère. = He speaks Innu with his mother. ; C’est une artiste innue. = She is an Innu artist.
+Musqueam | name | Musqueam | A First Nation whose people have lived where Vancouver is today for thousands of years. Say mus-kwee-um. | musqueam | Les Musqueam habitent à Vancouver. = The Musqueam live in Vancouver. ; Nous sommes sur le territoire des Musqueam. = We are on the territory of the Musqueam.
+chinook | adjective | Chinook | The name of a people of the Pacific coast. Chinook Jargon took many words from their language. Say shee-nook. | chinook chinooks:Chinook | Léa lit un texte sur le jargon chinook. = Léa is reading a text about Chinook Jargon. ; C’est un mot chinook. = It’s a Chinook word.
+festival | noun, m | festival | The same word as in English. The plural is festivals. Say fess-tee-val. | festival festivals:festivals | Le festival commence vendredi. = The festival starts on Friday. ; J’adore les festivals d’été. = I love summer festivals.
+cèdre | noun, m | cedar | A tall tree with wood that smells good. Say sedr. | cèdre cèdres:cedars | Ce cèdre est très grand. = This cedar is very tall. ; La boîte est en cèdre. = The box is made of cedar.
+commerce | noun, m | trade, business | Think of commercial. It can also be a store. Say koh-mairss. | commerce commerces:businesses | C’est une langue de commerce. = It’s a trade language. ; Ce commerce ferme à six heures. = This business closes at six o’clock.
+Pacifique | noun, m | Pacific | The ocean beside British Columbia. Say pa-see-feek. | pacifique | Le Pacifique est froid ici. = The Pacific is cold here. ; J’ai vu le Pacifique hier. = I saw the Pacific yesterday.
+représenter | verb | to represent | You speak or act for a group. Say ruh-pray-zahn-tay. | représente:represents représenté:represented représentera:will_represent représenter:to_represent | Il représente sa classe. = He represents his class. ; Elle a représenté son pays. = She represented her country.
+@add
+aîné | aînée:Elder,_oldest_child aînées:Elders
+comprendre | comprenez:understand
+entendre | entendrez:will_hear
+envoyer | enverrez:will_send
+jouer | jouez:play
+voyager | voyagent:travel
+écouter | écoutée:listened_to
+donner | donnée:given
+appeler | appelés:called
+rire | riaient:were_laughing

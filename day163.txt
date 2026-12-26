@@ -1,0 +1,70 @@
+@title It costs an arm
+@intro M. Gagnon’s car stops in front of the school, and somebody has visited your lamp during the night. Learn three words for a day of car trouble, learn four idioms that French speakers really use, then phone a garage for two minutes.
+@end Il y a de petites traces de doigts et le dessin d’une oie avec des roues ! = There are small fingerprints and a drawing of a goose with wheels! = *traces de doigts* are finger marks. Before *petites* and a plural noun, *des* becomes *de*.
+@after Gaston studies the drawing for an hour. He likes the wheels, but he finds the nose too big.
+@next midterm, part 1: a long night at the agency, a letter from an old friend, and words from every week.
+@pins 318,404 74,404 112,76
+@tool Review: Weeks 5 and 6, plus four idioms = An idiom doesn’t mean what its words say. *coûter les yeux de la tête*, to cost the eyes of the head, is to cost a fortune. *être dans la lune*, to be in the moon, is to daydream. *tomber en panne* is to break down. *un coup de main* is a helping hand. The lines below also review recent grammar.
+En rentrant de l’école, nous sommes tombés en panne. = On the way home from school, we broke down. = *en* plus -ant: two things at the same time. *tomber en panne* takes *être*.
+Cette réparation coûterait les yeux de la tête ! = This repair would cost a fortune! = The conditional: would cost. In Québec, you also hear *coûter un bras*, to cost an arm.
+Pourriez-vous me donner un coup de main, s’il vous plaît ? = Could you give me a hand, please? = *pourriez-vous* makes the request polite. *donner un coup de main* is to help.
+Sam n’écoute ni Léa ni la radio : il est dans la lune. = Sam is listening to neither Léa nor the radio: he is daydreaming. = *ne … ni … ni* is neither … nor. His body is here, but his head is in the moon.
+Après avoir mangé, vérifie la garantie avant de payer. = After eating, check the warranty before paying. = *après avoir* plus a participle, then *avant de* plus the whole verb.
+@word rouille | la | f | rust | gratter | to scrape | It starts like rouge | Rouille and rouge both start with rou-, and rust is a red-brown colour. The -ille at the end sounds like a y. Say roo-y. | -
+Sur cette voiture, il y a plus de rouille que de peinture ! = On this car, there is more rust than paint! = Comparing amounts: *plus de* … *que de* …
+Est-ce que vous pouvez enlever cette rouille, madame ? = Can you remove this rust, madam? = *cette* shows that *rouille* is feminine.
+Samedi, M. Gagnon *a gratté* la rouille pendant trois heures. = On Saturday, Mr. Gagnon scraped the rust for three hours. = The job is over, and *pendant* says how long it lasted.
+Au printemps, je *gratterai* la rouille de mon vieux vélo. = In the spring, I will scrape the rust off my old bike. = The rust *de* the bike: French has no word for off here.
+@clue Il y a une tache de rouille sur le dessin d’une oie avec des roues. = There is a rust stain on the drawing of a goose with wheels. = There is a mud stain on the drawing of a goose with wheels. = There is a rust stain on the drawing of a goose with skates. = Somebody who draws with one hand and holds old metal in the other. = *rouille* is what happens to old metal in the rain. Is it wet earth? = *des roues* turn under a car. Do they glide on ice?
+@word garantie | une | f | warranty | vérifier | to check | The French cousin of two English words | English has guarantee and warranty, two forms of the same old word. French has garantie. Say gah-rahn-tee, with the second a through your nose. | a warranty
+Cette garantie est moins longue que l’autre : elle dure un an. = This warranty is shorter than the other one: it lasts one year. = *moins longue que* is less long than. English says shorter.
+Est-ce que mon grille-pain est encore sous garantie, monsieur ? = Is my toaster still under warranty, sir? = *sous garantie*, with no *la*, just as in English.
+Hier, la vendeuse *a vérifié* la garantie de ma tablette. = Yesterday, the saleswoman checked the warranty on my tablet. = The warranty *de* the tablet: not *sur*.
+Demain, je *vérifierai* la garantie avant d’appeler le magasin. = Tomorrow, I will check the warranty before calling the store. = *avant de* becomes *avant d’* before a vowel.
+@clue Le dessin de l’oie est au dos de la garantie de ma lampe. = The drawing of the goose is on the back of my lamp’s warranty. = The drawing of the house is on the back of my lamp’s warranty. = The drawing of the goose is on the back of my radio’s warranty. = The lamp was your trap. It is now in twenty-two very neat pieces. = *une oie* has feathers. Do people live in it? = *une lampe* gives light. Does it play music?
+@word dépanneuse | une | f | tow truck | attendre | to wait for | It undoes a panne | Dé- undoes the panne: dépanner is to help somebody out of trouble. The Québec corner store, le dépanneur, belongs to the same family. Say day-pah-nuhz. | a tow truck
+Aujourd’hui, la dépanneuse est plus lente que Gaston à pied. = Today, the tow truck is slower than Gaston on foot. = *lente* is the feminine of *lent*, and you hear the t.
+Est-ce que vous avez déjà appelé la dépanneuse, monsieur ? = Have you already called the tow truck, sir? = *déjà* sits between *avez* and *appelé*.
+Ce matin, Gaston et M. Gagnon *ont attendu* la dépanneuse pendant une heure. = This morning, Gaston and Mr. Gagnon waited for the tow truck for an hour. = *attendre* already means wait for: no extra word before *la dépanneuse*.
+S’il neige demain, nous *attendrons* la dépanneuse très longtemps. = If it snows tomorrow, we will wait for the tow truck for a very long time. = *si* plus the present, then the future: *attendrons*.
+@clue En attendant la dépanneuse, j’ai trouvé de petites traces de doigts à hauteur de table. = While waiting for the tow truck, I found small fingerprints at table height. = While waiting for the tow truck, I found big fingerprints at table height. = While waiting for the tow truck, I found small fingerprints at window height. = They are black with oil, and there isn’t a single one higher up. = Look at the word before *traces*. Is it *grandes*? = You eat at *une table*. Do you look through it?
+@talk
+Garage du Parc, bonjour ! Comment est-ce que je peux vous aider ? = Garage du Parc, hello! How can I help you? = This is how a garage answers the phone. *vous* goes right before *aider*. = Bonjour, madame. Ma voiture est tombée en panne devant l’école. = Hello, madam. My car broke down in front of the school. = *tombée* takes an e, because *voiture* is feminine. = ma voiture est tombée …
+Est-ce que le moteur fait un bruit bizarre ? = Is the engine making a strange noise? = *faire un bruit* is to make a noise. = Il a toussé deux fois, puis il s’est arrêté. = It coughed twice, then it stopped. = Engines cough in French too. *s’est arrêté* is stopped by itself. = il a toussé … · il s’est arrêté
+Est-ce que votre voiture est encore sous garantie ? = Is your car still under warranty? = *sous garantie*, with no article. = Non, elle a vingt ans ! Est-ce que ça coûterait les yeux de la tête ? = No, it’s twenty years old! Would it cost a fortune? = A car’s age also takes *avoir*. *coûterait* is would cost. = non, elle a … · est-ce que ça coûterait …
+J’appelle la dépanneuse. Vous avez besoin d’autre chose ? = I’m calling the tow truck. Do you need anything else? = *avoir besoin de* becomes *d’* before *autre*. = Oui, pourriez-vous me donner un coup de main ? Une oie dort sur le moteur. = Yes, could you give me a hand? A goose is sleeping on the engine. = *me* goes before *donner*. The engine is still warm. = pourriez-vous me donner …
+@model
+Solid = Ce matin, la voiture de M. Gagnon est tombée en panne. En attendant la dépanneuse, il a gratté la rouille de sa porte. La garagiste a vérifié la garantie : elle est finie depuis quinze ans ! La réparation coûterait les yeux de la tête, alors nous lui donnerons un coup de main. = This morning, Mr. Gagnon’s car broke down. While waiting for the tow truck, he scraped the rust off his door. The mechanic checked the warranty: it has been over for fifteen years! The repair would cost a fortune, so we will give him a hand.
+@gap
+Ce manteau est magnifique, mais il coûte les ___ de la tête ! = yeux / oreilles / dents = The idiom is *coûter les yeux de la tête*. = Your ears are safe. French pays with something else on the face. = English speakers may pay with an arm and a leg, but nobody pays with teeth.
+Excuse-moi, je n’écoutais pas : j’étais dans la ___. = lune / soupe / rouille = *être dans la lune* is to daydream. = That would be a very wet daydream. Look up at the sky. = *la rouille* is on old metal. Think of something in the night sky.
+Hier soir, notre voiture est ___ en panne sur le pont. = tombée / tombé / tomber = *est* plus *tombée*, with an e for *voiture*. = *tombé* would be for something masculine. *voiture* is feminine. = After *est*, you need a participle, not the whole verb.
+La voiture ne roule plus ? Appelons la ___ ! = dépanneuse / garantie / rouille = The truck that pulls broken cars is *la dépanneuse*. = *la garantie* is a paper. It can’t pull a car. = *la rouille* is already on the car, and it doesn’t answer the phone.
+@lie
+Mon vélo a tombé en panne. = Mon vélo est tombé en panne. = Mon vélo est en panne. = In standard French, *tomber* takes *être*: *est tombé en panne*. = This one is true French: *tomber* with *être*. = This one is true French: *être en panne* is to be out of order.
+Tu peux me donner un coup de la main ? = Tu peux me donner un coup de main ? = Tu peux m’aider ? = The idiom has no *la*: *un coup de main*. = This one is true French: just *de main*. = This one is true French: *aider* says the same thing in one word.
+Cette radio coûte les yeux de tête. = Cette radio coûte les yeux de la tête. = Cette radio coûte très cher. = The idiom keeps its *la*: *les yeux de la tête*. = This one is true French, and nobody loses an eye. = This one is true French: *coûter cher* is to be expensive.
+@speak Votre vélo ou votre voiture est en panne. Appelez le garage : qu’est-ce que vous dites ? = Bonjour, madame. Je m’appelle Alex, et je vous appelle parce que mon vélo est tombé en panne. Ce matin, il marchait très bien. J’ai quitté la maison à huit heures, et je suis parti vers l’école. Soudain, j’ai entendu un bruit bizarre, puis une roue s’est arrêtée. Heureusement, je roulais lentement, et je ne me suis pas blessé. En regardant sous le vélo, j’ai trouvé un boulon par terre. Il y a aussi un peu de rouille sur le frein. Avec un tournevis, j’ai essayé de réparer la roue. Mais je n’ai pas réussi à la tourner. Depuis ce matin, je marche, et j’ai mal aux pieds. Est-ce que mon vélo est encore sous garantie ? Je l’ai acheté il y a un an. Est-ce que la réparation coûterait les yeux de la tête ? Je pourrais revenir demain, après l’école. Pourriez-vous me téléphoner ce soir ? Merci beaucoup pour votre coup de main ! = Hello, madam. My name is Alex, and I’m calling you because my bike has broken down. This morning, it was working very well. I left the house at eight o’clock, and I set off toward the school. Suddenly, I heard a strange noise, then one wheel stopped. Luckily, I was riding slowly, and I didn’t get hurt. While looking under the bike, I found a bolt on the ground. There is also a bit of rust on the brake. With a screwdriver, I tried to repair the wheel. But I didn’t manage to turn it. I have been walking since this morning, and my feet hurt. Is my bike still under warranty? I bought it a year ago. Would the repair cost a fortune? I could come back tomorrow, after school. Could you phone me tonight? Thank you very much for your help! = 120
+@around a screwdriver = C’est un petit outil pour tourner les vis. On le tient dans la main. = It’s a small tool for turning screws. You hold it in your hand.
+@around a tow truck = Elle vient chercher les voitures en panne, et elle les tire jusqu’au garage. = It comes to pick up broken-down cars, and it pulls them to the garage.
+@lex
+lune | noun, f | moon | It is feminine in French. Think of lunar. Say lewn. | lune lunes:moons | La lune est belle ce soir. = The moon is beautiful tonight. ; Il est dans la lune. = He is daydreaming.
+coup de main | phrase | helping hand | Literally a stroke of the hand. You give one or you need one. Say koo duh man, the end through your nose. | coup_de_main coup:blow,_stroke coups_de_main:helping_hands | Merci pour le coup de main ! = Thanks for the help! ; J’ai besoin d’un coup de main. = I need a hand.
+hauteur | noun, f | height | From haut, high. The h blocks the apostrophe: la hauteur. Say oh-tuhr. | hauteur | Quelle est la hauteur du mur ? = What is the height of the wall? ; La hauteur est parfaite. = The height is perfect.
+peinture | noun, f | paint, painting | The paint in the can and the picture on the wall. Say pan-tewr. | peinture peintures:paintings | La peinture est encore mouillée. = The paint is still wet. ; J’aime cette peinture. = I like this painting.
+gratter | verb | to scrape, to scratch | A cousin of English grate. Say grah-tay. | gratte:scrapes gratté:scraped gratterai:will_scrape gratter:to_scrape | Il gratte la glace. = He is scraping the ice. ; Le chat a gratté la porte. = The cat scratched the door.
+@add
+coûter | coûterait:would_cost
+vérifier | vérifierai:will_check
+attendre | attendu:waited_for attendrons:will_wait_for attendant:waiting_for
+rentrer | rentrant:going_home
+tomber | tombés:fallen
+pouvoir | pourrais:could
+regarder | regardant:looking
+rouler | roulais:was_riding
+appeler | appelons:let’s_call appelez:call
+dire | dites:say
+lent | lente:slow
+arrêter | arrêtée:stopped
+jusqu’à | jusqu’au:up_to_the
+donner | donnerons:will_give

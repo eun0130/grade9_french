@@ -1,0 +1,12 @@
+@test
+@title Test: the angry reviewer
+@intro Twenty rounds on everything from Days 11 to 14. Get 16 right and you will find the hand behind the tired fork. Then tell the whole case in ninety seconds, and rewrite your review.
+@prompt Rewrite your review, longer. Start with the scene (when, where, with whom?), compare three things, name the best or the worst part of the meal, use j’ai dû, j’ai pu or j’ai voulu, and finish with your stars and a compliment for the team.
+@end C’est la cheffe : elle voulait seulement un jour de congé ! = It’s the chef: she only wanted a day off! = *elle voulait* is a wish that lasted a long time, so *imparfait*. She hoped for fewer customers and one quiet Monday, but her soup was too good.
+@after Her team gives her a Monday off, and the whole agency washes the pots. That night, at closing time, the last review comes in: five stars, signed “Rested Fork”.
+@next the whole hockey team is limping, but nobody has played for a week.
+@speak Qui a écrit les mauvaises critiques, et pourquoi ? = C’était la cheffe ! Au début, l’enquête était bizarre, parce que sa soupe était la meilleure de la ville. Chaque soir, à l’heure de la fermeture, le restaurant recevait une étoile sur cinq. La critique parlait de la grande marmite, mais les clients n’entrent jamais dans la cuisine. L’auteur avait choisi un pseudonyme : « Fourchette fatiguée ». Ensuite, j’ai vu le calendrier : pas un seul congé en soixante jours ! La cheffe voulait moins de clients et plus de repos, mais elle a dû travailler tous les soirs. Enfin, ses collègues ont compris, et ils lui ont offert un lundi de congé. La dernière critique a cinq étoiles ! Et vous, qu’est-ce que vous faites pendant vos jours de congé ? = It was the chef! At first, the investigation was strange, because her soup was the best in town. Every night, at closing time, the restaurant got one star out of five. The review talked about the big pot, but the customers never go into the kitchen. The author had chosen a pen name: “Tired Fork”. Then, I saw the calendar: not a single day off in sixty days! The chef wanted fewer customers and more rest, but she had to work every night. At last, her co-workers understood, and they gave her a Monday off. The last review has five stars! And you, what do you do on your days off? = 90
+@rubric I used the best or the worst (le meilleur, la pire, le plus …) at least once / I compared amounts with plus de, moins de or autant de / I used dû, pu or voulu with a whole verb
+@aim 120
+@add
+soir | soirs:evenings

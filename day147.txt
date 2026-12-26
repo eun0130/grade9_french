@@ -1,0 +1,100 @@
+@title They hurt themselves
+@intro Today, the players come in one by one, and Léa puts every sore spot on a big drawing. Learn three words, learn when a reflexive verb changes its ending in the past, then read twelve very short interviews.
+@end Ils ont mal aux pieds et aux mollets, jamais aux épaules ! = Their feet and calves hurt, never their shoulders! = *avoir mal à* plus *les* gives *aux*. *jamais* alone, without a verb, is never.
+@after Hockey players often hurt a shoulder. Here, there isn’t a single sore one. The drawing looks like a pair of red socks.
+@next at six in the evening, the locker room is empty, and there is a strange noise upstairs.
+@pins 84,158 313,274 84,412
+@tool She washed, she washed her hands = In the *passé composé*, a reflexive verb takes *être*, and its participle usually agrees with the person: *elle s’est lavée*. But look after the verb. If you find the thing that gets washed there, the participle doesn’t change: *elle s’est lavé les mains*. No extra e, no extra s.
+Léa s’est lavée, puis elle s’est habillée. = Léa washed, then she got dressed. = Nothing comes after the verb, so *lavée* and *habillée* agree with Léa.
+Léa s’est lavé les mains avant le souper. = Léa washed her hands before supper. = *les mains* comes after the verb, so *lavé* stays as it is. French says the hands, not her hands.
+Les joueurs se sont blessés, mais ils ne disent rien. = The players got hurt, but they say nothing. = Several players and nothing after the verb: *blessés* takes an s.
+Zoé s’est brossé les dents deux fois hier soir. = Zoé brushed her teeth twice last night. = What did she brush? *les dents*, and they come after the verb. So no e on *brossé*.
+Mes sœurs se sont couchées très tôt hier. = My sisters went to bed very early yesterday. = Feminine and plural: *couchées* takes -es, and it still sounds like *couché*.
+@word crampe | une | f | cramp | avoir | to have | Cramp with an e | The same word as in English, plus an e. In French, you have it at a place: une crampe au pied. Say krahmp, through your nose. | a cramp
+Cette crampe est plus forte que la dernière. = This cramp is stronger than the last one. = *la dernière* is the last one: French doesn’t repeat *crampe*.
+Est-ce que vous avez souvent des crampes la nuit ? = Do you often get cramps at night? = *la nuit* alone is at night. No word for at.
+Après un long match, le gardien *a* toujours une crampe au pied. = After a long game, the goalie always has a cramp in his foot. = *au pied* is in his foot: *à* plus *le*, and no word for his.
+Cette nuit, mon frère *a eu* une crampe, et il a réveillé toute la maison. = Last night, my brother got a cramp, and he woke up the whole house. = With a past verb, *cette nuit* is the night that has just ended.
+@clue Les crampes sont toujours au mollet, jamais au poignet. = The cramps are always in the calf, never in the wrist. = The cramps are always in the calf, never in the foot. = The cramps are always in the knee, never in the wrist. = The calf works hard when you push yourself up. Who pushes up all day long? = *le poignet* is beside your hand. Do you walk on it? = *le mollet* is the back of the leg, lower than the knee.
+@word douleur | une | f | pain | sentir | to feel | The dolorous cousin | English has a rare word, dolorous, full of pain. It belongs to the same family as douleur. Say doo-luhr. | a pain
+Cette douleur est moins forte que ce matin. = This pain is less strong than this morning. = *moins forte que* is less strong than. *forte* matches *douleur*, a feminine word.
+Où est la douleur, madame ? En haut ou en bas ? = Where is the pain, madam? Up high or down low? = *en haut* is up, *en bas* is down. In a building, they are upstairs and downstairs.
+Le soir, la capitaine *sent* une douleur dans le pied gauche. = In the evening, the captain feels a pain in her left foot. = *sentir* is to smell, and also to feel. *sent* sounds just like *sans*.
+Hier, j’*ai senti* une petite douleur au genou. = Yesterday, I felt a small pain in my knee. = One moment in the past, so *passé composé*: *ai senti*.
+@clue Douze joueurs ont la même douleur aux doigts de pied. = Twelve players have the same pain in their toes. = Twelve players have the same pain in their fingers. = Ten players have the same pain in their toes. = The same pain, twelve times: they all did the same thing. = *doigts de pied* are fingers of the foot. Where are they? = *douze* is twelve, *dix* is ten. How many did you read?
+@word étirement | un | m | stretch | faire | to do | Stretch plus -ment | You know étirer, to stretch. The ending -ment makes a noun from a verb, just as in English movement. Say ay-teer-mahn. | a stretch
+Cet étirement est plus difficile que les autres. = This stretch is harder than the others. = *cet*, not *ce*, because *étirement* starts with a vowel.
+Vous ne faites pas d’étirements avant le match ? = Don’t you do any stretches before the game? = After *ne … pas*, *des* becomes *d’* before a vowel.
+Chaque matin, ma grand-mère *fait* des étirements avec son chat. = Every morning, my grandmother does stretches with her cat. = French does stretches with *faire*. The cat is the expert.
+Hier, nous *avons fait* des étirements dans le gymnase. = Yesterday, we did stretches in the gym. = *faire* has a very short participle: *fait*. The t is silent.
+@clue Pendant leurs étirements, les joueurs parlent bas et cachent quelque chose. = During their stretches, the players speak quietly and hide something. = During their stretches, the players speak loudly and hide something. = During their meals, the players speak quietly and hide something. = They stop talking as soon as somebody comes near. = *bas* is low. Is a low voice loud? = *étirements* are good for muscles. Can you eat them?
+@talk
+Où est-ce que vous vous êtes blessée, capitaine ? = Where did you hurt yourself, captain? = *blessée* agrees with the captain, a girl. The first *vous* is the subject, the second is yourself. = Je me suis blessée au pied, mais ce n’est pas grave. = I hurt my foot, but it isn’t serious. = *au pied* starts with *à*: it says where, so *blessée* still agrees. = je me suis … · ce n’est pas …
+Est-ce que l’infirmière s’est lavé les mains ? = Did the nurse wash her hands? = *les mains* comes after the verb, so no e on *lavé*. = Oui, elle s’est lavé les mains, puis elle a examiné mon pied. = Yes, she washed her hands, then she examined my foot. = The same rule: *lavé*, because *les mains* follows. = oui, elle s’est lavé …
+@model
+Solid = La capitaine s’est assise, et elle s’est massé le mollet. Elle avait une douleur au pied et une crampe. « Comment est-ce que vous vous êtes blessée ? » Elle n’a pas répondu. Ensuite, elle a fait un étirement, et elle est partie sans dire un mot. = The captain sat down, and she rubbed her calf. She had a pain in her foot and a cramp. “How did you hurt yourself?” She didn’t answer. Then she did a stretch, and she left without saying a word.
+@gap
+Zoé s’est ___ les mains avant le souper. = lavé / lavée / laver = *les mains* comes after the verb, so the participle doesn’t change: *lavé*. = *lavée* is right when nothing follows: *Zoé s’est lavée*. Here you see *les mains*. = After *s’est*, you need a participle, not the whole verb.
+Hier soir, la capitaine s’est ___ à neuf heures. = couchée / couché / coucher = Nothing gets put to bed except herself, so it agrees: *couchée*. = *couché* is for a boy. *la capitaine* is a girl. = After *s’est*, you need a participle, not the whole verb.
+Mes deux sœurs se sont ___ les dents. = brossé / brossées / brosser = *les dents* comes after the verb: *brossé*, with no ending. = *brossées* would agree with the sisters, but what they brushed comes after the verb. = After *se sont*, you need a participle, not the whole verb.
+Le muscle de ma jambe me fait mal : j’ai une ___ ! = crampe / cheville / épaule = A muscle that suddenly hurts is *une crampe*. = *une cheville* is an ankle. You have two, and that isn’t news. = *une épaule* is a shoulder. It isn’t in your leg.
+@lie
+Elle s’est brossée les dents. = Elle s’est brossé les dents. = Elle s’est habillée. = *les dents* comes after the verb, so *brossé* takes no e. = This one is true French: *brossé* doesn’t change before *les dents*. = This one is true French: nothing follows, so *habillée* agrees.
+Les joueuses se sont blessé. = Les joueuses se sont blessées. = Les joueuses se sont lavé les mains. = Nothing follows the verb, so it agrees with *les joueuses*: *blessées*. = This one is true French: feminine and plural, so -es. = This one is true French: *les mains* follows, so *lavé* doesn’t change.
+Elle s’a lavé les mains. = Elle s’est lavé les mains. = Elle a lavé les raisins. = A reflexive verb takes *être* in the past: *s’est lavé*. = This one is true French: *s’est* plus *lavé*. = This one is true French: she washes a thing, not herself, so *a lavé*.
+@read read = Twelve very short interviews
+Mardi, nous sommes allés à la patinoire avec une longue liste de questions. = On Tuesday, we went to the rink with a long list of questions.
+Le coach nous attendait devant la porte, avec son troisième café. = The coach was waiting for us in front of the door, with his third coffee.
+« Ils ont mal, mais ils ne disent rien, inspecteur ! » = “They are in pain, but they say nothing, Inspector!”
+D’abord, la capitaine s’est assise, et elle s’est massé le mollet. = First, the captain sat down, and she rubbed her calf.
+« Où est-ce que vous avez mal ? » « Aux doigts de pied », a-t-elle répondu. = “Where does it hurt?” “My toes,” she answered.
+« Et comment est-ce que vous vous êtes blessée ? » = “And how did you hurt yourself?”
+Elle a immédiatement fermé la bouche, et elle a compté les trous dans le mur. = She immediately closed her mouth, and she counted the holes in the wall.
+Ensuite, le gardien est entré, et il boitait des deux pieds. = Then the goalie came in, and he was limping on both feet.
+« J’ai eu une crampe au mollet pendant la nuit, a-t-il dit. C’est tout. » = “I got a cramp in my calf during the night,” he said. “That’s all.”
+« Et votre épaule ? » « Mon épaule va très bien, merci. » = “And your shoulder?” “My shoulder is just fine, thank you.”
+Léa a marqué chaque douleur en rouge sur un grand dessin. = Léa marked every pain in red on a big drawing.
+À midi, il y avait des points rouges sur les pieds et les mollets. = At noon, there were red dots on the feet and the calves.
+Mais il n’y en avait pas un seul sur les épaules ! = But there wasn’t a single one on the shoulders!
+« C’est bizarre, a dit le coach. Au hockey, on se blesse souvent à l’épaule. » = “It’s strange,” said the coach. “In hockey, people often hurt their shoulders.”
+Les douze réponses étaient presque identiques, et très courtes. = The twelve answers were almost identical, and very short.
+Une joueuse s’est lavé les mains pendant cinq minutes pour éviter ma question. = One player washed her hands for five minutes to avoid my question.
+Un autre joueur s’est caché derrière son sac, mais on voyait ses patins. = Another player hid behind his bag, but we could see his skates.
+Une autre joueuse a refusé de parler sans son chien. = Another player refused to talk without her dog.
+Puis Zoé a ouvert une boîte de biscuits, et tout le monde s’est approché. = Then Zoé opened a box of cookies, and everybody came closer.
+« Merci ! » a dit toute l’équipe : c’était la plus longue réponse de la journée. = “Thank you!” said the whole team: it was the longest answer of the day.
+Dans le couloir, trois joueurs faisaient des étirements et parlaient tout bas. = In the hallway, three players were doing stretches and talking very quietly.
+Quand Gaston est arrivé, la capitaine a mis un doigt devant sa bouche. = When Gaston arrived, the captain put a finger in front of her mouth.
+Gaston boitait encore, mais il changeait de pied chaque minute. = Gaston was still limping, but he changed feet every minute.
+Le soir, Léa a écrit dans le dossier : « Des pieds, des mollets et beaucoup de silence. » = In the evening, Léa wrote in the file: “Feet, calves and a lot of silence.”
+@rq What hurts, according to the captain? = Her toes = Her shoulder = Her wrist = *« Où est-ce que vous avez mal ? » « Aux doigts de pied »*: fingers of the foot are toes. = Nobody’s shoulder hurts. Read the answer after *Où est-ce que vous avez mal ?* = *doigts* are fingers, but read the two words that come after.
+@rq What happened to the goalie during the night? = He got a cramp in his calf = He fell out of bed = He hurt his shoulder = *J’ai eu une crampe au mollet pendant la nuit*. = Nothing about a bed here. Look for the word *crampe*. = His shoulder is just fine. Read the sentence before that answer.
+@rq What surprises the coach? = Nobody has a sore shoulder = The players are late = The drawing is all red = *Au hockey, on se blesse souvent à l’épaule*, but the drawing has no dot there. = Nobody is late in this text. Read what he says after *C’est bizarre*. = The red dots are only in some places. Where is there *pas un seul* dot?
+@rq Why did one player wash her hands for five minutes? = To avoid a question = To eat a cookie = To help the nurse = *pour éviter ma question*: a very clean way to say nothing. = The cookies come later. Read the words after *pour*. = There is no nurse in this text. Read the words after *pendant cinq minutes*.
+@rq What was the longest answer of the day? = Thank you = I have a cramp = My shoulder is just fine = *« Merci ! » a dit toute l’équipe : c’était la plus longue réponse de la journée.* Of course, the text is joking. = The goalie said that, but look for *la plus longue réponse*. = The goalie said that, but what did the whole team say?
+@culture Switzerland has four national languages: German, French, Italian and Romansh. French is the main language in the west of the country, a region called la Suisse romande, or la Romandie. Geneva and Lausanne are there.
+@source Swiss Confederation, Federal Department of Foreign Affairs, About Switzerland: Language
+@cognate immédiatement = immediately = intermediate = in the middle
+@cognate identiques = identical = identified = ideal
+@cognate refusé = refused = confused = reused
+@lex
+mollet | noun, m | calf (of the leg) | The soft part at the back of your leg, between the knee and the ankle. Say moh-lay. | mollet mollets:calves | J’ai mal au mollet. = My calf hurts. ; J’ai une crampe au mollet. = I have a cramp in my calf.
+doigt de pied | noun, m | toe | A finger of the foot! Day 18 gives you a second word for it. Say dwah duh pyay. | doigt_de_pied doigts_de_pied:toes | Un pied a cinq doigts de pied. = A foot has five toes. ; Mon doigt de pied est bleu ! = My toe is blue!
+s’asseoir | verb | to sit down | A reflexive verb with an odd participle: elle s’est assise, il s’est assis. Say sah-swahr. | assis:sat_down,_seated assise:sat_down,_seated asseoir:to_sit s’asseoir:to_sit_down | Il s’est assis près de moi. = He sat down near me. ; Je vais m’asseoir ici. = I am going to sit down here.
+masser | verb | to rub, to massage | You massage a sore muscle. Se masser is to do it to yourself. Say mah-say. | masse:rubs massé:rubbed masser:to_rub | Il se masse le pied. = He is rubbing his foot. ; Elle a massé mon dos. = She massaged my back.
+patinoire | noun, f | rink | The place where you skate, from patin, a skate. Say pah-tee-nwahr. | patinoire patinoires | La patinoire ouvre à midi. = The rink opens at noon. ; Il y a une patinoire près d’ici. = There is a rink near here.
+bouche | noun, f | mouth | You eat and speak with it. Say boosh. | bouche bouches | Ouvre la bouche ! = Open your mouth! ; Il a du chocolat sur la bouche. = He has chocolate on his mouth.
+immédiatement | adverb | immediately | Another way to say tout de suite. Say ee-may-dyat-mahn. | immédiatement | Il est parti immédiatement. = He left immediately. ; Elle a répondu immédiatement. = She answered immediately.
+identique | adjective | identical | Exactly the same. One form for masculine and feminine. Say ee-dahn-teek. | identique identiques:identical | Ces deux clés sont identiques. = These two keys are identical. ; Mon sac est identique. = My bag is identical.
+refuser | verb | to refuse | To say no. Before another verb, use de: refuser de parler. Say ruh-few-zay. | refuse:refuses refusé:refused refuser:to_refuse | Il refuse de manger. = He refuses to eat. ; Elle a refusé mon aide. = She refused my help.
+presque | adverb | almost | Not quite. Say presk. | presque | Il est presque midi. = It’s almost noon. ; J’ai presque fini. = I have almost finished.
+s’approcher | verb | to come closer | To move near something or someone. Say sah-proh-shay. | approche:comes_closer approché:came_closer approcher:to_come_closer s’approcher:to_come_closer | Le chat s’approche. = The cat is coming closer. ; Il s’est approché de la porte. = He came closer to the door.
+@add
+s’habiller | habillée:dressed
+blesser | blessées:hurt
+se coucher | couchée:went_to_bed couchées:went_to_bed
+leur | leurs:their
+cacher | cachent:hide
+court | courtes:short
+voir | voyait:saw,_could_see
+parler | parlaient:were_talking

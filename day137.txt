@@ -1,0 +1,98 @@
+@title Show it to me!
+@intro Today you visit every food shop on the street, and each one has the same story to tell. Learn five shops, learn to put two little words side by side, then read how a drawing travels from hand to hand.
+@end Tous les magasins de la rue ont vu passer un gros sac isotherme bleu ! = Every shop on the street has seen a big blue cooler bag go by! = *ont vu passer* is have seen go by: the second verb stays whole. *isotherme* means that it keeps the cold in.
+@after Gaston corrects his drawing. The giant mouse now carries a blue bag, and it looks very pleased with itself.
+@next there is a strange white powder on the ground beside the stall. What is it?
+@pins 70,44 200,44 330,44 70,244 330,244
+@tool Two little words together, part 1 = When someone gives something to someone, French can put both little words before the verb. The person comes first: *me*, *te*, *nous* or *vous*. The thing comes second: *le*, *la*, *l’* or *les*. So *il me donne le sac* becomes *il me le donne*. In English, the thing often comes first: he gives it to me.
+Tu as une photo du sac ? Tu me la montres ? = Do you have a photo of the bag? Will you show it to me? = *me* is the person, *la* is the photo. Person first, then thing.
+Voici mon carnet. Je te le prête jusqu’à vendredi. = Here is my notebook. I am lending it to you until Friday. = *te* is to you, *le* is the notebook. Both stand before *prête*.
+Ce dessin est drôle. Est-ce que vous nous le donnez ? = This drawing is funny. Will you give it to us? = *nous* is to us here, not we. The subject is *vous*.
+Vos clés sont ici, madame. Je vous les apporte. = Your keys are here, madam. I am bringing them to you. = *les* stands for the keys. It never changes for masculine or feminine.
+Le secret ? La fromagère ne me le dit pas. = The secret? The cheese seller won’t tell it to me. = With *ne … pas*, both little words stay inside: *ne me le dit pas*.
+@word boucherie | une | f | butcher shop | entrer | to go in | Butcher plus -erie | English butcher comes from the old French word for boucher. Add -erie and you get his shop. In everyday speech the e in the middle drops: say boosh-ree. | a butcher shop
+La boucherie est plus vieille que notre école. = The butcher shop is older than our school. = *vieille* is the feminine of *vieux*. It sounds like vyay.
+Est-ce que la boucherie ferme à midi ? = Does the butcher shop close at noon? = In small towns, some shops still close for lunch, so it is a good question.
+Max *entre* dans la boucherie avant tout le monde. = Max goes into the butcher shop before everybody else. = French goes in with *entrer dans*. Don’t forget *dans*.
+Hier, Sam *est entré* dans la boucherie avec trois questions. = Yesterday, Sam went into the butcher shop with three questions. = *entrer* takes *être* in the past. For Zoé, you write *entrée*.
+@clue Devant la boucherie, un gros sac isotherme bleu est passé ce matin. = A big blue cooler bag went by in front of the butcher shop this morning. = A big red cooler bag went by in front of the butcher shop this morning. = A small blue cooler bag went by in front of the butcher shop this morning. = A cooler bag keeps food cold. What does the buyer want to keep cold? = *bleu* is the last word about the bag. Is that red? = *gros* is big. How much cheese fits in a small bag?
+@word poissonnerie | une | f | fish shop | chercher | to look for | Fish plus -erie | Poisson is fish, and -erie makes the shop. Keep both s’s: with only one, poison is poison in French too! Say pwah-son-ree. | a fish shop
+La poissonnerie est plus petite que la boucherie, mais elle sent plus fort. = The fish shop is smaller than the butcher shop, but it smells stronger. = *sentir fort* is to have a strong smell. *plus fort* is stronger.
+Il n’y a pas de poissonnerie dans ma rue. = There is no fish shop on my street. = After *il n’y a pas*, *une* becomes *de*.
+Un chat gris *cherche* toujours la porte de la poissonnerie. = A grey cat is always looking for the door of the fish shop. = *chercher* already means look for. Don’t add *pour*.
+Hier, nous *avons cherché* la poissonnerie pendant vingt minutes. = Yesterday, we looked for the fish shop for twenty minutes. = *pendant* plus a time says how long it lasted.
+@clue Devant la poissonnerie, le même sac est passé à sept heures. = In front of the fish shop, the same bag went by at seven o’clock. = In front of the fish shop, the same bag went by at nine o’clock. = In front of the fish shop, another bag went by at seven o’clock. = *le même* is the same. Seven o’clock is early, before the market gets busy. = Look at the number before *heures*. = *même* is same. Is it a different bag?
+@word pâtisserie | une | f | pastry shop, pastry | aller | to go | A hat for a lost s | The hat on the â marks an s that French dropped long ago. Put it back and you almost see pastry. The word names the shop and the cakes. Say pah-tee-sree. | a pastry shop
+Cette pâtisserie est plus petite que l’agence, mais elle sent meilleur. = This pastry shop is smaller than the agency, but it smells better. = *sentir bon* is to smell good, so *sentir meilleur* is to smell better.
+Pourquoi est-ce que vous restez devant la pâtisserie ? = Why are you staying in front of the pastry shop? = *rester* is to stay, not to rest. The smell may explain it.
+Le dimanche, nous *allons* à la pâtisserie après le déjeuner. = On Sundays, we go to the pastry shop after breakfast. = In Canada, *le déjeuner* is breakfast. In France, it is lunch.
+Hier, Zoé *est allée* à la pâtisserie pour l’anniversaire de sa mère. = Yesterday, Zoé went to the pastry shop for her mother’s birthday. = *aller* takes *être*, and *allée* has an extra e for Zoé.
+@clue À la pâtisserie, la vendeuse dit que le sac est très lourd à huit heures. = At the pastry shop, the seller says that the bag is very heavy at eight o’clock. = At the pastry shop, the seller says that the bag is very light at eight o’clock. = At the grocery store, the seller says that the bag is very heavy at eight o’clock. = At eight o’clock, the cheese stall is empty and the bag is heavy. Do you see a link? = *lourd* is heavy. Is it easy to carry? = Which shop has the cakes? Look at the first words.
+@word épicerie | une | f | grocery store | travailler | to work | The spice shop | Épice is spice. Long ago, an épicerie sold spices. Today it sells all kinds of food. Say ay-pee-sree. | a grocery store
+L’épicerie de ma rue est moins grande que le supermarché. = The grocery store on my street is smaller than the supermarket. = *moins grande que* is less big than. English simply says smaller.
+Est-ce qu’il y a encore du lait à l’épicerie ? = Is there still some milk at the grocery store? = *encore* is still here. *l’épicerie* loses the a of *la* before a vowel.
+Le samedi, la cousine de Sam *travaille* à l’épicerie. = On Saturdays, Sam’s cousin works at the grocery store. = *le samedi* is every Saturday, so the present fits.
+L’été dernier, Malik *a travaillé* dans une petite épicerie. = Last summer, Malik worked in a small grocery store. = *l’été dernier* is a finished time, so the passé composé fits.
+@clue Le sac bleu passe devant l’épicerie chaque matin, mais il ne s’arrête jamais. = The blue bag goes by the grocery store every morning, but it never stops. = The blue bag goes by the grocery store every evening, but it never stops. = The blue bag goes by the grocery store every morning, and it always stops. = Every morning! This person has a routine, and it starts early. = *matin* is morning. When does the bag go by? = *jamais* is never. Does the person shop there?
+@word fromagerie | une | f | cheese shop, cheese dairy | trouver | to find | Cheese plus -erie | Fromage plus -erie: a shop that sells cheese, or the place that makes it. Now you have the trick: thing or seller, plus -erie. Say froh-mazh-ree. | a cheese shop
+Une fromagerie sent toujours plus fort qu’une épicerie. = A cheese shop always smells stronger than a grocery store. = Before *une*, *que* becomes *qu’*.
+Est-ce que vous connaissez une bonne fromagerie ? = Do you know a good cheese shop? = *bonne* matches *fromagerie*, and it stands before the noun.
+Dans ce village, on *trouve* une fromagerie derrière la gare. = In this village, you find a cheese shop behind the train station. = *on* is people in general. English says you.
+L’hiver dernier, mes parents *ont trouvé* une fromagerie dans la montagne. = Last winter, my parents found a cheese dairy in the mountains. = Here the place makes the cheese, so English says dairy. French uses the same word.
+@clue Devant la fromagerie, le sac passe vide, puis il revient plein. = In front of the cheese shop, the bag goes by empty, then it comes back full. = In front of the cheese shop, the bag goes by full, then it comes back empty. = In front of the fish shop, the bag goes by empty, then it comes back full. = The street leads to the market. So where does the bag fill up? = *vide* is empty and *plein* is full. Which one comes first? = Look at the shop again. Does it sell fish?
+@talk
+Monsieur, est-ce que vous nous donnez ce dessin ? = Sir, will you give us this drawing? = *nous* is to us. With the noun still there, only one little word is needed. = Oui, je vous le donne, mais vous me le rendez demain. = Yes, I am giving it to you, but you give it back to me tomorrow. = Today’s tool twice: *vous le*, then *me le*. = oui, je vous le donne …
+Excusez-moi, madame, vous connaissez la poissonnerie ? = Excuse me, madam, do you know the fish shop? = A question can be a plain sentence with a rising voice. = Bien sûr ! Elle est derrière la boucherie, je vous la montre. = Of course! It is behind the butcher shop, I will show it to you. = *vous* is the person, *la* is the shop. The present works for something you do right away. = bien sûr · je vous la montre
+@model
+Solid = Après l’école, je vais à l’épicerie, puis à la boucherie. Le vendeur a une bonne recette de ragoût, et il me la donne. La pâtisserie ferme à six heures. Il reste un petit gâteau, et la vendeuse nous l’offre ! = After school, I go to the grocery store, then to the butcher shop. The seller has a good stew recipe, and he gives it to me. The pastry shop closes at six o’clock. There is one small cake left, and the seller gives it to us as a treat!
+@gap
+Voici ma photo. Je te ___ prête jusqu’à lundi. = la / le / lui = *la photo* is feminine, so the thing is *la*: *je te la prête*. = *le* is for a masculine thing. Look at *ma photo*. = *lui* is a person. You already have the person: *te*.
+Tes clés sont ici. Je ___ apporte tout de suite. = te les / les te / te la = Person first, then thing: *te les*. = Both words are right, but the person comes first. = *la* is for one thing. How many keys are there?
+Le dessin de Gaston ? Il me ___ donné hier. = l’a / les a / la = *le* becomes *l’* before *a*: *il me l’a donné*. = *les* is for several things. There is one drawing. = Without *a*, there is no past: *donné* needs its helper.
+Mon chat veut du poisson, alors je vais à la ___. = poissonnerie / pâtisserie / boucherie = Fish comes from *la poissonnerie*. = *la pâtisserie* has cakes. Your cat would look very disappointed. = *la boucherie* has meat. The cat asked for something else.
+@lie
+Elle le me donne. = Elle me le donne. = Elle nous le donne. = The person comes first: *me le*, never *le me*. = This one is true French: *me*, then *le*. = This one is true French: *nous*, then *le*.
+Je te montre la photo et je te prête la. = Je te montre la photo et je te la prête. = Je vous montre la photo et je vous la prête. = Both little words stand before the verb: *je te la prête*. = This one is true French: *te la* stands before *prête*. = This one is true French: *vous la* stands before *prête*.
+Sa mère travaille au épicerie. = Sa mère travaille à l’épicerie. = Sa mère travaille à la boucherie. = *épicerie* is feminine and starts with a vowel: *à l’épicerie*. = This one is true French: *à l’* before a vowel. = This one is true French: *boucherie* is feminine, so *à la*.
+@read read = The big blue bag
+Mardi matin, nous visitons tous les magasins de la rue avec mon carnet. = On Tuesday morning, we visit all the shops on the street with my notebook.
+D’abord, nous entrons dans la boucherie, et le vendeur nous dit bonjour. = First, we go into the butcher shop, and the seller says hello to us.
+Léa lui demande : « Est-ce que vous voyez souvent une personne avec beaucoup de fromage ? » = Léa asks him: “Do you often see a person with a lot of cheese?”
+« Non, mais chaque matin, je vois passer un gros sac bleu. = “No, but every morning, I see a big blue bag go by.
+C’est un sac isotherme, et il est énorme ! » = It’s a cooler bag, and it’s enormous!”
+Il dessine le sac sur un morceau de papier, et il me le donne. = He draws the bag on a piece of paper, and he gives it to me.
+Ensuite, nous allons à la poissonnerie avec ce dessin. = Then, we go to the fish shop with this drawing.
+La vendeuse rit, parce que Gaston y a déjà ajouté deux grandes oreilles. = The seller laughs, because Gaston has already added two big ears to it.
+« Madame, connaissez-vous ce sac ? Je vous le montre. » = “Madam, do you know this bag? I will show it to you.”
+« Bien sûr ! Je l’ai vu hier à sept heures, sous la pluie. » = “Of course! I saw it yesterday at seven o’clock, in the rain.”
+À l’épicerie, la cousine de Sam travaille à la caisse. = At the grocery store, Sam’s cousin works at the checkout.
+Elle a une photo sur son téléphone, et elle nous la montre. = She has a photo on her phone, and she shows it to us.
+« C’est ma meilleure photo ! » dit-elle, très fière. = “It’s my best photo!” she says, very proud.
+On y voit un sac bleu, un pied et beaucoup de pluie. = You can see a blue bag, a foot and a lot of rain in it.
+À la pâtisserie, Gaston oublie l’enquête et regarde les gâteaux pendant dix minutes. = At the pastry shop, Gaston forgets the investigation and looks at the cakes for ten minutes.
+Heureusement, la vendeuse a un biscuit, et elle nous l’offre. = Luckily, the seller has a cookie, and she gives it to us as a treat.
+La fromagerie est fermée pour les vacances, mais une voisine surveille la rue de sa fenêtre. = The cheese shop is closed for the holidays, but a neighbour watches the street from her window.
+« À sept heures, le sac passe vide, et à huit heures, il revient plein », dit-elle. = “At seven o’clock, the bag goes by empty, and at eight o’clock, it comes back full,” she says.
+« Et vous connaissez son nom ? » demande Malik. = “And do you know the person’s name?” asks Malik.
+Elle rit : « Oui, mais c’est une surprise, alors je ne vous le dis pas ! » = She laughs: “Yes, but it’s a surprise, so I won’t tell it to you!”
+À midi, nous avons cinq magasins, un dessin, une mauvaise photo, mais pas de nom. = At noon, we have five shops, one drawing and one bad photo, but no name.
+Le soir, Gaston corrige le portrait de sa souris : maintenant, elle porte un gros sac bleu. = In the evening, Gaston corrects the portrait of his mouse: now, it is carrying a big blue bag.
+@rq What does the seller at the butcher shop give you? = A drawing of the bag = A photo of the bag = A piece of cheese = *Il dessine le sac sur un morceau de papier, et il me le donne.* = The photo comes later, on a phone. What does this man do with a piece of paper? = *morceau* is there, but look at the words after it: *de papier*.
+@rq What can you see in the photo from the grocery store? = A bag, a foot and a lot of rain = The face of the buyer = An enormous mouse = *On y voit un sac bleu, un pied et beaucoup de pluie.* Not the photo of the year. = Then the case would be closed. Read the sentence after the phone. = The mouse lives only in Gaston’s drawing. Read the sentence after the phone.
+@rq When does the bag come back full? = At eight o’clock = At seven o’clock = At noon = *à huit heures, il revient plein*. = At seven, the bag goes by, but it is *vide*. What does that mean? = At noon, you count your clues. Read what the neighbour says.
+@rq Why does the neighbour keep the name to herself? = Because it is a surprise = Because she has forgotten it = Because the shop is closed = *c’est une surprise, alors je ne vous le dis pas !* = She answers *oui* to Malik’s question. Does she know? = The shop is closed for the holidays, but that is not her reason. Read the word before *alors*.
+@rq How does Gaston change his drawing? = He gives the mouse a blue bag = He gives the mouse an umbrella = He draws the cheese seller = *maintenant, elle porte un gros sac bleu*. *elle* is the mouse. = It rains in the photo, not in the drawing. Read the last sentence. = He keeps the same suspect. Who is *elle* in the last sentence?
+@culture In the Franche-Comté region of eastern France, a cheese dairy is often called a fruitière. It is a village cooperative: the farmers bring their milk together, and it becomes big wheels of Comté cheese.
+@source Inventaire du patrimoine, Région Bourgogne-Franche-Comté
+@cognate vacances = holidays = empty rooms = vaccines
+@cognate surveille = watches = surprises = survives
+@cognate énorme = huge = normal = angry
+@lex
+isotherme | adjective | insulated, that keeps things cold or hot | Un sac isotherme is a cooler bag. The word is Greek: iso is equal, and therm is heat, as in thermometer. Say ee-zoh-tairm. | isotherme isothermes | Mon sac isotherme est bleu. = My cooler bag is blue. ; Il met l’eau dans un sac isotherme. = He puts the water in a cooler bag.
+s’arrêter | verb | to stop (moving) | You stop walking or driving. With a thing, use arrêter alone. Say sah-reh-tay. | s’arrête:stops s’arrêter:to_stop | L’autobus s’arrête ici. = The bus stops here. ; Je m’arrête devant le magasin. = I stop in front of the shop.
+@add
+rendre | rendez:give_back
+entrer | entrons:go_in
+rester | restez:stay
+donner | donnez:give
+gâteau | gâteaux:cakes

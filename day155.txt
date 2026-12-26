@@ -1,0 +1,18 @@
+@test
+@title Test: the sleepy patient
+@intro Twenty rounds on everything from Days 21 to 24. Get 16 right, and you may open the curtains in room twelve. Then speak for two minutes, and rewrite your health article.
+@prompt Rewrite your health article, longer. Open with a question and close with a smile. Give five pieces of advice with vous, use avant de or après avoir once, say how to do something with en and -ant, and add one sentence with ne … aucun, ne … ni … ni or ne … que.
+@end C’est la docteure : l’infirmier lui a prescrit une sieste ! = It’s the doctor: the nurse prescribed her a nap! = *docteur* takes an e for a woman. *lui* is to her here: the same word works for a man and for a woman.
+@after She had worked for ten nights, and on Sunday she said good night to the coffee machine. So the nurse gave her a white pillow and an order: no patients for a week. She wrote the note on the door herself, and even she can’t read it now. Under Gaston’s bandage, she finds one perfect wing.
+@next in the school garage, something very big is hiding under a blue sheet.
+@speak Qui était le patient de la chambre douze, et pourquoi est-ce qu’il dormait ? = C’était la docteure de la clinique ! Lundi, la réceptionniste a téléphoné à l’agence. Le patient n’avait ni nom, ni dossier, ni visiteur, et il ne portait aucun pansement. Mardi, il a répondu à vingt questions médicales en dormant, et il n’a fait aucune faute. Le soir, après avoir mangé la soupe de Sam, il s’est lavé les mains pendant deux minutes. Jeudi, il y avait une note sur la porte. Personne ne pouvait la lire, mais l’infirmier souriait : « Ordre du médecin ! » Alors Léa a comparé cette note avec une vieille ordonnance, et l’écriture était identique. Vendredi matin, j’ai ouvert les rideaux, et la docteure a souri. Elle avait travaillé pendant dix nuits, et elle s’endormait en marchant. L’infirmier lui a donc prescrit une très longue sieste. Après s’être levée, elle n’a demandé qu’une chose : encore de la soupe ! Et vous, qu’est-ce que vous faites quand vous êtes très fatigué ? = It was the clinic’s doctor! On Monday, the receptionist phoned the agency. The patient had no name, no file and no visitor, and wasn’t wearing a single bandage. On Tuesday, she answered twenty medical questions while sleeping, and she didn’t make a single mistake. In the evening, after eating Sam’s soup, she washed her hands for two minutes. On Thursday, there was a note on the door. Nobody could read it, but the nurse was smiling: “Doctor’s orders!” So Léa compared this note with an old prescription, and the handwriting was identical. On Friday morning, I opened the curtains, and the doctor smiled. She had worked for ten nights, and she was falling asleep while walking. So the nurse prescribed her a very long nap. After getting up, she asked for only one thing: more soup! And you, what do you do when you are very tired? = 120
+@rubric I used ne … aucun, ne … ni … ni or ne … que at least once / I used en plus a verb in -ant, with the same person for both actions / I put two events in order with avant de or après avoir
+@aim 140
+@lex
+prescrire | verb | to prescribe | A doctor writes it on une ordonnance. It is formed like écrire: il a prescrit. Say press-kreer. | prescrit:prescribed,_prescribes prescrire:to_prescribe | Le médecin prescrit du repos. = The doctor prescribes rest. ; Il m’a prescrit une sieste ! = He prescribed me a nap!
+jeudi | noun, m | Thursday | The day after mercredi. Say zhuh-dee. | jeudi jeudis:Thursdays | On se voit jeudi. = See you on Thursday. ; Le jeudi, j’ai un cours de piano. = On Thursdays, I have a piano lesson.
+@add
+docteur | docteure:doctor
+s’endormir | endormait:was_falling_asleep
+sourire | souriait:was_smiling
+pouvoir | pouvait:could

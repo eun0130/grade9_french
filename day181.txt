@@ -1,0 +1,106 @@
+@title The person who knows
+@intro It is career day at school, and the poster shows four names and three question marks. Learn five jobs, learn to join two sentences with qui, then listen in the dark. Who is the guest nobody can name?
+@end Quatre invités sont venus, mais aucun n’était l’invité mystère ! = Four guests came, but none of them was the mystery guest! = *aucun* can stand alone: not one of them. It still needs *n’* before the verb.
+@after Our new trainee, Inspector Roy, copies the three question marks into his notebook. Gaston tells everybody that he is the mystery guest. Nobody writes that down.
+@next three guests appear on a screen, from three countries, and an envelope brings a very strange answer. Where did the mystery guest work?
+@pins 66,24 200,24 118,240 334,24 284,240
+@tool The person who … = *qui* joins two sentences and saves a word: *Je connais un plombier. Il chante.* becomes *Je connais un plombier qui chante.* It is the subject, so a verb comes next. It means who or that, for people and things, and it never gets shorter: *qui aide*. You will also see *ce qui*, what, for an idea.
+Je connais une femme qui répare des avions. = I know a woman who repairs planes. = *qui* stands for *une femme* and does the action. The verb *répare* follows it.
+C’est une machine qui fait beaucoup de bruit. = It’s a machine that makes a lot of noise. = *qui* works for things too. English changes from who to that, but French doesn’t.
+Est-ce que vous cherchez quelqu’un qui parle français, madame ? = Are you looking for somebody who speaks French, madam? = *quelqu’un qui* is somebody who. The verb stays singular: *parle*.
+C’est vous qui avez la clé, monsieur ! = You are the one who has the key, sir! = The verb looks back at *vous*, so *avez*, not *a*.
+Dites-nous ce qui est important pour vous. = Tell us what is important to you. = Just recognize this one: *ce qui* is the thing that, when there is no noun to point at.
+@word avocat | un | m | lawyer | consulter | to consult | Lawyer or avocado? | Un avocat is a lawyer, and also the green fruit. Look at the sentence: only one of them talks. A woman is une avocate, and then you hear the t. Say ah-voh-kah. | a lawyer
+Cette avocate parle plus vite que Léa, qui parle déjà très vite. = This lawyer talks faster than Léa, who already talks very fast. = *plus vite que* compares two actions. *qui* stands for Léa.
+Est-ce que vous êtes l’avocat qui aide les jeunes, monsieur ? = Are you the lawyer who helps young people, sir? = *qui aide*: the two vowels stay side by side. *qui* never loses its i.
+Avant, Mme Tremblay *consultait* un avocat qui travaillait avec son chat. = Mrs. Tremblay used to consult a lawyer who worked with his cat. = An old habit, so two verbs in the imparfait.
+Hier, Gaston *a consulté* un avocat, parce qu’une souris avait mangé son biscuit. = Yesterday, Gaston consulted a lawyer, because a mouse had eaten his cookie. = One event yesterday, and the mouse came first: *avait mangé*.
+@clue L’avocate a posé trois questions, mais la directrice n’a donné aucun nom. = The lawyer asked three questions, but the principal didn’t give any name. = The lawyer asked three questions, and the principal gave every name. = The lawyer asked two questions, but the principal didn’t give any name. = Even a professional can’t get the answer. The principal is very good at secrets. = *ne … aucun* is not a single one. Is that every one? = *trois* comes after *deux*. Which one do you read?
+@word ingénieur | un | m | engineer | rencontrer | to meet | There is an engine in it | It comes from engin, a machine, like engineer in English. In Canada, a woman is une ingénieure, and it sounds the same. Say an-zhay-nyuhr. | an engineer
+Cette ingénieure construit des ponts plus solides que ses gâteaux. = This engineer builds bridges that are more solid than her cakes. = *ingénieure* has a silent e for a woman. *solides* agrees with *ponts*.
+Est-ce que vous connaissez l’ingénieur qui a inventé cette machine, madame ? = Do you know the engineer who invented this machine, madam? = *connaître* is to know a person. *qui* is the subject of *a inventé*.
+Chaque été, ma tante *rencontrait* un ingénieur qui parlait seulement de ponts. = Every summer, my aunt used to meet an engineer who only talked about bridges. = *chaque été* shows a habit. You say *parler de* for to talk about.
+Hier, nous *avons rencontré* une ingénieure qui dessine des ascenseurs. = Yesterday, we met an engineer who designs elevators. = *dessiner* is to draw, and also to design. The meeting is over: *avons rencontré*.
+@clue L’ingénieure a compté cinq chaises, mais seulement quatre invités. = The engineer counted five chairs, but only four guests. = The engineer counted four chairs, but five guests. = The engineer counted five chairs, but only three guests. = One chair is waiting for somebody. Engineers notice that kind of thing. = Which number goes with *chaises*? Read the two numbers in order. = *quatre* is one more than *trois*. Which one goes with *invités*?
+@word plombier | un | m | plumber | appeler | to call | Lead in the pipes | Plomb is lead, the heavy grey metal. Water pipes were made of it long ago. English plumber comes from the same Latin word. A woman is une plombière. Say plohn-byay. | a plumber
+Le plombier qui a réparé notre robinet chante mieux que mon frère. = The plumber who fixed our tap sings better than my brother. = *mieux que* is better than, with a verb. The main verb is *chante*.
+Est-ce que vous êtes la plombière qui répare aussi les fontaines ? = Are you the plumber who also repairs fountains? = *plombier* becomes *plombière*, with è, for a woman.
+Quand il pleuvait trop, ma grand-mère *appelait* le plombier qui habitait en face. = When it rained too much, my grandmother used to call the plumber who lived across the street. = *appelait* has one l. In the present, *elle appelle* has two.
+Samedi, M. Gagnon *a appelé* un plombier qui répare tout avec un sourire. = On Saturday, Mr. Gagnon called a plumber who repairs everything with a smile. = *appeler* takes no *à*: you call somebody directly.
+@clue Le plombier n’est pas l’invité mystère : son nom était déjà sur l’affiche. = The plumber isn’t the mystery guest: his name was already on the poster. = The plumber is the mystery guest: his name was already on the poster. = The plumber isn’t the mystery guest: his photo was already on the poster. = A guest with a name can’t be the guest without one. Cross him off the list. = Look at the two small words around *est*. = *un nom* has letters. Do you need a camera for it?
+@word pompier | un | m | firefighter | remercier | to thank | The person with the pump | See pompe, a pump, inside it. The first firefighters had to pump their water. A woman is une pompière. Say pohn-pyay. | a firefighter
+Cette pompière monte plus vite que l’ascenseur ! = This firefighter goes up faster than the elevator! = *monter* is to go up. The elevator is still thinking about it.
+Où sont les pompiers qui ont sauvé votre chat, madame ? = Where are the firefighters who saved your cat, madam? = *qui* stands for several people here, so the verb is plural: *ont*.
+Chaque mois, notre vieux chat *remerciait* le pompier qui l’aidait à descendre. = Every month, our old cat used to thank the firefighter who helped him get down. = *aider* takes *à* before a whole verb: *aider à descendre*. *l’* is the cat.
+Dimanche, toute la rue *a remercié* les pompiers qui ont éteint le feu. = On Sunday, the whole street thanked the firefighters who put out the fire. = *toute la rue* is one street, so the verb is singular.
+@clue La pompière a noté que la dernière chaise était toujours vide. = The firefighter noted that the last chair was still empty. = The firefighter noted that the first chair was still empty. = The firefighter noted that the last chair was still wet. = *toujours* is always, but it can also be still. That chair is waiting. = *dernière* is the opposite of *première*. = *vide* is with nothing in it, or nobody on it. Do you need a towel?
+@word électricien | un | m | electrician | attendre | to wait for | Hear the difference | Un électricien ends through your nose. Une électricienne ends in a clear n. English adds nothing, so only French tells you more. Say ay-lek-tree-syahn. | an electrician
+L’électricienne qui est venue hier est plus calme que la directrice. = The electrician who came yesterday is calmer than the principal. = *venue* has an e, because *qui* stands for a woman.
+Est-ce que vous attendez l’électricien ou l’électricité, monsieur ? = Are you waiting for the electrician or the electricity, sir? = *attendre* already means to wait for. Don’t add *pour*.
+Hier, à deux heures, nous *attendions* encore l’électricienne dans le noir. = Yesterday, at two o’clock, we were still waiting for the electrician in the dark. = The scene at one moment: *attendions*. *dans le noir* is in the dark.
+Hier, toute l’école *a attendu* l’électricienne pendant une heure. = Yesterday, the whole school waited for the electrician for an hour. = *pendant une heure* closes the time, so the passé composé.
+@clue L’électricienne est arrivée à trois heures, alors l’invité mystère viendra vendredi. = The electrician arrived at three o’clock, so the mystery guest will come on Friday. = The electrician arrived at two o’clock, so the mystery guest will come on Friday. = The electrician arrived at three o’clock, so the mystery guest will come on Thursday. = No light, no last guest. We have to wait four more days. = *trois* is one more than *deux*. Which one do you read? = *vendredi* is the last day of school in the week. Is that Thursday?
+@talk
+Bonjour, madame. C’est vous qui réparez les lumières ? = Hello, madam. Are you the one who repairs the lights? = The verb looks back at *vous*: *vous qui réparez*. = Oui, c’est moi. Montrez-moi la lampe qui ne marche plus. = Yes, that’s me. Show me the lamp that doesn’t work anymore. = *marcher* is to walk, and also to work, for a machine. = oui, c’est moi … · la lampe qui …
+Qu’est-ce qui est le plus difficile dans votre métier, monsieur ? = What is the most difficult thing in your job, sir? = *qu’est-ce qui* is what, when it is the subject. = Ce sont les gens qui appellent à minuit pour un robinet ! = It’s the people who call at midnight about a tap! = *les gens* is plural, so *qui appellent*. = ce sont les gens qui …
+@model
+Solid = Lundi, quatre invités sont venus à l’école. Il y avait une avocate qui parlait très vite et une ingénieure qui dessinait des ponts. Un plombier a chanté, et une pompière nous a montré sa corde. L’électricienne, elle, est arrivée en retard. Mais qui est l’invité mystère ? = On Monday, four guests came to school. There was a lawyer who talked very fast and an engineer who designed bridges. A plumber sang, and a firefighter showed us her rope. As for the electrician, she arrived late. But who is the mystery guest?
+@gap
+Voici le plombier ___ a réparé la fontaine. = qui / il / ce = *qui* joins the two sentences, and *a réparé* comes right after it. = *il* starts a new sentence. Here, you need a word that joins. = *ce* alone can’t do an action.
+Je connais une avocate qui ___ trois langues. = parle / parlent / parler = One lawyer, so *qui parle*. = *parlent* is for several people. Count the lawyers. = After *qui*, the verb needs an ending, not the whole verb.
+C’est vous qui ___ la bonne réponse, madame. = avez / a / avoir = The verb looks back at *vous*: *avez*. = *a* goes with *il* or *elle*. Look at the word before *qui*. = *avoir* is the whole verb. Give it an ending.
+Il n’y a plus de lumière : appelez l’___ ! = électricien / avocat / ingénieur = No light? You need *un électricien*. = *un avocat* knows the law, but he will sit in the dark with you. = *un ingénieur* can design the building. Somebody else changes the lamp.
+@lie
+La pompière qui elle parle est ma mère. = La pompière qui parle est ma mère. = La pompière parle à ma mère. = *qui* is already the subject, so *elle* has no job here. = This one is true French: *qui* plus the verb. = This one is true French: one simple sentence, no *qui* needed.
+J’ai un ami qu’habite à Québec. = J’ai un ami qui habite à Québec. = J’ai un ami qu’on appelle Max. = *qui* never gets shorter, even before a vowel sound: *qui habite*. = This one is true French: *qui* stays whole. = This one is true French: here it is *que*, and *que* does get shorter.
+Cet avocate est très patiente. = Cette avocate est très patiente. = Cet avocat est très patient. = *avocate* is a woman, so *cette*. = This one is true French: *cette* and *patiente* for a woman. = This one is true French: *cet* before a masculine word with a vowel.
+@read listen = Four names and three question marks
+Lundi après-midi, l’école a organisé une journée des carrières dans le gymnase. = On Monday afternoon, the school organized a career day in the gym.
+Sur l’affiche, il y avait quatre noms et trois points d’interrogation. = On the poster, there were four names and three question marks.
+« Qui est l’invité mystère ? » a demandé Léa. = “Who is the mystery guest?” asked Léa.
+« C’est une surprise, a répondu la directrice, et je ne vous dirai rien. » = “It’s a surprise,” answered the principal, “and I won’t tell you anything.”
+La première invitée était une avocate qui parlait sans regarder ses notes. = The first guest was a lawyer who talked without looking at her notes.
+« Une personne qui ment oublie toujours un détail », a-t-elle expliqué. = “A person who lies always forgets a detail,” she explained.
+Gaston, qui avait mangé mon sandwich, a regardé ses pieds. = Gaston, who had eaten my sandwich, looked at his feet.
+Ensuite, une ingénieure nous a montré le dessin d’un pont. = Next, an engineer showed us the drawing of a bridge.
+« C’est un pont qui bouge un peu quand il y a du vent. » = “It’s a bridge that moves a little when it’s windy.”
+Sam a promis de ne jamais le traverser. = Sam promised never to cross it.
+Le troisième invité était un plombier qui chantait dans les sous-sols. = The third guest was a plumber who sang in basements.
+« Écoutez l’eau, a-t-il dit : c’est ce qui m’aide le plus. » = “Listen to the water,” he said. “That’s what helps me most.”
+Enfin, une pompière est montée sur la scène avec une énorme corde. = Finally, a firefighter came up onto the stage with a huge rope.
+« Est-ce que vous avez peur, madame ? » lui a demandé Noah. = “Are you afraid, madam?” Noah asked her.
+« Oui, chaque fois, mais j’ai une équipe qui m’aide. » = “Yes, every time, but I have a team that helps me.”
+Tout le monde applaudissait, et soudain, les lumières se sont éteintes. = Everybody was clapping, and suddenly the lights went out.
+« C’est l’invité mystère qui arrive ! » a crié Sam dans le noir. = “It’s the mystery guest coming!” shouted Sam in the dark.
+Quelque chose a touché ma main : c’était Gaston, qui cherchait les biscuits. = Something touched my hand: it was Gaston, who was looking for the cookies.
+À trois heures, une électricienne est arrivée avec une grosse lampe. = At three o’clock, an electrician arrived with a big lamp.
+« Est-ce que vous êtes l’invitée mystère ? » a demandé Zoé. = “Are you the mystery guest?” asked Zoé.
+« Non, je suis la personne qui répare vos lumières ! » = “No, I’m the person who repairs your lights!”
+Quelqu’un avait marché sur un bouton, et ce bouton était plein de miettes. = Somebody had stepped on a button, and that button was covered in crumbs.
+« Il est trop tard, a dit la directrice. L’invité mystère parlera vendredi. » = “It’s too late,” said the principal. “The mystery guest will speak on Friday.”
+@rq What is on the poster? = Four names and three question marks = Five names and a photo = Three names and four question marks = *quatre noms et trois points d’interrogation*: the last guest has no name. = Nobody talks about a photo. Listen for the numbers after *sur l’affiche*. = You have the right numbers, but which one goes with *noms*?
+@rq According to the lawyer, what does a liar always do? = Forget a detail = Look at the floor = Talk too fast = *Une personne qui ment oublie toujours un détail.* = That is Gaston, a moment later. Listen to what the lawyer explains. = The text never says that. Listen for the verb after *qui ment*.
+@rq What helps the plumber most in his work? = Listening to the water = His team = A big lamp = *Écoutez l’eau : c’est ce qui m’aide le plus.* = Another guest talks about a team. Listen for the guest who sings. = The lamp arrives later, with somebody else. Listen for *écoutez*.
+@rq Who arrives at three o’clock? = An electrician = The mystery guest = A second firefighter = *À trois heures, une électricienne est arrivée.* = Zoé hopes so too! Listen to the answer that starts with *non*. = There is only one, and she comes before the dark. Listen for *à trois heures*.
+@rq Why did the lights go out? = Somebody stepped on a button = There was a storm = The electrician was testing a lamp = *Quelqu’un avait marché sur un bouton*, and the crumbs say the rest. = The wind only moves the bridge. Listen near the end for *quelqu’un avait marché*. = She comes later, to help. Listen for what happened before: *avait marché*.
+@sound The comma that saves a goose = Punctuation tells your voice what to do. At a comma, make a short pause and let your voice go up a little. At a period, let it fall. *On mange, Gaston !* invites a friend to the table. *On mange Gaston !*, without the pause, puts the friend on the table.
+On mange, Gaston ! = We’re eating, Gaston!
+On mange Gaston ! = We’re eating Gaston!
+La directrice, dit Gaston, est en retard. = The principal, says Gaston, is late.
+@lex
+solide | adjective | solid, strong | The same word as in English, with a silent e. Say soh-leed. | solide solides:solid,_strong | Cette chaise est solide. = This chair is solid. ; Il a besoin de bottes solides. = He needs strong boots.
+électricité | noun, f | electricity | The ending -ité often becomes -ity in English. Say ay-lek-tree-see-tay. | électricité | Il n’y a plus d’électricité. = There is no more electricity. ; Cette voiture utilise l’électricité. = This car uses electricity.
+point d’interrogation | noun, m | question mark | An interrogation is full of questions. In France, people leave a space before it. Say pwahn dan-teh-roh-gah-syohn. | point_d’interrogation points_d’interrogation:question_marks | Il manque un point d’interrogation. = There is a question mark missing. ; J’aime les points d’interrogation. = I like question marks.
+mentir | verb | to lie, not to tell the truth | It has nothing to do with your bed. Say mahn-teer. | ment:lies mentir:to_lie menti:lied | Je ne veux pas te mentir. = I don’t want to lie to you. ; Gaston ment très mal. = Gaston lies very badly.
+@add
+avocat | avocate:lawyer
+ingénieur | ingénieure:engineer
+plombier | plombière:plumber
+pompier | pompière:firefighter
+électricien | électricienne:electrician
+consulter | consultait:used_to_consult
+rencontrer | rencontrait:used_to_meet
+remercier | remerciait:used_to_thank
+appeler | appellent:call
+réparer | réparez:repair
+parler | parlera:will_speak

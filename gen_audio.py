@@ -13,60 +13,27 @@ def add(t, v=F):
     s = slug(t)
     if s in jobs and jobs[s][0].lower() != t.lower(): print('COLLISION', jobs[s][0], '|', t)
     jobs.setdefault(s, (t, v))
-for w in D['W']:
-    add(w['w'])
-    for s in w['ex'] + list(w['t'].values()) + [w['clue']]: add(s[0])
-for q in D['TALK']: add(q[0], M); add(q[3])
-for m in D['MODEL']:
-    add(m[1])
-    for x in re.findall(r'[^.!?]+[.!?]', m[1]): add(x.strip())
-add(D['END'][0])
-for v in D['C'].values():
-    for fs in v.values():
-        for f in fs: add(f)
-for e in D['LEX']:
-    add(e['h'])
-    for x in e['x']: add(x[0])
-for b in D['B']:
-    for x in b['x']: add(x[0])
-def day_jobs(E):
-    for w in E['W']:
-        add(w['w'])
-        for s in w['ex'] + list(w['t'].values()) + [w['clue']]: add(s[0])
-    for q in E['TALK']: add(q[0], M); add(q[3])
-    for s in E.get('TOOL', {}).get('ex', []): add(s[0])
-    for m in E['MODEL']:
-        add(m[1])
-        for x in re.findall(r'[^.!?]+[.!?]', m[1]): add(x.strip())
-    if E.get('END'): add(E['END'][0])
-    for v in E['C'].values():
-        for fs in v.values():
-            for f in fs: add(f)
-    for l in E.get('READ', {}).get('lines', []) + E.get('SOUND', {}).get('lines', []): add(l[0])  # Grade 10 fields
-    for q in E.get('SPEAK', []): add(q[0], M); add(q[2])
-    for q in E.get('AROUND', []): add(q[1])
-    for q in E.get('PAIR', {}).get('q', []): add(q[0], M)
-    for c in E.get('COG', []): add(c[0])
-    for x in E.get('EXAM', []):  # midterm part 1: both texts, line by line
-        for l in x['READ']['lines']: add(l[0])
-    for t in E.get('TABLE', []):
-        for f in t[2]: add(f)
-    for q in E.get('DIAG', []):
-        if q['q'] == 'tense': add(q['s'])
-        if q['q'] == 'gap': add(q['g'][0].replace('___', q['g'][1][0]))
-        if q['q'] == 'lie': [add(x) for x in q['l'][:3]]
-LEXF = {'LEX': []}
-for f in sorted(glob.glob(os.path.join(HERE, 'day*.js')), key=lambda p: int(re.search(r'day(\d+)', p)[1])):
-    E = json.loads(open(f, encoding='utf-8').read().removeprefix('const D=').rstrip().rstrip(';'))
-    if E.get('lex') and LEXF['LEX'] == []:  # one dictionary file serves every day: its entries are the sentences of all days
-        LEXF = json.loads(open(os.path.join(HERE, E['lex']), encoding='utf-8').read().removeprefix('const LEXF=').rstrip().rstrip(';'))
-    day_jobs(E)
-for e in LEXF['LEX']:
-    add(e['h'])
-    for x in e['x']: add(x[0])
 sys.path.insert(0, HERE); import build_comic
-DAYS = {1: D}; DAYS.update({int(re.search(r'day(\d+)', f)[1]): json.loads(open(f, encoding='utf-8').read().removeprefix('const D=').rstrip().rstrip(';')) for f in glob.glob(os.path.join(HERE, 'day*.js'))})
-CJ = build_comic.jobs(DAYS)   # comic lines: {slug: (text, voice, pitch, rate)}; a plain line another day already has keeps its clip
+rj = lambda f, k: json.loads(open(os.path.join(HERE, f), encoding='utf-8').read().removeprefix(f'const {k}=').rstrip().rstrip(';'))
+DAYS = {1: D}; DAYS.update({int(re.search(r'day(\d+)', f)[1]): rj(f, 'D') for f in glob.glob(os.path.join(HERE, 'day*.js'))})
+OLD = set()   # sounds that days 1 to 130 use: always in a/
+def take(ds):
+    """the lines of these days and of their dictionary"""
+    for n in sorted(ds):
+        for t, man in build_comic.day_lines(DAYS[n]): add(t, M if man else F)
+        for b in DAYS[n].get('B', []):
+            for x in b['x']: add(x[0])
+    for e in D['LEX'] + [e for f in sorted({DAYS[n]['lex'] for n in ds if DAYS[n].get('lex')}) for e in rj(f, 'LEXF')['LEX']]:
+        add(e['h'])
+        for x in e['x']: add(x[0])
+    C = build_comic.jobs({n: DAYS[n] for n in ds})   # comic lines: {slug: (text, voice, pitch, rate)}; a plain line another day already has keeps its clip
+    for s, j in C.items(): jobs.setdefault(s, j)
+take([n for n in DAYS if n <= 130]); OLD = {s[:90] for s in jobs}
+if max(DAYS) > 130: take([n for n in DAYS if n > 130])
+LIST = os.path.join(HERE, '..', 'tools', 'audio1.txt'); A2 = os.path.join(HERE, '..', 'french_audio2', 'a')
+def path(s):
+    """a/ for the sounds of days 1 to 130 and for every name on the list; the sister repository french_audio2 for the rest"""
+    s = s[:90]; return os.path.join(HERE, 'a' if s in OLD or s in build_comic.A1() else A2, s + '.mp3')
 def fx():
     """sound effects drawn with numbers: (start Hz, end Hz, seconds, harshness, noise)"""
     H = (0, 0, .15, 1, 0); T = (210, 80, .08, 4, 0)
@@ -90,17 +57,16 @@ async def main():
     import edge_tts
     sem = asyncio.Semaphore(8); bad = []
     async def one(s, t, v, pitch='+0Hz', rate='-8%'):
-        p = os.path.join(HERE, 'a', s[:90] + '.mp3')
+        p = path(s)
         if os.path.exists(p) and os.path.getsize(p) > 1000: return
         async with sem:
             for k in range(4):
                 try:
-                    await asyncio.wait_for(edge_tts.Communicate(t.replace('?!', '?'), v, rate=rate, pitch=pitch).save(p + '.part'), 30); os.replace(p + '.part', p); return
+                    await asyncio.wait_for(edge_tts.Communicate({'vis': 'visse'}.get(t, t).replace('?!', '?'), v, rate=rate, pitch=pitch).save(p + '.part'), 30); os.replace(p + '.part', p); return
                 except Exception as e: err = e; await asyncio.sleep(1 + k)
             bad.append((s, repr(err)))
-    os.makedirs(os.path.join(HERE, 'a'), exist_ok=True); fx()
-    for s, j in CJ.items():
-        if s not in jobs: jobs[s] = j
+    os.makedirs(os.path.join(HERE, 'a'), exist_ok=True); os.makedirs(A2, exist_ok=True); fx()
+    if new := OLD - build_comic.A1(): open(LIST, 'w', encoding='utf-8', newline='\n').write('\n'.join(sorted(build_comic.A1() | new)) + '\n')
     await asyncio.gather(*(one(s, *j) for s, j in jobs.items()))
     print(len(jobs), 'clips', 'failed', bad)
 if __name__ == "__main__": asyncio.run(main())

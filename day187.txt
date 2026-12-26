@@ -1,0 +1,103 @@
+@title Two papers, one goose
+@intro On Tuesday, two student papers tell the same story, and you would think that they come from two different planets. Learn four words, learn to tell a fact from an opinion and a rumour, then read both papers with a pencil in your hand.
+@end Deux journaux racontent la même rumeur de deux façons, mais avec la même photo ! = Two papers tell the same rumour in two ways, but with the same photo! = *de deux façons* is in two ways: French uses *de* here, not *dans*.
+@after Gaston has read the word lazy. In one morning, he has cleaned the windows, sorted the files and polished the doorbell. Twice.
+@next a very short text message, and a joke that nobody saw. How can three words cause so much trouble?
+@pins 96,34 110,254 303,46 334,234
+@tool Fact, opinion or rumour? = A fact can be checked: anybody can go and look. An opinion shows what somebody feels or thinks. Careful writers also tell you where the news comes from. *Selon la directrice* names a source. *Il paraît que*, apparently, and *on dit que*, people say, mean that nobody has checked yet. The words a writer chooses, like *enfin* or *seulement*, can show a bias too.
+Il paraît que l’école a acheté une oie robot. = Apparently, the school has bought a robot goose. = *il paraît que* is I hear that. No name, no proof: this is a rumour.
+On dit que ce robot marche plus vite que la directrice. = People say that this robot walks faster than the principal. = *on dit que* is people say. Who are these people? Always ask.
+Selon la directrice, personne ne remplacera Gaston. = According to the principal, nobody will replace Gaston. = *selon* gives a name, so you can phone her and check.
+Gaston a deux ailes et un bec : c’est un fait. = Gaston has two wings and a beak: that’s a fact. = Anybody can look and count, so nobody needs to argue.
+Gaston est la plus belle oie du monde : c’est une opinion. = Gaston is the most beautiful goose in the world: that’s an opinion. = *beau* and *belle* tell you what somebody feels. The mirror has no proof.
+@word biais | un | m | bias | remarquer | to notice | A slanted line | English borrowed bias from this French word. Un biais was first a slanted line, and a biased text also leans to one side. Say byeh, with a silent s. | a bias | biais
+Dans ce journal, le biais est plus gros que la manchette. = In this paper, the bias is bigger than the headline. = *biais* already ends in s, so one bias and ten biases look the same.
+Est-ce que vous voyez un biais dans cet article, madame ? = Do you see a bias in this article, madam? = *cet* comes before a vowel sound: *cet article*.
+Léa *remarque* un biais : l’article ne cite que des amis de Gaston. = Léa notices a bias: the article quotes only friends of Gaston. = *remarquer* is to notice. English remark is usually to say something.
+La prochaine fois, tu *remarqueras* le biais plus vite. = Next time, you will notice the bias faster. = *plus vite* goes with the verb, so it never changes.
+@clue Chaque journal a son biais : l’un adore les robots, et l’autre adore Gaston. = Each paper has its bias: one loves robots, and the other loves Gaston. = Each paper has its bias: one hates robots, and the other loves Gaston. = Each paper has its bias: one loves robots, and the other loves the principal. = Neither of them wanted to lie. Each one showed you only half. = *adorer* is a very warm verb. Is that how you feel about spiders? = Who has feathers: the principal?
+@word point de vue | un | m | point of view | comparer | to compare | Where you stand | Vue is view, what you see from your spot. It can be an idea in your head or a real lookout on a mountain. Say pwan duh vew. | a point of view | points de vue
+Du toit, le point de vue est plus beau que de la fenêtre. = From the roof, the view is more beautiful than from the window. = Here, *le point de vue* is a real place to look from, not an opinion.
+Quel est votre point de vue sur cette rumeur, monsieur ? = What is your point of view on this rumour, sir? = *point* is masculine, so *quel* and *votre*, even if *vue* is feminine.
+Nous *comparons* deux points de vue sur la même oie. = We are comparing two points of view on the same goose. = Only *points* takes an s: *points de vue*.
+Demain, Léa *comparera* les points de vue des deux journaux. = Tomorrow, Léa will compare the two papers’ points of view. = *des deux journaux*: *journal* becomes *journaux* for two or more.
+@clue Les deux points de vue sont différents, mais la photo est la même. = The two points of view are different, but the photo is the same. = The two points of view are the same, but the photo is different. = The two points of view are different, but the headline is the same. = One picture, two stories. So which one came first? = Match each noun with its own adjective. What is *différents* here? = *une photo* comes from a camera. Is it made of big letters?
+@word exagération | une | f | exaggeration | éviter | to avoid | One g is enough | English writes two g’s. French writes one, so the French word exaggerates less. Say eg-zah-zhay-rah-syohn. | an exaggeration
+Dans cet article, il y a plus d’exagération que de vérité. = In this article, there is more exaggeration than truth. = Comparing two amounts: *plus de* … *que de*. No articles in between.
+« Toute la ville pleure » : est-ce que c’est une exagération, madame ? = “The whole town is crying”: is that an exaggeration, madam? = Words like *toute*, *jamais* and *personne* are a good place to look for one.
+Une bonne journaliste *évite* l’exagération et compte ses témoins. = A good journalist avoids exaggeration and counts her witnesses. = *éviter* takes its object directly, with no small word in between.
+Dans ton article, tu *éviteras* les exagérations, s’il te plaît. = In your article, you will avoid exaggerations, please. = The future can be a friendly order in French, as it can in English.
+@clue L’article parle de mille témoins, mais c’est une exagération : ils sont trois. = The article speaks of a thousand witnesses, but that’s an exaggeration: there are three of them. = The article speaks of a hundred witnesses, but that’s an exaggeration: there are three of them. = The article speaks of a thousand witnesses, but that’s an exaggeration: there are thirteen of them. = And all three of them saw a picture, not the robot itself. = *mille* has three zeros. Does your number? = *trois* fits on one hand. How many fingers do you need?
+@word préjugé | un | m | prejudice | éviter | to avoid | Judged too early | Pré- is before, and jugé is judged. It is an opinion you have before you know the person. Say pray-zhew-zhay. | a prejudice
+Un préjugé est plus lourd qu’une valise, et on le porte sans le voir. = A prejudice is heavier than a suitcase, and people carry it without seeing it. = *sans le voir* is without seeing it. The pronoun comes before the whole verb.
+« Les robots sont méchants » : est-ce que c’est un fait ou un préjugé ? = “Robots are mean”: is that a fact or a prejudice? = A sentence about all robots, all cats or all teenagers should make you careful.
+En posant des questions, on *évite* beaucoup de préjugés. = By asking questions, people avoid many prejudices. = *en posant* is by asking. After *beaucoup de*, no *des*.
+Dans notre rapport, nous *éviterons* les préjugés sur les oies. = In our report, we will avoid prejudices about geese. = *un préjugé sur* somebody: French says on, English says about.
+@clue Selon un journal, les oies sont paresseuses : c’est un préjugé, pas un fait. = According to one paper, geese are lazy: that’s a prejudice, not a fact. = According to one paper, robots are lazy: that’s a prejudice, not a fact. = According to one paper, geese are lazy: that’s a fact, not a prejudice. = The writer admits that he has never met a goose. That explains it. = *une oie* has feathers. Does it need batteries? = What comes after *pas* is the thing it isn’t.
+@talk
+Selon vous, lequel de ces deux articles est le plus juste ? = In your view, which of these two articles is the fairest? = *juste* is fair here. For two things, French still says *le plus juste*. = Aucun des deux ! Dans chaque article, je remarque un biais. = Neither of them! In each article, I notice a bias. = *aucun des deux* is neither of the two. *chaque* is always followed by a singular. = aucun des deux … · je remarque …
+Il paraît que Gaston a déjà fait ses valises. Est-ce que c’est vrai ? = Apparently, Gaston has already packed his bags. Is that true? = *il paraît que* warns you: nobody has checked. *faire ses valises* is to pack. = Non, c’est une exagération. Selon Léa, il a seulement lavé son coussin. = No, that’s an exaggeration. According to Léa, he only washed his cushion. = The answer names its source: *selon Léa*. = non, c’est … · selon Léa, il a …
+@model
+Solid = Il paraît que Gaston va partir, mais ce n’est pas un fait. Nous avons comparé deux points de vue, et j’ai remarqué un biais dans chaque journal. Sans les exagérations et les préjugés, il ne reste presque rien : une oie, un robot et une photo. = Apparently, Gaston is going to leave, but that’s not a fact. We compared two points of view, and I noticed a bias in each paper. Without the exaggerations and the prejudices, there is almost nothing left: a goose, a robot and a photo.
+@gap
+___ que la piscine est fermée, mais personne n’a vérifié. = Il paraît / Selon / À mon avis = Nobody has checked: *il paraît que* tells your reader. = *selon* takes a name, not *que*. = *à mon avis* is followed by a comma, not by *que*.
+___ la directrice, l’école n’a rien acheté. = Selon / On dit que / Il paraît que = A source with a name: *selon la directrice*. = After *on dit que*, you need a whole sentence. Here, only a person follows. = *il paraît que* needs a verb after it. *la directrice* has none.
+« Ce robot est magnifique » : c’est une ___, pas un fait. = opinion / preuve / source = *magnifique* shows what somebody feels: *une opinion*. = *une preuve* can be checked. How do you measure magnificent? = *une source* is a person or a text where news comes from.
+« J’ai attendu cent ans devant la porte ! » C’est une belle ___. = exagération / préjugé / biais = A hundred years is a little long: *une exagération*. = *un préjugé* is about people you don’t know yet, and it is masculine. = *un biais* leans to one side, and it is masculine too.
+@lie
+Selon que la directrice, tout va bien. = Selon la directrice, tout va bien. = La directrice dit que tout va bien. = *selon* goes straight to the name, with no *que*. = This one is true French: *selon* plus the person. = This one is true French: *dire* takes *que*.
+Il paraît le musée est fermé. = Il paraît que le musée est fermé. = On dit que le musée est fermé. = *il paraît* needs *que*, even if English leaves out that. = This one is true French: *il paraît que*. = This one is true French: *on dit que*.
+Nous comparons deux point de vues. = Nous comparons deux points de vue. = Nous comparons deux journaux. = The s goes on the main noun: *points de vue*. = This one is true French: many points, one view each. = This one is true French: *journal*, *journaux*.
+@read read = Two papers, one goose
+Mardi, deux journaux d’élèves racontaient la même histoire de deux façons. = On Tuesday, two student papers were telling the same story in two ways.
+Le premier s’appelle « Le Petit Canard », et sa manchette était énorme. = The first one is called “The Little Duck,” and its headline was enormous.
+« Scandale ! Notre pauvre Gaston remplacé par une machine ! » = “Scandal! Our poor Gaston replaced by a machine!”
+Selon l’article, toute la ville pleurait, et mille témoins avaient vu le robot. = According to the article, the whole town was crying, and a thousand witnesses had seen the robot.
+Le deuxième s’appelle « L’Écho du couloir », et il avait un autre point de vue. = The second one is called “The Hallway Echo,” and it had another point of view.
+« Enfin le progrès ! Un robot moderne remplacera une vieille oie paresseuse. » = “Progress at last! A modern robot will replace a lazy old goose.”
+Gaston a relu le mot « paresseuse », puis il a nettoyé toute l’agence. = Gaston read the word “lazy” again, then he cleaned the whole agency.
+Nous avons invité la rédactrice du premier journal et le rédacteur du deuxième. = We invited the editor of the first paper and the editor of the second one.
+« Qui sont vos mille témoins, madame ? » a demandé Léa. = “Who are your thousand witnesses, madam?” asked Léa.
+La rédactrice a compté sur ses doigts. = The editor counted on her fingers.
+« Eh bien, ils sont trois. Mille, c’était une petite exagération. » = “Well, there are three of them. A thousand was a small exaggeration.”
+« Et vous, monsieur, est-ce que vous connaissez beaucoup d’oies ? » a demandé Malik. = “And you, sir, do you know many geese?” asked Malik.
+« Aucune, a avoué le rédacteur. Vous avez raison, c’était un préjugé. » = “None,” admitted the editor. “You are right, it was a prejudice.”
+Gaston lui a offert un biscuit, et il a changé d’avis en deux minutes. = Gaston offered him a cookie, and he changed his mind in two minutes.
+Ensuite, Léa a dessiné un tableau avec deux colonnes : les faits et les opinions. = Then Léa drew a table with two columns: the facts and the opinions.
+Dans la première colonne, il n’y avait presque rien : une oie, un robot et une école. = In the first column, there was almost nothing: a goose, a robot and a school.
+Dans l’autre, nous avons rangé « scandale », « pauvre », « enfin » et « paresseuse ». = In the other one, we put “scandal”, “poor”, “at last” and “lazy”.
+« Chaque journal a son biais, a dit Zoé. Mais qui leur a parlé du robot ? » = “Each paper has its bias,” said Zoé. “But who told them about the robot?”
+« Il paraît que c’est vrai : tout le monde le dit ! » ont répondu les deux journalistes. = “Apparently, it’s true: everybody says so!” answered the two journalists.
+« Avez-vous téléphoné à la directrice avant d’écrire ? » ai-je demandé doucement. = “Did you phone the principal before writing?” I asked gently.
+Les deux journalistes ont regardé leurs chaussures. = The two journalists looked at their shoes.
+L’inspecteur Roy a posé les deux journaux sur le comptoir, l’un à côté de l’autre. = Inspector Roy put the two papers on the counter, one beside the other.
+« Regardez bien, a-t-il dit. Les textes sont différents, mais la photo est la même. » = “Look closely,” he said. “The texts are different, but the photo is the same.”
+On y voyait une oie en métal, avec un foulard rouge, dans le fauteuil de Gaston. = It showed a metal goose, with a red scarf, in Gaston’s armchair.
+Gaston a regardé la photo, puis son fauteuil, et il s’est assis dedans tout de suite. = Gaston looked at the photo, then at his armchair, and he sat down in it right away.
+@rq What does “The Little Duck” think of the news? = It’s a scandal = It’s progress = It’s a good joke = *Scandale ! Notre pauvre Gaston remplacé par une machine !* = That is the other paper’s point of view. Read the headline of the first one. = Nobody is laughing in that headline. Read the word before the first exclamation mark.
+@rq How many witnesses did the first paper really have? = Three = A thousand = None = *Eh bien, ils sont trois.* = That number is in the article. What does the editor say when she counts? = *Aucune* is the answer to another question, about geese. Read what she says after counting.
+@rq What does the second editor admit? = He doesn’t know any geese = He has never read the first paper = He doesn’t like cookies = *Aucune*: he knows no geese, so his sentence was a prejudice. = Nobody asks him about that. Read Malik’s question. = A cookie changes his mind in two minutes. Read his answer to Malik.
+@rq What does Léa’s table show? = There are very few facts = There are more facts than opinions = Both papers give the same facts = *Dans la première colonne, il n’y avait presque rien.* = Which column is almost empty? Read the sentence with *presque rien*. = Her columns aren’t about the two papers. Read their two names.
+@rq What do both papers have in common? = The photo = The headline = The point of view = *Les textes sont différents, mais la photo est la même.* = One says scandal, the other says progress. Read what Inspector Roy says. = One is sad for Gaston, the other isn’t. Read what comes after *mais*.
+@culture Families in Canada come in many shapes. In the 2021 Census, just under three in ten households were one person living alone. Among children aged 0 to 14, 19 percent lived in a one-parent family, and 9 percent lived in a stepfamily. So a sentence that begins with “a normal family” may hide a prejudice.
+@source Statistics Canada, 2021 Census of Population, The Daily, July 13, 2022
+@cognate scandale = scandal = candle = sandal
+@cognate progrès = progress = program = groceries
+@cognate colonne = column = colony = colonel
+@lex
+il paraît que | phrase | apparently, I hear that | You heard it, but you haven’t checked. Say eel pah-reh kuh. | il_paraît_que il_paraît_qu’:apparently il_paraît:apparently | Il paraît que tu chantes bien. = I hear that you sing well. ; Il paraît que le film est long. = Apparently, the movie is long.
+fait | noun, m | fact | Something you can check. It looks like il fait, but here it is a noun. Say feh, and many people also say the t. | fait faits:facts | C’est un fait. = It’s a fact. ; Vérifie les faits. = Check the facts.
+remarquer | verb | to notice | You see a small thing that others miss. Say ruh-mar-kay. | remarque:notices,_notice remarqué:noticed remarqueras:will_notice remarquer:to_notice | Je remarque une erreur. = I notice a mistake. ; Il n’a rien remarqué. = He didn’t notice anything.
+paresseux | adjective | lazy | The feminine is paresseuse, with a z sound. Say pah-reh-suh. | paresseux paresseuse:lazy paresseuses:lazy | Mon chat est paresseux. = My cat is lazy. ; Elle n’est pas paresseuse. = She isn’t lazy.
+canard | noun, m | duck | It is also a familiar word for a newspaper, so the name is a joke. Say kah-nar. | canard canards:ducks | Un canard nage sur le lac. = A duck is swimming on the lake. ; Les canards ont faim. = The ducks are hungry.
+scandale | noun, m | scandal | News that shocks people, or says that it does. Say skahn-dahl. | scandale scandales:scandals | Quel scandale ! = What a scandal! ; Ce n’est pas un scandale. = It’s not a scandal.
+pauvre | adjective | poor | Before the noun, it shows that you feel sorry: mon pauvre chat. Say pohvr. | pauvre pauvres:poor | Pauvre Max, il a froid ! = Poor Max, he is cold! ; Mon pauvre vélo est cassé. = My poor bike is broken.
+progrès | noun, m | progress | It ends in s even for one. The s is silent. Say pro-greh. | progrès | Tu fais des progrès ! = You are making progress! ; C’est un grand progrès. = It’s great progress.
+rédacteur | noun, m | editor, writer | He writes or edits the articles. A woman is une rédactrice. Say ray-dak-tuhr. | rédacteur rédactrice:editor rédacteurs:editors | Le rédacteur relit son article. = The editor is rereading his article. ; La rédactrice cherche un titre. = The editor is looking for a title.
+colonne | noun, f | column | A column in a table, or in front of an old building. Say ko-lon. | colonne colonnes:columns | Écris ton nom dans cette colonne. = Write your name in this column. ; Le tableau a trois colonnes. = The table has three columns.
+eh bien | phrase | well | You say it to win a second before an answer. Say ay byan. | eh_bien | Eh bien, je ne sais pas. = Well, I don’t know. ; Eh bien, allons-y ! = Well, let’s go!
+@add
+raconter | racontent:tell
+remplacer | remplacé:replaced
+éviter | éviteras:will_avoid
+poser | posant:asking

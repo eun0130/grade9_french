@@ -1,0 +1,101 @@
+@title It worked yesterday
+@intro M. Gagnon walks in with a heavy box, and inside it is his radio, in forty pieces. Learn five words from a workshop, review the verbs that need à or de, then listen to a morning when nothing in town is in one piece.
+@end Toutes les vis sont rangées par ordre de taille ! = All the screws are lined up in order of size! = *rangées* agrees with *les vis*, feminine and plural. *par ordre de* is in order of.
+@after Gaston lines up the cookies in order of size too. The big ones disappear first.
+@next you visit the neighbours, and all the machines in pieces have one thing in common.
+@pins 98,44 318,44 60,262 104,414 262,414
+@sense marcher = to work (a machine) = People walk, but a machine that works also marche in French. Ma radio marche: my radio works.
+@tool Review: verbs with à or de = Before another verb, some verbs need a small word. With *à*: *commencer à*, *réussir à*, *apprendre à*. With *de*: *oublier de*, *refuser de*, *essayer de*, *finir de*. There is no rule to guess it, so learn the pair together. And remember each other: *ils se regardent*, they look at each other.
+Il a commencé à pleuvoir quand nous sommes sortis. = It started to rain when we went out. = *commencer à* plus the whole verb. English has two choices, to rain or raining.
+Zoé a réussi à ouvrir la vieille boîte. = Zoé managed to open the old box. = *réussir à* is to manage to, to succeed in doing something.
+N’oublie pas de fermer la porte du garage ! = Don’t forget to close the garage door! = *oublier de* plus the whole verb. *de* never changes the verb after it.
+Gaston refuse de partager ses biscuits avec nous. = Gaston refuses to share his cookies with us. = *refuser de*. English to becomes *de* here, not *à*.
+Léa et Sam se sont regardés, et ils ont ri. = Léa and Sam looked at each other, and they laughed. = *se* is each other here. *regardés* takes an s, because there are two of them.
+@word panne | une | f | breakdown | réparer | to repair | The pan stays cold | Picture a stove that stops working: the pan on it stays cold. Something that is en panne is out of order. Say pahn, and let us hear the n. | a breakdown
+Cette panne est plus bizarre que la première. = This breakdown is stranger than the first one. = *la première* is the first one. The e at the end matches *panne*, a feminine word.
+Est-ce que votre ascenseur est encore en panne, monsieur ? = Is your elevator out of order again, sir? = *en panne* is out of order, with no *la*. *encore* is again here.
+Hier, une voisine *a réparé* la panne en dix minutes. = Yesterday, a neighbour fixed the breakdown in ten minutes. = *en dix minutes* says how much time the job took.
+Demain, M. Gagnon *réparera* la panne avec un vieux bouton. = Tomorrow, Mr. Gagnon will fix the breakdown with an old button. = Whole verb plus -a: *réparera*. Wish him luck.
+@clue M. Gagnon dit que sa radio n’était pas en panne hier. = Mr. Gagnon says that his radio wasn’t out of order yesterday. = Mr. Gagnon says that his radio was out of order yesterday. = Mr. Gagnon says that his clock wasn’t out of order yesterday. = He says it, but he looks at his shoes. Keep that in your file. = Look at the two little words around *était*. Did it work or not? = *une radio* plays music. Does it show the time?
+@word garagiste | un | b | mechanic | appeler | to call | The person of the garage | You know garage. Add -iste, like artiste, and you get the person who works there. Say un garagiste for a man and une garagiste for a woman. Say gah-rah-zheest. | - | garagistes
+Notre garagiste est plus patiente que ses clients. = Our mechanic is more patient than her customers. = *patiente* has an e, so this mechanic is a woman.
+Est-ce que vous connaissez une bonne garagiste, madame ? = Do you know a good mechanic, madam? = *connaître* is for people and places. *une bonne* tells you that it is a woman.
+Samedi, mon père *a appelé* le garagiste trois fois. = On Saturday, my father called the mechanic three times. = *appeler* takes the person directly: no word for to.
+Si la voiture fait encore ce bruit, j’*appellerai* la garagiste. = If the car makes that noise again, I’ll call the mechanic. = *si* plus the present, then the future. *appellerai* has a double l.
+@clue La garagiste a retrouvé son petit tournevis à côté de son horloge. = The mechanic found her small screwdriver again beside her clock. = The mechanic found her big screwdriver again beside her clock. = The mechanic found her small screwdriver again beside her radio. = She had been looking for it for a month. What a helpful visitor! = Look at the word before *tournevis*. Is it *grand*? = *une horloge* hangs on the wall. Does it play songs?
+@word vis | une | f | screw | ranger | to put away | A French word that says its s | Many French words hide their last s, but this one doesn’t. Say veess, for one screw or for forty. Think of a vise, the tool that holds things tight with a big screw. | a screw | vis
+Cette vis est plus petite qu’un grain de sel ! = This screw is smaller than a grain of salt! = *petite* agrees with *vis*, a feminine word. It really is a very small radio part.
+Est-ce que vous avez perdu une vis, monsieur ? = Did you lose a screw, sir? = One screw or ten, the word looks the same: *une vis*, *dix vis*.
+Cette nuit, quelqu’un *a rangé* chaque vis dans une petite boîte. = Last night, somebody put each screw away in a small box. = *cette nuit* with a past verb is last night.
+Ce soir, Zoé *rangera* toutes les vis dans son tiroir à biscuits. = Tonight, Zoé will put all the screws away in her cookie drawer. = *un tiroir à biscuits* is a drawer for cookies: *à* says what it is for.
+@clue Les vis sont rangées par ordre de taille, de la plus petite à la plus grande. = The screws are lined up in order of size, from the smallest to the biggest. = The screws are lined up in order of size, from the biggest to the smallest. = The screws are lined up in order of colour, from the smallest to the biggest. = Forty screws in one perfect line. A thief is never that tidy. = Read the end again. Which one comes first, *petite* or *grande*? = *la taille* tells you how big something is. Is that a colour?
+@word tournevis | un | m | screwdriver | chercher | to look for | It turns the screw | Two words in one: tourne, turn, and vis, screw. The name says what the tool does. It keeps the s sound of vis. Say toorn-uh-veess. | a screwdriver | tournevis
+Ce tournevis est plus long que ma main. = This screwdriver is longer than my hand. = *vis* is feminine, but *tournevis* is masculine: *ce*, *long*.
+Vous n’avez pas de tournevis plus petit, madame ? = Don’t you have a smaller screwdriver, madam? = After *ne … pas*, *un* becomes *de*. A smaller one: *plus petit* goes after the noun.
+Hier, Léa *a cherché* le tournevis partout, et il était dans ses cheveux. = Yesterday, Léa looked for the screwdriver everywhere, and it was in her hair. = *chercher* already means look for: no extra word.
+Demain, nous *chercherons* un bon tournevis chez la garagiste. = Tomorrow, we will look for a good screwdriver at the mechanic’s. = *chez* plus a person is at that person’s place.
+@clue Après le travail, quelqu’un a nettoyé le tournevis avec une serviette. = After the work, somebody cleaned the screwdriver with a towel. = After the work, somebody cleaned the hammer with a towel. = Before the work, somebody cleaned the screwdriver with a towel. = No name, no note, but very good manners. = *tournevis* has *vis* inside. Which tool turns a screw? = *après* or *avant*? Read the first word again.
+@word marteau | un | m | hammer | prêter | to lend | Charles the Hammer | History books have a Charles Martel. Martel is an old form of marteau, so he was Charles the Hammer. Say mar-toh. In the plural, add an x: des marteaux. | a hammer | marteaux
+Pour une radio, un marteau est moins utile qu’un tournevis. = For a radio, a hammer is less useful than a screwdriver. = *moins utile que* is less useful than. Please don’t test it.
+Est-ce que vous pourriez me prêter votre marteau, monsieur ? = Could you lend me your hammer, sir? = *vous pourriez* is the polite could you. *me* goes just before *prêter*.
+La semaine dernière, M. Gagnon *a prêté* son marteau à Sam. = Last week, Mr. Gagnon lent his hammer to Sam. = You lend something *à* somebody. *prêter* is to lend, never to borrow.
+Demain, je te *prêterai* mon marteau, mais pas mes doigts ! = Tomorrow, I will lend you my hammer, but not my fingers! = *te* is to you, before the verb. *prêterai* is the whole verb plus -ai.
+@clue Personne n’a utilisé de marteau : aucun bouton n’est cassé. = Nobody used a hammer: not a single button is broken. = Nobody used a screwdriver: not a single button is broken. = Nobody used a hammer: not a single clock is broken. = The visitor is slow, gentle and very patient. = *un marteau* is heavy and makes noise. Does it turn screws? = *un bouton* is small and round, and you turn it on a radio. Is it a clock?
+@talk
+Qu’est-ce que vous avez oublié de faire hier soir, monsieur ? = What did you forget to do last night, sir? = *oublier de* plus *faire*. A detective asks with *vous*. = J’ai oublié de fermer la porte, et j’ai refusé de me lever. = I forgot to close the door, and I refused to get up. = Two verbs with *de*. *me lever* is to get myself up. = j’ai oublié de … · j’ai refusé de …
+Est-ce que vous réussissez à compter les vis, madame ? = Are you managing to count the screws, madam? = *réussir à* plus the whole verb. = Oui, j’ai commencé à les compter, et il y en a quarante ! = Yes, I started to count them, and there are forty of them! = *les* stands for *les vis*, right before *compter*. *en* is of them. = oui, j’ai commencé à … · il y en a …
+@model
+Solid = M. Gagnon nous a apporté sa radio en quarante morceaux. Les vis étaient propres et rangées par ordre de taille. Personne n’avait utilisé de marteau. Nous avons essayé de trouver un voleur, mais le tournevis était encore là. La garagiste du quartier a la même panne bizarre dans son garage ! = Mr. Gagnon brought us his radio in forty pieces. The screws were clean and lined up in order of size. Nobody had used a hammer. We tried to find a thief, but the screwdriver was still there. The neighbourhood mechanic has the same strange breakdown in her garage!
+@gap
+Malik a commencé ___ compter les vis à midi. = à / de / pour = *commencer à* plus the whole verb is to start to. = *de* goes with *oublier* or *refuser*. After *commencer*, use *à*. = *pour* is in order to. Malik starts doing it, so *à*.
+Sam a oublié ___ fermer la fenêtre, et il a neigé dans la cuisine. = de / à / pour = *oublier de* plus the whole verb. Poor kitchen. = *à* goes with *commencer* or *réussir*. After *oublier*, use *de*. = English to is not *pour* here. The pair is *oublier de*.
+Mon frère et moi, nous ___ aidons souvent. = nous / se / vous = We help each other: the subject *nous* takes a second *nous*. = *se* goes with *ils* or *elles*. Here the subject is *nous*. = *vous* would be you. But my brother and I help each other.
+Pour tourner cette vis, prends un ___. = tournevis / marteau / savon = The name says it: it turns a screw, *tourne* plus *vis*. = *un marteau* hits. It doesn’t turn anything. = *un savon* is soap. Very clean, but no help here.
+@lie
+J’ai réussi de réparer ma lampe. = J’ai réussi à réparer ma lampe. = J’ai essayé de réparer ma lampe. = The pair is *réussir à*. = This one is true French: *réussir* goes with *à*. = This one is true French: *essayer* goes with *de*.
+Elle refuse à prêter son marteau. = Elle refuse de prêter son marteau. = Elle commence à chercher son marteau. = The pair is *refuser de*. = This one is true French: *refuser* goes with *de*. = This one is true French: *commencer* goes with *à*.
+J’ai perdu un vis. = J’ai perdu une vis. = J’ai perdu un tournevis. = *vis* is feminine: *une vis*. = This one is true French: *une* matches *vis*. = This one is true French: *tournevis* is masculine.
+@read listen = Forty pieces of radio
+Lundi matin, M. Gagnon est entré à l’agence avec une boîte très lourde. = On Monday morning, Mr. Gagnon came into the agency with a very heavy box.
+« Ouvrez-la doucement, inspecteur. C’est ma radio ! » = “Open it gently, Inspector. It’s my radio!”
+Dans la boîte, il y avait seulement des vis, des boutons et de longs fils. = In the box, there were only screws, buttons and long wires.
+« Hier soir, elle marchait très bien ! Quelqu’un a tout démonté pendant la nuit. » = “Last night, it was working very well! Somebody took everything apart during the night.”
+Léa a commencé à compter les vis, et elle en a trouvé quarante. = Léa started to count the screws, and she found forty of them.
+Elles étaient toutes rangées par ordre de taille, de la plus petite à la plus grande. = They were all lined up in order of size, from the smallest to the biggest.
+« Un voleur ne range jamais rien », a dit Léa. = “A thief never puts anything away,” said Léa.
+Ensuite, la garagiste du quartier nous a téléphoné. = Next, the neighbourhood mechanic phoned us.
+« Bonjour, l’agence ? Quelqu’un a démonté l’horloge de mon garage, sans marteau ! = “Hello, is this the agency? Somebody took apart the clock in my garage, without a hammer!
+Mais j’ai retrouvé mon petit tournevis, et il est très propre. » = But I found my small screwdriver again, and it’s very clean.”
+À midi, Sam a cherché le grille-pain de l’agence pour préparer un sandwich. = At noon, Sam looked for the agency’s toaster to make a sandwich.
+Il l’a trouvé près de la fenêtre, en trente morceaux, sur une serviette blanche. = He found it near the window, in thirty pieces, on a white towel.
+« Qui a démonté mon meilleur ami ? » a-t-il crié. = “Who took my best friend apart?” he shouted.
+Malik a essayé de le réparer, mais il a seulement réussi à fabriquer une petite lampe. = Malik tried to repair it, but he only managed to make a small lamp.
+Léa et Sam se sont regardés sans parler. = Léa and Sam looked at each other without speaking.
+Gaston a promis de surveiller les vis, puis il a dormi dans la boîte. = Gaston promised to watch over the screws, then he slept in the box.
+Moi, j’ai pris ma loupe, et j’ai écrit dans un nouveau dossier : = I took my magnifying glass, and I wrote in a new file:
+« Trois pannes, aucun voleur, et une personne qui n’oublie jamais de ranger. » = “Three breakdowns, no thief, and a person who never forgets to tidy up.”
+@rq What does Mr. Gagnon say about his radio? = It was working last night = It was already in pieces last week = Somebody stole it = *Hier soir, elle marchait très bien !* *marcher* is to work, for a machine. = Listen for the two words before *elle marchait*. When was that? = The radio is in the box. Listen for what somebody did *pendant la nuit*.
+@rq Why does Léa think that it wasn’t a thief? = A thief never puts anything away = A thief never works at night = A thief always uses a hammer = *Un voleur ne range jamais rien*: and these screws are in perfect order. = Nobody says when thieves work. Listen for *un voleur ne …* = The hammer comes in the mechanic’s call. Listen for the verb after *un voleur*.
+@rq What did the mechanic find again? = Her small screwdriver = Her clock = Her hammer = *j’ai retrouvé mon petit tournevis, et il est très propre*. = The clock is in pieces. Listen for the words after *j’ai retrouvé*. = There was no hammer at all: *sans marteau*. Listen for the words after *j’ai retrouvé*.
+@rq What happened when Malik tried to repair the toaster? = He made a small lamp = He burned the towel = He lost thirty screws = *il a seulement réussi à fabriquer une petite lampe*. It isn’t great for bread. = The towel is only under the pieces. Listen for the words after *réussi à*. = Thirty is the number of pieces. Listen for the words after *réussi à*.
+@rq What did Gaston do in the end? = He slept in the box = He counted the screws = He hid the box = *Gaston a promis de surveiller les vis, puis il a dormi dans la boîte.* = Léa did the counting. Listen for the verb after *puis il a*. = The box stays where it is. Listen for the verb after *puis il a*.
+@sound The many sounds of x = Before a consonant, *ex-* usually has a ks sound: *texte*. Before a vowel, it is gz: *examen*. At the end of most words, x is silent: *deux*, *prix*. But when the next word starts with a vowel, that sleeping x often wakes up as z: *deux heures*. In *six* and *dix* alone, it sounds like s.
+Explique-moi ce texte, s’il te plaît. = Explain this text to me, please.
+Il y a six exercices dans cet examen. = There are six exercises in this exam.
+À deux heures, j’ai perdu deux tournevis. = At two o’clock, I lost two screwdrivers.
+@lex
+radio | noun, f | radio | The box that talks and plays music. It is feminine: la radio. Say rah-dyoh. | radio radios | J’écoute la radio le matin. = I listen to the radio in the morning. ; Ma radio est vieille. = My radio is old.
+démonter | verb | to take apart | Dé- undoes something, and monter can also mean to put together. Say day-mohn-tay. | démonte:takes_apart démonté:taken_apart,_took_apart démontés:taken_apart démontées:taken_apart démonter:to_take_apart | Il démonte son vélo. = He is taking his bike apart. ; Elle a démonté le réveil. = She took the alarm clock apart.
+taille | noun, f | size | How big something is. You also use it for clothes. Say tie. | taille tailles:sizes | Quelle est votre taille ? = What is your size? ; Ces boîtes ont la même taille. = These boxes are the same size.
+grille-pain | noun, m | toaster | Griller is to grill, and pain is bread: it grills the bread. Say gree-yuh-pan, the end through your nose. | grille-pain | Le grille-pain est chaud. = The toaster is hot. ; Où est le grille-pain ? = Where is the toaster?
+@add
+ranger | rangées:lined_up rangera:will_put_away
+prêter | prêterai:will_lend
+appeler | appellerai:will_call
+réparer | réparera:will_repair
+chercher | chercherons:will_look_for
+réussir | réussissez:succeed
+patient | patiente:patient
+sortir | sortis:gone_out
+aider | aidons:help
+regarder | regardés:looked_at

@@ -1,0 +1,76 @@
+@part1
+@title Midterm, part 1
+@intro Twenty rounds: listen to a very long night at the agency, read a letter from Inspector Roy, and match words from Weeks 1 to 7. Take your time. Part 2 is tomorrow, and both parts make one score.
+@end Une ligne de petites vis va de l’agence au garage de l’école ! = A line of small screws goes from the agency to the school garage! = *de* … *à* … is from … to …, and *à le* becomes *au*. Tomorrow, you will open that door.
+@after Gaston follows the line too, and he stops at every screw. None of them is a cookie.
+@next midterm, part 2: grammar, sentences, and the door of the garage.
+@read listen = The longest night of the week
+Mercredi soir, nous sommes restés à l’agence pour attendre notre visiteur. = On Wednesday evening, we stayed at the agency to wait for our visitor.
+Sur le comptoir, nous avions laissé un vieux réveil en panne. = On the counter, we had left an old alarm clock that was out of order.
+Sam avait préparé une douzaine de sandwichs, et Zoé avait apporté son tampon. = Sam had made a dozen sandwiches, and Zoé had brought her stamp.
+« Personne ne viendra si Gaston fait du bruit », a dit Malik. = “Nobody will come if Gaston makes noise,” said Malik.
+Gaston a promis de garder le silence, et il l’a gardé pendant deux minutes. = Gaston promised to keep silent, and he did it for two minutes.
+À neuf heures, j’ai éteint les lumières, et Léa s’est cachée derrière l’enseigne. = At nine o’clock, I turned off the lights, and Léa hid behind the shop sign.
+Il faisait sombre, et on entendait seulement la pluie sur le toit. = It was dark, and we could only hear the rain on the roof.
+Puis Sam a eu faim, et il a ouvert son sac très lentement. = Then Sam got hungry, and he opened his bag very slowly.
+Après avoir mangé cinq sandwichs, il a commencé à ronfler. = After eating five sandwiches, he started to snore.
+Une heure plus tard, tout le monde dormait, même la détective avec le tampon ! = An hour later, everybody was sleeping, even the detective with the stamp!
+À six heures du matin, la sonnette a réveillé tout le monde. = At six in the morning, the doorbell woke everybody up.
+Il n’y avait personne dehors, et le réveil n’était plus sur le comptoir. = There was nobody outside, and the alarm clock wasn’t on the counter anymore.
+Par terre, une petite vis brillait près de la porte. = On the floor, a small screw was shining near the door.
+Malik a pris une photo de la vis, et Zoé a écrit l’heure dans le dossier. = Malik took a photo of the screw, and Zoé wrote the time in the file.
+Un peu plus loin, il y en avait une autre, puis encore une autre. = A little farther, there was another one, then yet another one.
+En suivant cette ligne de vis, nous avons traversé la rue. = Following that line of screws, we crossed the street.
+La ligne passait derrière l’école, et elle finissait devant la porte du garage. = The line went behind the school, and it ended in front of the garage door.
+La porte était fermée, mais quelqu’un chantait doucement à l’intérieur. = The door was closed, but somebody was singing softly inside.
+@rq What had the friends left on the counter? = An alarm clock that was out of order = A dozen sandwiches = A radio that was working = *nous avions laissé un vieux réveil en panne*: *en panne* is out of order. = The sandwiches are Sam’s. Listen for the words after *nous avions laissé*. = Listen for the last two words of the sentence with *le comptoir*. Was it working?
+@rq How long did Gaston keep silent? = Two minutes = Two hours = All night = *il l’a gardé pendant deux minutes*. For a goose, that is a record. = The number is right. Listen for the word after *deux*. = Listen for the length of time after *pendant*.
+@rq What could they hear in the dark? = The rain on the roof = Steps in the street = The doorbell = *on entendait seulement la pluie sur le toit*. = Nobody walks by at that moment. Listen for the word after *seulement*. = The doorbell comes in the morning. What did they hear in the evening?
+@rq What did Sam do after his sandwiches? = He started to snore = He went home = He started to sing = *Après avoir mangé cinq sandwichs, il a commencé à ronfler.* = Everybody stayed at the agency. Listen for the verb after *commencé à*. = Somebody sings, but much later and somewhere else. Listen for the verb after *commencé à*.
+@rq Where did the line of screws end? = In front of the garage door = In front of the agency = Under the counter = *elle finissait devant la porte du garage*. = The line started there. Listen for the words after *elle finissait*. = The alarm clock had been on the counter. Listen for the words after *elle finissait*.
+@read read = A letter from Inspector Roy
+Mes chers amis, votre dernière lettre m’a fait beaucoup rire. = My dear friends, your last letter made me laugh a lot.
+Ici, la retraite est très calme, et je m’ennuie un peu le mardi. = Here, retirement is very quiet, and I get a little bored on Tuesdays.
+Samedi, ma vieille voiture est tombée en panne devant la pâtisserie. = On Saturday, my old car broke down in front of the pastry shop.
+J’ai attendu la dépanneuse pendant une heure, et j’ai goûté quatre gâteaux. = I waited for the tow truck for an hour, and I tasted four cakes.
+C’était la meilleure panne de ma vie ! = It was the best breakdown of my life!
+Au garage, la garagiste a ouvert le capot, et elle a souri. = At the garage, the mechanic opened the hood, and she smiled.
+« Monsieur, vous avez des clients dans votre moteur ! » m’a-t-elle dit. = “Sir, you have customers in your engine!” she told me.
+Un oiseau y habitait depuis trois semaines, avec ses deux petits. = A bird had been living there for three weeks, with its two little ones.
+Elle pourrait enlever le nid, mais elle a refusé de le faire, et moi aussi. = She could remove the nest, but she refused to do it, and so did I.
+Chaque matin, elle prend une photo du nid, et elle me l’envoie. = Every morning, she takes a photo of the nest, and she sends it to me.
+J’ai donc laissé ma voiture au garage, et je suis rentré à pied. = So I left my car at the garage, and I went home on foot.
+Depuis ce jour, je marche beaucoup, et je dors bien mieux. = Since that day, I have been walking a lot, and I sleep much better.
+J’ai même moins mal au genou, et mon médecin est très content de moi. = My knee even hurts less, and my doctor is very happy with me.
+Le matin, je vais au marché, et la fromagère me donne toujours un morceau à goûter. = In the morning, I go to the market, and the cheese seller always gives me a piece to taste.
+Le soir, je n’allume ni la télé ni l’ordinateur : je relis vos lettres. = In the evening, I turn on neither the TV nor the computer: I read your letters again.
+Gaston est vraiment vice-président ? J’ai lu cette phrase trois fois ! = Is Gaston really vice-president? I read that sentence three times!
+Et maintenant, voici un petit conseil pour votre enquête. = And now, here is a little piece of advice for your investigation.
+Une personne méchante casse les objets, et une personne pressée les perd. = A mean person breaks things, and a person in a hurry loses them.
+Mais une personne curieuse les démonte, parce qu’elle veut comprendre. = But a curious person takes them apart, because they want to understand.
+À votre place, je ne chercherais pas un voleur. = In your place, I wouldn’t look for a thief.
+Je préparerais une longue liste de questions et une assiette de biscuits. = I would prepare a long list of questions and a plate of cookies.
+Et surtout, j’aimerais écouter les réponses sans me fâcher. = And above all, I would like to listen to the answers without getting angry.
+Écrivez-moi après votre examen, et n’oubliez pas de vous reposer. = Write to me after your exam, and don’t forget to rest.
+J’allais oublier : les petits oiseaux commencent à voler. Un jour, je conduirai de nouveau ma voiture ! = I almost forgot: the little birds are starting to fly. One day, I will drive my car again!
+Votre vieil ami, l’inspecteur Roy = Your old friend, Inspector Roy
+@rq What did Inspector Roy do while he waited for the tow truck? = He tasted four cakes = He read your letters = He repaired the engine = *J’ai attendu la dépanneuse pendant une heure, et j’ai goûté quatre gâteaux.* = He reads the letters in the evening, at home. What was in front of him that Saturday? = He doesn’t touch the engine. Read the second half of the sentence with *la dépanneuse*.
+@rq What was in the engine? = A bird and its little ones = A small spring = Two customers of the garage = *Un oiseau y habitait depuis trois semaines, avec ses deux petits.* = The spring is from your own case. What had been living there for three weeks? = The mechanic says *des clients*, but she is joking. Read the next sentence.
+@rq Why did he go home on foot? = He left his car at the garage = He had lost his keys = The tow truck never came = *J’ai donc laissé ma voiture au garage, et je suis rentré à pied.* = No keys in this letter. Read the words before *je suis rentré*. = It took an hour, but it came. Read the words before *je suis rentré*.
+@rq What does a curious person do, in his opinion? = Takes things apart to understand them = Breaks things = Loses things = *une personne curieuse les démonte, parce qu’elle veut comprendre*. = That is *une personne méchante*. Find the word *curieuse*. = That is *une personne pressée*. Find the word *curieuse*.
+@rq What would he prepare in your place? = Questions and cookies = A trap for a thief = A letter to the garage = *Je préparerais une longue liste de questions et une assiette de biscuits.* = Read the sentence just before: does he think it is a thief? = He asks for a letter himself. Read the words after *je préparerais*.
+@lex
+pressé | adjective | in a hurry | Pressed for time. Say preh-say. | pressé pressée:in_a_hurry pressés:in_a_hurry | Je suis pressé ce matin. = I’m in a hurry this morning. ; Elle est toujours pressée. = She is always in a hurry.
+conduire | verb | to drive | You conduct the car. Say kohn-dweer. | conduit:drives conduirai:will_drive conduire:to_drive | Elle conduit lentement. = She drives slowly. ; J’apprends à conduire. = I’m learning to drive.
+de nouveau | adverb | again | One more time. Say duh noo-voh. | de_nouveau | Il pleut de nouveau. = It’s raining again. ; Elle est de nouveau en retard. = She is late again.
+@add
+suivre | suivant:following
+chercher | chercherais:would_look_for
+préparer | préparerais:would_prepare
+méchant | méchante:mean
+dormir | dormirais:would_sleep
+rester | resterais:would_stay
+commencer | commencent:start
+cacher | cachée:hidden
+pouvoir | pourrait:could
+aller | allais:was_going

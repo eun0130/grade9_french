@@ -1,0 +1,78 @@
+@title Could you, please?
+@intro Somebody is borrowing tools from the whole neighbourhood, and nobody is angry. Learn five words for cars, learn to ask so nicely that people say yes, then speak for two minutes to a neighbour who has a very good pump.
+@end Quelqu’un emprunte nos outils, et il nous les rend toujours avec un biscuit ! = Somebody borrows our tools, and always gives them back to us with a cookie! = *nous les* is two little words: to us, them. *quelqu’un* takes *il*, for a man or a woman.
+@after Gaston has now lent out his pencil, his scarf and both his slippers. He is waiting for four cookies.
+@next somebody touches the machine by accident, and the whole garage begins to sing.
+@pins 74,402 198,402 200,34 350,176 326,402
+@tool Ask nicely = *je veux* sounds like an order, but *je voudrais* is polite. The conditional works the same way in questions: *pourriez-vous* is could you, and *auriez-vous* is would you happen to have. To give soft advice, say *tu devrais* or *vous devriez*, you should, plus a whole verb. When *vous* comes after the verb, add a hyphen.
+Pourriez-vous m’aider à pousser cette voiture, s’il vous plaît ? = Could you help me push this car, please? = *pouvez-vous* is fine, *pourriez-vous* is kinder. *aider* takes *à* before a verb.
+Auriez-vous une lampe de poche, madame ? = Would you happen to have a flashlight, madam? = From *avoir*. It is softer than *avez-vous*: maybe she has one, maybe not.
+Je voudrais emprunter votre plus petit outil. = I would like to borrow your smallest tool. = *emprunter* is to borrow, *prêter* is to lend. Don’t mix them up, or you lose the tool.
+Tu devrais demander avant de prendre mon vélo. = You should ask before taking my bike. = *devrais* is should. English says before taking, French says *avant de prendre*.
+Est-ce que je pourrais ouvrir la fenêtre, monsieur ? = Could I open the window, sir? = For *je*, use *est-ce que je pourrais*. *Pourrais-je* is correct too, but it is very formal.
+@word pneu | un | m | tire | gonfler | to inflate | A pneumatic tire | Pneu is short for pneumatique, and English has pneumatic: full of air. In French, you hear the p. Say pnuh. | a tire
+Ce pneu est plus gros que Gaston, et beaucoup plus calme. = This tire is bigger than Gaston, and much calmer. = *gros* is big and round. *beaucoup* before *plus* is much.
+Pourriez-vous gonfler le pneu de mon vélo, monsieur ? = Could you inflate my bike’s tire, sir? = After *pourriez-vous*, use the whole verb: *gonfler*.
+Chaque printemps, Malik *gonfle* les pneus de son vélo. = Every spring, Malik inflates his bike’s tires. = The plural is *pneus*, with s. Most words in -eu take x, like *jeux*.
+Demain, je *gonflerai* ce pneu avant de partir. = Tomorrow, I will inflate this tire before leaving. = *je gonflerai* with no s: it is a plan.
+@clue Quelqu’un a emprunté une pompe pour gonfler quatre petits pneus. = Somebody borrowed a pump to inflate four small tires. = Somebody borrowed a pump to inflate two small tires. = Somebody borrowed a pump to inflate four big tires. = Four wheels, just as in the notebook. And they aren’t for a car. = *quatre* or *deux*? A bicycle has only two. = *petits* is the opposite of *gros*. Would they fit on a truck?
+@word frein | un | m | brake | vérifier | to check | It refrains your bike | The Latin word behind frein was a bridle, the straps that hold a horse back. English refrain, to hold yourself back, has the same root. Say fran, through your nose. | a brake
+Le frein de ce vélo est plus vieux que moi. = This bike’s brake is older than me. = After *que*, use the strong form: *moi*, not *je*.
+Tu ne devrais pas partir sans vérifier tes freins. = You shouldn’t leave without checking your brakes. = *ne … pas* goes around *devrais*. After *sans*, use the whole verb.
+Avant chaque course, la pilote *vérifie* les freins. = Before each race, the driver checks the brakes. = *une course* is a race here. *la pilote* is a woman.
+Samedi, mon père *vérifiera* les freins de la voiture. = On Saturday, my father will check the car’s brakes. = You can’t hear the e in the middle: *vérifiera* sounds like vay-ree-fee-rah.
+@clue Un message demande : « Pourriez-vous me prêter un petit frein ? » = A message asks: “Could you lend me a small brake?” = A message asks: “Could you sell me a small brake?” = A message asks: “Could you lend me a small wheel?” = So polite! And a machine with a brake is a machine that moves. = *prêter* costs nothing, but the thing has to come back. Is that a shop? = *le frein* makes you stop. Is that the thing that turns?
+@word volant | un | m | steering wheel | tenir | to hold | The wheel that flies | Voler is to fly, and volant also means flying. Hold the wheel well, or your car will learn to fly. Say voh-lahn. | a steering wheel
+Le volant de l’autobus est plus grand qu’une assiette. = The bus’s steering wheel is bigger than a plate. = *une roue* is a wheel that rolls. *un volant* is the wheel in the driver’s hands.
+Est-ce que vous pourriez tenir le volant avec les deux mains ? = Could you hold the steering wheel with both hands? = *les deux mains* is both hands. French says the two.
+Pour la photo, Noah *tient* le volant comme un vrai pilote. = For the photo, Noah holds the steering wheel like a real driver. = *tenir* follows *venir*: *il vient*, *il tient*.
+Un jour, je *tiendrai* le volant d’une voiture de course. = One day, I will hold the steering wheel of a race car. = The stem changes, just as in *venir*: *je viendrai*, *je tiendrai*.
+@clue La machine n’a pas de volant : elle suivrait une personne. = The machine has no steering wheel: it would follow a person. = The machine has no brakes: it would follow a person. = The machine has no steering wheel: it would follow a wire. = Just like a dog, but with wheels. Max is a little jealous. = *le volant* is in the driver’s hands. Does it make the car stop? = *une personne* can walk and talk. Can a wire?
+@word phare | un | m | headlight, lighthouse | allumer | to turn on | A small lighthouse | Un phare is also a lighthouse. The word comes from Pharos, the island of a famous lighthouse in ancient Egypt. Say far. | a headlight
+Ce phare est plus fort que toutes nos lampes. = This headlight is stronger than all our lamps. = *fort* for a light is strong, for a voice it is loud.
+Auriez-vous un autre phare pour cette vieille voiture ? = Would you happen to have another headlight for this old car? = *un autre* is another. *vieille* is the feminine of *vieux*.
+Quand il fait noir, le chauffeur *allume* ses deux phares. = When it is dark, the driver turns on his two headlights. = *il fait noir* is it is dark. French uses *faire*, as for the weather.
+Ce soir, nous *allumerons* les phares, et tout le garage brillera. = Tonight, we will turn on the headlights, and the whole garage will shine. = Two futures in one sentence: *allumerons* and *brillera*.
+@clue Hier soir, un seul phare brillait sous la bâche bleue. = Last night, a single headlight was shining under the blue tarp. = Last night, two headlights were shining under the blue tarp. = Last night, a single headlight was shining behind the blue tarp. = Somebody was still working at ten in the evening. We heard a cup, too. = *un seul* is only one. Does the machine have two eyes? = *sous* is under. Is that the same as *derrière*?
+@word essence | une | f | gas, gasoline | acheter | to buy | What cars drink | In English, an essence is a strong liquid from a plant, like vanilla. In French, it can be that too, but at the gas station it is gas. Say eh-sahnss. | gas
+L’essence coûte plus cher que le lait cette semaine. = Gas costs more than milk this week. = After *coûter*, *cher* never changes, even for a feminine word.
+Cette petite voiture n’aurait pas besoin d’essence. = This small car wouldn’t need gas. = *avoir besoin de* plus a thing in general: no article, just *d’*.
+Mon voisin *achète* de l’essence chaque vendredi. = My neighbour buys gas every Friday. = Some gas is *de l’essence*, because of the vowel.
+Avant le voyage, nous *achèterons* de l’essence et des biscuits. = Before the trip, we will buy gas and cookies. = *acheter* has an è in the whole future: *nous achèterons*.
+@clue Dans le garage, il n’y a pas d’odeur d’essence, mais une odeur de biscuits. = In the garage, there is no smell of gas, but a smell of cookies. = In the garage, there is a smell of gas and a smell of cookies. = In the garage, there is no smell of gas, but a smell of soup. = The cookies were still warm. Sam kept them as evidence, for four minutes. = Look at *il n’y a pas d’odeur*. Is there any gas? = *des biscuits* are small and sweet. Do you need a spoon?
+@talk
+Excusez-moi, pourriez-vous me prêter votre petite lampe ? = Excuse me, could you lend me your small lamp? = *me* goes right before *prêter*, after *pourriez-vous*. = Bien sûr, mais vous devriez me la rendre avant midi. = Of course, but you should give it back to me before noon. = Two little words before the whole verb: *me la rendre*. = bien sûr, mais vous devriez …
+Auriez-vous de l’essence pour cette machine, monsieur ? = Would you happen to have gas for this machine, sir? = *de l’essence* is some gas. = Non, mais elle n’en aurait pas besoin : elle a un levier ! = No, but it wouldn’t need any: it has a lever! = *en* replaces *d’essence*, because it is *avoir besoin de*. = non, mais elle n’en aurait …
+Mes freins font un drôle de bruit. Qu’est-ce que je devrais faire ? = My brakes are making a strange noise. What should I do? = *un drôle de bruit* is a strange noise, not a funny one. = Tu devrais arrêter ton vélo et vérifier tes freins tout de suite. = You should stop your bike and check your brakes right away. = One *devrais*, two whole verbs after it. = tu devrais … et …
+Est-ce que je pourrais tenir le volant ? = Could I hold the steering wheel? = *je pourrais*, not *je pourrai*: a polite question. = Non, Gaston, tes ailes sont trop courtes. = No, Gaston, your wings are too short. = *aile* is feminine, so *courtes*. = non … · trop …
+@model
+Solid = Mercredi, un message demandait : « Pourriez-vous me prêter une pompe, s’il vous plaît ? » Le soir, la pompe était là, avec un biscuit encore chaud. Ensuite, quelqu’un voulait un frein et un phare. Nous devrions prêter tous nos outils à cette personne. Sam, lui, voudrait lui prêter tout le garage ! = On Wednesday, a message asked: “Could you lend me a pump, please?” In the evening, the pump was there, with a cookie that was still warm. Then somebody wanted a brake and a headlight. We should lend this person all our tools. As for Sam, he would like to lend them the whole garage!
+@gap
+___-vous me prêter un outil, madame ? = Pourriez / Auriez / Pourrait = Could you, plus a whole verb: *pourriez-vous me prêter*. = *auriez-vous* needs a thing after it: *auriez-vous un outil ?* = *pourrait* goes with *il* or *elle*. Here you see *vous*.
+___-vous une pompe, monsieur ? = Auriez / Pourriez / Seriez = A thing follows, so *avoir*: *auriez-vous une pompe*. = *pourriez-vous* needs a verb after it, like *prêter*. = *seriez-vous* asks if he would be a pump. That isn’t polite.
+Tu es fatigué. Tu ___ dormir un peu. = devrais / devrait / aurais = Soft advice for *tu*: *tu devrais*, you should. = *devrait* is for *il* or *elle*. The subject here is *tu*. = *aurais* is would have, and it can’t stand right before *dormir*.
+Il fait noir ! Allume les ___ de la voiture. = phares / freins / pneus = You turn on lights: *les phares*. = *les freins* stop the car, but they give no light. = *les pneus* are full of air. You inflate them.
+@lie
+Pourriez-vous m’aidez ? = Pourriez-vous m’aider ? = Vous m’aidez souvent. = After *pourriez-vous*, use the whole verb: *aider*. = This one is true French: could you help me. = This one is true French: here *vous aidez* is the only verb.
+Tu devrais de partir maintenant. = Tu devrais partir maintenant. = Tu as besoin de partir maintenant. = *devoir* takes its verb directly, with no *de*. = This one is true French: *devrais* plus *partir*. = This one is true French: *avoir besoin* does take *de*.
+Auriez-vous aider mon ami ? = Pourriez-vous aider mon ami ? = Auriez-vous une minute pour mon ami ? = *auriez-vous* needs a thing, not a verb. For a verb, use *pourriez-vous*. = This one is true French: *pourriez-vous* plus a verb. = This one is true French: *auriez-vous* plus *une minute*.
+@speak Votre vélo ne marche plus. Qu’est-ce que vous demanderiez à votre voisin ? = Bonjour, monsieur ! Auriez-vous cinq minutes, s’il vous plaît ? J’ai un petit problème avec mon vélo, et je voudrais partir ce matin. Le pneu est vide, et le frein fait un bruit bizarre. Est-ce que vous pourriez me prêter votre pompe ? Je vous la rendrais avant midi, avec un biscuit. Je pourrais gonfler le pneu tout seul, mais je n’ai jamais réparé de frein. À ma place, qu’est-ce que vous feriez ? Est-ce que je devrais acheter un frein neuf ? J’aimerais aussi vérifier le phare, parce qu’il ne brille plus depuis lundi. Pourriez-vous tenir la lampe pendant deux minutes ? Vous êtes vraiment gentil, monsieur. Samedi, je laverai votre voiture, et je vérifierai aussi vos pneus. Mon ami Sam pourrait vous apporter une bonne soupe. Et mon oie voudrait vous dire merci, mais elle dort sur votre chaise. Auriez-vous un autre biscuit pour elle ? = Hello, sir! Would you have five minutes, please? I have a small problem with my bike, and I would like to leave this morning. The tire is flat, and the brake is making a strange noise. Could you lend me your pump? I would give it back to you before noon, with a cookie. I could inflate the tire all by myself, but I have never repaired a brake. In my place, what would you do? Should I buy a new brake? I would also like to check the headlight, because it hasn’t been shining since Monday. Could you hold the lamp for two minutes? You are really kind, sir. On Saturday, I will wash your car, and I will also check your tires. My friend Sam could bring you a good soup. And my goose would like to thank you, but she is asleep on your chair. Would you have another cookie for her? = 120
+@around a tire = C’est rond et noir. Une voiture en a quatre, et on les gonfle avec une pompe. = It’s round and black. A car has four of them, and you inflate them with a pump.
+@around a headlight = C’est une grosse lampe devant la voiture. On l’allume quand il fait noir. = It’s a big lamp on the front of the car. You turn it on when it’s dark.
+@lex
+gonfler | verb | to inflate, to pump up | You fill a tire or a balloon with air. Say gohn-flay. | gonfle:inflates gonflé:inflated gonfler:to_inflate | Elle gonfle un ballon. = She is inflating a balloon. ; J’ai gonflé le pneu. = I inflated the tire.
+emprunter | verb | to borrow | You take something and you give it back later. The opposite is prêter, to lend. Say ahn-pruhn-tay. | emprunte:borrows emprunté:borrowed emprunter:to_borrow | Il emprunte mon crayon bleu. = He is borrowing my blue pencil. ; J’ai emprunté un livre. = I borrowed a book.
+pompe | noun, f | pump | It pushes air into a tire. Say pohnp. | pompe pompes | La pompe est dans le garage. = The pump is in the garage. ; Je cherche une pompe. = I am looking for a pump.
+@add
+devoir | devrais:should devrait:should devriez:should devrions:should
+avoir | aurais:would_have
+être | seriez:would_be
+faire | feriez:would_do
+vouloir | voudrait:would_like
+gonfler | gonflerai:will_inflate
+vérifier | vérifiera:will_check vérifierai:will_check
+tenir | tiendrai:will_hold
+suivre | suivrait:would_follow
+demander | demanderiez:would_ask
+rendre | rendrais:would_give_back
+laver | laverai:will_wash

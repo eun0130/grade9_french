@@ -1,0 +1,87 @@
+@title Which one?
+@intro It is Thursday, the day of the umbrella, and it is raining again. You visit every shop on the street with a note in your hand. Learn six words, learn to ask which one, then write your own predictions.
+@prompt Write predictions for your street, your town or your friends. Say what is about to happen with the near future, and what will happen later with the simple future. Use quand or dès que at least twice, name three places in town, and ask your reader one question with lequel, laquelle, lesquels or lesquelles.
+@end L’encre est bleue, et les petits mots ne sont jamais mouillés, même sous la pluie ! = The ink is blue, and the notes are never wet, even in the rain! = *même* is even here. *mouillés* agrees with *les petits mots*. French says under the rain.
+@after Mr. Gagnon has found his umbrella, on a Thursday, as promised. He is so happy that he opens it inside the town hall.
+@next test: an umbrella, a goose with no hair, no stamp, and blue ink that never gets wet. Who writes the notes that tell the future?
+@pins 80,30 200,376 326,30 78,226 322,222 172,420
+@tool Which one? Lequel? = *Quel stylo ?* is which pen? Leave out the noun, and *quel* takes an article: *lequel*, which one. Both parts match the missing noun: *lequel*, *laquelle*, *lesquels*, *lesquelles*. With *à* and *de*, some forms melt together, like *auquel* and *duquel*. For now, just recognize those.
+J’ai deux stylos ici. Lequel est à vous, madame ? = I have two pens here. Which one is yours, madam? = *un stylo*, so *lequel*. *être à vous* is to be yours.
+De ces deux boutiques, laquelle est la moins chère ? = Of these two shops, which one is cheaper? = *une boutique*, so *laquelle*. For two things, English says cheaper, but French says the least expensive.
+Il y a dix formulaires. Lesquels est-ce que je dois signer ? = There are ten forms. Which ones do I have to sign? = Masculine and plural: *lesquels*. Both parts take an s.
+Regardez ces photos. Lesquelles est-ce que vous préférez ? = Look at these photos. Which ones do you prefer? = Feminine and plural: *lesquelles*. It sounds just like *lesquels*.
+Deux clients attendent. Auquel est-ce que vous parlez ? = Two customers are waiting. Which one are you talking to? = For recognizing only: *parler à*, so *à* plus *lequel* melts into *auquel*.
+@word mairie | une | f | town hall | visiter | to visit | The mayor’s house | Le maire is the mayor, and he or she works at la mairie. In Québec, people usually say l’hôtel de ville, and nobody sleeps there. Say meh-ree. | a town hall
+La mairie est plus vieille que la banque, mais son horloge est à l’heure. = The town hall is older than the bank, but its clock is on time. = *son horloge*, not *sa*, because *horloge* starts with a vowel sound.
+Est-ce que vous savez où est la mairie, monsieur ? = Do you know where the town hall is, sir? = Inside another question, French keeps *est* before the noun: *où est la mairie*.
+Hier, notre classe *a visité* la mairie, et Gaston a choisi la plus grande chaise. = Yesterday, our class visited the town hall, and Gaston chose the biggest chair. = *visiter* is for places. The chair belonged to somebody important.
+Quand vous *visiterez* la mairie, vous verrez un vieux drapeau. = When you visit the town hall, you will see an old flag. = Two futures after *quand*: *visiterez* and *verrez*.
+@clue Jeudi, à la mairie, M. Gagnon a retrouvé son parapluie. = On Thursday, at the town hall, Mr. Gagnon found his umbrella. = On Thursday, at the town hall, Mr. Gagnon found his hat. = On Thursday, at the bank, Mr. Gagnon found his umbrella. = The note told the truth. It had been hanging there for a week, right by the front door. = *un parapluie* keeps the rain off. Do you wear it on your head? = *la mairie* belongs to the town. Do you deposit cheques there?
+@word formulaire | un | m | form | remplir | to fill out | A form, but longer | It is the paper with empty boxes for your name and address. French forme is a shape, not a paper. Say for-mew-lair. | a form
+Ce formulaire est plus long que mon roman préféré. = This form is longer than my favourite novel. = *long* has no u or e, because *formulaire* is masculine.
+Lequel de ces formulaires est-ce que je dois remplir, monsieur ? = Which one of these forms do I have to fill out, sir? = *lequel de ces* plus a plural noun: which one of these.
+J’*ai rempli* le mauvais formulaire, et maintenant, mon chien a une carte de bibliothèque. = I filled out the wrong form, and now my dog has a library card. = *le mauvais* is the wrong one here, not a bad one.
+Dès que vous *remplirez* ce formulaire, je vous rendrai votre parapluie. = As soon as you fill out this form, I will give you back your umbrella. = *dès que* with two futures. *rendre* is to give back.
+@clue Sur les formulaires, l’encre est noire, mais sur les petits mots, elle est bleue. = On the forms, the ink is black, but on the notes, it is blue. = On the forms, the ink is black, but on the notes, it is green. = On the forms, the ink is red, but on the notes, it is blue. = So the writer doesn’t use the pens at the town hall. = *bleue* is the colour of the sky. Is that the colour of grass? = *noire* is the colour of the night. Is that the colour of a tomato?
+@word papeterie | une | f | stationery store | trouver | to find | The house of paper | Papier is paper, and une papeterie sells it, with pens, notebooks and envelopes. Say pah-pet-ree. | a stationery store
+Cette papeterie est plus petite que notre vestiaire, mais on y trouve tout. = This stationery store is smaller than our locker room, but you can find everything there. = *y* is there, in the store. It goes right before *trouve*.
+Est-ce que vous vendez de l’encre bleue dans cette papeterie ? = Do you sell blue ink in this stationery store? = *encre* is feminine, so *bleue*, and *de l’* before a vowel.
+Hier, Zoé *a trouvé* une papeterie qui vend des tampons. = Yesterday, Zoé found a stationery store that sells rubber stamps. = *un tampon* is the kind that Zoé loves to use at the front desk, with ink.
+Vous *trouverez* la papeterie en face de la mairie, à droite. = You will find the stationery store across from the town hall, on the right. = A future for friendly directions. *en face de* is across from.
+@clue À la papeterie, personne n’a acheté de stylo bleu cette semaine. = At the stationery store, nobody has bought a blue pen this week. = At the stationery store, nobody has bought a blue pen this month. = At the stationery store, everybody has bought a blue pen this week. = The writer already had one, and it still works very well. = *une semaine* has seven days. Does a month? = *personne ne* is nobody. Is the store full or empty?
+@word nettoyeur | un | m | dry cleaner | chercher | to look for | The one who cleans | You know nettoyer, to clean. In Québec, you take a winter coat chez le nettoyeur. In France, people say le pressing. Say neh-twah-yuhr. | a dry cleaner
+Le nettoyeur est plus loin que la banque, mais il ferme plus tard. = The dry cleaner is farther than the bank, but it closes later. = *le nettoyeur* is the person and the shop. *plus tard* is later.
+Je ne trouve pas le nettoyeur. Est-ce que vous connaissez son adresse ? = I can’t find the dry cleaner. Do you know its address? = *je ne trouve pas* is often I can’t find. No word for can.
+Hier, Sam *a cherché* un nettoyeur avec de la sauce sur son manteau. = Yesterday, Sam looked for a dry cleaner with sauce on his coat. = The sauce is on Sam’s coat, not on the dry cleaner’s.
+Demain, nous *chercherons* un nettoyeur pour la cape de Gaston. = Tomorrow, we will look for a dry cleaner for Gaston’s cape. = *chercherons* is regular: the whole verb plus -ons.
+@clue Le nettoyeur a examiné le papier : l’eau ne l’a jamais touché. = The dry cleaner examined the paper: water has never touched it. = The dry cleaner examined the paper: ink has never touched it. = The baker examined the paper: water has never touched it. = This man knows every kind of stain. He is quite sure. = *l’eau* falls from the clouds. Do you write with it? = *le nettoyeur* takes stains out of clothes. Does he make bread?
+@word quincaillerie | une | f | hardware store | chercher | to look for | Clink, clink | It comes from an old word for small metal things, and that word copied their sound. You buy nails, screws and hammers there. Say kan-kye-ree. | a hardware store
+La quincaillerie est plus grande que la papeterie, et elle sent le bois. = The hardware store is bigger than the stationery store, and it smells of wood. = *sentir* plus *le bois*: to smell of wood. No word for of.
+Laquelle est ouverte, madame : la quincaillerie ou la papeterie ? = Which one is open, madam: the hardware store or the stationery store? = Two feminine words, so *laquelle*. *ouverte* agrees too.
+Malik *a cherché* une seule vis dans toute la quincaillerie. = Malik looked for one single screw in the whole hardware store. = *une seule* is a single one. You hear the s of *vis*.
+Demain matin, nous *chercherons* une quincaillerie ouverte. = Tomorrow morning, we will look for an open hardware store. = *ouverte* comes after the noun, and it agrees with it.
+@clue Mercredi, il pleuvait, mais le mot de la quincaillerie était sec. = On Wednesday, it was raining, but the hardware store’s note was dry. = On Wednesday, it was raining, and the hardware store’s note was wet. = On Wednesday, it was sunny, and the hardware store’s note was dry. = The writer walks through the rain and keeps the paper dry. How? = *sec* is the opposite of *mouillé*. Which one do you read? = *il pleuvait* is from *pleuvoir*. Do you need sunglasses for that?
+@word stylo | un | m | pen | essayer | to try | Stylo, short for stylographe | The old long name lost its tail. English stylus is in the same family. Un crayon is a pencil, but un stylo has ink. Say stee-loh. | a pen
+Ce stylo écrit mieux que l’autre, mais il est moins joli. = This pen writes better than the other one, but it is less pretty. = *mieux* goes with the verb *écrit*. *meilleur* goes with a noun.
+Lequel de ces stylos est-ce que vous voulez essayer ? = Which one of these pens do you want to try? = *stylos* is plural, but you want only one: *lequel*.
+Gaston *a essayé* douze stylos, et il en a mangé un. = Gaston tried twelve pens, and he ate one of them. = *en … un* is one of them. The pen was only a chocolate one, luckily.
+Demain, tu *essaieras* mon stylo vert. = Tomorrow, you will try my green pen. = *essayer* often turns its y into i: *tu essaieras*. *essayeras* is correct too.
+@clue Tous les petits mots sont écrits au stylo bleu, jamais au crayon. = All the notes are written in blue pen, never in pencil. = All the notes are written in black pen, never in pencil. = Only one note is written in blue pen, never in pencil. = Blue ink, every time. The writer likes habits, and gets up early. = *bleu* is a colour you see in the sky. Is it the colour of the night? = *tous les* is all the. Is that only one?
+@talk
+Bonjour, monsieur. Lequel de ces formulaires est-ce que je dois remplir ? = Hello, sir. Which one of these forms do I have to fill out? = *formulaire* is masculine, and you want one: *lequel*. = Le bleu, madame. Dès que vous le signerez, ce sera fini. = The blue one, madam. As soon as you sign it, it will be done. = *le bleu* alone is the blue one. *ce sera* is it will be. = le … · dès que vous le signerez …
+Laquelle de ces deux rues va à la quincaillerie ? = Which one of these two streets goes to the hardware store? = *une rue*, so *laquelle*. The verb stays singular: *va*. = La première, à gauche. Vous la verrez en face du nettoyeur. = The first one, on the left. You will see it across from the dry cleaner. = *la première* is the first one. *en face de* plus *le* gives *du*. = la première … · vous la verrez …
+@model
+Solid = Voici mes prédictions pour notre rue. Demain, il va pleuvoir, et M. Gagnon oubliera son parapluie à la banque. Dès que la papeterie ouvrira, Zoé achètera trois stylos bleus et de l’encre verte. Quand la coiffeuse apercevra Gaston, elle cachera ses roses. À la quincaillerie, Malik cherchera une vis pendant deux heures, et il trouvera un marteau. Sam ira chez le nettoyeur avec une nouvelle tache de sauce. Deux surprises vous attendront à la mairie : une grande et une petite. Laquelle est-ce que vous choisirez ? Et quand nous trouverons l’auteur des petits mots, nous lui dirons merci ! = Here are my predictions for our street. Tomorrow, it is going to rain, and Mr. Gagnon will forget his umbrella at the bank. As soon as the stationery store opens, Zoé will buy three blue pens and some green ink. When the hairdresser sees Gaston, she will hide her roses. At the hardware store, Malik will look for a screw for two hours, and he will find a hammer. Sam will go to the dry cleaner with a new sauce stain. Two surprises will be waiting for you at the town hall: a big one and a small one. Which one will you choose? And when we find the author of the notes, we will thank them!
+@gap
+J’ai deux sacoches. ___ est la plus légère ? = Laquelle / Lequel / Lesquelles = One *sacoche*, a feminine word: *laquelle*. = *lequel* is for a masculine word. We say *une sacoche*. = *lesquelles* is for several, but *est* is about one.
+___ de ces stylos sont à toi ? = Lesquels / Lequel / Lesquelles = *sont* is plural, and *stylo* is masculine: *lesquels*. = *lequel* is for one pen, and then you need *est*. = *lesquelles* sounds the same, but it is feminine. We say *un stylo*.
+___ formulaire est-ce que je dois signer ? = Quel / Lequel / Quelle = The noun comes right after it, so *quel*. = *lequel* replaces the noun. Here, *formulaire* is still in the sentence. = *quelle* is for a feminine word, but we say *un formulaire*.
+Mon manteau a une grosse tache. Je vais chez le ___. = nettoyeur / formulaire / stylo = He takes stains out of clothes: *le nettoyeur*. = *un formulaire* is a paper to fill out. It won’t wash your coat. = *un stylo* can only add another stain.
+@lie
+Lequel stylo est à toi ? = Quel stylo est à toi ? = Lequel est à toi ? = Before a noun, use *quel*. *lequel* stands alone. = This one is true French: *quel* plus the noun. = This one is true French: *lequel*, with no noun after it.
+Lequel de ces clés ouvre la porte ? = Laquelle de ces clés ouvre la porte ? = Lequel de ces boutons ouvre la porte ? = *une clé* is feminine, so *laquelle*. = This one is true French: *laquelle* for *une clé*. = This one is true French: *lequel* for *un bouton*.
+Quand je vais à la mairie demain, je remplirai le formulaire. = Quand j’irai à la mairie demain, je remplirai le formulaire. = Je vais à la mairie demain. = After *quand*, a plan for tomorrow takes the future: *quand j’irai*. = This one is true French: two futures. = This one is true French: without *quand*, the present can speak about tomorrow.
+@aim 96
+@check I said what is about to happen (il va pleuvoir …) = \b(vais|vas|va|allons|allez|vont) (?:(?:me|te|se|nous|vous|le|la|les|lui|leur|y|bientot) |[mtsl]['’])?\w+(er|ir|re)\b = Zoé va à la banque avec son chèque.
+@check I used quand or dès que with the future = \b(quand|des qu[e'’]) ?([\w'’]+ ){1,5}?[\w'’]*r(ai|as|a|ons|ez|ont)\b = Quand il pleut, je prends mon parapluie.
+@check I asked which one (lequel, laquelle …) = \b(lequel|laquelle|lesquels|lesquelles)\b = Quelle surprise est-ce que vous choisirez ?
+@rubric I used the simple future at least five times / I put the future in both halves after quand or dès que / I asked my reader which one, and I used vous
+@lex
+encre | noun, f | ink | The colour inside a pen. Say ahnkr. | encre encres:inks | L’encre est encore mouillée. = The ink is still wet. ; J’ai une tache d’encre. = I have an ink stain.
+lequel | pronoun | which one | Quel with an article in front. It matches the thing you choose. Say luh-kel. | lequel laquelle:which_one lesquels:which_ones lesquelles:which_ones auquel:to_which_one duquel:of_which_one | Voici deux gâteaux. Lequel est au chocolat ? = Here are two cakes. Which one is chocolate? ; Laquelle de ces robes préfères-tu ? = Which one of these dresses do you prefer?
+@add
+essayer | essaieras:will_try essayeras:will_try
+préférer | préférez:prefer
+visiter | visiterez:will_visit
+remplir | remplirez:will_fill_out remplirai:will_fill_out
+rendre | rendrai:will_give_back
+écrire | écrits:written
+signer | signerez:will_sign
+apercevoir | apercevra:will_see
+cacher | cachera:will_hide
+attendre | attendront:will_wait
+chercher | cherchera:will_look_for
+oublier | oubliera:will_forget
+acheter | achètera:will_buy
+dire | dirons:will_say
+choisir | choisirez:will_choose

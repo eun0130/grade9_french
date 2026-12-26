@@ -11,7 +11,9 @@ VOICE = {'lea': (SY, '+25Hz', '-5%'), 'zoe': (SY, '+70Hz', '-2%'), 'mum': (SY, '
          'gran': (SY, '-24Hz', '-12%'), 'judge': (AN, '+12Hz', '+2%'), 'boss': (TH, '-10Hz', '-4%'),
          'trav': (SY, '+0Hz', '+0%'), 'clerk': (AN, '+0Hz', '-2%'), 'librarian': (SY, '-8Hz', '-6%'), 'server': (AN, '+18Hz', '+4%'), 'king': (TH, '-26Hz', '-12%'), 'queen': (SY, '+6Hz', '-8%'), 'royg': (TH, '-18Hz', '-8%'),
          'malik': (AN, '+26Hz', '-4%'), 'noah': (AN, '+70Hz', '-2%'), 'tremblay': (SY, '-18Hz', '-4%'), 'gagnon': (TH, '-24Hz', '-6%'), 'nurse': (SY, '+12Hz', '-6%'), 'dir': (SY, '-10Hz', '-4%'), 'voix': (SY, '-10Hz', '-4%'),
-         'vet': (SY, '+18Hz', '-2%'), 'artist': (SY, '-20Hz', '-10%'), 'mamie': (SY, '-28Hz', '-10%'), 'cousin': (AN, '+8Hz', '+0%')}   # myst = the mystery person of week 2: Roy's own voice, a little disguised
+         'vet': (SY, '+18Hz', '-2%'), 'artist': (SY, '-20Hz', '-10%'), 'mamie': (SY, '-28Hz', '-10%'), 'cousin': (AN, '+8Hz', '+0%'),
+         # Grade 11
+         'recep': (SY, '+18Hz', '+0%'), 'cheese': (SY, '+10Hz', '-4%'), 'baker': (TH, '+4Hz', '-2%'), 'chef': (SY, '-22Hz', '+0%'), 'coach': (AN, '-8Hz', '+4%'), 'capit': (SY, '+30Hz', '-2%'), 'goalie': (AN, '+32Hz', '-2%'), 'doc': (SY, '-12Hz', '-10%'), 'infirm': (AN, '+6Hz', '-6%'), 'garag': (SY, '-4Hz', '+2%'), 'conte': (TH, '-30Hz', '-14%'), 'direc': (AN, '-4Hz', '+2%'), 'coif': (SY, '+20Hz', '+2%'), 'fact': (SY, '+8Hz', '+0%'), 'avoc': (SY, '-6Hz', '+4%'), 'ingen': (SY, '+2Hz', '-6%'), 'pomp': (SY, '-16Hz', '-2%'), 'elec': (SY, '+14Hz', '-4%'), 'salma': (SY, '+4Hz', '-2%'), 'yacine': (AN, '+16Hz', '-4%'), 'ines': (SY, '+16Hz', '-2%'), 'awa': (SY, '+36Hz', '-6%')}   # myst = the mystery person of week 2: Roy's own voice, a little disguised
 FXN = ('gaston', 'toc', 'max', 'ding', 'crunch')
 # sounds of comic words the pronunciation dictionary does not have
 SOUND = {'capsule': 'kap.syl', 'temporelle': 'tɑ̃.pɔ.ʁɛl', 'perle': 'pɛʁl', 'perles': 'pɛʁl', 'métisse': 'me.tis', 'créerai': 'kʁe.ʁe', 'traverserai': 'tʁa.vɛʁ.sə.ʁe', 'endors': 'ɑ̃.dɔʁ', 'brise': 'bʁiz', 'brises': 'bʁiz', 'laitue': 'lɛ.ty', 'béquille': 'be.kij', 'béquilles': 'be.kij', 'plâtre': 'plɑtʁ', 'oison': 'wa.zɔ̃', 'aile': 'ɛl', 'ailes': 'ɛl', 'rasoir': 'ʁa.zwaʁ', 'raser': 'ʁa.ze', 'paillette': 'pa.jɛt', 'paillettes': 'pa.jɛt', 'abracadabra': 'a.bʁa.ka.da.bʁa', 'miette': 'mjɛt', 'miettes': 'mjɛt', 'navet': 'na.vɛ', 'fricot': 'fʁi.ko', 'acadien': 'a.ka.djɛ̃', 'hi': 'i', 'honk': 'ɔ̃k', 'chandails': 'ʃɑ̃.daj', 'rubans': 'ʁy.bɑ̃', 'fourmis': 'fuʁ.mi', 'allumais': 'a.ly.mɛ', 'cauchemar': 'koʃ.maʁ', 'bec': 'bɛk', 'billes': 'bij', 'bille': 'bij', 'brillé': 'bʁi.je', 'grondé': 'ɡʁɔ̃.de', 'gronde': 'ɡʁɔ̃d', 'toutou': 'tu.tu', 'glissoire': 'ɡli.swaʁ', 'ronfle': 'ʁɔ̃fl', 'chantera': 'ʃɑ̃t.ʁa', 'utilisera': 'y.ti.liz.ʁa', 'bidule': 'bi.dyl', 'espion': 'ɛs.pjɔ̃', 'porterai': 'pɔʁ.tə.ʁe', 'tricote': 'tʁi.kɔt', 'grimperai': 'ɡʁɛ̃.pʁe', 'installerai': 'ɛ̃s.tal.ʁe', 'inventerai': 'ɛ̃.vɑ̃.tʁe', 'crêpe': 'kʁɛp', 'georgette': 'ʒɔʁ.ʒɛt', 'lapins': 'la.pɛ̃', 'découvrirai': 'de.ku.vʁi.ʁe', 'découvriras': 'de.ku.vʁi.ʁa', 'dérangé': 'de.ʁɑ̃.ʒe', 'patte': 'pat', 'oie': 'wa', 'entres': 'ɑ̃tʁ', 'd’oie': 'dwa', 'l’oie': 'lwa', 'lunch': 'lœntʃ', 'miam': 'mjam', 'toc': 'tɔk', 'crac': 'kʁak', 'zoé': 'zo.e', 'max': 'maks', 'roy': 'ʁɔj', 'dort': 'dɔʁ', 'l’autobus': 'lo.to.bys', 'oups': 'ups', 'hop': 'ɔp', 'oies': 'wa', 'baleine': 'ba.lɛn', 'crocodile': 'kʁɔ.kɔ.dil', 'chut': 'ʃyt',
@@ -21,10 +23,10 @@ def wr(f, s):
     with open(os.path.join(HERE, f), 'w', encoding='utf-8', newline='\n') as o: o.write(s)
 def slug(t):
     t = unicodedata.normalize('NFD', t.lower().replace('œ', 'oe'))
-    return re.sub(r'[^a-z0-9]+', '-', ''.join(c for c in t if not unicodedata.combining(c))).strip('-')[:90]
+    return re.sub(r'^(aux|con|nul|prn|com\d|lpt\d)$', r'\1-w', re.sub(r'[^a-z0-9]+', '-', ''.join(c for c in t if not unicodedata.combining(c))).strip('-')[:90])  # device names on Windows: git cannot open a/aux.mp3 (same rule in app.js slug)
 plain = lambda t: re.sub(r'\(.*?\)', '', t.replace('*', ''))
 dot = lambda t: t if t[-1] in '.!?' else t + '.'
-READY = 130   # comics after this day are drafts: not built, not tested, not published
+READY = 150   # comics after this day are drafts: not built, not tested, not published
 def comic_days(): return sorted(n for f in glob.glob(os.path.join(HERE, 'comic*.js')) if (m := re.search(r'comic(\d+)\.js$', f)) and (n := int(m[1])) <= READY)
 def hook_days(): return sorted(n for f in glob.glob(os.path.join(HERE, 'hooks*.js')) if (n := int(re.search(r'hooks(\d+)\.js$', f)[1])) <= READY)
 
@@ -70,7 +72,7 @@ def svgs(o, path=''):
     elif isinstance(o, list):
         for i, v in enumerate(o): yield from svgs(v, f'{path}[{i}]')
 
-ELIDE = re.compile(r"(?<![\w’'-])(?:que|de|le|la|je|ne|se|me|te|jusque|lorsque|puisque) (?!onz|oui|huit|yog|hockey|hibou|haut|hon|un ou |hockeyeur|hors|hamburger|homard|hasard|héros|halte|hum|hublot|hall|haricot|hérisson|handicap|hache|hurl)[aeiouyhàâéèêëîïôöûüœ]", re.I)
+ELIDE = re.compile(r"(?<![\w’'-])(?:que|de|le|la|je|ne|se|me|te|jusque|lorsque|puisque) (?!onz|oui|huit|yog|hockey|hanche|hibou|haut|hon|un ou |hockeyeur|hors|hamburger|homard|hasard|héros|halte|hum|hublot|hall|haricot|hérisson|handicap|hache|hurl)[aeiouyhàâéèêëîïôöûüœ]", re.I)
 def check(n, C, D):
     """problems of one comic day, as short texts"""
     if C.get('err'): return [C['err']]
@@ -209,6 +211,8 @@ def run(days, ipa, P, lex=()):
     HD = hook_days(); C = load(sorted({*N, *HD})); fh = lambda f: hashlib.sha256(open(os.path.join(HERE, f), 'rb').read()).hexdigest()[:8]
     lx = {}
     for e in lex: lx.setdefault(e.get('d', 1), []).extend([e['h'], *(x[0] for x in e['x'])])
+    sounds = lambda ok: {slug(t) for d, v in lx.items() if ok(d) for t in v} | {s for d in days if ok(d) for s in names(days[d], d, days)}
+    K0 = A1() | sounds(lambda d: d <= 130); K1 = K0 | sounds(lambda d: d > 130) if max(days) > 130 else K0   # every sound that exists or will be made
     for n in N:
         D = days[n]; b = check(n, C[str(n)], D)
         if b: errs += [f'comic{n}.js: {x}' for x in b]; continue
@@ -236,7 +240,7 @@ def run(days, ipa, P, lex=()):
             k += nw(m)
         E = {}; lines = set(I) | {plain(s).strip() for s in walk(D)} | {plain(s).strip() for d, v in lx.items() if d <= n for s in v} | {plain(l) for l in tiles(X)}
         for t in lines:
-            if len(t) > 200 or t not in I and not os.path.exists(os.path.join(AUDIO, slug(t) + '.mp3')): continue
+            if len(t) > 200 or t not in I and slug(t) not in (K1 if n > 130 else K0): continue
             for w in t.split():
                 if not re.search(r'[^\W_]', w): continue
                 k, q, js = ear(w)
@@ -247,7 +251,40 @@ def run(days, ipa, P, lex=()):
         dump = lambda o: json.dumps(o, ensure_ascii=False, separators=(',', ':'))
         wr(f'comic{n}.d.js', f'window.CXD={dump(dict(ipa=I, prev=prev, hk=old, wk=wk, cnt=cnt, wn={m: nw(m) for m in wk if nw(m) != 5}))};\nwindow.EARW={dump(E)};\n'); done.append(n)
     return done, errs
-AUDIO = os.path.join(HERE, 'a')
+def A1():
+    """names of the sounds in the first folder a/ (tools/audio1.txt). Days 1 to 130 use only these; other sounds of Grade 11 live in the sister repository french_audio2"""
+    if not hasattr(A1, 'v'): A1.v = set(open(os.path.join(HERE, '..', 'tools', 'audio1.txt'), encoding='utf-8').read().split())
+    return A1.v
+def day_lines(E):
+    """every French line of one day that can be heard, with 1 for the man's voice"""
+    for w in E['W']:
+        yield w['w'], 0
+        for s in w['ex'] + list(w['t'].values()) + [w['clue']]: yield s[0], 0
+    for q in E['TALK']: yield q[0], 1; yield q[3], 0
+    for s in E.get('TOOL', {}).get('ex', []): yield s[0], 0
+    for m in E['MODEL']:
+        yield m[1], 0
+        for x in re.findall(r'[^.!?]+[.!?]', m[1]): yield x.strip(), 0
+    if E.get('END'): yield E['END'][0], 0
+    for v in E['C'].values():
+        for fs in v.values():
+            for f in fs: yield f, 0
+    for l in E.get('READ', {}).get('lines', []) + E.get('SOUND', {}).get('lines', []): yield l[0], 0  # from Grade 10 on
+    for q in E.get('SPEAK', []): yield q[0], 1; yield q[2], 0
+    for q in E.get('AROUND', []): yield q[1], 0
+    for q in E.get('PAIR', {}).get('q', []): yield q[0], 1
+    for c in E.get('COG', []): yield c[0], 0
+    for x in E.get('EXAM', []):  # midterm part 1: both texts, line by line
+        for l in x['READ']['lines']: yield l[0], 0
+    for t in E.get('TABLE', []):
+        for f in t[2]: yield f, 0
+    for q in E.get('DIAG', []):
+        if q['q'] == 'tense': yield q['s'], 0
+        if q['q'] == 'gap': yield q['g'][0].replace('___', q['g'][1][0]), 0
+        if q['q'] == 'lie': yield from ((x, 0) for x in q['l'][:3])
+def names(D, n, days):
+    """file names of every sound of day n: lines, base entries, comic lines and noises"""
+    return {slug(plain(t)) for t, _ in day_lines(D)} | {slug(plain(x[0])) for b in D.get('B', []) for x in b['x']} | set(jobs({n: D})) | {'fx-' + x for x in FXN}
 def page(h, n):
     """the page of a comic day: two more fonts, the comic style, content before app.js"""
     h = h.replace('&display=swap">', '&family=Bangers&family=Patrick+Hand&display=swap">', 1).replace('<link rel="stylesheet" href="app.css">', '<link rel="stylesheet" href="app.css">\n<link rel="stylesheet" href="comic.css">')

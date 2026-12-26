@@ -1,0 +1,71 @@
+@title The signs that somebody moved
+@intro The fog is gone, and it has left a few things behind. Learn three words, learn when a past verb agrees with the thing in front of it, then write your own story of a very lost day.
+@prompt Write a story called “Perdus à Québec”. Say where you were and what you saw. Use que with a past verb at least once (la rue que nous avons prise), put l’ or les in front of a past verb, and finish with one sentence about the future.
+@end La plaque que j’ai touchée n’est pas sèche, et il y a une perruque dans un buisson ! = The sign that I touched isn’t dry, and there is a wig in a bush! = *que* stands for *la plaque*, in front of the verb, so *touchée* takes an e.
+@after Gaston puts on the wig. It suits him so well that two tourists ask him for a photo.
+@next test: signs that travel, people in old coats, a wig in a bush and wet blue paint. Who moves the street signs?
+@pins 102,44 84,232 312,178
+@tool The object in front = After *avoir*, the participle doesn’t agree with the subject: *elle a vu la plaque*. But if the direct object comes before the verb, the participle agrees with that object: *la plaque que j’ai vue*, *je les ai trouvées*. Only a direct object counts. With *à qui* or with *en*, nothing changes.
+La plaque que j’ai vue hier était dans une autre rue. = The sign that I saw yesterday was on another street. = What did I see? *la plaque*, and it is in front: *vue*. You write the e, but you don’t hear it.
+Mes clés ? Je les ai trouvées dans le lit de Gaston. = My keys? I found them in Gaston’s bed. = *les* is *mes clés*, feminine and plural, in front of the verb: *trouvées*.
+Les photos que Malik a prises sont toutes grises. = The photos that Malik took are all grey. = With *pris* and *mis*, you hear it: *prises* ends in a z sound.
+Les amis à qui j’ai parlé n’ont rien vu. = The friends I talked to didn’t see anything. = You talk *à* somebody, so it isn’t a direct object. *parlé* stays as it is.
+Des plaques bizarres ? Nous en avons vu trois ce matin. = Strange signs? We saw three of them this morning. = *en* never makes the participle agree: *vu*, even for three *plaques*.
+@word plaque | une | f | street sign, plaque | déplacer | to move | The plaque on the wall | It is the same word as English plaque: a flat piece of metal with a name on it. On a street corner, it carries the name of the street. Say plak. | a street sign
+Cette plaque est plus propre que les autres. = This sign is cleaner than the others. = *une plaque* gives a street its name. *un panneau* is any sign.
+Est-ce que vous avez nettoyé cette plaque, monsieur ? = Did you clean this sign, sir? = The object comes after the verb, so *nettoyé* doesn’t change.
+Chaque nuit, quelqu’un *déplace* une plaque du quartier. = Every night, somebody moves a street sign in the neighbourhood. = *déplacer* is to move a thing to another place. See *place* in it.
+Demain, la ville *déplacera* cette plaque vers le bon carrefour. = Tomorrow, the city will move this sign to the right intersection. = *la ville* can be the city as an office. *le bon* is the right one.
+@clue La plaque que j’ai touchée a laissé du bleu sur mon gant. = The sign that I touched left some blue on my glove. = The sign that I touched left some green on my glove. = The sign that I touched left some blue on my shoe. = You always wear white gloves. Well, one of them is still white. = *bleu* is the colour of the sky. Is that the colour of grass? = *un gant* goes on your hand. Do you walk on it?
+@word perruque | une | f | wig | porter | to wear | From perruque to wig | English turned perruque into periwig, and then kept only the end: wig. Say pay-rewk. | a wig
+Cette perruque est plus blanche que la neige. = This wig is whiter than snow. = *blanche* is the feminine of *blanc*. French says the snow: *la neige*.
+Pardon, madame, est-ce que vous cherchez une perruque ? = Excuse me, madam, are you looking for a wig? = *chercher* already means look for. No extra word for for.
+Au carnaval, mon voisin *porte* toujours une perruque verte. = At the carnival, my neighbour always wears a green wig. = *porter* is to wear, for clothes, glasses and wigs. *verte* agrees with *perruque*.
+Samedi, Gaston *portera* cette perruque pour la photo du groupe. = On Saturday, Gaston will wear this wig for the group photo. = The whole verb plus -a: *portera*. Nobody can stop him now.
+@clue La perruque que Gaston a trouvée était dans un buisson. = The wig that Gaston found was in a bush. = The wig that Gaston found was in the fountain. = The hat that Gaston found was in a bush. = A white wig with a ribbon. Nobody wears that to buy bread. = *un buisson* is small and green. Is it full of water? = *une perruque* is made of hair. Is a hat?
+@word réalisateur | un | m | film director | interviewer | to interview | He makes it real | You know réaliser, to make something real. Un réalisateur makes a story real on a screen. For a woman, say une réalisatrice. Say ray-ah-lee-zah-tuhr. | a film director
+Ce réalisateur est moins célèbre que son chien. = This film director is less famous than his dog. = *moins célèbre que* is less famous than. The dog has more fans.
+Est-ce que vous connaissez le nom de ce réalisateur ? = Do you know the name of this film director? = *connaître* goes with a name. *réalisateur* is for films. An orchestra has *un chef*.
+Pour le journal de l’école, Zoé *interviewe* un réalisateur. = For the school newspaper, Zoé is interviewing a film director. = English gave this verb to French, and it works like any -er verb.
+La semaine prochaine, nous *interviewerons* une réalisatrice de Montréal. = Next week, we will interview a film director from Montréal. = *une réalisatrice* is a woman. The ending -teur often becomes -trice.
+@clue Le réalisateur que j’ai interviewé à l’hôtel est perdu, lui aussi. = The film director that I interviewed at the hotel is lost too. = The film director that I interviewed at the hotel is tired too. = The film director that I interviewed at the station is lost too. = He has been looking for his own room since breakfast. = *perdu* comes from *perdre*. Does he need a nap or a map? = *un hôtel* has beds. Does it have trains?
+@talk
+Madame, est-ce que vous connaissez cette perruque ? = Madam, do you know this wig? = *connaître* is also to have seen something before. = Non, je ne l’ai jamais vue, mais elle est magnifique ! = No, I have never seen it, but it is magnificent! = *l’* is *la perruque*, in front of the verb, so *vue*. = non, je ne l’ai … · mais elle est …
+Où sont les photos que vous avez prises hier soir ? = Where are the photos that you took last night? = *que* is *les photos*, feminine and plural: *prises*. = Je les ai mises dans le dossier, mais on y voit seulement du brouillard. = I put them in the file, but you can see only fog in them. = *les* is in front of the verb: *mises*, with a z sound. = je les ai mises … · on y voit …
+@model
+Solid = Lundi, nous sommes arrivés à Québec, et nous avons vite perdu notre chemin. Il y avait des panneaux partout, mais toutes les rues que nous avons prises finissaient devant la même fontaine ! Le soir, dans le brouillard, nous avons vu des lanternes au bout d’une ruelle. Sam a cru que c’étaient des fantômes. Le lendemain, Gaston a trouvé une perruque blanche dans un buisson. Je l’ai mise dans mon sac. Ensuite, j’ai touché une plaque bleue, et j’ai perdu un gant blanc. Le réalisateur à qui nous avons parlé cherchait son hôtel, lui aussi ! Un jour, je reviendrai à Québec, mais j’apporterai une carte et beaucoup de sandwichs. = On Monday, we arrived in Québec City, and we quickly lost our way. There were signs everywhere, but all the streets that we took ended in front of the same fountain! In the evening, in the fog, we saw lanterns at the end of an alley. Sam thought they were ghosts. The next day, Gaston found a white wig in a bush. I put it in my bag. Then I touched a blue street sign, and I lost a white glove. The film director we talked to was looking for his hotel too! One day, I will come back to Québec City, but I will bring a map and a lot of sandwiches.
+@gap
+La fontaine que nous avons ___ trois fois est encore là. = vue / vu / vues = *que* is *la fontaine*, feminine and in front of the verb: *vue*. = *vu* is right when the object comes after the verb. Where is *la fontaine* here? = *vues* is for several things. There is only one fountain. That is the problem.
+Tes lunettes ? Je les ai ___ sur la table. = mises / mis / mettre = *les* is *tes lunettes*, feminine and plural, in front of the verb: *mises*. = *mis* would be right for *j’ai mis tes lunettes*. Here, the object comes first. = After *ai*, you need a participle, not the whole verb.
+Les deux touristes à qui j’ai ___ cherchaient la gare. = parlé / parlés / parler = You talk *à* somebody. That isn’t a direct object, so *parlé* doesn’t change. = It looks tempting, but the little word *à* stops the agreement. = After *ai*, you need a participle, not the whole verb.
+Mon frère a les cheveux courts, mais ce soir, il porte une longue ___ rousse. = perruque / plaque / lanterne = Long red hair for one evening: *une perruque*. = *une plaque* is on a wall. It would be heavy on your head. = *une lanterne* gives light. You don’t wear it.
+@lie
+La plaque que j’ai vu était bleue. = La plaque que j’ai vue était bleue. = J’ai vu une plaque bleue. = *que* is *la plaque*, in front of the verb: *vue*, with an e. = This one is true French: the object comes first, so *vue*. = This one is true French: the object comes after the verb, so *vu*.
+Des photos ? J’en ai prises trois. = Des photos ? J’en ai pris trois. = Ces photos ? Je les ai prises hier. = *en* never makes the participle agree: *j’en ai pris*. = This one is true French: *en*, so *pris* stays the same. = This one is true French: *les* is in front, so *prises*.
+Léa a trouvée la perruque. = Léa a trouvé la perruque. = La perruque ? Léa l’a trouvée. = With *avoir*, the participle never agrees with the subject, and here the wig comes after. = This one is true French: nothing in front, no change. = This one is true French: *l’* is the wig, so *trouvée*.
+@aim 96
+@check I used que and a past verb that agrees = \bqu(?:e (?:j['’]|(?:\w+ ){1,3})|['’](?:\w+ ){1,2})(?:ai|as|a|avons|avez|ont) (?!envie\b)\w+(?:ee|ie|ise|ite|ue|erte)s?\b = Nous avons vu une fontaine plus belle que la place.
+@check I put l’ or les in front of a past verb = \b(?:l['’]|les )(?:ai|as|a|avons|avez|ont) \w+ = J’ai mis la perruque dans mon sac.
+@check I finished with the future = \b(?!(?:vrai|bras|gras|camera|opera|environs)\b)\w+(?:rai|ras|ra|rons|rez|ront)\b = Nous avons perdu notre chemin dans la ville.
+@rubric I described the place with the imparfait and told the events with the passé composé / I checked every participle: is the object in front? / I finished with one sentence in the future
+@lex
+interviewer | verb | to interview | English took interview from an old French word, and then French took it back. Say an-tair-vyoo-vay. | interviewe:interviews interviewé:interviewed interviewerons:will_interview interviewer:to_interview | Il interviewe un musicien célèbre. = He is interviewing a famous musician. ; J’ai interviewé ma voisine. = I interviewed my neighbour.
+buisson | noun, m | bush | A small, round plant, lower than a tree. Say bwee-sohn. | buisson buissons:bushes | Le chat dort sous le buisson. = The cat is sleeping under the bush. ; Il y a un nid dans ce buisson. = There is a nest in this bush.
+gant | noun, m | glove | It keeps your hand warm or clean. The t is silent. Say gahn. | gant gants:gloves | J’ai perdu un gant. = I lost a glove. ; Ces gants sont trop grands. = These gloves are too big.
+roux | adjective | red (for hair) | For hair, French never says rouge. The feminine is rousse. Say roo. | roux rousse:red rousses:red | Mon cousin est roux. = My cousin has red hair. ; Elle porte une perruque rousse. = She is wearing a red wig.
+réalisatrice | noun, f | film director (woman) | A man is un réalisateur. Say ray-ah-lee-zah-treess. | réalisatrice réalisatrices:film_directors | La réalisatrice parle aux acteurs. = The director is talking to the actors. ; Cette réalisatrice est très jeune. = This director is very young.
+@add
+voir | vues:seen
+prendre | prises:taken prise:taken
+mettre | mise:put mises:put
+trouver | trouvées:found
+toucher | touchée:touched
+déplacer | déplacera:will_move
+porter | portera:will_wear
+finir | finissaient:ended
+revenir | reviendrai:will_come_back
+apporter | apporterai:will_bring
+bizarre | bizarres:strange
+chercher | cherchaient:were_looking_for
+court | courts:short
+gris | grises:grey

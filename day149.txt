@@ -1,0 +1,77 @@
+@title Three weeks ago
+@intro There is a forgotten bag on the stairs of the rink, and you are going to open it. Learn six words, learn to choose between since, for and ago, then write to a school nurse about an ache.
+@prompt Write a message to the school nurse. Say where it hurts and since when (depuis), what happened some time ago (il y a …) and how long something lasted (pendant). Name two parts of the body, and finish with a polite question.
+@end Dans le sac, il y a une très petite paire de chaussons et une très grande ! = In the bag, there is a very small pair of slippers and a very large one! = *une très grande* is a very large one: *paire* isn’t repeated. After *une paire*, use *de*.
+@after Gaston tries on one of each. He says they are perfect, and he falls down two steps.
+@next test: a limp, sore toes, an empty locker room, music upstairs and two pairs of slippers. Why is the whole hockey team limping?
+@pins 352,44 195,30 368,266 66,56 98,424 358,164
+@tool Since, for or ago? = Ask one question: is it still true? If yes, use the present with *depuis*: *je boite depuis lundi*. If it is over and you say how long it lasted, use the *passé composé* with *pendant*. If you say how far back it happened, use *il y a* before the time: *il y a trois semaines* is three weeks ago.
+Je cherche mon chausson depuis une heure ! = I have been looking for my slipper for an hour! = Still looking, so present plus *depuis*.
+Hier soir, nous avons cherché ce chausson pendant une heure. = Last night, we looked for that slipper for an hour. = It is over, so *passé composé* plus *pendant*. English says for in both cases.
+J’ai perdu ce chausson il y a deux jours. = I lost this slipper two days ago. = One moment in the past. *il y a* goes before the time, but ago comes after it.
+Il y a cinq ans, Malik habitait encore à Montréal. = Five years ago, Malik was still living in Montréal. = *il y a* can also open the sentence. The *imparfait* describes how things were.
+Zoé a mal au cou depuis samedi, parce qu’elle a lu pendant six heures. = Zoé’s neck has been hurting since Saturday, because she read for six hours. = Two clocks: the pain is still there, but the reading is over.
+@word posture | une | f | posture | corriger | to correct | The same word, a new sound | Posture looks the same in both languages. In French, the u is the sharp sound of tu. Say poss-tewr. | posture
+Ta posture est bien meilleure que la semaine dernière. = Your posture is much better than last week. = *bien* before *meilleure* is much. *meilleure* takes an e for *posture*.
+Est-ce que ma posture est bonne, monsieur ? = Is my posture good, sir? = *bonne* is the feminine of *bon*, for *posture*.
+Le professeur de musique *corrige* la posture de Zoé. = The music teacher corrects Zoé’s posture. = The posture of Zoé: French has no ’s.
+Il y a deux jours, l’infirmière *a corrigé* ma posture. = Two days ago, the nurse corrected my posture. = *il y a deux jours* gives one moment, so *passé composé*.
+@clue Depuis trois semaines, les joueurs ont une posture parfaite. = For three weeks now, the players have had perfect posture. = For three days now, the players have had perfect posture. = For three weeks now, the players have had terrible posture. = They limp, but they stand up very straight. The coach never asked for that. = *semaines* are weeks. Is that shorter than a day? = *parfaite* is perfect. Is that good or bad?
+@word studio | un | m | studio | louer | to rent | A room, or a tiny home | In both languages, artists work in a studio. In French, un studio is often a one-room apartment too. Say stew-dyoh. | a studio
+Ce studio est plus grand que le vestiaire. = This studio is bigger than the locker room. = *plus grand que* is bigger than. *studio* is masculine, so *grand*.
+Le studio n’est pas libre le mardi soir, madame. = The studio isn’t free on Tuesday evenings, madam. = *le mardi soir* is every Tuesday evening.
+Mon voisin *loue* un petit studio depuis deux ans. = My neighbour has been renting a small studio for two years. = He still rents it, so present plus *depuis*.
+Il y a trois semaines, quelqu’un *a loué* le studio de la patinoire. = Three weeks ago, somebody rented the studio at the rink. = Three weeks ago: one moment, so *il y a* plus the *passé composé*.
+@clue Dans le studio, en haut, il y a un grand miroir et un piano. = In the studio, upstairs, there is a big mirror and a piano. = In the studio, downstairs, there is a big mirror and a piano. = In the studio, upstairs, there is a big window and a piano. = So this is where the music comes from. Who needs a mirror that size? = *en haut* is the opposite of *en bas*. Which way do you go? = *un miroir* shows you your own face. Does a window?
+@word hanche | une | f | hip | tourner | to turn | The haunch in hanche | English haunch comes from the old French word hanche. The h is silent but strong: say la hanche, never l’hanche. Say ahnsh. | a hip
+La hanche est plus haute que le genou. = The hip is higher than the knee. = *la hanche*, with no apostrophe: this h blocks it.
+Est-ce que vous avez mal à la hanche, madame Tremblay ? = Does your hip hurt, Mrs. Tremblay? = *à la hanche* keeps both words, but *à l’épaule* doesn’t.
+Pour passer entre les tables, la serveuse *tourne* les hanches. = To get between the tables, the waitress turns her hips. = *les hanches*, not her hips. Don’t link the s: lay ahnsh.
+Au match de soccer, la gardienne *a tourné* les hanches et a arrêté le ballon. = At the soccer game, the goalie turned her hips and stopped the ball. = *a tourné* and *a arrêté* share the subject *la gardienne*.
+@clue Selon l’infirmière, ce ne sont pas les hanches : ce sont les orteils. = According to the nurse, it isn’t the hips: it’s the toes. = According to the nurse, it isn’t the knees: it’s the toes. = According to the nurse, it isn’t the hips: it’s the ears. = She saw all twelve players, and she gave them all the same advice: rest your feet. = *les hanches* are higher than the legs. Are they the knees? = *orteils* or *oreilles*? Look for the t.
+@word danseur | un | m | dancer | admirer | to admire | From danse to danseur | You know danser. The ending -eur makes the person: danseur, vendeur, joueur. A woman is une danseuse. Say dahn-suhr. | a dancer
+Ce danseur est plus rapide qu’un joueur de hockey ! = This dancer is faster than a hockey player! = *que* becomes *qu’* before *un*.
+Est-ce que vous connaissez ce danseur, madame ? = Do you know this dancer, madam? = For a person, to know is *connaître*, not *savoir*.
+Toute la ville *admire* ce danseur depuis dix ans. = The whole town has been admiring this dancer for ten years. = The admiration isn’t over: present plus *depuis*.
+Samedi, Malik *a admiré* un danseur pendant deux heures. = On Saturday, Malik admired a dancer for two hours. = The show is over, so *passé composé* plus *pendant*.
+@clue Sur l’affiche du studio, un danseur saute très haut. = On the studio’s poster, a dancer is jumping very high. = On the studio’s poster, a singer is jumping very high. = On the locker room’s poster, a dancer is jumping very high. = It is a poster for a show in another town. Nobody on it plays here. = *danseur* is from *danser*. Is that the person who sings? = *le studio* is upstairs. Which room has the poster?
+@word chausson | un | m | slipper | enfiler | to slip on | A small shoe, or a dessert | See chaussure and chaussette in it: all three go on your feet. Un chausson aux pommes is an apple turnover, a pastry. Say shoh-sohn. | a slipper
+Ce chausson est beaucoup plus petit que l’autre. = This slipper is much smaller than the other one. = *beaucoup* before *plus petit* is much.
+Est-ce que vous avez perdu un chausson, monsieur ? = Have you lost a slipper, sir? = The *passé composé* also covers have you lost.
+Quand il rentre, mon père *enfile* ses vieux chaussons. = When he gets home, my father slips on his old slippers. = *vieux* comes before the noun and already ends in x.
+Hier, Gaston *a enfilé* deux chaussons, et il a glissé pendant une minute. = Yesterday, Gaston slipped on two slippers, and he slid for a minute. = *enfiler* is for clothes, *glisser* is to slide. English slip can do both.
+@clue Dans le même sac, il y a des chaussons très petits et des chaussons très grands. = In the same bag, there are very small slippers and very large slippers. = In the same bag, there are very old slippers and very large slippers. = In two bags, there are very small slippers and very large slippers. = So one person can’t own them all. At least two people share this secret. = *petits* is about size. Is it about age? = *le même* is the same. How many bags is that?
+@word cou | un | m | neck | protéger | to protect | A collar goes around it | English collar and French collier, a necklace, belong to the family of cou. All of them go around your neck. Say koo. | a neck
+Le cou de Gaston est plus long que mon bras ! = Gaston’s neck is longer than my arm! = *long* has no u or e here, because *cou* is masculine.
+Est-ce que vous avez mal au cou, madame ? = Does your neck hurt, madam? = *à* plus *le cou* gives *au cou*.
+En hiver, ce foulard *protège* mon cou du vent. = In winter, this scarf protects my neck from the wind. = You protect something *de* something: *du vent*. Watch the è in *protège*.
+Hier, un foulard de laine *a protégé* mon cou pendant le match. = Yesterday, a wool scarf protected my neck during the game. = *pendant le match* is during the game. With a length of time, *pendant* is for.
+@clue Depuis trois semaines, la capitaine porte une petite clé autour du cou. = For three weeks, the captain has been wearing a small key around her neck. = For three weeks, the captain has been wearing a small key around her wrist. = For three weeks, the captain has been wearing a small bell around her neck. = Somebody rented a room three weeks ago. A room has a door. = *le cou* is under your head. Is it beside your hand? = *une clé* opens a door. Does it ring?
+@talk
+Depuis quand est-ce que vous avez mal, monsieur ? = Since when have you been in pain, sir? = Still true, so present: *avez mal*. = Depuis lundi. J’ai senti une crampe il y a trois jours. = Since Monday. I felt a cramp three days ago. = The pain goes on, *depuis*. The cramp was one moment, *il y a*. = depuis … · il y a trois …
+Combien de temps est-ce que vous avez marché hier ? = How long did you walk yesterday? = The walking is over, so there is no *depuis* in this question. = J’ai marché pendant deux heures avec ma cousine. = I walked for two hours with my cousin. = A finished length of time: *pendant* plus the *passé composé*. = j’ai marché pendant …
+@model
+Solid = Bonjour, madame. J’ai mal aux orteils et au mollet depuis lundi. Il y a une semaine, j’ai couru pendant deux heures avec mon frère. Le soir, j’ai senti une petite douleur, mais je n’y ai pas pensé. Pendant la nuit, j’ai eu une crampe. Maintenant, je boite, et je ne peux pas lever le talon. Mes hanches et mon cou vont bien. J’ai fait des étirements pendant dix minutes ce matin, mais la douleur est encore là. Est-ce que vous pourriez m’examiner aujourd’hui ? Merci beaucoup ! = Hello, madam. My toes and my calf have been hurting since Monday. A week ago, I ran for two hours with my brother. In the evening, I felt a small pain, but I didn’t think about it. During the night, I got a cramp. Now, I am limping, and I can’t lift my heel. My hips and my neck are fine. I did stretches for ten minutes this morning, but the pain is still there. Could you examine me today? Thank you very much!
+@gap
+J’ai trouvé ce chausson ___ deux jours. = il y a / depuis / pendant = Finding takes one moment, two days back: *il y a deux jours*. = *depuis* is for something that is still going on. The finding is over. = *pendant* is for something that lasted. You don’t find a slipper for two days.
+Hier soir, Malik a marché ___ deux heures, puis il a dormi. = pendant / depuis / il y a = The walk lasted two hours and stopped: *pendant*. = *depuis* needs something still true, but now he is asleep. = *il y a* is ago. Last night and two hours ago don’t fit together here.
+Léa a mal au cou ___ samedi, et elle porte un foulard. = depuis / pendant / il y a = Her neck still hurts: *depuis samedi*, since Saturday. = *pendant samedi* isn’t French. And the pain isn’t over. = *il y a* needs a length of time, like *deux jours*, not the name of a day.
+Il fait froid ! Mets un foulard autour du ___. = cou / chausson / studio = A scarf goes around your neck: *le cou*. = *un chausson* already keeps your foot warm. = *un studio* is a room. That would be a very long scarf.
+@lie
+J’ai loué ce studio trois semaines il y a. = J’ai loué ce studio il y a trois semaines. = Je loue ce studio depuis trois semaines. = *il y a* goes before the time, not after it like English ago. = This one is true French: *il y a* plus the time. = This one is true French: still renting, so present plus *depuis*.
+Elle nage il y a cinq ans. = Elle nage depuis cinq ans. = Elle a nagé pendant cinq ans. = *elle nage* is still true, so use *depuis*. = This one is true French: present plus *depuis*. = This one is true French: it is over, so *passé composé* plus *pendant*.
+J’ai mal à l’hanche. = J’ai mal à la hanche. = J’ai mal à l’épaule. = The h of *hanche* blocks the apostrophe: *la hanche*. = This one is true French: *à la hanche*. = This one is true French: *épaule* starts with a vowel.
+@aim 84
+@check I said since when it hurts (depuis) = \bdepuis\b = Il y a une semaine, j’ai couru.
+@check I said when something happened (il y a …) = \bil y a (\w+ )?(minutes?|heures?|jours?|semaines?|mois|ans?)\b = Il y a un gros probleme avec ma cheville.
+@check I said how long something lasted (pendant) = \bpendant (\w+ )?(minutes?|heures?|jours?|semaines?|mois|ans?)\b = J’ai eu une crampe pendant la nuit.
+@rubric I used depuis with the present for a pain that is still there / I used il y a and pendant with the passé composé / I named two parts of the body and used vous
+@lex
+louer | verb | to rent | You pay to use a room, a bike or a car. The owner rents it out with the same verb. Say loo-ay. | loue:rents loué:rented louer:to_rent | Il loue un bateau. = He is renting a boat. ; J’ai loué un vélo. = I rented a bike.
+enfiler | verb | to slip on (clothes) | You put on a sock or a sweater quickly. Fil is a thread, and enfiler is also to thread a needle. Say ahn-fee-lay. | enfile:slips_on enfilé:slipped_on enfiler:to_slip_on | Il enfile son manteau. = He slips on his coat. ; Enfile tes bottes ! = Slip on your boots!
+paire | noun, f | pair | Two things that go together, like boots. Say pair. | paire paires | J’ai une paire de patins. = I have a pair of skates. ; Deux paires de chaussettes = two pairs of socks
+autour de | phrase | around | It says that something goes all the way around. Say oh-toor duh. | autour_de autour_du:around autour_d’ autour_des:around | Le chien court autour de la table. = The dog is running around the table. ; Il y a des arbres autour du lac. = There are trees around the lake.
+@add
+table | tables:tables
+protéger | protège:protects protégé:protected
+pouvoir | pourriez:could

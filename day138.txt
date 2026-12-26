@@ -1,0 +1,60 @@
+@title I gave it to him
+@intro A strange white powder is waiting for you beside the cheese stall. Learn three words from the market, learn to say who gets what in two tiny words, then talk for ninety seconds about your own shopping.
+@end Par terre, à côté de l’étal, il y a de la farine ! = On the ground, beside the stall, there is some flour! = *par terre* is on the ground. *de la farine* is some flour: French never says *farine* alone here.
+@after Gaston puts his beak in the flour and sneezes. For ten minutes, the agency has a ghost for a vice-president.
+@next somebody dropped a piece of paper with a very big number on it. How much cheese is that?
+@pins 70,62 200,62 330,62
+@tool Two little words together, part 2 = When the person is *lui* (to him, to her) or *leur* (to them), the order turns around. The thing comes first: *je le lui donne*, *je les leur montre*. The word *en* always comes last: *je lui en donne trois*, *nous leur en offrons*. In the past, both stand before the helper: *je le lui ai donné*.
+Le carnet est à Léa. Je le lui rends tout de suite. = The notebook is Léa’s. I am giving it back to her right away. = *le* is the notebook, *lui* is to her. Thing first with *lui*.
+Mes parents aiment cette photo, alors je la leur montre. = My parents like this photo, so I show it to them. = *la* is the photo, *leur* is to them. *leur* takes no s here.
+Gaston adore les biscuits. Je lui en donne deux par jour. = Gaston loves cookies. I give him two a day. = *en* comes last, then the number. *lui* works for a goose too.
+Nos voisins préfèrent le poisson, alors nous leur en apportons. = Our neighbours prefer fish, so we bring them some. = *leur en* is them some. *en* is always the second one.
+Où est le panier ? Je le lui ai rendu hier. = Where is the basket? I gave it back to him yesterday. = Both little words stand before the helper *ai*. The sentence alone doesn’t tell you if *lui* is him or her.
+@word raisin | un | m | grape | laver | to wash | Not the dry one | A false friend: un raisin is a fresh grape. The small dry ones are des raisins secs, dry grapes. Say ray-zan, the an through your nose. | a grape
+Un raisin est plus petit qu’une pomme, mais il est plus facile à partager. = A grape is smaller than an apple, but it is easier to share. = *facile à* plus a whole verb is easy to do.
+Est-ce que vous voulez quelques raisins, monsieur ? = Would you like a few grapes, sir? = *quelques* is a few, always with a plural noun.
+Le matin, Léa *lave* les raisins pour toute l’équipe. = In the morning, Léa washes the grapes for the whole team. = *laver* is washing a thing. Washing yourself is *se laver*.
+Hier, Zoé *a lavé* un kilo de raisins, et Gaston en a pris dix. = Yesterday, Zoé washed a kilo of grapes, and Gaston took ten. = *en a pris dix* is took ten of them. *pris* comes from *prendre*.
+@clue Par terre, à côté des raisins, il y a de la farine. = On the ground, beside the grapes, there is some flour. = On the ground, beside the grapes, there is some sugar. = On the ground, beside the mushrooms, there is some flour. = Nobody sells flour at this market. So it fell from someone’s clothes or bag. = *farine* is what you need for a cake, but it isn’t sweet. = *raisins* grow in bunches. Do mushrooms?
+@word champignon | un | m | mushroom | ajouter | to add | A champion in the field | Champignon comes from an old word for field, and un champ is still a field today. English champion comes from the same family: it fought on a field. Say shahn-pee-nyohn. | a mushroom
+Ce champignon est plus gros que le chapeau de Gaston ! = This mushroom is bigger than Gaston’s hat! = *gros* is big and round, a good word for a mushroom.
+Vous n’aimez pas les champignons, madame ? = Don’t you like mushrooms, madam? = After *aimer*, French keeps *les* for a whole kind of thing, even in the negative.
+Ma grand-mère *ajoute* toujours des champignons à sa soupe. = My grandmother always adds mushrooms to her soup. = You add something *à* something: *à sa soupe*.
+Hier soir, Sam *a ajouté* trois champignons au ragoût. = Last night, Sam added three mushrooms to the stew. = *à* plus *le* makes *au*: *au ragoût*.
+@clue La vendeuse de champignons a trouvé des traces blanches devant l’étal. = The mushroom seller found white marks in front of the stall. = The mushroom seller found black marks in front of the stall. = The grape seller found white marks in front of the stall. = Flour is white, and it leaves marks on the ground. Which way do they go? = *blanches* is the feminine plural of *blanc*. Is that black? = What does this woman sell? Look after *vendeuse de*.
+@word crevette | une | f | shrimp | acheter | to buy | A little goat | Crevette is an old northern form of chevrette, a little goat, because shrimp jump. Say kruh-vet. | a shrimp
+Cette crevette est plus petite que mon doigt. = This shrimp is smaller than my finger. = *petite* matches *crevette*, a feminine word.
+Combien coûtent les crevettes aujourd’hui ? = How much do the shrimp cost today? = *coûtent* sounds just like *coûte*. The -ent is silent.
+Le vendredi, monsieur Gagnon *achète* des crevettes pour son chat. = On Fridays, Mr. Gagnon buys shrimp for his cat. = *le vendredi* is every Friday. The cat has good taste.
+Hier, mon père *a acheté* une douzaine de crevettes. = Yesterday, my father bought a dozen shrimp. = After *une douzaine*, use *de*: *de crevettes*.
+@clue Notre suspect achète tout le fromage, mais jamais une seule crevette. = Our suspect buys all the cheese, but never a single shrimp. = Our suspect buys all the bread, but never a single shrimp. = Our suspect buys all the cheese, and sometimes one shrimp. = Only cheese, every day. Is this for a normal supper? = *fromage* comes from milk. Does bread? = *jamais* is never. Does the suspect ever buy one?
+@talk
+Bonjour, monsieur, est-ce que vous vendez des champignons ? = Hello, sir, do you sell mushrooms? = *vous vendez*: the z is silent. = Oui, madame, et j’en ai encore deux kilos. = Yes, madam, and I still have two kilos. = *en* stands for the mushrooms, and the amount comes at the end. = oui, j’en ai encore …
+Tu as rendu le panier à monsieur Gagnon ? = Did you give the basket back to Mr. Gagnon? = Between friends, a rising voice makes the question. = Oui, je le lui ai rendu hier soir. = Yes, I gave it back to him last night. = Today’s tool in the past: *le lui* before *ai*. = oui, je le lui ai …
+Est-ce que vous montrez ces photos à la fromagère ? = Are you showing these photos to the cheese seller? = You show something *à* someone, so the person becomes *lui*. = Oui, nous les lui montrons, mais elle ne dit rien. = Yes, we are showing them to her, but she isn’t saying anything. = *les* is the photos, *lui* is to her. *ne … rien* is nothing. = nous les lui montrons …
+Tu donnes des raisins à Gaston ? = Are you giving Gaston some grapes? = *des raisins* will become *en* in the answer. = Je lui en donne trois, mais il en veut dix ! = I am giving him three, but he wants ten! = *lui en*, then the number. = je lui en donne …
+@model
+Solid = Hier, j’ai acheté des crevettes et des raisins au marché. Mon petit frère adore les raisins, alors je lui en donne une douzaine. Les crevettes sont pour mes parents. Ce soir, je vais les leur préparer avec des champignons. = Yesterday, I bought shrimp and grapes at the market. My little brother loves grapes, so I give him a dozen. The shrimp are for my parents. This evening, I am going to cook them for them with mushrooms.
+@gap
+Ce carnet est à Zoé. Je ___ rends ce soir. = le lui / lui le / le leur = With *lui*, the thing comes first: *le lui*. = These are the right words, but the thing goes before *lui*. = *leur* is for several people. Zoé is only one.
+Les photos sont pour tes parents. Tu ___ donnes ? = les leur / leur les / les lui = The thing, *les*, then the people, *leur*. = With *leur*, the thing comes first, not second. = *lui* is one person. How many parents are there?
+Gaston aime les raisins, alors je ___ donne cinq. = lui en / en lui / les lui = *en* always comes last: *lui en donne cinq*. = The words are right, but *en* never comes first here. = With a number after the verb, you need *en*, not *les*.
+À la poissonnerie, je voudrais une douzaine de ___. = crevettes / raisins / champignons = Shrimp live in water, so the fish shop sells them. = *raisins* are grapes. Do they swim? = *champignons* are mushrooms. They grow in the forest, not in the ocean.
+@lie
+Le dessin ? Je lui le donne. = Le dessin ? Je le lui donne. = Le dessin ? Je te le donne. = With *lui*, the thing comes first: *le lui*. = This one is true French: *le*, then *lui*. = This one is true French: with *te*, the person comes first.
+Nous en leur donnons deux. = Nous leur en donnons deux. = Nous lui en donnons deux. = *en* always comes last: *leur en*. = This one is true French: *leur*, then *en*. = This one is true French: *lui*, then *en*.
+J’ai mangé un crevette. = J’ai mangé une crevette. = J’ai mangé un raisin. = *crevette* is feminine: *une crevette*. = This one is true French: *une crevette*. = This one is true French: *raisin* is masculine.
+@speak Qu’est-ce que vous achetez au marché ? = Le samedi, je vais au marché avec ma sœur, et nous y arrivons vers neuf heures. D’abord, nous cherchons des fruits. Mon petit frère adore les raisins, alors je lui en achète un kilo. Ensuite, nous choisissons des champignons pour ma grand-mère. Samedi dernier, j’ai trouvé un champignon énorme, et je le lui ai offert. Elle a ri, puis elle a préparé une soupe délicieuse. Mes parents préfèrent les crevettes, et nous leur en apportons une douzaine. À la fin, la vendeuse nous rend la monnaie, et elle nous donne parfois une pomme. J’aime beaucoup le marché, parce que les gens y sont gentils. Et vous, qu’est-ce que vous y achetez ? = On Saturdays, I go to the market with my sister, and we get there around nine o’clock. First, we look for fruit. My little brother loves grapes, so I buy him a kilo. Then, we choose mushrooms for my grandmother. Last Saturday, I found an enormous mushroom, and I gave it to her as a present. She laughed, then she made a delicious soup. My parents prefer shrimp, and we bring them a dozen. At the end, the seller gives us our change, and she sometimes gives us an apple. I like the market a lot, because the people there are kind. And you, what do you buy there? = 90
+@around flour = C’est quelque chose de blanc et de très léger. On l’ajoute aux œufs et au lait pour faire des crêpes. = It’s something white and very light. You add it to eggs and milk to make crêpes.
+@around a cooler bag = C’est un sac pour garder les choses froides. On l’apporte à la plage ou au marché. = It’s a bag for keeping things cold. You bring it to the beach or the market.
+@lex
+parfois | adverb | sometimes | Less often than souvent. Say par-fwah. | parfois | Elle mange parfois du poisson. = She sometimes eats fish. ; Parfois, il pleut toute la journée. = Sometimes, it rains all day.
+@add
+à côté de | à_côté_des:beside
+apporter | apportons:bring
+choisir | choisissons:choose
+coûter | coûtent:cost
+donner | donnons:give
+froid | froides:cold
+montrer | montrez:show
+préférer | préfèrent:prefer

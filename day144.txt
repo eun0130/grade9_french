@@ -1,0 +1,71 @@
+@title He had to, he could, he wanted
+@intro A calendar hangs on the kitchen wall, and nobody has looked at it closely. Until now. Learn five words about work and rest, find out how three small verbs change their meaning in the past, then write your own restaurant review.
+@prompt Write a review of a meal in a restaurant (no real names). Compare two things you ate, say one thing you had to, could or wanted to do (j’ai dû, j’ai pu, j’ai voulu), and give your stars out of five. Be honest, but kind.
+@end Sur le calendrier de la cuisine, il n’y a pas un seul congé en soixante jours ! = On the kitchen calendar, there isn’t a single day off in sixty days! = *pas un seul* is not a single one. It is stronger than *pas de congé*.
+@after Gaston checks his own calendar: fifty-eight naps this month. He asks for a small rest.
+@next test: one star, a big pot, a tired fork and a calendar with no days off. Who writes the terrible reviews?
+@pins 76,24 340,304 290,30 95,236 340,240
+@tool Had to, managed to, tried to = With *devoir*, *pouvoir* and *vouloir*, the past tense changes the meaning. *Il a dû partir*: he had to, and he did. When you are guessing, it is he must have left. *Il devait partir* is often he was supposed to leave. *J’ai pu* is I managed to. *Elle a voulu* is she tried to, and *il n’a pas voulu* is he refused.
+Il n’y avait plus d’autobus, alors j’ai dû rentrer à pied. = There were no more buses, so I had to walk home. = There was no choice, and it really happened: *j’ai dû*.
+Gaston n’est plus sur sa chaise. Il a dû sortir. = Gaston is no longer on his chair. He must have gone out. = Nobody saw him go. The empty chair makes you guess: he must have.
+Le serveur devait finir à neuf heures, mais il travaille encore. = The waiter was supposed to finish at nine, but he is still working. = That was the plan, *devait*, but it didn’t happen.
+Le couvercle était très lourd, mais j’ai pu le soulever. = The lid was very heavy, but I managed to lift it. = *j’ai pu* tells you that it worked. *le* goes before *soulever*.
+Elle a voulu ouvrir la fenêtre, mais c’était impossible. = She tried to open the window, but it was impossible. = *elle a voulu* is a real try, on one day, not just a wish.
+@word fatigue | la | f | tiredness | cacher | to hide | Fatigué without its accent | Fatigué is tired. Take away the accent, and you get la fatigue, the feeling itself. Say fah-teeg. | -
+Ce soir, la fatigue est plus forte que la faim. = Tonight, tiredness is stronger than hunger. = French keeps *la* before a feeling in general.
+Est-ce que vous sentez la fatigue après une longue journée ? = Do you feel the tiredness after a long day? = *sentir* is to feel here. *une journée* is a day from morning to evening.
+Avant, mon père *cachait* sa fatigue derrière un sourire. = My father used to hide his tiredness behind a smile. = *sa* matches *fatigue*, not the father.
+Hier, le serveur *a caché* sa fatigue, mais il a renversé trois verres. = Yesterday, the waiter hid his tiredness, but he knocked over three glasses. = Two finished events. The glasses told the truth.
+@clue Dans la cuisine, toute l’équipe cache sa fatigue. = In the kitchen, the whole team is hiding its tiredness. = In the kitchen, the whole team is hiding its hunger. = In the kitchen, only one cook is hiding his tiredness. = *toute l’équipe* is the whole team, but the verb stays singular: *cache*. = *fatigue* looks like *fatigué*. Do you need a sandwich or a bed? = *toute l’équipe* is everybody. Is that one person?
+@word repos | le | m | rest | mériter | to deserve, to earn | Like se reposer | Se reposer is to rest, and le repos is the rest you get. The s is silent. Say ruh-poh. | -
+Le repos est aussi important que le travail. = Rest is as important as work. = Two nouns, one adjective between them: *aussi important que*.
+Est-ce que vous prenez assez de repos, monsieur ? = Do you get enough rest, sir? = *assez de* plus a noun, with no *du*. French takes rest: *prendre du repos*.
+Après un match, l’équipe *méritait* toujours un peu de repos. = After a game, the team always deserved a bit of rest. = *toujours* shows a habit, so *imparfait*.
+Vous avez nettoyé toute la cuisine : vous *avez mérité* votre repos ! = You have cleaned the whole kitchen: you have earned your rest! = The work is done, so English says to earn here.
+@clue Il n’y a pas de repos sur le calendrier, mais la soupe y est tous les jours. = There is no rest on the calendar, but the soup is on it every day. = There is no rest on the calendar, but the soup is on it every Monday. = There is no rest on the menu, but the soup is on it every day. = *y* stands for on the calendar. The soup never stops, so the work never stops. = *tous les jours* is every day. Is that once a week? = *un calendrier* shows days and months. Do you order food from it?
+@word congé | un | m | day off | demander | to ask for | Permission to leave | Long ago, congé was the permission to leave. Today it is time away from work or school. Say kohn-zhay. | a day off
+Un congé au soleil est meilleur qu’un congé sous la pluie. = A day off in the sun is better than a day off in the rain. = French says under the rain: *sous la pluie*.
+Vous n’avez pas pris de congé cette année, madame ? = You haven’t taken any time off this year, madam? = After *ne … pas*, *un congé* becomes *de congé*.
+Avant, Sam *demandait* un congé avant chaque examen. = Sam used to ask for a day off before every exam. = *demander* already means ask for: no extra word.
+Lundi, Gaston *a demandé* un congé, et il n’avait pas encore travaillé ! = On Monday, Gaston asked for a day off, and he hadn’t worked yet! = *n’avait pas encore travaillé* goes one step further back: no work before Monday.
+@clue Sur le calendrier, personne n’a eu de congé pendant soixante jours. = On the calendar, nobody had a day off for sixty days. = On the calendar, nobody had a day off for sixteen days. = On the calendar, somebody had a day off for sixty days. = *personne n’a eu* is nobody had. Sixty days is two whole months. = *soixante* is six tens. Is sixteen that big? = *personne ne* is nobody. Did one of them get a rest?
+@word collègue | un | b | co-worker | aider | to help | Colleague with a French spelling | The people who work with you. Say un collègue for a man and une collègue for a woman: koh-leg. | - | collègues
+Ma collègue danse mieux que moi, même avec une marmite ! = My co-worker dances better than me, even with a pot! = *ma* tells you it is a woman. *même* is even here.
+Est-ce que vos collègues mangent ici avec vous ? = Do your co-workers eat here with you? = *vos* is your before a plural noun. The -ent of *mangent* is silent.
+Avant, le concierge *aidait* ses collègues chaque vendredi soir. = The concierge used to help his co-workers every Friday evening. = *aider* takes no *à* before the person.
+Hier soir, le serveur *a aidé* un collègue à laver les poêles. = Last night, the waiter helped a co-worker wash the frying pans. = Before the second verb, there is an *à*: *aider quelqu’un à laver*.
+@clue Tous les collègues voulaient dormir, mais ils ont dû rester jusqu’à minuit. = All the co-workers wanted to sleep, but they had to stay until midnight. = All the co-workers wanted to sleep, but they had to stay until noon. = All the co-workers wanted to eat, but they had to stay until midnight. = Today’s tool: *ils ont dû* is they had to, and they did. = *minuit* is in the middle of the night. What do you call the middle of the day? = *dormir* is what you do in bed. Is that eating?
+@word pause | une | f | break | prendre | to take | Press pause | The same word as on a video player. In French, you take one: prendre une pause. Say pohz. | a break
+Cette pause était plus courte qu’une chanson. = This break was shorter than a song. = *courte* is the feminine of *court*. *que* becomes *qu’* before *une*.
+À quelle heure est-ce que vous prenez votre pause ? = What time do you take your break? = *à quelle heure* asks for a clock time.
+Avant, les serveurs *prenaient* une pause à trois heures. = The waiters used to take a break at three o’clock. = *prenaient* has one n and sounds like pruh-neh.
+Hier, toute l’équipe *a pris* une pause de deux minutes. = Yesterday, the whole team took a two-minute break. = *une pause de deux minutes*: the length comes after *de*.
+@clue Le calendrier montre tous les repas, mais pas une seule pause. = The calendar shows all the meals, but not a single break. = The calendar shows all the breaks, but not a single meal. = The menu shows all the meals, but not a single break. = *pas une seule* is not a single one. There is a lot of soup here, and nobody sits down. = *les repas* are meals. Which word comes after *pas une seule*? = *un calendrier* hangs on the wall and shows the days. Is that a menu?
+@talk
+Est-ce que vous avez pu prendre un congé cette année ? = Were you able to take a day off this year? = *avez pu* asks if it really happened. = Non, j’ai dû travailler tous les jours, même le dimanche. = No, I had to work every day, even on Sundays. = *j’ai dû* plus a whole verb: no choice. = non, j’ai dû … · même le …
+Monsieur, pourquoi est-ce que vous êtes encore ici ? = Sir, why are you still here? = *encore* is still. = Je devais partir à neuf heures, mais mon collègue est malade. = I was supposed to leave at nine, but my co-worker is sick. = *je devais* is the plan. The *mais* tells you it changed. = je devais … · mais mon collègue …
+@model
+Solid = Samedi, c’était mon jour de congé, et j’ai mangé dans un petit restaurant avec une collègue. J’ai voulu commander le poisson, mais il n’y en avait plus, alors j’ai dû choisir la soupe. Quelle belle surprise ! Elle était meilleure que le dessert. Le serveur cachait sa fatigue derrière un sourire. Il n’avait pas pris de pause, et il mérite un peu de repos. Je donne quatre étoiles sur cinq. = Saturday was my day off, and I ate in a small restaurant with a co-worker. I tried to order the fish, but there was none left, so I had to choose the soup. What a lovely surprise! It was better than the dessert. The waiter was hiding his tiredness behind a smile. He hadn’t taken a break, and he deserves a bit of rest. I give four stars out of five.
+@gap
+Hier soir, il n’y avait plus d’autobus, alors Léa ___ rentrer à pied. = a dû / doit / a devoir = There was no choice, and she did it: *a dû*. = *doit* is now, but the story happened last night. = After *a*, you need the participle *dû*, not the whole verb.
+Le train ___ arriver à midi, mais il est encore à Montréal. = devait / a dû / a pu = That was the plan, but it didn’t happen: *devait*. = *a dû arriver* says that it arrived. But it is still in Montréal! = *a pu arriver* says that it managed to arrive. It hasn’t.
+J’ai cherché ma clé pendant une heure, et enfin, j’ai ___ ouvrir la porte ! = pu / pouvoir / pouvais = It worked at last: *j’ai pu*. = After *ai*, you need the participle, not the whole verb. = *pouvais* already has its ending. It can’t follow *ai*.
+Nous avons travaillé trois heures : prenons une ___ de dix minutes ! = pause / fatigue / collègue = A short stop at work is *une pause*. = *la fatigue* is what you feel. You don’t take ten minutes of it. = *une collègue* is a person who works with you.
+@lie
+Hier, il a devoir partir. = Hier, il a dû partir. = Hier, il devait partir. = After *a*, you need the participle: *il a dû*. = This one is true French: he had to leave. = This one is true French: he was supposed to leave.
+Nous avons pu prenons une pause. = Nous avons pu prendre une pause. = Nous avons pris une pause. = After *pu*, the next verb stays whole: *prendre*. = This one is true French: *pu* plus a whole verb. = This one is true French: *pris* is the participle of *prendre*.
+J’ai demandé une congé. = J’ai demandé un congé. = J’ai demandé une pause. = *congé* is masculine: *un congé*. = This one is true French: *un congé*. = This one is true French: *pause* is feminine.
+@aim 72
+@check I compared two things (plus … que, meilleur, mieux, pire, autant de …) = \b(plus|moins|aussi) \w+ que?\b|\b(meilleure?s?|mieux|pires?)\b|\b(plus|moins|autant) de? \w+ que?\b = La soupe était bonne, mais il n’y avait plus de dessert.
+@check I said what I had to, could or wanted to do (j’ai dû, pu, voulu) = \b(ai|as|a|avons|avez|ont) (pas )?(du|pu|voulu) (\w+ )?\w+(er|ir|re|oir)\b = Je dois choisir la soupe.
+@check I gave my stars out of five = \betoiles? sur cinq\b = Ce restaurant est très bon.
+@rubric I compared two things I ate / I used j’ai dû, j’ai pu or j’ai voulu with a whole verb / I was honest, but kind
+@lex
+mériter | verb | to deserve, to earn | You did something well, so you should get something good. Say may-ree-tay. | mérite:deserves mérites:deserve méritait:used_to_deserve mérité:earned mériter:to_deserve | Tu mérites un cadeau. = You deserve a present. ; Elle a mérité sa médaille. = She earned her medal.
+travail | noun, m | work | What you do in travailler. English travel comes from the same word, because old journeys were hard work! Say trah-vy. | travail | Elle aime son travail. = She likes her work. ; J’ai beaucoup de travail. = I have a lot of work.
+@add
+sentir | sentez:feel
+vouloir | voulaient:wanted
+prendre | prenaient:used_to_take
+manger | mangent:eat
+devoir | devait:was_supposed_to devais:was_supposed_to

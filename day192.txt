@@ -1,0 +1,133 @@
+@title Same language, other words
+@intro A drawing has arrived, with a story and a very odd message. Learn five words, discover how French changes from one country to another, then read a tale about a boat that is afraid of water.
+@end Quand il est quatre heures du matin ici, il est onze heures là-bas ! = When it is four in the morning here, it is eleven o’clock over there! = *là-bas* is over there, far from the speaker. Seven hours of difference: nobody was being rude.
+@after Gaston has looked at the drawing of the baobab for a long time. He wants to know if anybody lives in it.
+@next the mysterious friends know everybody’s name. It is time to answer them. What will the agency say?
+@pins 342,34 62,34 316,238 200,34 200,404
+@tool One language, many words = In Québec, Belgium and Switzerland, the meals are usually *déjeuner, dîner, souper*. In France and in Senegal, they are *petit déjeuner, déjeuner, dîner*. So *le dîner* can be at noon or at night. No country owns the right word: a good traveller asks and smiles. The lines below give more examples.
+En Belgique et en Suisse, on dit souvent « septante » pour soixante-dix. = In Belgium and Switzerland, people often say “septante” for seventy. = *septante* looks like *sept*. In Québec and in France, the usual word is *soixante-dix*.
+À Montréal, on déjeune le matin. À Paris, on déjeune à midi. = In Montréal, people have breakfast in the morning. In Paris, people have lunch at noon. = Same verb, *déjeuner*, two meals. Check before you say yes to an invitation.
+Au Québec, vous achèterez du lait au dépanneur. = In Québec, you will buy milk at the corner store. = *au dépanneur*: a small shop that saves you when the others are closed.
+En France, un dépanneur répare des machines en panne. = In France, a “dépanneur” repairs machines that are out of order. = See *panne* inside the word: *dépanner* is to help somebody out of trouble.
+Au Sénégal, vous trouverez de l’essence à l’essencerie. = In Senegal, you will find gas at the “essencerie”. = *essence* plus *-erie*, like *boulangerie*. In Québec, people say *station-service* or *poste d’essence*.
+@word dialecte | un | m | dialect | comparer | to compare | A cousin, not a baby | A dialect is a local form of a language, with its own rules. It isn’t bad French. And careful: the national languages of a country, like Wolof in Senegal, are languages, not dialects. Say dya-lekt. | a dialect
+Ce dialecte est moins connu que le français, mais il est très ancien. = This dialect is less well known than French, but it is very old. = *connu* comes from *connaître*. *moins connu que* is less known than.
+Est-ce que vous parlez un dialecte à la maison, monsieur ? = Do you speak a dialect at home, sir? = *un* stays *un* in a question. It would become *de* after *ne … pas*.
+Hier, nous *avons comparé* deux dialectes du nord de la France. = Yesterday, we compared two dialects from the north of France. = *du nord de la France*: two times of the, with *du* and *de la*.
+Demain, vous *comparerez* ce dialecte avec le français d’aujourd’hui. = Tomorrow, you will compare this dialect with today’s French. = *le français d’aujourd’hui* is the French of today.
+@clue Ce n’est pas un dialecte : c’est notre français, mais leur « dîner » est le soir. = It isn’t a dialect: it’s our French, but their “dîner” is in the evening. = It isn’t a dialect: it’s our French, but their “dîner” is in the morning. = It’s a dialect: it isn’t our French, and their “dîner” is in the evening. = So they don’t live in Québec, where le dîner is usually at noon. = *le soir* comes at the end of the day. Is that breakfast time? = *ce n’est pas* says no. Did you read a yes?
+@word tissu | un | m | fabric, cloth | choisir | to choose | It is not a tissue | Un tissu is the cloth that clothes are made of. For your nose, you need un mouchoir. English tissue comes from the same old French word. Say tee-sew, with a sharp u. | a fabric
+Ce tissu est plus léger que mon manteau, mais il est aussi chaud. = This fabric is lighter than my coat, but it is just as warm. = *aussi chaud* is as warm. The rest, *que mon manteau*, is understood.
+Quel tissu est-ce que vous préférez, madame : le bleu ou le jaune ? = Which fabric do you prefer, madam: the blue one or the yellow one? = *le bleu* is the blue one. French needs no word for one.
+Au marché, ma tante *a choisi* un tissu pour sa nouvelle robe. = At the market, my aunt chose a fabric for her new dress. = *choisir* gives *choisi*, like *finir* and *fini*.
+Pour les rideaux de l’agence, nous *choisirons* un tissu jaune. = For the agency’s curtains, we will choose a yellow fabric. = The colour comes after the noun: *un tissu jaune*.
+@clue Sur le dessin, un grand tissu jaune sèche devant une école. = In the drawing, a large yellow cloth is drying in front of a school. = In the drawing, a large yellow cloth is drying in front of a church. = In the drawing, a small yellow cloth is drying in front of a school. = A school again. Do you remember the bell in the night? = *une école* has students and recess. Does a church? = *grand* is the opposite of *petit*. Which one do you read?
+@word fuseau horaire | un | m | time zone | vérifier | to check | A slice of the planet | Un fuseau is a spindle, thick in the middle and thin at both ends, like a slice of an orange. Horaire is a cousin of heure. Say few-zoh oh-rair. | a time zone | fuseaux horaires
+Dans ce fuseau horaire, le soleil se lève plus tôt que chez nous. = In this time zone, the sun rises earlier than at home. = *se lever* works for people and for the sun. *plus tôt* is earlier.
+Dans quel fuseau horaire est-ce que vous habitez, monsieur ? = In which time zone do you live, sir? = *dans* has to come first in the question: *dans quel fuseau*.
+Zoé *a vérifié* le fuseau horaire sur ses doigts, puis sur ses orteils. = Zoé checked the time zone on her fingers, then on her toes. = French counts *sur ses doigts*, on your fingers. Ten were not enough.
+La prochaine fois, ils *vérifieront* le fuseau horaire avant d’appeler ! = Next time, they will check the time zone before calling! = *avant de* plus the whole verb: *avant d’appeler*.
+@clue Entre nos deux fuseaux horaires, il y a sept heures de différence. = Between our two time zones, there are seven hours of difference. = Between our two time zones, there are six hours of difference. = Between our three time zones, there are seven hours of difference. = At four in the morning here, their clock said eleven. Now look at a map. = *sept* comes after *six*. Which one do you read? = *deux* is theirs and ours. Who would own the third one?
+@word baobab | un | m | baobab | dessiner | to draw | A tree like a giant bottle | A baobab has a huge trunk and small branches, and it can keep water inside. Some live for more than a thousand years. Say ba-oh-bab, in three beats. | a baobab
+Ce baobab est beaucoup plus vieux que notre école, madame. = This baobab is much older than our school, madam. = *beaucoup plus* is much more. Never *très plus*.
+Est-ce que vous avez déjà mangé le fruit du baobab, monsieur ? = Have you ever eaten the fruit of the baobab, sir? = It exists, and people make a drink with it in Senegal.
+Quelqu’un *a dessiné* un baobab avec un téléphone dans les branches. = Somebody drew a baobab with a phone in the branches. = A tree with a telephone: these friends like jokes.
+Demain, Gaston *dessinera* un baobab, et il y ajoutera un nid. = Tomorrow, Gaston will draw a baobab, and he will add a nest to it. = *y* is to it, to the tree: *ajouter à*.
+@clue Sous le baobab du dessin, il y a trente petits personnages qui nous saluent. = Under the baobab in the drawing, there are thirty little figures waving to us. = Under the baobab in the drawing, there are three little figures waving to us. = On top of the baobab in the drawing, there are thirty little figures waving to us. = Thirty friends who are all together on a weekday morning. Hmm. = *trente* is ten times *trois*. Count again. = *sous* is under. Did they climb?
+@word pirogue | une | f | pirogue, long wooden boat | peindre | to paint | A long boat with colours | Une pirogue is long and narrow. In Senegal, many fishing pirogues are painted in bright colours, and some have eyes. Say pee-rog, with a hard g. | a pirogue
+Cette pirogue est plus longue que notre salle de classe ! = This pirogue is longer than our classroom! = *longue* takes -ue in the feminine, so that the g stays hard.
+Pourquoi est-ce que votre pirogue a deux yeux, monsieur ? = Why does your pirogue have two eyes, sir? = *yeux* is the plural of *œil*. One of the oddest plurals in French.
+L’an dernier, un artiste *a peint* cette pirogue en bleu et en jaune. = Last year, an artist painted this pirogue blue and yellow. = French paints a thing in a colour: *en bleu*.
+Cet été, les enfants *peindront* la vieille pirogue avec nous. = This summer, the children will paint the old pirogue with us. = *peindre* drops its e and keeps its d: *peindront*.
+@clue Sur la pirogue du dessin, quelqu’un a peint une petite plume. = On the pirogue in the drawing, somebody painted a small feather. = On the pirogue in the drawing, somebody painted a small fish. = Under the pirogue in the drawing, somebody painted a small feather. = A feather, like the one on your sign. They know the agency. = *une plume* comes from a bird. Does it swim? = *sur* is on. Did somebody turn the boat over?
+@talk
+Vous dînez à quelle heure, madame ? = What time do you have dinner, madam? = In conversation, the question word can stay at the end. = Ça dépend ! Au Québec, à midi. En France, à huit heures du soir. = That depends! In Québec, at noon. In France, at eight in the evening. = One verb, two meals, eight hours apart. *ça dépend* saves every conversation. = ça dépend ! au Québec, … · en France, …
+Est-ce que vous pouvez m’appeler à dix heures, monsieur ? = Can you call me at ten o’clock, sir? = *m’* is me, right before *appeler*. = Oui, mais à dix heures dans quel fuseau horaire ? = Yes, but at ten o’clock in which time zone? = The best question in the world, before you wake up a goose. = oui, mais à … dans quel … ?
+@model
+Solid = Le français n’est pas le même partout. À Montréal, on dîne à midi, et à Paris, on dîne le soir. En Belgique, on dit « septante ». J’ai comparé ces mots, et j’ai vérifié un fuseau horaire. Demain, je dessinerai un baobab pour nos amis mystérieux. = French isn’t the same everywhere. In Montréal, people have “dîner” at noon, and in Paris, people have it in the evening. In Belgium, people say “septante”. I compared these words, and I checked a time zone. Tomorrow, I will draw a baobab for our mysterious friends.
+@gap
+À Montréal, on dîne à midi, et le soir, on ___. = soupe / déjeune / dort = In Québec, the evening meal is *le souper*, so *on soupe*. = In Montréal, *déjeuner* is the morning meal. = Maybe later. First, there is a meal to eat.
+En Suisse, « septante », c’est ___. = soixante-dix / soixante / sept = *septante* is seventy: *soixante-dix*. = That is sixty. Look at the *sept* in *septante*. = *sept* is inside the word, but ten times bigger.
+En été, quand il est midi à Vancouver, il est quinze heures à Montréal : ce n’est pas le même ___. = fuseau horaire / dialecte / tissu = Three hours apart: another *fuseau horaire*. = Both cities speak about time in the same way. Look at the clocks. = You can’t sew with hours.
+Pour faire une robe, il faut choisir un ___. = tissu / baobab / dialecte = A dress is made of *tissu*. = It would be a very heavy dress. = You can speak it, but you can’t wear it.
+@lie
+Je préfère ce tissu que l’autre. = Je préfère ce tissu à l’autre. = J’aime mieux ce tissu que l’autre. = *préférer* goes with *à*, not with *que*. = This one is true French: *préférer* one thing *à* another. = This one is true French: *aimer mieux* does take *que*.
+Elle a peindu la pirogue. = Elle a peint la pirogue. = Elle peindra la pirogue. = The participle of *peindre* is short: *peint*. = This one is true French: *a peint*. = This one is true French: *peindra*, in the future.
+Il y a deux fuseau horaires. = Il y a deux fuseaux horaires. = Il y a un fuseau horaire. = Both words change in the plural: *fuseaux horaires*. = This one is true French: an x and an s. = This one is true French: only one, so no x.
+@read read = The boat that was afraid of water
+Il était une fois une pirogue neuve qui avait peur de l’eau. = Once upon a time, there was a brand-new pirogue that was afraid of water.
+Un vieux pêcheur l’avait construite pour sa petite-fille, Awa. = An old fisherman had built it for his granddaughter, Awa.
+Elle était longue, solide et très belle, mais elle refusait de quitter la plage. = It was long, solid and very beautiful, but it refused to leave the beach.
+« L’eau est froide, disait-elle. Et si j’oublie de flotter ? » = “The water is cold,” it said. “And what if I forget to float?”
+Les autres pirogues riaient, et elles partaient pêcher sans elle. = The other pirogues laughed, and they went fishing without it.
+Chaque soir, après le dîner, Awa venait s’asseoir avec elle. = Every evening, after dinner, Awa came to sit with it.
+Elle ne la poussait jamais. Elle lui racontait seulement sa journée. = She never pushed it. She only told it about her day.
+Un matin, Awa a apporté deux pots de peinture et un vieux tissu. = One morning, Awa brought two pots of paint and an old cloth.
+« Je vais te peindre des yeux, a-t-elle dit. Comme ça, tu verras où tu vas. » = “I am going to paint you some eyes,” she said. “That way, you will see where you are going.”
+Elle a peint l’œil gauche, et la pirogue a découvert les oiseaux. = She painted the left eye, and the pirogue discovered the birds.
+Elle a peint l’œil droit, et la pirogue a découvert un baobab derrière les maisons. = She painted the right eye, and the pirogue discovered a baobab behind the houses.
+« Il est énorme ! Est-ce qu’il a peur de l’eau, lui aussi ? » = “It’s enormous! Is it afraid of water too?”
+« Non, mais il ne peut pas bouger, a répondu Awa. Il aimerait bien connaître la mer. = “No, but it can’t move,” answered Awa. “It would really like to know the sea.
+Toi, tu pourras la lui raconter. » = You will be able to tell it all about it.”
+La pirogue a pensé au baobab toute la nuit. = The pirogue thought about the baobab all night.
+Le lendemain, elle a touché l’eau du bout du nez. = The next day, it touched the water with the tip of its nose.
+C’était froid, mais les petites vagues la chatouillaient, et elle a ri. = It was cold, but the little waves tickled it, and it laughed.
+Elle a avancé un peu, puis encore un peu, et elle a oublié d’avoir peur. = It moved forward a little, then a little more, and it forgot to be afraid.
+Le soir, elle est revenue avec douze poissons et cent histoires. = In the evening, it came back with twelve fish and a hundred stories.
+Elle a gardé les poissons pour le pêcheur et les histoires pour le baobab. = It kept the fish for the fisherman and the stories for the baobab.
+Depuis ce jour-là, le vieil arbre penche un peu vers la mer. = Since that day, the old tree has been leaning a little toward the sea.
+Les gens disent que c’est à cause du vent. = People say that it is because of the wind.
+Mais Awa et la pirogue savent bien qu’il écoute. = But Awa and the pirogue know very well that it is listening.
+« Chers détectives, nous avons écrit ce conte pour vous. = “Dear detectives, we wrote this tale for you.
+Pardon pour le téléphone : ici, il était onze heures ! = Sorry about the phone: here, it was eleven o’clock!
+Nous étions en retard, parce qu’un dépanneur réparait notre autobus. » = We were late, because a ‘dépanneur’ was repairing our bus.”
+« Une épicerie qui répare un autobus ? a dit Sam. Je veux habiter là-bas ! » = “A grocery store that repairs a bus?” said Sam. “I want to live there!”
+@rq Why does the pirogue stay on the beach? = It is afraid of forgetting how to float = It is too heavy = Awa doesn’t want it to leave = *Et si j’oublie de flotter ?* A new boat has to trust itself. = It is long and solid, but that isn’t the reason. Read what it says after *disait-elle*. = Awa never holds it back. Read what the pirogue says itself.
+@rq What does Awa do every evening? = She tells the pirogue about her day = She pushes the pirogue toward the water = She goes fishing with her grandfather = *Elle lui racontait seulement sa journée.* No pushing, only company. = Look at the small word *jamais* in that part. = The other pirogues go fishing. Read the sentences after *Chaque soir*.
+@rq Why would the baobab like the pirogue’s stories? = It can’t go to the sea itself = It is afraid of the wind = It wants to eat the fish = *il ne peut pas bouger*, and *Il aimerait bien connaître la mer.* = The wind comes at the end. Read what Awa says about the tree. = The fish are for the fisherman. Read what Awa says about the tree.
+@rq According to Awa, why does the tree lean? = It is listening to the pirogue’s stories = The wind pushes it = It is very old = *Awa et la pirogue savent bien qu’il écoute.* = That is what people say. Read the sentence that starts with *Mais*. = It is old, but that isn’t her reason. Read the sentence that starts with *Mais*.
+@rq Why is Sam surprised? = For him, a dépanneur is a small store = For him, a bus never breaks down = For him, a dépanneur is a kind of boat = *Une épicerie qui répare un autobus ?* The friends far away mean a person who repairs. = Buses do break down. Which word does he understand in another way? = There is a boat in the story, not in the message. What does Sam say after *une*?
+@culture Senegal is a country in West Africa. French is its official language, and its constitution also names national languages: Diola, Malinké, Pular, Serer, Soninké and Wolof. Many people use more than one language in a day. The Island of Saint-Louis, an old city in the north, has been on the UNESCO World Heritage List since 2000.
+@source Constitution of the Republic of Senegal, article 1; UNESCO World Heritage Centre, Island of Saint-Louis
+@cognate solide = solid = sold = solved
+@cognate flotter = to float = to flatter = to flutter
+@cognate énorme = enormous = normal = ignorant
+@sense droit = right (side) = The side opposite the left: l’œil droit is the right eye. The feminine is droite.
+@lex
+Belgique | noun, f | Belgium | A small country north of France, with three official languages. Say bell-zheek. | belgique | Elle habite en Belgique. = She lives in Belgium. ; La Belgique est un petit pays. = Belgium is a small country.
+Suisse | noun, f | Switzerland | A country of mountains with four national languages. Say sweess. | suisse | Il va en Suisse en train. = He is going to Switzerland by train. ; La Suisse est belle en hiver. = Switzerland is beautiful in winter.
+septante | number | seventy | The word for 70 in Belgium and in Switzerland. Say sep-tahnt. | septante | Mon oncle belge a septante ans. = My Belgian uncle is seventy. ; Ça coûte septante dollars. = It costs seventy dollars.
+belge | adjective | Belgian | From Belgium. It is the same for a man and a woman. Say belzh. | belge belges:Belgian | J’aime le chocolat belge. = I like Belgian chocolate. ; Sa tante est belge. = His aunt is Belgian.
+Paris | name | Paris | The capital of France. The s is silent. Say pa-ree. | paris | Ma tante habite à Paris. = My aunt lives in Paris. ; Paris est une grande ville. = Paris is a big city.
+essencerie | noun, f | gas station (in Senegal) | You know essence, gas, and the ending of boulangerie. Say ay-sahnss-ree. | essencerie essenceries:gas_stations | L’essencerie est près du marché. = The gas station is near the market. ; Je cherche une essencerie. = I am looking for a gas station.
+différence | noun, f | difference | One f in the middle would not be enough: there are two. Say dee-fay-rahnss. | différence différences:differences | Quelle est la différence ? = What is the difference? ; Il y a une petite différence. = There is a small difference.
+ça dépend | phrase | it depends | The answer when there are two answers. Say sah day-pahn. | ça_dépend | Ça dépend de la météo. = It depends on the weather. ; Tu viens ? Ça dépend ! = Are you coming? It depends!
+météo | noun, f | weather forecast | Short for météorologie. Say may-tay-oh. | météo | Je regarde la météo. = I am checking the weather forecast. ; La météo est bonne. = The forecast is good.
+branche | noun, f | branch | An arm of a tree. Say brahnsh. | branche branches:branches | L’oiseau est sur la branche. = The bird is on the branch. ; Cet arbre a de longues branches. = This tree has long branches.
+peindre | verb | to paint | The participle is peint. Say pandr, through your nose. | peint:paints,_painted peindra:will_paint peindront:will_paint peindre:to_paint | Je vais peindre ma chambre. = I am going to paint my bedroom. ; Elle peint un bateau. = She is painting a boat.
+Awa | name | Awa | A girl’s name, common in Senegal. Say ah-wah. | awa | Awa aime la mer. = Awa likes the sea. ; Awa a un grand-père. = Awa has a grandfather.
+grand-père | noun, m | grandfather | The husband of a grandmother. Say grahn-pair. | grand-père grands-pères:grandfathers | Mon grand-père pêche le matin. = My grandfather fishes in the morning. ; Son grand-père est drôle. = Her grandfather is funny.
+petite-fille | noun, f | granddaughter | Literally a small daughter, even when she is tall. Say puh-teet fee-y. | petite-fille petites-filles:granddaughters | Sa petite-fille chante bien. = His granddaughter sings well. ; Elle a deux petites-filles. = She has two granddaughters.
+pêcheur | noun, m | fisherman | A person who catches fish. Say pesh-uhr. | pêcheur pêcheurs:fishermen | Le pêcheur part à cinq heures. = The fisherman leaves at five o’clock. ; Les pêcheurs rentrent ce soir. = The fishermen are coming home tonight.
+flotter | verb | to float | A boat does it, and so does a goose. Say floh-tay. | flotte:floats flotter:to_float | Le bois flotte sur l’eau. = Wood floats on water. ; Ma tuque peut flotter. = My tuque can float.
+pot | noun, m | pot, can | A small container for paint, jam or flowers. The t is silent. Say poh. | pot pots:pots,_cans | Le pot est vide. = The pot is empty. ; J’ai acheté un pot de miel. = I bought a jar of honey.
+vague | noun, f | wave | It comes from the sea and breaks on the beach. Say vag. | vague vagues:waves | Regarde cette vague ! = Look at that wave! ; Les vagues sont petites. = The waves are small.
+chatouiller | verb | to tickle | It makes you laugh. Say sha-too-yay. | chatouille:tickles chatouillaient:were_tickling chatouiller:to_tickle | Cette plume me chatouille. = This feather is tickling me. ; Ne me chatouille pas ! = Don’t tickle me!
+pencher | verb | to lean | Not straight anymore, like a famous tower. Say pahn-shay. | penche:leans pencher:to_lean | Le mur penche un peu. = The wall leans a little. ; Cet arbre penche. = This tree is leaning.
+@add
+vérifier | vérifié:checked vérifieront:will_check
+déjeuner | déjeune:has_breakfast,_has_lunch
+dîner | dîne:has_dinner,_has_lunch dînez:have_dinner
+souper | soupe:has_supper,_soup
+acheter | achèterez:will_buy
+comparer | comparerez:will_compare
+dessiner | dessinera:will_draw dessinerai:will_draw
+saluer | saluent:greet,_wave_to
+neuf | neuve:brand-new
+construire | construite:built
+refuser | refusait:was_refusing
+partir | partaient:left
+aimer | aimerait:would_like
+poisson | poissons:fish
+revenir | revenue:came_back
+savoir | savent:know

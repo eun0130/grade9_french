@@ -1,0 +1,96 @@
+@title One star out of five
+@intro The phone rings: every night, somebody gives a little restaurant one star out of five, and nobody understands why, because the food is wonderful. Learn five words for the kitchen, review how to compare things, then listen to your first supper on duty.
+@end Chaque soir, la mauvaise critique arrive à l’heure de la fermeture ! = Every night, the bad review comes in at closing time! = *l’heure de la fermeture* is closing time. *fermeture* comes from *fermer*, to close.
+@after Gaston reads the menu three times before he sits down. Good news: there is no goose on it.
+@next the new review talks about a pot that no customer has ever seen.
+@pins 104,60 76,274 324,274 200,274 330,36
+@tool Review: more, less, as much = Put *plus*, *moins* or *aussi* before an adjective or an adverb, then *que*: *plus chaud que*, *moins vite que*. The adjective still matches its noun, but the adverb never changes. To compare amounts, put *plus de*, *moins de* or *autant de* before the noun: *autant de sel que de sucre*.
+Cette soupe est plus chaude que le café. = This soup is hotter than the coffee. = *chaude* matches *soupe*, the thing you talk about first, not *café*.
+Le nouveau serveur marche aussi vite que Gaston. = The new waiter walks as fast as Gaston. = *vite* is an adverb: it tells you how he walks, so it never changes.
+Il y a moins de clients le lundi que le samedi. = There are fewer customers on Mondays than on Saturdays. = *moins de* does the work of both less and fewer. There is no *des* after it.
+Sam a mangé autant de crêpes que M. Gagnon. = Sam ate as many crêpes as Mr. Gagnon. = *autant de* goes with a noun. *aussi* goes with an adjective or an adverb.
+Nos desserts sont moins chers que les desserts du café. = Our desserts are less expensive than the desserts at the café. = English often says cheaper. French likes *moins cher*.
+@word cuisinier | un | m | cook | féliciter | to congratulate | The person in the cuisine | Cuisine is the kitchen, and un cuisinier works in it. For a woman, say une cuisinière. Careful: une cuisinière can also be a stove! Say kwee-zeen-yay. | a cook
+Ce cuisinier travaille plus vite que sa machine à café. = This cook works faster than his coffee machine. = *plus vite que* compares two speeds. *machine à café* is a machine for coffee: the purpose comes after *à*.
+Est-ce que vous connaissez le cuisinier de ce restaurant ? = Do you know the cook at this restaurant? = You know a person with *connaître*, never with *savoir*.
+Avant, le directeur *félicitait* le cuisinier chaque vendredi. = The principal used to congratulate the cook every Friday. = *chaque vendredi* shows a habit, so *félicitait*.
+Hier soir, une cliente *a félicité* le cuisinier devant tout le monde. = Last night, a customer congratulated the cook in front of everybody. = One evening, one event: *a félicité*. *cliente* tells you it was a woman.
+@clue Le cuisinier a reçu une étoile sur cinq, mais sa soupe est délicieuse. = The cook got one star out of five, but his soup is delicious. = The cook got three stars out of five, but his soup is delicious. = The cook got one star out of five, but his soup is cold. = *sur* usually means on, but here it means out of. The stars and the soup tell two different stories. = Look at the word before *étoile*. How many stars is that? = *délicieuse* is about the taste. Does it tell you the temperature?
+@word portion | une | f | portion, serving | servir | to serve | Same letters, another sound | It looks just like the English word, but -tion sounds like syohn, through the nose. Say por-syohn. | a portion
+Cette portion est moins grosse que les autres. = This portion is smaller than the others. = *moins grosse* is less big. *grosse* is the feminine of *gros*.
+Est-ce que vous voulez une deuxième portion, madame ? = Do you want a second portion, madam? = *deuxième* goes before the noun, as in English.
+Avant, ma grand-mère *servait* toujours deux portions à Sam. = My grandmother always used to serve Sam two portions. = You serve something *à* someone: *à Sam*.
+Samedi, le restaurant *a servi* soixante portions de soupe. = On Saturday, the restaurant served sixty portions of soup. = *portions de soupe*: after *de*, there is no *la*.
+@clue Ce client a mangé trois portions : la mauvaise critique n’est pas de lui ! = This customer ate three portions: the bad review isn’t by him! = This customer ate ten portions: the bad review isn’t by him! = This customer ate three portions: the bad review is by him! = *de lui* is by him. Nobody asks for more of a soup that he hates. = *trois* is the number of portions. Is that a very big number? = Look for *ne* and *pas* around the verb. Did he write it or not?
+@word ingrédient | un | m | ingredient | mélanger | to mix | Ingredient with an accent | The same word as in English, plus an é. The first and the last part go through your nose. Say an-gray-dyahn. | an ingredient
+Cet ingrédient est aussi important que le sel. = This ingredient is as important as salt. = *cet*, not *ce*, before a vowel. French keeps *le* for salt in general.
+Monsieur, quel est l’ingrédient secret de cette soupe ? = Sir, what is the secret ingredient in this soup? = *quel est* asks for one answer. *secret* comes after its noun.
+Quand il était petit, Sam *mélangeait* tous les ingrédients sans lire la recette. = When he was little, Sam used to mix all the ingredients without reading the recipe. = *mélangeait* keeps an e after the g, so the g still sounds like zh.
+Ce matin, le cuisinier *a mélangé* six ingrédients dans un grand bol. = This morning, the cook mixed six ingredients in a big bowl. = One morning, one bowl: *a mélangé*. The number needs no *de*.
+@clue Selon Sam, tous les ingrédients de la soupe sont bons. = According to Sam, all the ingredients in the soup are good. = According to Sam, only one ingredient in the soup is good. = According to the review, all the ingredients in the soup are good. = Sam is your food expert, and he has tasted everything twice. So the soup is not the problem. = *tous les* is all the. Is that one ingredient? = *selon* gives the source. Whose opinion is it?
+@word sauce | une | f | sauce | renverser | to spill, to knock over | Same word, rounder sound | The spelling is the same in both languages, but French au sounds like oh. Say sohss. | a sauce
+Cette sauce a plus de goût que l’autre. = This sauce has more flavour than the other one. = *goût* is a noun, so it takes *plus de*. *l’autre* is the other one.
+Je ne veux pas de sauce sur mon dessert ! = I don’t want any sauce on my dessert! = After *ne … pas*, *de la sauce* becomes *de sauce*.
+Au début, le nouveau serveur *renversait* la sauce chaque soir. = At the beginning, the new waiter spilled the sauce every night. = It happened again and again, *chaque soir*, so *imparfait*.
+Hier, Gaston *a renversé* un bol de sauce sur le chapeau de M. Gagnon. = Yesterday, Gaston knocked over a bowl of sauce onto Mr. Gagnon’s hat. = *renverser* is to spill a liquid, and also to knock something over.
+@clue Malik a mangé toute la sauce, et son assiette brille comme un miroir. = Malik ate all the sauce, and his plate shines like a mirror. = Malik spilled all the sauce, and his plate shines like a mirror. = Malik ate all the sauce, and his spoon shines like a mirror. = *toute la sauce* is all the sauce. Nobody cleans a plate like that after a bad meal. = What did Malik do with the sauce? The verb is *manger*. = *une assiette* is a plate. Do you eat with it or from it?
+@word bouchée | une | f | bite, mouthful | avaler | to swallow | What fills your bouche | La bouche is the mouth, and une bouchée fills it once, just like a mouth-ful. Say boo-shay. | a bite
+Pour une souris, une bouchée est aussi grosse qu’un repas. = For a mouse, one bite is as big as a meal. = *que* becomes *qu’* before *un*. *grosse* matches *bouchée*.
+Est-ce que vous voulez goûter une bouchée, monsieur ? = Do you want to taste a bite, sir? = *goûter* stays a whole verb after *voulez*.
+Quand j’étais en retard, j’*avalais* mon déjeuner en trois bouchées. = When I was late, I used to swallow my breakfast in three bites. = In Canada, *le déjeuner* is breakfast. *en trois bouchées* is in three bites.
+Hier soir, Sam *a avalé* la première bouchée, puis il a souri. = Last night, Sam swallowed the first bite, then he smiled. = Two events in a row, so two *passé composé*.
+@clue Après une seule bouchée, la mauvaise critique est encore plus bizarre. = After just one bite, the bad review is even stranger. = After just one bite, the bad review is less strange. = After just one night, the bad review is even stranger. = *encore plus* is even more. A soup this good, and only one star? = *plus* or *moins*? Look at the word before *bizarre*. = *une bouchée* goes into your mouth. Is it a time?
+@talk
+Bonsoir, madame. Est-ce que vous êtes la cheffe de ce restaurant ? = Good evening, madam. Are you the chef of this restaurant? = *cheffe* is a woman chef. It sounds just like *chef*. = Oui, entrez ! D’abord, vous allez goûter notre soupe. = Yes, come in! First, you are going to taste our soup. = *vous allez* plus a whole verb: the near future. = oui, entrez … · vous allez …
+Est-ce que la soupe est aussi bonne que le dessert ? = Is the soup as good as the dessert? = *bonne* matches *soupe*. After *aussi*, *bon* stays regular. = Oui, monsieur, et il y a autant de légumes que dans un jardin ! = Yes, sir, and there are as many vegetables as in a garden! = *autant de* comes before the noun, and *que* opens the comparison. = oui, et il y a autant de …
+@model
+Solid = Hier soir, j’ai mangé dans un petit restaurant. Le cuisinier m’a servi une portion énorme. La sauce avait autant de goût que la soupe, et chaque ingrédient était bon. J’ai avalé la dernière bouchée, puis j’ai félicité le cuisinier. = Last night, I ate in a small restaurant. The cook served me a huge portion. The sauce had as much flavour as the soup, and every ingredient was good. I swallowed the last bite, then I congratulated the cook.
+@gap
+Ma portion est ___ grosse que ta portion. = aussi / autant de / autant = Before an adjective like *grosse*, use *aussi*. = *autant de* needs a noun after it, and *grosse* is an adjective. = *autant* alone goes with a verb: *je mange autant que toi*.
+Il y a moins ___ sel dans ma soupe que dans la mer. = de / du / que = *moins de* plus a noun, with no article. = *du* is *de* plus *le*. After *moins*, *de* stands alone. = *que* comes later, before the second half: *que dans la mer*.
+Il y a trois cuillères et trois bols : il y a ___ cuillères que de bols. = autant de / plus de / aussi = Three and three: the same amount, so *autant de*. = *plus de* is more. Count again: three and three. = *aussi* goes with an adjective or an adverb, not with a noun.
+Dans ce restaurant, le ___ prépare une soupe délicieuse. = cuisinier / ingrédient / client = The person who makes the food is *le cuisinier*. = *un ingrédient* goes into the soup. It can’t make it. = *un client* eats the soup and pays for it.
+@lie
+Il y a plus du pain que de soupe. = Il y a plus de pain que de soupe. = Il y a autant de pain que de soupe. = After *plus*, use *de* alone: *plus de pain*. = This one is true French: *plus de* plus a noun. = This one is true French: *autant de* plus a noun.
+Zoé mange aussi lente que Gaston. = Zoé mange aussi lentement que Gaston. = Zoé est aussi lente que Gaston. = After the action *mange*, you need the adverb *lentement*. = This one is true French: the adverb tells you how she eats. = This one is true French: the adjective describes Zoé.
+C’est un petit portion. = C’est une petite portion. = C’est un petit bol. = *portion* is feminine: *une petite portion*. = This one is true French: *une* and *petite* match. = This one is true French: *bol* is masculine.
+@read listen = A supper on duty
+Hier, à midi, le téléphone de l’agence a sonné. = Yesterday, at noon, the agency’s phone rang.
+C’était le serveur d’un petit restaurant de notre quartier. = It was the waiter from a small restaurant in our neighbourhood.
+« Chaque soir, quelqu’un nous donne une étoile sur cinq ! » = “Every night, somebody gives us one star out of five!”
+À six heures, nous étions à table, avec nos carnets et nos cuillères. = At six o’clock, we were at the table, with our notebooks and our spoons.
+Zoé a compté les clients, et il n’y avait pas une seule table libre. = Zoé counted the customers, and there wasn’t a single free table.
+Sam avait apporté trois cuillères, parce qu’il est très sérieux. = Sam had brought three spoons, because he is very serious.
+Le cuisinier nous a servi une portion énorme de soupe. = The cook served us a huge portion of soup.
+Elle était plus chaude que le café, et elle sentait très bon. = It was hotter than the coffee, and it smelled very good.
+Sam a avalé une bouchée, puis il n’a rien dit pendant une minute. = Sam swallowed a bite, then he said nothing for a minute.
+« C’est délicieux ! Il y a autant d’amour que de sel ! » = “It’s delicious! There is as much love as salt!”
+Gaston a renversé la sauce, mais il a tout nettoyé avec son bec. = Gaston spilled the sauce, but he cleaned everything up with his beak.
+Après le dessert, toutes les assiettes étaient vides. = After dessert, all the plates were empty.
+Une dame a félicité le cuisinier, et il était très fier. = A lady congratulated the cook, and he was very proud.
+À dix heures, le serveur a fermé la porte, et son téléphone a sonné. = At ten o’clock, the waiter closed the door, and his phone rang.
+C’était une nouvelle critique : une étoile sur cinq ! = It was a new review: one star out of five!
+« La soupe était moins chaude que la neige », disait l’auteur. = “The soup was less warm than snow,” said the author.
+Léa a lu les vieilles critiques, et elle a trouvé un détail. = Léa read the old reviews, and she found a detail.
+Elles arrivent toujours à la même heure : l’heure de la fermeture ! = They always come in at the same time: closing time!
+@rq Who phoned the agency? = The waiter from a restaurant = A customer who was hungry = The author of the review = *C’était le serveur d’un petit restaurant*. = The person says that somebody gives us one star. Who would say us? = Nobody knows the author yet. Listen for the job after *c’était*.
+@rq Why did Sam bring three spoons? = He takes his work seriously = He wanted to share with Gaston = The restaurant had no spoons = *parce qu’il est très sérieux*: for Sam, tasting is a job. = Gaston uses his beak. Listen for what comes after *parce que*. = Nobody says that. Listen for *Sam avait apporté …*
+@rq What did Sam do after the first bite? = He said nothing for a minute = He spilled the sauce = He asked for salt = *puis il n’a rien dit pendant une minute*. = Somebody with a beak did that. Listen for *Sam a avalé*. = He talks about salt later, and he is happy with it. Listen for *puis*.
+@rq What happened when the waiter closed the door? = His phone rang = A lady came back = Gaston fell = *le serveur a fermé la porte, et son téléphone a sonné*. = The lady was there earlier. Listen for the sound after the door. = Gaston was busy with the sauce earlier. Listen for *à dix heures*.
+@rq What detail did Léa find in the old reviews? = They always come at the same time = They are all about the dessert = They all have a name = *Elles arrivent toujours à la même heure*. = The review talks about the soup. Listen for the last sentence. = Nobody reads out a name. Listen for *toujours*.
+@sound The tune of a sentence = French goes up a little at the end of each group of words, and comes down at the end of the sentence. In a yes-or-no question, the voice goes up at the very end. With a question word like *pourquoi*, it usually comes down.
+Vous aimez la soupe. = You like the soup.
+Vous aimez la soupe ? = Do you like the soup?
+Pourquoi est-ce que vous aimez la soupe ? = Why do you like the soup?
+@lex
+fermeture | noun, f | closing | It comes from fermer, to close. L’heure de la fermeture is closing time. Say fair-muh-tewr. | fermeture | La fermeture est à dix heures. = Closing time is at ten o’clock. ; Il arrive avant la fermeture. = He arrives before closing time.
+féliciter | verb | to congratulate | You tell someone: well done! Say fay-lee-see-tay. | félicitait:used_to_congratulate félicité:congratulated féliciter:to_congratulate | Je veux féliciter toute l’équipe. = I want to congratulate the whole team. ; Elle a félicité son frère. = She congratulated her brother.
+renverser | verb | to spill, to knock over | A glass falls on its side, and the milk is everywhere. Say rahn-vair-say. | renversait:used_to_spill renversé:spilled renverser:to_spill | Elle a renversé son verre. = She knocked over her glass. ; Regarde, tu vas renverser le lait ! = Look, you are going to spill the milk!
+amour | noun, m | love | From the same family as aimer. Say ah-moor. | amour | C’est une histoire d’amour. = It’s a love story. ; L’amour est important. = Love is important.
+@add
+avaler | avalais:used_to_swallow
+mélanger | mélangeait:used_to_mix
+cuillère | cuillères:spoons
+sourire | souri:smiled
+chef | cheffe:chef
+dire | disait:said

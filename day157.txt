@@ -1,0 +1,100 @@
+@title The inventor’s notebook
+@intro A notebook lies under a chair in the garage. It has no name, but it has two letters and a lot of tea. Learn three words, learn the eight stubborn verbs of the conditional, then read about the best drawings you have ever seen.
+@end Le carnet est plein de dessins magnifiques, et chaque page sent le thé ! = The notebook is full of beautiful drawings, and every page smells of tea! = *sentir le thé* is to smell of tea. French needs no word for of here.
+@after Gaston says that M. G. stands for Magnifique Gaston. He is already practising his signature.
+@next somebody borrows your tools, very politely. And every tool comes back with something to eat.
+@pins 92,34 304,34 318,400
+@tool Eight stubborn verbs = The endings never change: *-ais, -ais, -ait, -ions, -iez, -aient*. Only the stem is odd, and you know it from the future: *il sera, il serait*; *il aura, il aurait*; *il ira, il irait*; *il fera, il ferait*; *il pourra, il pourrait*; *il devra, il devrait*; *il voudra, il voudrait*; *il verra, il verrait*.
+Ce serait génial d’avoir un robot dans la cuisine ! = It would be great to have a robot in the kitchen! = *ce sera* is it will be, *ce serait* is it would be. After it, use *de* plus a verb.
+Avec moins de devoirs, nous aurions plus de temps. = With less homework, we would have more time. = From *nous aurons*. French says *devoirs* in the plural.
+À ta place, j’irais voir l’inventeur tout de suite. = In your place, I would go and see the inventor right away. = From *j’irai*. French puts no and between *aller* and *voir*.
+Est-ce qu’un robot pourrait faire mes devoirs ? = Could a robot do my homework? = Two r’s in *pourrait*. It asks if this would be possible. Your teacher has already answered.
+D’en haut, vous verriez toute la ville. = From up there, you would see the whole town. = *voir* has two r’s here too: *vous verrez*, *vous verriez*.
+@word invention | une | f | invention | présenter | to present | Same letters, new ending | You know inventer. The word looks the same as in English, but the end sounds like syohn, not shun. Say an-vahn-syohn. | an invention
+Cette invention serait plus utile que mon réveil. = This invention would be more useful than my alarm clock. = *utile* has the same form for masculine and feminine.
+Monsieur, est-ce que votre invention ferait beaucoup de bruit ? = Sir, would your invention make a lot of noise? = *faire du bruit* is to make noise. After *beaucoup*, *du* becomes *de*.
+Aujourd’hui, chaque élève *présente* son invention en deux minutes. = Today, each student presents their invention in two minutes. = *son*, not *sa*, because *invention* starts with a vowel.
+Vendredi, quelqu’un *présentera* enfin cette machine mystérieuse. = On Friday, somebody will finally present this mysterious machine. = *enfin* comes right after the verb.
+@clue Selon le carnet, cette invention aurait quatre roues et une seule lampe. = According to the notebook, this invention would have four wheels and only one lamp. = According to the notebook, this invention would have three wheels and only one lamp. = According to the notebook, this invention would have four wheels and no lamp. = So it rolls, and it can go out in the dark. But where? = *quatre* is a small number, but count again. How many wheels does a car have? = *une seule lampe* is only one. Is that the same as none?
+@word inventeur | un | m | inventor | rencontrer | to meet | The person who invents | The ending -eur makes the person: joueur, danseur, inventeur. A woman is une inventrice. Say an-vahn-tuhr. | an inventor
+Un inventeur est plus patient qu’un chat devant un trou de souris. = An inventor is more patient than a cat in front of a mouse hole. = After *plus … que*, *que* becomes *qu’* before *un*.
+Est-ce que vous voudriez rencontrer l’inventeur, madame ? = Would you like to meet the inventor, madam? = You know *je voudrais*. With *vous*, it is *vous voudriez*.
+Chaque année, la directrice *rencontre* un inventeur célèbre. = Every year, the principal meets a famous inventor. = *rencontrer* is to meet somebody, by plan or by chance.
+Un jour, tu *rencontreras* l’inventeur de cette drôle de machine. = One day, you will meet the inventor of this funny machine. = *drôle de* before a noun is strange, odd.
+@clue L’inventeur signe toujours ses plans « M. G. », jamais avec un nom. = The inventor always signs the plans “M. G.”, never with a name. = The inventor sometimes signs the plans “M. G.”, and sometimes with a name. = The inventor always signs the letters “M. G.”, never with a name. = Two letters and two dots. Everybody looks at Mr. Gagnon, and he looks at his shoes. = *toujours* is always. Does the name ever change? = *des plans* are drawings of a machine. Do you put them in the mailbox?
+@word brevet | un | m | patent | déposer | to file | A brief letter | Brevet first meant a short official letter, and it is a cousin of English brief. Today, it says that an idea is yours. Say bruh-veh. | a patent
+Ce brevet est plus difficile à lire qu’un vieux roman. = This patent is harder to read than an old novel. = *difficile à lire* is hard to read: use *à* before the verb.
+Sans brevet, est-ce que quelqu’un pourrait copier votre idée ? = Without a patent, could somebody copy your idea? = *pourrait* is could, about something possible.
+Cette entreprise *dépose* un brevet presque chaque mois. = This company files a patent almost every month. = French says *déposer un brevet*, to put down a patent.
+Un jour, Gaston *déposera* un brevet pour sa sieste. = One day, Gaston will file a patent for his nap. = Future of *déposer*. The judges will probably fall asleep.
+@clue Il n’y a pas de brevet : quelqu’un pourrait copier ces plans demain. = There is no patent: somebody could copy these plans tomorrow. = There is a patent: nobody could copy these plans tomorrow. = There is no patent: somebody could copy this signature tomorrow. = The inventor doesn’t seem to worry. Maybe the prize isn’t the point. = Look at *il n’y a pas de*. Does the patent exist? = *des plans* show how to build something. Is that a name at the end of a letter?
+@talk
+Madame, à qui pourrait être ce carnet ? = Madam, whose notebook could this be? = *être à* somebody is to belong to somebody. *pourrait* makes it a guess. = Je ne sais pas, mais ces dessins pourraient aller dans un musée. = I don’t know, but these drawings could go in a museum. = Several drawings, so -aient: *pourraient* sounds just like *pourrait*. = je ne sais pas, mais … pourraient …
+Qu’est-ce que tu ferais avec cette machine ? = What would you do with this machine? = *tu feras* is you will do, *tu ferais* is you would do. = J’irais à l’école assis, et je serais toujours à l’heure. = I would go to school sitting down, and I would always be on time. = Two odd stems, one ending: *irais*, *serais*. A girl says *assise*. = j’irais … · je serais …
+@model
+Solid = J’ai lu un carnet mystérieux dans le garage. L’inventeur dessine très bien, et il aime le thé. Avec son invention, nous aurions plus de temps, et ce serait magnifique. Je voudrais rencontrer cette personne. À sa place, je déposerais un brevet, parce que Gaston pourrait copier ses plans ! = I read a mysterious notebook in the garage. The inventor draws very well, and likes tea. With this invention, we would have more time, and it would be wonderful. I would like to meet this person. In this person’s place, I would file a patent, because Gaston could copy the plans!
+@gap
+Avec deux robots, la cuisine ___ toujours propre. = serait / serais / aurait = The kitchen would be clean: *être*, and -ait for *elle*. = *serais* goes with *je* or *tu*. The subject is *la cuisine*. = *aurait* is would have. The kitchen doesn’t have clean, it is clean.
+À ta place, j’___ voir l’infirmière. = irais / allerais / irait = *aller* borrows its stem from the future: *j’irai*, *j’irais*. = It looks logical, but *aller* isn’t regular: think of *j’irai*. = *irait* is for *il* or *elle*. Here you see *j’*.
+Sans examens, nous ___ plus de temps pour jouer. = aurions / auriez / serions = From *nous aurons*: *nous aurions*, we would have. = *auriez* is for *vous*. Here you see *nous*. = *serions* is we would be. You have time, you aren’t time.
+Personne ne peut copier ta machine : tu as un ___ ! = brevet / inventeur / levier = The paper that protects an idea is *un brevet*. = *un inventeur* is a person. He makes the idea, but he can’t lock it up. = *un levier* is a long arm that you pull. It protects nothing.
+@lie
+Ce serais génial ! = Ce serait génial ! = Je serais content de vous voir. = *ce* takes -ait, like *il*: *ce serait*. = This one is true French: *ce serait* is it would be. = This one is true French: *je* takes -ais.
+D’ici, on voirait toute la ville. = D’ici, on verrait toute la ville. = D’ici, on voit toute la ville. = *voir* has an odd stem: *on verra*, *on verrait*. = This one is true French: the stem of *verra* plus -ait. = This one is true French: the present, for a view that is really there.
+Avec ces œufs, on fairait un gâteau. = Avec ces œufs, on ferait un gâteau. = Demain, on fera un gâteau. = Think of the future, *on fera*: the conditional is *on ferait*, with e. = This one is true French: *ferait* is would make. = This one is true French: tomorrow, so the future.
+@read read = Two letters and a lot of tea
+Mardi matin, M. Gagnon balayait le garage avant l’école. = On Tuesday morning, Mr. Gagnon was sweeping the garage before school.
+Sous une chaise, il a trouvé un vieux carnet noir. = Under a chair, he found an old black notebook.
+« Je vous le donne, inspecteur. Moi, je n’ai rien touché. » = “I’m giving it to you, Inspector. I didn’t touch anything.”
+Mais il y avait une miette de son sandwich sur la première page. = But there was a crumb of his sandwich on the first page.
+Dans le carnet, les dessins étaient superbes et très précis. = In the notebook, the drawings were superb and very precise.
+Chaque roue, chaque fil et chaque engrenage avait son numéro. = Every wheel, every wire and every gear had its number.
+Sur une page, une immense machine montait un escalier toute seule. = On one page, an immense machine was climbing a staircase all by itself.
+« Avec cette invention, les gens auraient moins mal au dos », a lu Léa. = “With this invention, people’s backs would hurt less,” Léa read.
+Plus bas, l’inventeur avait écrit : « Elle serait forte, mais très polie. » = Lower down, the inventor had written: “It would be strong, but very polite.”
+« Et elle ne ferait jamais peur aux chats. » = “And it would never scare cats.”
+Partout, il y avait des taches rondes et brunes. = Everywhere, there were round brown stains.
+Malik a senti une page : « C’est du thé, et du très bon thé ! » = Malik smelled a page: “It’s tea, and very good tea!”
+À la fin de chaque plan, il y avait toujours deux lettres : M. G. = At the end of each plan, there were always two letters: M. G.
+Tout le monde a regardé M. Gagnon en silence. = Everybody looked at Mr. Gagnon in silence.
+« Moi ? Je ne pourrais même pas réparer mon parapluie ! » = “Me? I couldn’t even repair my umbrella!”
+Pour vérifier, Léa lui a donné un crayon, et il a dessiné une roue. = To check, Léa gave him a pencil, and he drew a wheel.
+Sa roue ressemblait à une pomme de terre. = His wheel looked like a potato.
+« Ce n’est donc pas lui », a écrit Léa dans le dossier. = “So it isn’t him,” Léa wrote in the file.
+Sam avait une autre idée : M. G. voulait dire « Machine à Gâteaux ». = Sam had another idea: M. G. meant “Machine à Gâteaux”, a cake machine.
+Gaston, lui, a levé une aile : pour lui, c’était « Magnifique Gaston ». = As for Gaston, he raised a wing: for him, it was “Magnificent Gaston”.
+La directrice a tourné les pages lentement, avec un grand sourire. = The principal turned the pages slowly, with a big smile.
+« C’est extraordinaire ! Mais il n’y a pas de brevet, et quelqu’un pourrait copier ces plans. » = “It’s extraordinary! But there is no patent, and somebody could copy these plans.”
+Alors, j’ai posé le carnet sur la chaise, avec un petit message. = So I put the notebook on the chair, with a short message.
+« Vos dessins sont parfaits. Nous voudrions vous rencontrer. » = “Your drawings are perfect. We would like to meet you.”
+Une heure plus tard, le carnet avait disparu. = An hour later, the notebook had disappeared.
+À sa place, il y avait une tasse de thé, encore chaude. = In its place, there was a cup of tea, still hot.
+@rq What was on the first page of the notebook? = A sandwich crumb = A name = A drawing of a cat = *une miette de son sandwich sur la première page*. So much for touching nothing. = The notebook has no name in it, only two letters. Read the sentence after *je n’ai rien touché*. = Cats are in the text, but later. Look for *la première page*.
+@rq What would the machine be like, according to the inventor? = Strong but very polite = Fast but very noisy = Small but very strong = *Elle serait forte, mais très polie.* = Nobody writes about noise. Look for the two words after *elle serait*. = One word is right, but the drawing shows *une immense machine*.
+@rq Why does Léa give Mr. Gagnon a pencil? = To see if he can draw a wheel = To let him sign the notebook = To ask for a drawing of a potato = *Pour vérifier, Léa lui a donné un crayon*: he has the right letters, but the wrong wheels. = He signs nothing. Read what he does with the pencil. = The potato is only what his wheel looks like. What did he want to draw?
+@rq What worries the principal? = Somebody could copy the plans = The pages have tea stains = The machine is dangerous = *il n’y a pas de brevet, et quelqu’un pourrait copier ces plans*. = The stains are there, but she never talks about them. Read what comes after *mais*. = She finds it extraordinary. Look for the word *brevet*.
+@rq What is on the chair an hour later? = A hot cup of tea = The black notebook = A letter with a name = *À sa place, il y avait une tasse de thé, encore chaude.* So the inventor was very close! = It was there before. What does *avait disparu* say? = You left a message, but the answer isn’t made of paper.
+@culture Belgium has three language communities: Flemish, French and German-speaking. Brussels, the capital region, is bilingual, in French and Dutch. The country is also famous for la bande dessinée, the comic strip: in Brussels, a comic book route leads from one giant wall painting to the next.
+@source The Belgian Constitution, articles 2 and 4; City of Brussels, Comic Book Route
+@cognate superbes = superb = supper = superior
+@cognate immense = immense, huge = immune = immediate
+@cognate extraordinaire = extraordinary = ordinary = extra time
+@lex
+plan | noun, m | plan, drawing | A drawing that shows how to build something. The n is only in your nose. Say plahn. | plan plans | Voici le plan de la maison. = Here is the plan of the house. ; Ces plans sont vieux. = These plans are old.
+M. G. | initials | M. G. | Two letters at the end of a plan. Say em zhay. Be careful: M. alone is short for monsieur. | M._G. | Le plan est signé M. G. = The plan is signed M. G. ; Qui est M. G. ? = Who is M. G.?
+superbe | adjective | superb, wonderful | One form for masculine and feminine. Say sew-pairb. | superbe superbes:superb | Ton dessin est superbe ! = Your drawing is superb! ; Quelle superbe journée ! = What a superb day!
+immense | adjective | huge, immense | Very, very big. One form for masculine and feminine. Say ee-mahnss. | immense immenses:huge | L’océan est immense. = The ocean is huge. ; Il a un immense chapeau. = He has a huge hat.
+extraordinaire | adjective | extraordinary | Extra plus ordinaire: much more than ordinary. Say ek-strah-or-dee-nair. | extraordinaire extraordinaires:extraordinary | C’est une idée extraordinaire. = It’s an extraordinary idea. ; Quel voyage extraordinaire ! = What an extraordinary trip!
+@add
+être | serait:would_be serais:would_be serions:would_be
+avoir | aurait:would_have aurions:would_have auriez:would_have auraient:would_have
+aller | irais:would_go irait:would_go
+faire | ferait:would_make,_would_do ferais:would_do,_would_make
+pouvoir | pourrait:could pourraient:could pourrais:could
+voir | verra:will_see verrait:would_see verriez:would_see
+vouloir | voudriez:would_like voudrions:would_like
+déposer | déposera:will_file déposerais:would_file
+magnifique | magnifiques:beautiful
+balayer | balayait:was_sweeping
+brun | brunes:brown
+ressembler | ressemblait:looked_like

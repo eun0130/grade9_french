@@ -1,0 +1,79 @@
+@part1
+@title Final test, part 1
+@intro Twenty rounds on the whole year: listen to the arrival of a very soft parcel, read Léa’s report on thirteen weeks of cases, and match words from every week. Take your time. Part 2 is tomorrow, and both parts make one score.
+@end Dans le colis, il y a un grand tissu et la photo d’une cour d’école ! = In the parcel, there is a large cloth and a photo of a school yard! = *une cour d’école* is a school yard: French puts the school second. Tomorrow at nine, the phone will ring again.
+@after Gaston has tried on the cloth. He now asks everybody to call him Mr. President.
+@next the final test, part 2. The phone rings at nine o’clock, and this time everybody is awake.
+@read listen = A very soft parcel
+Hier matin, la factrice a déposé un gros colis sur notre comptoir. = Yesterday morning, the mail carrier left a big parcel on our counter.
+« Il a voyagé plus loin que vous tous ensemble », nous a-t-elle dit. = “It has travelled farther than all of you together,” she told us.
+Zoé voulait l’ouvrir tout de suite, mais Léa a d’abord examiné les timbres. = Zoé wanted to open it right away, but Léa examined the stamps first.
+Elle les a comptés : il y en avait vingt, et Zoé les voulait tous. = She counted them: there were twenty, and Zoé wanted them all.
+Malheureusement, il avait plu dessus, et on ne pouvait plus lire le nom du pays. = Unfortunately, it had rained on them, and we couldn’t read the name of the country anymore.
+L’inspecteur Roy a cherché les ciseaux pendant dix minutes. = Inspector Roy looked for the scissors for ten minutes.
+Il les tenait dans sa main gauche depuis le début. = He had been holding them in his left hand since the beginning.
+En ouvrant la boîte, nous avons trouvé un grand tissu bleu et jaune. = When we opened the box, we found a large blue and yellow cloth.
+Il était si doux que Gaston s’est couché dessus sans demander la permission. = It was so soft that Gaston lay down on it without asking permission.
+Quand Sam a tiré le tissu, une photo est tombée par terre. = When Sam pulled the cloth, a photo fell on the floor.
+On y voyait une cour d’école, un arbre énorme et trente élèves qui riaient. = It showed a school yard, an enormous tree and thirty students who were laughing.
+Chaque élève portait une plume en papier sur son uniforme, comme celle de notre enseigne ! = Each student was wearing a paper feather on their uniform, like the one on our sign!
+Au milieu, une fille tenait une pancarte qui commençait par « Nous sommes… ». = In the middle, a girl was holding a sign that started with “We are…”
+Mais le photographe avait mis son pouce devant la fin de la phrase. = But the photographer had put his thumb in front of the end of the sentence.
+« Quel métier difficile », a soupiré Malik, qui connaît bien ce problème. = “What a difficult job,” sighed Malik, who knows this problem well.
+M. Gagnon a retourné la photo, et il a lu le message à voix haute. = Mr. Gagnon turned the photo over, and he read the message out loud.
+« Vendredi, nous vous appellerons à neuf heures du matin, et ce sera neuf heures chez vous ! » = “On Friday, we will call you at nine in the morning, and it will be nine o’clock where you are!”
+« Enfin une heure normale ! » ai-je dit. = “A normal time at last!” I said.
+Gaston a mis son coussin à côté du téléphone, et il a dormi dans le tissu bleu et jaune. = Gaston put his cushion next to the phone, and he slept in the blue and yellow cloth.
+@rq Why couldn’t the friends read the name of the country? = Rain had fallen on the stamps = Gaston had eaten the stamps = There were no stamps = *il avait plu dessus*: *plu* comes from *pleuvoir* here. = Gaston is innocent, for once. Listen for the words after *malheureusement*. = Léa examines them, so they are there. Listen for the words after *malheureusement*.
+@rq Where were the scissors? = In Inspector Roy’s hand = Under the counter = In the parcel = *Il les tenait dans sa main gauche depuis le début.* = The parcel is on the counter. Listen for the words after *il les tenait*. = The parcel is still closed. Listen for the words after *il les tenait*.
+@rq What was each student wearing? = A paper feather = A blue and yellow cloth = White gloves = *Chaque élève portait une plume en papier sur son uniforme.* = The cloth is in the box. Listen for the words after *portait*. = Those are yours, Inspector. Listen for the words after *portait*.
+@rq Why couldn’t they read the whole sign? = A thumb was in front of it = It was written too small = The photo was torn = *le photographe avait mis son pouce devant la fin de la phrase*. = Nobody talks about the size of the letters. Listen for *le photographe*. = The photo is in one piece. Listen for *le photographe*.
+@rq When will the friends call? = On Friday at nine, agency time = On Friday at four in the morning = Tomorrow at nine in the evening = *à neuf heures du matin, et ce sera neuf heures chez vous*. = That was the first call. Which hour do they promise now? = Listen for the two words after *neuf heures*.
+@read read = Léa’s report
+Voici mon rapport sur notre première année à l’agence Plume. = Here is my report on our first year at the Feather Agency.
+En septembre, nous avons balayé une boutique vide, et notre premier client nous a payés en biscuits. = In September, we swept an empty shop, and our first client paid us in cookies.
+C’était Gaston, qui avait perdu son toutou rose. = It was Gaston, who had lost his pink stuffed animal.
+Depuis ce jour, il est vice-président, et il manque toujours des biscuits. = Since that day, he has been vice-president, and there are always cookies missing.
+Pendant l’automne, nous avons suivi un boulanger qui achetait tout le fromage du marché. = During the fall, we followed a baker who was buying all the cheese at the market.
+Nous avons aussi aidé une cheffe fatiguée, qui voulait seulement un jour de congé. = We also helped a tired chef, who only wanted a day off.
+Ensuite, toute une équipe de hockey s’est mise à danser, et elle a gagné son match. = Then a whole hockey team started to dance, and it won its game.
+En hiver, une docteure a enfin fait la sieste, et la grand-mère de Sam nous a montré sa machine. = In winter, a doctor finally took a nap, and Sam’s grandmother showed us her machine.
+La machine raconte des blagues, mais Gaston ne les comprend pas toutes. = The machine tells jokes, but Gaston doesn’t understand them all.
+Noah lui a construit une oie robot, et ils sont devenus de bons amis. = Noah built him a robot goose, and they became good friends.
+À Québec, nous nous sommes perdus trois fois devant la même fontaine. = In Québec City, we got lost three times in front of the same fountain.
+Si nous y retournons un jour, je porterai la carte moi-même. = If we go back there one day, I will carry the map myself.
+Au printemps, la factrice nous a appris une chose importante : pour deviner l’avenir, il faut bien regarder le présent. = In spring, the mail carrier taught us an important thing: to guess the future, you have to look closely at the present.
+Puis l’inspecteur Roy est revenu, parce que la retraite était trop calme pour lui. = Then Inspector Roy came back, because retirement was too quiet for him.
+Il apprend vite, mais il classe encore les dossiers par couleur. = He learns fast, but he still files the folders by colour.
+M. Gagnon, que nous pensions connaître, avait été acrobate avant de devenir concierge. = Mr. Gagnon, whom we thought we knew, had been an acrobat before becoming a caretaker.
+Enfin, Sam a publié une correction, et tout le monde l’a respecté. = Finally, Sam published a correction, and everybody respected him.
+Ce travail n’est pas toujours facile, et nous avons fait des erreurs. = This work isn’t always easy, and we made some mistakes.
+Mais nous n’avons jamais trouvé de vrai méchant. = But we never found a real villain.
+Derrière chaque mystère, il y avait une personne fatiguée, timide ou trop curieuse. = Behind every mystery, there was somebody tired, shy or too curious.
+Alors, voici la règle dont je suis le plus fière : avant d’accuser quelqu’un, posez-lui une question. = So here is the rule I am proudest of: before accusing somebody, ask them a question.
+Il nous reste un dossier ouvert, une photo et un grand tissu. = We have one open file left, a photo and a large cloth.
+Si le téléphone sonne demain, je saurai enfin quoi écrire sur la dernière page. = If the phone rings tomorrow, I will finally know what to write on the last page.
+@rq How did the first client pay? = In cookies = By cheque = With a stuffed animal = *notre premier client nous a payés en biscuits*. = The first cheque came much later in the year. Read the words after *nous a payés*. = The stuffed animal was the thing he had lost. Read the words after *nous a payés*.
+@rq What will Léa do if the group goes back to Québec City? = Carry the map herself = Stay near the fountain = Ask Noah for a robot = *Si nous y retournons un jour, je porterai la carte moi-même.* = They have seen that fountain enough. Read the sentence that starts with *Si nous y retournons*. = Noah’s robot is for Gaston. Read the sentence that starts with *Si nous y retournons*.
+@rq What did the mail carrier teach them? = To look closely at the present = To read other people’s letters = To get up before nine = *pour deviner l’avenir, il faut bien regarder le présent*. = She never did that. Read the words after *il faut*. = She does get up early, but that isn’t the lesson. Read the words after *il faut*.
+@rq What did they find behind every mystery? = Somebody tired, shy or too curious = A real villain = Somebody who wanted money = *une personne fatiguée, timide ou trop curieuse*. = Look at the words *ne … jamais* in the sentence before. = Money isn’t in this part. Read the words after *il y avait une personne*.
+@rq Which rule is Léa proudest of? = Ask a question before you accuse = Always file by colour = Never publish a photo = *avant d’accuser quelqu’un, posez-lui une question*. = That is Inspector Roy’s habit, and Léa is patient with it. Read the words after *la règle*. = Sam corrected his own mistake, but the rule is about something else. Read the words after *le plus fière*.
+@lex
+malheureusement | adverb | unfortunately | The opposite of heureusement. Say mah-luh-ruhz-mahn. | malheureusement | Malheureusement, il pleut. = Unfortunately, it’s raining. ; Le magasin est malheureusement fermé. = The store is unfortunately closed.
+ciseaux | noun, m, plural | scissors | Always plural, like scissors. Say see-zoh. | ciseaux | Où sont les ciseaux ? = Where are the scissors? ; Ces ciseaux coupent bien. = These scissors cut well.
+milieu | noun, m | middle | Mi is half, and lieu is place. Say mee-lyuh. | milieu | Il est au milieu de la rue. = He is in the middle of the street. ; Le milieu du film est long. = The middle of the movie is long.
+pouce | noun, m | thumb | The short finger. It is also an inch. Say pooss. | pouce pouces:thumbs | J’ai mal au pouce. = My thumb hurts. ; Il lève le pouce. = He gives a thumbs up.
+soupirer | verb | to sigh | You let the air out slowly when you are tired or sad. Say soo-pee-ray. | soupire:sighs soupiré:sighed soupirer:to_sigh | Elle soupire souvent. = She often sighs. ; Il a soupiré, puis il a ri. = He sighed, then he laughed.
+normal | adjective | normal | The same word as in English. The feminine takes an e. Say nor-mal. | normal normale:normal | C’est normal ! = That’s normal! ; Ce n’est pas une journée normale. = It isn’t a normal day.
+présent | noun, m | present, now | The time between the past and the future, not a gift. Say pray-zahn. | présent | Il aime le présent. = He likes the present. ; Le verbe est au présent. = The verb is in the present.
+@add
+compter | comptés:counted
+couper | coupent:cut
+se coucher | couché:lay_down,_went_to_bed
+appeler | appellerons:will_call
+payer | payés:paid
+devenir | devenus:became
+retourner | retournons:go_back
+penser | pensions:thought
+poser | posez:ask
+savoir | saurai:will_know

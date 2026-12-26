@@ -1,0 +1,115 @@
+@title Go back, come back
+@intro You ring every doorbell in the neighbourhood, and people show you clocks, taps and calculators in pieces. Learn five words that every repair person knows, sort out go back, come back, leave and leave behind, then read your own case notes.
+@end On démonte seulement les objets en panne, et un petit ressort a toujours disparu ! = Somebody takes apart only the broken objects, and a small spring has always disappeared! = *on* is somebody here: you don’t know who. *en panne* is out of order.
+@after Gaston guards the good toaster all night. He says it looks a little tired.
+@next somebody leaves a drawing on your table, and it shows a very unusual goose.
+@pins 80,414 200,414 322,204 52,134 322,414
+@tool Go back, come back, leave = *retourner* is to go back there. *revenir* is to come back here. *rentrer* is to go home, or back inside. For leaving, *sortir* is to go out, and *partir* is to go away. These five take *être*. But *quitter* needs a place or a person after it, and *laisser* is to leave a thing behind. These two take *avoir*.
+J’ai oublié mon sac à l’école, alors j’y retourne tout de suite. = I forgot my bag at school, so I’m going back there right away. = Away from here, to a place: *retourner*. *y* is there.
+Attends-moi ici, je reviens dans cinq minutes ! = Wait for me here, I’m coming back in five minutes! = Back to the place where we are now: *revenir*.
+Il est tard, alors Léa et Zoé rentrent à la maison. = It’s late, so Léa and Zoé are going home. = *rentrer* is the everyday verb for going home at the end of the day.
+L’autobus part à midi, et il quitte la ville par le pont. = The bus leaves at noon, and it leaves the city by the bridge. = Two leaves in English. *partir* needs nothing after it, but *quitter* needs the place: *la ville*.
+Hier soir, Sam est sorti, et il a laissé ses clés sur la table. = Last night, Sam went out, and he left his keys on the table. = He goes out: *est sorti*. The keys stay behind: *a laissé*.
+@word ressort | un | m | spring | trouver | to find | It goes out again | Read it as re- plus sort: it goes out again. Push a spring down, let go, and out it jumps. Say ruh-sor, with a silent t. | a spring
+Ce ressort est plus petit qu’un bouton de chemise. = This spring is smaller than a shirt button. = *un bouton de chemise*: French starts with the main thing, the button.
+Vous n’avez pas laissé un ressort dans la boîte, madame ? = Didn’t you leave a spring in the box, madam? = A thing that stays behind: *laisser*, with *avez*.
+Hier, Malik *a trouvé* un ressort dans son vieux fauteuil. = Yesterday, Malik found a spring in his old armchair. = It found him first, when he sat down.
+Un jour, quelqu’un *trouvera* tous ces petits ressorts ensemble. = One day, somebody will find all these little springs together. = *un jour* opens the door to the future: *trouvera*.
+@clue Dans chaque boîte, il y a tout, sauf un petit ressort. = In every box, everything is there, except a small spring. = In every box, everything is there, except a small screw. = In every box, everything is there, except a big spring. = One spring from every machine. Is somebody making a collection? = *un ressort* jumps when you push it. Does a screw jump? = Look at the word before *ressort*. Is it *gros* or *petit*?
+@word boulon | un | m | bolt | perdre | to lose | A little boule | Boulon comes from boule, a ball: long ago, a bolt had a round head. Today it often has six sides. Say boo-lohn, the end through your nose. | a bolt
+Ce boulon est plus lourd que toutes ces vis ensemble. = This bolt is heavier than all these screws together. = *lourd* describes *ce boulon*. *toutes* matches *vis*, feminine and plural.
+Est-ce que vous retournez au garage pour un seul boulon ? = Are you going back to the garage for one single bolt? = Away from here, back there: *retourner à*. *un seul* is only one.
+Dimanche, mon vélo *a perdu* un boulon sur le pont. = On Sunday, my bike lost a bolt on the bridge. = *perdre* has the participle *perdu*. The bike takes *avoir*.
+Ferme bien ton sac, ou tu *perdras* ce boulon avant ce soir. = Close your bag well, or you will lose this bolt before tonight. = The -e of *perdre* drops out before the ending: *perdras*.
+@clue Aucun boulon n’a disparu, et ils brillent comme des bijoux. = Not a single bolt has disappeared, and they shine like jewels. = Not a single spring has disappeared, and they shine like jewels. = Not a single bolt has disappeared, and they shine like stars. = Somebody has even polished them. This visitor respects machines. = *un boulon* is heavy and holds things together. Can you squeeze it like a spring? = *bijoux* are rings and necklaces. Do they hang in the sky?
+@word étincelle | une | f | spark | voir | to see | The mother of tinsel | English tinsel comes from an old form of étincelle. Both shine for a moment and make people say oh! Say ay-tan-sell, with an through your nose. | a spark
+Une étincelle est plus petite qu’une étoile, mais elle est plus près. = A spark is smaller than a star, but it is closer. = *plus près* is closer. Stay away from the spark all the same.
+Est-ce qu’il y a des étincelles quand vous branchez la lampe ? = Are there sparks when you plug in the lamp? = If the answer is yes, please unplug it and call somebody.
+Samedi, nous *avons vu* une étincelle sous le capot. = On Saturday, we saw a spark under the hood. = *voir* has the short participle *vu*.
+Ce soir, tu *verras* des étincelles au-dessus du feu. = Tonight, you will see sparks above the fire. = *voir* changes completely in the future: *verras*, with two r’s.
+@clue Vers huit heures, une voisine a vu une étincelle près de l’école. = Around eight o’clock, a neighbour saw a spark near the school. = Around six o’clock, a neighbour saw a spark near the school. = Around eight o’clock, a neighbour saw a star near the school. = A spark, but no fire and no noise. Who is still working at that hour? = *huit* is eight. Which number do you read? = *étincelle* and *étoile* both start with ét-. Which one jumps from a wire?
+@word fuite | une | f | leak | arrêter | to stop | Water on the run | Fuite is also flight, the act of running away. In a leak, the water escapes from the tap. Say fweet. | a leak
+Cette fuite est plus grave que la tache sur le mur. = This leak is more serious than the stain on the wall. = *grave* is serious, for a problem. *la fuite* is feminine, but *grave* never changes for that.
+Monsieur, est-ce que vous avez encore une fuite sous le lavabo ? = Sir, do you still have a leak under the sink? = *encore* is still here. *sous* is under.
+Hier soir, ma tante *a arrêté* la fuite avec une vieille chaussette. = Last night, my aunt stopped the leak with an old sock. = *arrêter* something takes *avoir*. The sock is a hero.
+Demain matin, le concierge *arrêtera* la fuite, puis il rentrera chez lui. = Tomorrow morning, the caretaker will stop the leak, then he will go home. = *rentrer chez lui* is to go back to his own place.
+@clue Le robinet de l’agence avait une fuite, et maintenant il est en douze morceaux. = The agency’s tap had a leak, and now it is in twelve pieces. = The agency’s tap had a leak, and now it is in ten pieces. = The school’s tap had a leak, and now it is in twelve pieces. = Somebody had turned the water off first. How polite! = *douze* or *dix*? Read the number again. = *l’agence* is your own office. Which place do you read?
+@word notice | une | f | manual, instructions | lire | to read | Not a notice on the wall | A false friend: in French, une notice is the booklet that explains how to use something. A notice on a wall is une affiche. Say noh-teess. | a manual
+Cette notice est plus longue que mon roman ! = This manual is longer than my novel! = *longue* is the feminine of *long*. *un roman* is a novel, not a Roman.
+Pourquoi est-ce que vous ne lisez jamais la notice, monsieur ? = Why do you never read the manual, sir? = *ne … jamais* goes around *lisez*.
+Hier, Malik *a lu* la notice après avoir cassé la lampe. = Yesterday, Malik read the manual after breaking the lamp. = *après avoir* plus the participle: first the crash, then the reading.
+La prochaine fois, je *lirai* la notice avant de commencer. = Next time, I will read the manual before starting. = *avant de* plus the whole verb. *lirai* drops the e of *lire*.
+@clue Quelqu’un a lu la notice et a corrigé une erreur au crayon. = Somebody read the manual and corrected a mistake in pencil. = Somebody read the letter and corrected a mistake in pencil. = Somebody read the manual and made a mistake in pencil. = The visitor knows the toaster better than its own manual does. = *la notice* explains a machine. Does a letter do that? = *corriger* is to fix a mistake. Is that the same as making one?
+@talk
+Est-ce que vous retournez chez la garagiste, inspecteur ? = Are you going back to the mechanic’s, Inspector? = You are leaving this place for another one, so *retourner*. = Oui, j’y ai laissé ma loupe, mais je reviens dans une heure. = Yes, I left my magnifying glass there, but I’m coming back in an hour. = *laisser* for the thing, *revenir* for coming back here. = oui, j’y ai laissé … · je reviens …
+À quelle heure est-ce que vous avez quitté la cuisine, madame ? = What time did you leave the kitchen, madam? = *quitter* needs its place: *la cuisine*. = J’ai quitté la cuisine à neuf heures, puis je suis sortie avec le chien. = I left the kitchen at nine o’clock, then I went out with the dog. = *ai quitté*, but *suis sortie*, with an e for a woman. = j’ai quitté … · je suis sortie …
+@model
+Solid = Ce matin, nous sommes sortis très tôt. La garagiste nous a montré un boulon très propre et la notice de son horloge. Mais un petit ressort avait disparu ! Une voisine avait vu une étincelle près de l’école. Le soir, nous sommes rentrés, et j’ai arrêté la fuite dans la cuisine. = This morning, we went out very early. The mechanic showed us a very clean bolt and the manual of her clock. But a small spring had disappeared! A neighbour had seen a spark near the school. In the evening, we went back home, and I stopped the leak in the kitchen.
+@gap
+Je vais au magasin, mais attends-moi ici : je ___ dans dix minutes ! = reviens / retourne / quitte = Back to the place where you wait, *ici*: *revenir*. = *retourner* is to go back there, away from here. You are waiting here. = *quitter* needs a place after it, and it is the wrong direction.
+Zoé est partie sans son parapluie : elle l’a ___ à l’école. = laissé / quitté / sorti = A thing that stays behind: *laisser*. = *quitter* is for a place or a person, not for a forgotten umbrella. = *sorti* would be taken out. The umbrella stayed in.
+Le matin, mes parents ___ la maison à sept heures. = quittent / partent / sortent = *la maison* comes right after the verb, so *quitter*. = *partir* can’t take the place directly: *ils partent de la maison*. = *sortir* needs *de* before the place you go out of: *ils sortent de la maison*.
+Il y a de l’eau sous le robinet : c’est une ___ ! = fuite / notice / étincelle = Water that escapes is *une fuite*. = *une notice* is a booklet. Move it before it gets wet. = *une étincelle* is hot and dry, and it never makes a puddle.
+@lie
+Hier, j’ai parti à huit heures. = Hier, je suis parti à huit heures. = Hier, j’ai quitté l’école à huit heures. = *partir* takes *être*: *je suis parti*. = This one is true French: *partir* with *être*, and nothing after it. = This one is true French: *quitter* plus *l’école*.
+J’ai quitté mes clés sur la table. = J’ai laissé mes clés sur la table. = J’ai oublié mes clés sur la table. = You don’t say goodbye to keys: to leave a thing behind is *laisser*. = This one is true French: *laisser* a thing in a place. = This one is true French: *oublier* works here too.
+Elle a rentré à la maison à midi. = Elle est rentrée à la maison à midi. = Elle a quitté la maison à midi. = Going home takes *être*: *elle est rentrée*. = This one is true French: *être*, and an e for *elle*. = This one is true French: *quitter* takes *avoir*.
+@read read = Only the broken ones
+Mardi matin, nous sommes sortis tôt pour visiter tout le quartier. = On Tuesday morning, we went out early to visit the whole neighbourhood.
+Pendant la nuit, quelqu’un avait démonté trois autres appareils, sans faire de bruit. = During the night, somebody had taken apart three more devices, without making a sound.
+D’abord, le boulanger nous a montré son horloge en cinquante morceaux. = First, the baker showed us his clock in fifty pieces.
+« Elle ne marchait plus depuis l’hiver, a-t-il dit, mais je n’ai jamais lu la notice. » = “It hadn’t worked since winter,” he said, “but I have never read the manual.”
+Ensuite, la fromagère a vidé un petit sac devant nous. C’était sa calculatrice ! = Next, the cheese seller emptied a small bag in front of us. It was her calculator!
+« Elle faisait des erreurs, et mes clients adoraient ça », a-t-elle avoué. = “It used to make mistakes, and my customers loved that,” she admitted.
+Puis nous sommes retournés chez la garagiste, parce que j’y avais laissé ma loupe. = Then we went back to the mechanic’s, because I had left my magnifying glass there.
+« Cette personne travaille mieux que moi », a-t-elle dit avec un sourire. = “This person works better than I do,” she said with a smile.
+« Et votre horloge, madame ? » « En panne aussi. J’ai oublié de vous le dire. » = “And your clock, madam?” “Out of order too. I forgot to tell you.”
+Quand nous sommes revenus à l’agence, Zoé regardait le robinet de la cuisine. = When we came back to the agency, Zoé was looking at the kitchen tap.
+Il avait une fuite depuis lundi, et maintenant il était en douze morceaux. = It had had a leak since Monday, and now it was in twelve pieces.
+En relisant mes notes, j’ai enfin compris : tous ces objets étaient déjà en panne ! = While rereading my notes, I finally understood: all these objects were already out of order!
+Tous, sauf la radio de M. Gagnon ? J’ai pris le téléphone. = All of them, except Mr. Gagnon’s radio? I picked up the phone.
+« Bon, d’accord, a-t-il répondu. Ma radio ne marche plus depuis deux ans. = “Well, all right,” he answered. “My radio hasn’t worked for two years.
+Je l’allume quand même chaque soir, et j’imagine la musique. » = I turn it on every evening all the same, and I imagine the music.”
+Personne n’a parlé pendant une minute, et Sam lui a offert un biscuit au téléphone. = Nobody spoke for a minute, and Sam offered him a cookie over the phone.
+Léa a compté chaque vis et chaque boulon avec beaucoup de curiosité. = Léa counted every screw and every bolt with a lot of curiosity.
+Gaston, lui, a laissé une plume sur la table : c’était sa contribution à l’enquête. = Gaston left a feather on the table: it was his contribution to the investigation.
+« Il y a exactement un ressort de moins dans chaque boîte ! » = “There is exactly one spring less in every box!”
+À cinq heures, une voisine est entrée pour nous parler d’une étincelle près de l’école. = At five o’clock, a neighbour came in to tell us about a spark near the school.
+« Ce n’était pas une réparation, a-t-elle dit. C’était trop joli ! » = “It wasn’t a repair,” she said. “It was too pretty!”
+Tout le monde est rentré à la maison, et j’ai quitté l’agence après les autres. = Everybody went home, and I left the agency after the others.
+Sur le comptoir, j’avais laissé une vieille lampe en panne, avec tous ses papiers. = On the counter, I had left an old lamp that was out of order, with all its papers.
+@rq What did the customers love? = A calculator that made mistakes = A clock that never worked = A bag of free cheese = *Elle faisait des erreurs, et mes clients adoraient ça*: *elle* is *sa calculatrice*. = The clock belongs to the baker. Who has customers who loved something? = There is a small bag, but look at what falls out of it.
+@rq Why did you go back to the mechanic’s? = You had left your magnifying glass there = You wanted to buy a spring = She had called you = *nous sommes retournés chez la garagiste, parce que j’y avais laissé ma loupe*. = Nobody buys anything here. Read the words after *parce que*. = She didn’t call today. Read the words after *parce que*.
+@rq What do all the objects have in common? = They were already out of order = They were brand new = They came from the same store = *tous ces objets étaient déjà en panne !* = Look for the word *déjà*. What comes after it? = No store is mentioned. Read the sentence with *j’ai enfin compris*.
+@rq What does Mr. Gagnon do every evening? = He turns on his radio and imagines the music = He repairs his radio = He listens to a neighbour’s radio = *Je l’allume quand même chaque soir, et j’imagine la musique.* The radio has been silent for two years. = He never says that he repairs it. Read the verbs after *je*. = There is only one radio in this text. Read the verbs after *je*.
+@rq What did you leave on the counter? = An old lamp that doesn’t work = A box with one spring = Your notes = *j’avais laissé une vieille lampe en panne*. It looks a lot like a trap. = The springs are the ones that disappear. Read the last sentence. = You read the notes earlier. Read the last sentence.
+@culture In Québec, winter tires are the law. From December 1 to March 15, motor vehicles registered in the province must have them, with a few exceptions. So every autumn, garages get very busy with people who want to change their *pneus*.
+@source Gouvernement du Québec, Obligations liées aux pneus d’hiver
+@cognate réparation = repair = preparation = separation
+@cognate curiosité = curiosity = security = generosity
+@cognate exactement = exactly = expensively = exciting
+@lex
+retourner | verb | to go back (there) | You go back to a place that is not here. Say ruh-toor-nay. | retourne:goes_back,_go_back retournez:go_back retournés:gone_back retourné:gone_back retourner:to_go_back | Je retourne à Québec cet été. = I’m going back to Québec City this summer. ; Il est retourné à l’école. = He went back to school.
+vider | verb | to empty | The verb of vide, empty. Say vee-day. | vide:empties vidé:emptied vider:to_empty | Il a vidé son verre. = He emptied his glass. ; Je vais vider la poubelle. = I’m going to empty the garbage can.
+avouer | verb | to admit, to confess | You say something true that you were hiding. Say ah-voo-ay. | avoue:admits avoué:admitted avouer:to_admit | Il avoue son erreur. = He admits his mistake. ; Elle a tout avoué. = She confessed everything.
+quand même | adverb | all the same, anyway | You do it in spite of something. Literally, when even. Say kahn mem. | quand_même | Il pleut, mais je sors quand même. = It’s raining, but I’m going out anyway. ; C’est cher, mais c’est quand même beau. = It’s expensive, but it’s beautiful all the same.
+curiosité | noun, f | curiosity | From curieux. English -ity is often -ité. Say kew-ryoh-zee-tay. | curiosité | La curiosité est utile. = Curiosity is useful. ; Il a beaucoup de curiosité. = He has a lot of curiosity.
+exactement | adverb | exactly | Exacte plus -ment, the French -ly. The x sounds like gz. Say eg-zak-tuh-mahn. | exactement | C’est exactement ça ! = That’s exactly it! ; Il est exactement midi. = It’s exactly noon.
+réparation | noun, f | repair | The noun of réparer. It starts like repair. Say ray-pah-rah-syohn. | réparation réparations:repairs | La réparation est gratuite. = The repair is free. ; Il fait des réparations. = He does repairs.
+@add
+trouver | trouvera:will_find
+perdre | perdras:will_lose
+voir | verras:will_see
+arrêter | arrêtera:will_stop
+lire | lirai:will_read
+revenir | reviens:am_coming_back
+relire | relisant:rereading
+rentrer | rentrent:go_home rentrera:will_go_home rentrée:gone_home
+quitter | quittent:leave
+brancher | branchez:plug_in
+partir | part:leaves partent:leave
+sortir | sortent:go_out sortie:gone_out
+adorer | adoraient:loved
+revenir | revenus:come_back
+gratuit | gratuite:free
+papier | papiers:papers

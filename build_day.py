@@ -31,6 +31,11 @@ P['aurai'] = ['o.ʁe', '']
 for a, b in dict(castor='kas.tɔʁ', castors='kas.tɔʁ', dragon='dʁa.ɡɔ̃', dragons='dʁa.ɡɔ̃', escalader='ɛs.ka.la.de').items(): P.setdefault(a, [b, ''])
 for a, b in dict(auras='o.ʁa', aurez='o.ʁe', aurons='o.ʁɔ̃', auront='o.ʁɔ̃', seras='sə.ʁa', serez='sə.ʁe', serons='sə.ʁɔ̃', seront='sə.ʁɔ̃', iras='i.ʁa', ira='i.ʁa', irez='i.ʁe', irons='i.ʁɔ̃', iront='i.ʁɔ̃',
                  fera='fə.ʁa', feras='fə.ʁa', ferez='fə.ʁe', ferons='fə.ʁɔ̃').items(): P.setdefault(a, [b, ''])
+# Grade 11 words the pronunciation dictionary lacks
+if os.path.exists('sounds11.txt'):
+    for l in open('sounds11.txt', encoding='utf-8'):
+        if l.strip() and l[0] != '#': a, b = l.split(); P.__setitem__(a[1:], [b, '']) if a[0] == '!' else P.setdefault(a, [b, ''])   # !word = the dictionary is wrong
+for v in ('griller ɡʁi.je', 'masser ma.se', 'enfiler ɑ̃.fi.le', 'boiter bwa.te'): er_sounds(*v.split())
 O = ['pqp', 'pa', 'ps', 'imp', 'pc', 'pres', 'fa', 'fut', 'fp']
 PR, AL = ['je', 'tu', 'il', 'nous', 'vous', 'ils'], ['vais', 'vas', 'va', 'allons', 'allez', 'vont']
 # SVG colours: light-dark(A,B) becomes var(--sN); the pairs live in app.css between the svg-vars markers (old Safari lacks light-dark)
@@ -102,6 +107,9 @@ def verb_sounds(v):
     if not base and inf[-1] == 'ʁ' and inf[-2] in 'iaɛ': base = inf[:-1] + '.ʁ'
     if base:
         for f, e in zip(fut, E): P.setdefault(f, [base + e, ''])
+    if snd(fut[0]).endswith('ʁe'):   # the conditional: the stem of the future, the endings of the imperfect
+        for e, x in dict(ais='ɛ', ait='ɛ', aient='ɛ', ions='jɔ̃', iez='je').items(): P.setdefault(fut[0][:-2] + e, [snd(fut[0])[:-1] + x, ''])
+    if len(pres) > 3 and snd(pres[3]).endswith('ɔ̃'): P.setdefault(pres[3][:-3] + 'ant', [snd(pres[3])[:-2] + 'ɑ̃', ''])
     I = ['ɛ', 'ɛ', 'ɛ', 'jɔ̃', 'je', 'ɛ']
     base = next((snd(f)[:-1] for f, e in zip(imp, I) if e == 'ɛ' and snd(f).endswith('ɛ')), '') or (snd(pres[3])[:-2] if snd(pres[3]).endswith('ɔ̃') else '') or (inf[:-1] if v.endswith('er') else '')
     if base:
@@ -109,8 +117,9 @@ def verb_sounds(v):
     m = re.search(r'(\w+[éiu])\(e\)', t['pc'][0])
     if m and snd(m[1]):
         for x in ('e', 's', 'es'): P.setdefault(m[1] + x, [snd(m[1]), ''])
+VIS = re.compile(r'(^|\b(?:une|la|les|des|de|d’autres|cette|ces|chaque|sa|ses|ma|mes|ta|tes|nos|vos|deux|trois|quatre|cinq|six|dix|douze|petites?|grosses?|vieilles?|dernières?|premières?|bonnes?|mauvaises?|longues?) )vis(?!\w)', re.I)
 def say(t):
-    r = ipa(t.replace('*', ''))
+    r = ipa(VIS.sub(r'\1visse', t.replace('*', '')))   # une vis (a screw) ends in s, je vis (I live) does not
     if 'dix,' in t: r = re.sub(r'di (?=sɛ)', 'dis ', r)  # a pause: dix keeps its s
     return r.replace('tus ', 'tu ') if re.search(r'\btous (mes|tes|ses|les|nos)\b', t) else r  # before a noun the s is silent
 LINES = [[0, 'ex', 0], [1, 'ex', 2], [0, 'ex', 1], [4, 'ex', 4], [3, 't', 'pc'], [2, 't', 'pres'], [0, 't', 'fp'], [3, 't', 'fp'], [1, 't', 'pc'], [4, 'ex', 3]]
@@ -165,6 +174,21 @@ GRADES = [dict(g=9, first=1, last=65, final=65, story='Where is Gaston?', weeks=
     ('Week 11: technology', 'Who is the mystery voice? Verbs with à and de, each other, nobody.', 'Who is the mystery voice?'),
     ('Week 12: dreams and plans', 'Whose dream is in the time capsule? Say what you will do and what you would like.', 'Whose dream is in the time capsule?'),
     ('Week 13: French in Canada', 'Who sent the old postcards? Local words, people and peoples, then the final test.', 'Who sent the old postcards?'),
+    ]),
+    dict(g=11, first=131, last=195, diag=131, story='The Feather Agency', weeks=[
+    ('Week 1: open for business', 'Who is the first client? Introduce yourself, hold an interview and choose the right past.', 'Who is the first client?'),
+    ('Week 2: at the market', 'Who tastes everything at the market? It, them, some of it, there: the short words together.', 'Who tastes everything at the market?'),
+    ('Week 3: in the kitchen', 'What is in the chef’s secret recipe? Give orders kindly and explain a recipe.', 'What is in the chef’s secret recipe?'),
+    ('Week 4: training', 'Why does the champion lose every match? Say how long, how often, and what you do to yourself.', 'Why does the champion lose every match?'),
+    ('Week 5: the clinic', 'Who is the patient in room 12? Before, after and while: health and advice.', 'Who is the patient in room 12?'),
+    ('Week 6: inventions and cars', 'Whose machine is under the blue sheet? Say what it would do, and ask politely.', 'Whose machine is under the blue sheet?'),
+    ('Week 7: when things break', 'Who takes everything apart? Report a problem, then the midterm.', 'Who takes everything apart?'),
+    ('Week 8: lost in Québec City', 'Who moves the street signs? Say what will happen and how to get there.', 'Who moves the street signs?'),
+    ('Week 9: services in town', 'Who writes the notes that tell the future? When it happens, as soon as it happens, which one.', 'Who writes the notes that tell the future?'),
+    ('Week 10: a job for somebody', 'Who is the perfect candidate? If I am, if I were: letters, calls and interviews.', 'Who is the perfect candidate?'),
+    ('Week 11: careers', 'Who is the guest nobody can name? Who, that, where, whose: longer sentences.', 'Who is the guest nobody can name?'),
+    ('Week 12: news and opinions', 'Who started the rumour? Give reasons, spot a one-sided story, quote fairly.', 'Who started the rumour?'),
+    ('Week 13: the French-speaking world', 'Who is calling from so far away? One language, many places, then the final test.', 'Who is calling from so far away?'),
     ])]
 
 # ---- Grade 10 helpers -------------------------------------------------------------------------------------------------------
@@ -180,11 +204,14 @@ for a, b in dict(capsule='kap.syl', capsules='kap.syl', temporelle='tɑ̃.pɔ.ʁ
 for a, b in dict(malik='ma.lik', noah='nɔ.a', vancouver='vɑ̃.ku.vɛʁ', alex='a.lɛks', tremblay='tʁɑ̃.blɛ', gagnon='ɡa.ɲɔ̃', québec='ke.bɛk').items(): P.setdefault(a, [b, ''])
 class BErr(Exception): pass
 LN = 0
+NAMES |= {'salma', 'yacine', 'inès'}   # Grade 11 guests
 def gr(n): return next((x for x in GRADES if x['first'] <= n <= x['last']), None)
 fold = lambda t: re.sub(r'[\u0300-\u036f]', '', unicodedata.normalize('NFD', t.lower().replace('œ', 'oe')))  # same as app.js fold()
 wc = lambda t: len([x for x in t.split() if re.search(r'\w', x)])
 # word range of a @read text: weeks 1 to 3, week 4, weeks 5 to 7, weeks 8 to 10, weeks 11 to 13 (design 3, 11.3 and 12.3)
-READ_RANGE = lambda mode, week: (75, 85) if mode == 'both' else (((62, 72) if week < 4 else (90, 100) if week == 4 else (95, 110) if week < 8 else (125, 140) if week < 11 else (185, 205)) if mode == 'listen'
+R11 = [(4, (185, 205), (260, 290), 90, 72, 120, 100), (8, (210, 235), (280, 310), 120, 84, 140, 115), (11, (220, 245), (300, 330), 120, 96, 160, 135), (99, (240, 265), (300, 330), 150, 108, 175, 145)]
+R11 = lambda week, T=R11: next(x for x in T if week < x[0])   # Grade 11 by week: listening words, reading words, seconds of speaking, words on Thursday, on Friday, on a Friday with pair talk (design-grade11 4)
+READ_RANGE = lambda mode, week, g=10: R11(week)[1 if mode == 'listen' else 2] if g > 10 else (75, 85) if mode == 'both' else (((62, 72) if week < 4 else (90, 100) if week == 4 else (95, 110) if week < 8 else (125, 140) if week < 11 else (185, 205)) if mode == 'listen'
                                                               else ((90, 120) if week < 4 else (130, 150) if week == 4 else (140, 175) if week < 8 else (185, 225) if week < 11 else (240, 260)))
 TABLEN = 'Come back to this card when you need it.'   # from Day 86 on, the look-only card says this
 TN = dict(pres='présent', pc='passé composé', imp='imparfait', fut='futur simple')
@@ -192,6 +219,8 @@ KINDS = dict(lesson=(10, 3), test=(20, 16), final=(30, 24), diag=(30, None), par
 TESTS = ('test', 'final', 'part1', 'part2')   # days that read the week's lesson days
 # tenses of the two verb lines: weeks 1-2 present + passé composé, 3-5 imperfect + pc, 6 present + pc, 7-8 pc + simple future, 9-10 present + pc, 11 imperfect + pc, 12 present + simple future, 13 pc + simple future
 core10 = lambda n: [['pres', 'pc'], ['pres', 'pc'], ['imp', 'pc'], ['imp', 'pc'], ['imp', 'pc'], ['pres', 'pc'], ['pc', 'fut'], ['pc', 'fut'], ['pres', 'pc'], ['pres', 'pc'], ['imp', 'pc'], ['pres', 'fut'], ['pc', 'fut']][min((n - 66) // 5, 12)]
+# Grade 11 (design-grade11 4): imp+pc, pres+pc, imp+pc, pres+pc, pc+fut, pres+fut, pc+fut, pres+fut, pc+fut, pres+fut, imp+pc, pres+fut, pc+fut. The conditional is taught in sentences, not as a verb line
+core11 = lambda n: [x.split() for x in 'imp pc,pres pc,imp pc,pres pc,pc fut,pres fut,pc fut,pres fut,pc fut,pres fut,imp pc,pres fut,pc fut'.split(',')][min((n - 131) // 5, 12)]
 def spread(nw, core):
     """LINES (10) and SAY (8) for a Grade 10 day from its word count: spread over all words and both sentence kinds, no fixed indexes"""
     if not nw: return [], []
@@ -264,6 +293,14 @@ LASTG = {x['g']: max([n for n in DAYS if gr(n) == x] + [0]) for x in GRADES}
 for n in DAYS[1:]:
     for a, b in re.findall(r'(?m)^@word .*?\| [mfb] \| .*? \| (\S+) \||^(\S+) \| verb', open(f'day{n}.txt', encoding='utf-8').read()): verb_sounds(a or b)
 
+def make_diag11():
+    """Grade 11 Day 1: 30 questions chosen by hand from the Grade 10 days (tools/diag11.txt: day|gap or lie|index|concept)"""
+    items = []
+    for l in open(os.path.join('..', 'tools', 'diag11.txt'), encoding='utf-8'):
+        if l.strip() and l[0] != '#':
+            k, q, i, c = l.strip().split('|'); k = int(k); items.append({'q': q, 'g' if q == 'gap' else 'l': days[k]['GAP' if q == 'gap' else 'LIE'][int(i)], 'tag': f'Grade 10, Day {k - 65}', 'c': c, 'k': k})
+    random.Random(131).shuffle(items); assert len(items) == 30, len(items)
+    return items
 def make_diag():
     """Grade 10 Day 1: 30 questions from Grade 9, fixed seed. Item = {q, c (concept), k (Grade 9 day), ...}; options come right answer first, the app shuffles"""
     R = random.Random(66); g9 = [k for k in sorted(days) if 1 < k <= 65 and days[k]['W'] and not days[k].get('test')]
@@ -295,12 +332,12 @@ def build(n):
     src = open(f'day{n}.txt', encoding='utf-8').read().split('\n')
     flags = {m[1] for l in src if (m := re.match(r'@(diag|test|final|part1|part2)\s*$', l.strip()))}
     kind = 'diag' if 'diag' in flags or G.get('diag') == n else 'final' if 'final' in flags or G.get('final') == n else 'part1' if 'part1' in flags else 'part2' if 'part2' in flags else 'test' if 'test' in flags or (g == 9 and k % 5 == 0) else 'lesson'
-    NEX = 5 if g == 9 else 2; CORE = core(n) if g == 9 else core10(n)
+    NEX = 5 if g == 9 else 2; CORE = core(n) if g == 9 else core10(n) if g == 10 else core11(n)
     D = dict(day=n, W=[], C={}, TALK=[], MODEL=[], GAP=[], LIE=[], CLW=[], ART={}, TIPM={}, B=B, LINES=LINES, SAY=SAY)
     if g == 9 and n > 20:
         sw = lambda a, at: [x if i != at else [x[0], 't', 'imp'] for i, x in enumerate(a)]
         D.update(core=CORE, LINES=swap(sw(LINES, 8), n), SAY=swap(sw(SAY, 5), n))
-    elif g == 10: D.update(core=CORE, LINES=[], SAY=[])
+    elif g >= 10: D.update(core=CORE, LINES=[], SAY=[])
     sec = None; w = None; gl = {}; talks = []; extra = {}; exam = []
     def need(c, cnt, what):
         if len(c) != cnt: raise BErr(f'{what}: expected {cnt} fields separated by " = ", found {len(c)}')
@@ -317,7 +354,7 @@ def build(n):
                 if len(ws) != len(c) or not c: raise BErr('@compare: expected week numbers like "@compare w1 w4"')
                 D['CMP'] = []
                 for x in ws:   # the week's Friday @speak
-                    s = days.get(G['first'] - 1 + 5 * x, {}).get('SPEAK') if g == 10 else None
+                    s = days.get(G['first'] - 1 + 5 * x, {}).get('SPEAK') if g >= 10 else None
                     if not s: raise BErr(f'@compare: week {x} has no Friday @speak (the Friday test of that week must be built before this day)')
                     D['CMP'].append(dict(w=x, q=s[0][0], ipa_q=s[0][1], model=s[0][2], ipa_model=s[0][3], en=s[0][4]))
             elif tag == 'real':
@@ -335,14 +372,15 @@ def build(n):
             elif tag == 'end': c = rest.split(' = '); need(c, 3, '@end'); a, b, c = c; D['END'] = [a, say(a), b]; D['TIPM'][a] = c
             elif tag == 'word':
                 p = rest.split(' | ')
-                if len(p) != 9 and not (g == 10 and len(p) == 10): raise BErr(f'@word: expected 9 fields separated by " | "{" (10 with the plural)" if g == 10 else ""}, found {len(p)}')
+                if len(p) != 9 and not (g >= 10 and len(p) == 10): raise BErr(f'@word: expected 9 fields separated by " | "{" (10 with the plural)" if g >= 10 else ""}, found {len(p)}')
                 h, art, gen, en, v, ven, t1, t2, one = p[:9]
                 if '*' in rest: raise BErr(f'@word {h}: no * here, the word card shows it as it is')
                 if gen not in ('m', 'f', 'b'): raise BErr(f'@word {h}: gender must be m, f or b, not {gen!r}')
-                if g == 10 and (any(e['h'] == h for e in LEX) or any(x['w'] == h for x in D['W'])): raise BErr(f'@word {h}: already in the dictionary (use @add for new forms)')
+                if g >= 10 and (any(e['h'] == h for e in LEX) or any(x['w'] == h for x in D['W'])): raise BErr(f'@word {h}: already in the dictionary (use @add for new forms)')
                 w = dict(w=h, a=art, g=gen, ipa=say(h), v=v, en=en, ven=ven, trick=[t1, t2], ex=[], t={})
-                if g == 10 and n > 85 and '-' in h and len(p) == 9: raise BErr(f'@word {h}: a hyphenated word needs the plural as a 10th field')
-                if g == 10: w['pl'] = plural(h, art, gen, p[9] if len(p) == 10 else None)
+                if g >= 10 and n > 85 and '-' in h and len(p) == 9: raise BErr(f'@word {h}: a hyphenated word needs the plural as a 10th field')
+                if g >= 10: w['pl'] = plural(h, art, gen, p[9] if len(p) == 10 else None)
+                if g > 10 and re.search(r'(?:y|e[lt])er$', v) and irregular_er(v): raise BErr(f'@word {h}: no conjugation table for the verb {v!r} (its stem changes)')
                 try: D['C'][v] = conj(v)
                 except (AssertionError, KeyError, OSError): raise BErr(f'@word {h}: no conjugation table for the verb {v!r}')
                 D['W'].append(w); sec = 'word'
@@ -447,7 +485,7 @@ def build(n):
                     continue
                 e = dict(h=h, k=k_, en=en, note=note, ipa={'est-ce que': 'ɛs kə', 'cinq': 'sɛ̃k'}.get(h) or say(h), f=[a for a, _ in fs], d=n,
                          x=[[a, say(a), b] for a, b in (y.split(' = ') for y in p[5].split(' ; '))])
-                o = next((i for i, x in enumerate(LEX) if g == 10 and h in x['f']), None)  # same spelling as a form of another word (entre / il entre)
+                o = next((i for i, x in enumerate(LEX) if g >= 10 and h in x['f']), None)  # same spelling as a form of another word (entre / il entre)
                 if o is not None:
                     e0 = en.split(',')[0].split(' (')[0]; HOMO.add(h); print(f'day {n}: same spelling', h, '=', LEX[o]['h'])
                     e['homo'] = [[h, GL.get(h, LEX[o]['h']), n]]; LEX[o] = dict(LEX[o], homo=LEX[o].get('homo', []) + [[h, e0, n]]); GL[h] = f"{GL.get(h, LEX[o]['h'])} / {e0}"
@@ -455,13 +493,13 @@ def build(n):
             else:
                 i = next((i for i, e in enumerate(LEX) if e['h'] == p[0]), None)
                 if i is not None: LEX[i] = dict(LEX[i], f=LEX[i]['f'] + [a for a, _ in fs if a not in LEX[i]['f']])
-                elif g == 10 and any(x['w'] == p[0] for x in D['W']):  # forms of a word taught today: they join its entry tomorrow
+                elif g >= 10 and any(x['w'] == p[0] for x in D['W']):  # forms of a word taught today: they join its entry tomorrow
                     x = next(x for x in D['W'] if x['w'] == p[0]); x['xf'] = x.get('xf', []) + [a for a, _ in fs if a not in x.get('xf', [])]
                 else: raise BErr(f'@add: {p[0]!r} is not in the dictionary')
             for a, b in fs:
                 if b: GL[a] = b
                 elif a not in GL: GL[a] = GL.get(p[0], p[0])
-        elif g == 10: raise BErr(f'line outside a section: {s[:50]!r}')
+        elif g >= 10: raise BErr(f'line outside a section: {s[:50]!r}')
     LN = len(src)
     # ---- checks and assembly ------------------------------------------------------------------------------------------
     if kind == 'part2' and (D['GAP'] or D['LIE'] or D['W']): raise BErr('@part2 takes its words, gaps and lies from the week days: remove its own @word, @gap and @lie lines')
@@ -474,11 +512,11 @@ def build(n):
             if p != w['w']: GL[p] = GL[w['w']] if w['g'] == 'b' else en_pl(GL[w['w']])
             if p != w['w'] + 's' and w['a'] != 'des': w['pl'] = p   # the app guesses word + s: say it when the plural is another form (manteaux)
         elif w['pl']: GL[w['pl']] = en_pl(GL[w['w']])
-    if g == 10 and D.get('PINS') and len(D['PINS']) != len(D['W']): raise BErr(f"@pins has {len(D['PINS'])} places for {len(D['W'])} words")
+    if g >= 10 and D.get('PINS') and len(D['PINS']) != len(D['W']): raise BErr(f"@pins has {len(D['PINS'])} places for {len(D['W'])} words")
     if 'READ' in D:
-        R = D['READ']; R['n'] = wc(' '.join(x[0] for x in R['lines'])); lo, hi = READ_RANGE(R['mode'], week)
+        R = D['READ']; R['n'] = wc(' '.join(x[0] for x in R['lines'])); lo, hi = READ_RANGE(R['mode'], week, g)
         if not lo <= R['n'] <= hi: raise BErr(f"@read {R['mode']}: {R['n']} words, expected {lo} to {hi} in week {week}")
-        want = 5 if R['mode'] == 'both' else 3
+        want = 5 if R['mode'] == 'both' or g > 10 else 3
         if len(D.get('RQ', [])) != want: raise BErr(f"@read {R['mode']} needs {want} @rq lines, found {len(D.get('RQ', []))}")
         READS.setdefault((g, week), []).append((n, fold(' '.join(x[0] for x in R['lines']))))
     if kind == 'part1':
@@ -486,11 +524,17 @@ def build(n):
         if modes != ['listen', 'read']: raise BErr('@part1 needs one @read listen and one @read read, found: ' + (', '.join(modes) or 'no @read'))
         D['EXAM'] = sorted(exam, key=lambda e: e['READ']['mode'] != 'listen')   # the listening text first
         for e in D['EXAM']:
-            R = e['READ']; R['n'] = wc(' '.join(x[0] for x in R['lines'])); lo, hi = READ_RANGE(R['mode'], week)
+            R = e['READ']; R['n'] = wc(' '.join(x[0] for x in R['lines'])); lo, hi = READ_RANGE(R['mode'], week, g)
             if not lo <= R['n'] <= hi: raise BErr(f"@read {R['mode']}: {R['n']} words, expected {lo} to {hi} in week {week}")
             if len(e['RQ']) != 5: raise BErr(f"@read {R['mode']} needs 5 @rq lines, found {len(e['RQ'])}")
     elif kind == 'part2' and ('READ' in D or 'RQ' in D): raise BErr('@part2 has no @read (only @part1 does)')
     if 'SOUND' in D and len(D['SOUND']['lines']) != 3: raise BErr(f"@sound needs 3 lines, found {len(D['SOUND']['lines'])}")
+    if g > 10:   # seconds of speaking and words to write are fixed by the week
+        _, _, _, sec_, thu, fri, pair = R11(week); aim = D.get('AIM')
+        for q in D.get('SPEAK', []):
+            if q[5] != sec_: raise BErr(f'@speak: {q[5]} seconds, expected {sec_} in week {week}')
+        want = thu if kind == 'lesson' else {7: 60, 13: 70}.get(week) if kind == 'part2' else pair if D.get('PAIR') else fri
+        if aim is not None and aim != want: raise BErr(f'@aim: {aim}, expected {want}')
     mod = fold(' '.join(m[1] for m in D['MODEL']))
     for ln, c in extra.get('chk', []):
         LN = ln
@@ -502,9 +546,9 @@ def build(n):
     LN = len(src)
     D.update(g=g, k=k, week=week, kind=kind)
     D['skill'] = D['READ']['mode'] if 'READ' in D else ('write' if 'AIM' in D else 'speak' if 'SPEAK' in D or 'AROUND' in D else 'lesson') if kind == 'lesson' else 'diag' if kind == 'diag' else 'test'
-    if g == 10: D['NQ'], D['NEED'] = KINDS[kind]
-    if g == 10 and kind == 'lesson': D['LINES'], D['SAY'] = spread(len(D['W']), CORE)
-    if kind == 'diag': D['DIAG'] = make_diag()
+    if g >= 10: D['NQ'], D['NEED'] = KINDS[kind]
+    if g >= 10 and kind == 'lesson': D['LINES'], D['SAY'] = spread(len(D['W']), CORE)
+    if kind == 'diag': D['DIAG'] = make_diag() if g == 10 else make_diag11()
     if kind in TESTS:  # weekly test (and the two midterm parts): everything from the week's lesson days
         D['test'] = 1; off = 0; D['days'] = [x for x in DAYS if x < n and x in days and gr(x) == G and (x - G['first']) // 5 == (k - 1) // 5 and days[x]['kind'] == 'lesson']; keep = {}
         D['ART'] = {0: 'a school', 1: 'a class', 3: 'homework, the whole pile', 4: 'a bus'} if g == 9 and n == 5 else {}
@@ -526,7 +570,7 @@ def build(n):
             D['LINES'], D['SAY'] = spread(len(D['W']), CORE)
             if kind in ('test', 'final'): D['RQS'] = [r + [x] for x in D['days'] for r in days[x].get('RQ', [])]   # the midterm parts have their own questions
             if kind != 'part1':   # part 1 has no recording and no writing
-                sc = D['SPEAK'][0][5] if D.get('SPEAK') else (30 if week < 4 else 45); D['REC'] = dict(prep=60, rec=30, play=30) if sc < 45 else dict(prep=30, rec=sc, play=sc)
+                sc = D['SPEAK'][0][5] if D.get('SPEAK') else (30 if week < 4 else 45); D['REC'] = dict(prep=60, rec=30, play=30) if sc < 45 else dict(prep=30, rec=sc, play=sc if g < 11 else min(sc, 60))
                 D['prompt'] = D.get('prompt') or 'Rewrite your Thursday text, longer.'
             if kind in ('part1', 'part2'):
                 D['MID'] = {'pair': n + 1 if kind == 'part1' else n - 1, 'pass': 32, 'of': 40, **({'final': 1} if n >= G['last'] - 1 else {})}   # the last two days of a grade are its final test
@@ -545,7 +589,7 @@ def build(n):
         for i, q in enumerate(d1['TALK']): TIP1[q[0]] = T1[75 + 2 * i]; TIP1[q[3]] = T1[76 + 2 * i]
     if os.path.exists(f'day{n}.svg'): D['scene'] = sv(open(f'day{n}.svg', encoding='utf-8').read().strip())
     if D.get('PINS'): D['PIN'] = [[*p, w['w']] for p, w in zip(D['PINS'], D['W'])]
-    D['more'] = n < LASTG[g]
+    D['more'] = n < (LASTG[9] if g == 9 else FILES[-1])   # the last day of Grade 10 leads to Grade 11 when it is there
     days[n] = D
     seen = set()
     for i, e in enumerate(LEX):
@@ -553,7 +597,7 @@ def build(n):
         if len(keep_f) < len(e['f']): print(f'day {n}: shared form', e['h'], sorted(set(e['f']) - set(keep_f))); LEX[i] = dict(e, f=keep_f)
     # every word of every sentence must be explained somewhere
     pls = lambda w: (w['w'], pl_form(w['w']) if w['a'] != 'des' else '') if g == 9 else (w['w'], w['pl'])
-    forms = {f.lower() for e in LEX for f in e['f']} | {x for w in D['W'] for x in pls(w) if x}
+    forms = {f.lower() for e in LEX for f in e['f']} | {x.lower() for w in D['W'] for x in [*pls(w), *w.get('xf', [])] if x}
     dup = [f for e in LEX for f in e['f']]; dup = {f for f in dup if dup.count(f) > 1 and f not in HOMO}
     for k in [k for k in GL if k != k.lower()]: GL.setdefault(k.lower(), GL[k])  # names in @lex: the app looks glosses up in lower case
     phr = sorted((f for f in forms if ' ' in f or '-' in f or '’' in f[:-1]), key=len, reverse=True)
@@ -585,9 +629,9 @@ DAYS = done
 LASTG = {x['g']: max([n for n in DAYS if gr(n) == x] + [0]) for x in GRADES}
 
 # ---- dictionary file: every entry once, forms with the day they came (and went) --------------------------------------------
-def lex_build():
+def lex_build(upto):
     ent = {}; order = []; fd = {}; td = {}; fl = {}; gd = {}; gv = {}; prevsets = {}
-    for n in sorted(SNAP):
+    for n in sorted(x for x in SNAP if x <= upto):
         lx, gl = SNAP[n]
         for h, e in enumerate(lx):  # position in the list is the key: two entries can share a headword
             if h not in ent: order.append(h); fd[h] = {}; td[h] = {}; fl[h] = []
@@ -606,15 +650,17 @@ def lex_build():
         e = dict(ent[h]); e['f'] = fl[h]; e['fd'] = fd[h]
         if td[h]: e['td'] = td[h]
         out.append(e)
-    last = SNAP[max(SNAP)][1]
-    LF = dict(LEX=out, G={f: gv[f][0][1] for f in gv}, GD=gd, REV=[[w['w'], w['ipa'], w['en'], w['trick'], k] for k in DAYS if not days[k].get('test') for w in days[k]['W']])
+    LF = dict(LEX=out, G={f: gv[f][0][1] for f in gv}, GD=gd, REV=[[w['w'], w['ipa'], w['en'], w['trick'], k] for k in DAYS if k <= upto and not days[k].get('test') for w in days[k]['W']])
     ch = {f: v for f, v in gv.items() if len(v) > 1}
     if ch: LF['GV'] = ch
     return LF
-LF = lex_build()
-txt = 'const LEXF=' + json.dumps(LF, ensure_ascii=False, separators=(',', ':')).replace('},{"h"', '},\n{"h"') + ';\n'
-LEXNAME = 'lex-' + hashlib.sha256(txt.encode('utf-8')).hexdigest()[:8] + '.js'
-open(LEXNAME, 'w', encoding='utf-8', newline='\n').write(txt)
+def lex_write(head, LF):
+    txt = 'const LEXF=' + json.dumps(LF, ensure_ascii=False, separators=(',', ':')).replace('},{"h"', '},\n{"h"') + ';\n'
+    f = head + hashlib.sha256(txt.encode('utf-8')).hexdigest()[:8] + '.js'
+    open(f, 'w', encoding='utf-8', newline='\n').write(txt); return f
+LF = lex_build(130); LEXES = {0: lex_write('lex-', LF)}   # days 1 to 130 keep their own file; Grade 11 days load a complete second one
+if DAYS[-1] > 130: LF = lex_build(DAYS[-1]); LEXES[1] = lex_write('lex11-', LF)
+LEXNAME = lambda n: LEXES[n > 130]
 def lex_in_use():
     """dictionary files named by the day pages committed in git (HEAD); None when git cannot tell (then nothing is deleted)"""
     try:
@@ -626,18 +672,18 @@ def lex_in_use():
             if not re.fullmatch(r'day\d+\.html', pg): continue
             sh = git('show', 'HEAD:' + pg)
             if sh.returncode: return None
-            used |= set(re.findall(r'lex-[0-9a-f]{8}\.js', sh.stdout))
+            used |= set(re.findall(r'lex(?:11)?-[0-9a-f]{8}\.js', sh.stdout))
         return used
     except (OSError, subprocess.SubprocessError): return None
 USED = lex_in_use()  # old cached pages and the committed (live) pages still point at these: never delete them
 if USED is not None:
-    for f in glob.glob('lex-*.js'):
-        if f != LEXNAME and f not in USED: os.remove(f)
+    for f in glob.glob('lex-*.js') + glob.glob('lex11-*.js'):
+        if f not in LEXES.values() and f not in USED: os.remove(f)
 
 # ---- course.js ------------------------------------------------------------------------------------------------------------
 def course_sub(n, G, D):
     k = n - G['first'] + 1
-    if D['kind'] == 'diag': return 'Thirty questions on Grade 9: what to review'
+    if D['kind'] == 'diag': return f"Thirty questions on Grade {G['g'] - 1}: what to review"
     if D['kind'] == 'final': return 'Final test: 30 rounds on the whole course'
     if D['kind'] in ('part1', 'part2'): return ('Final test' if D['MID'].get('final') else 'Midterm') + (', part 1: listening, reading, words' if D['kind'] == 'part1' else ', part 2: grammar and sentences')
     if D['kind'] == 'test':
@@ -666,14 +712,15 @@ svg_write()
 fh = lambda f: hashlib.sha256(open(f, 'rb').read()).hexdigest()[:8]
 def stamp(h): return re.sub(r'((?:src|href)=")([^"?#:]+\.(?:js|css))(?:\?v=\w+)?"', lambda m: f'{m[1]}{m[2]}?v={fh(m[2])}"' if os.path.exists(m[2]) else m[0], h)
 TPL = open('day1.html', encoding='utf-8').read()
-TPL = re.sub(r'<script src="(?:course|lex-[0-9a-f]{8})\.js[^"]*"></script>\n?', '', TPL); TPL = build_comic.unpage(re.sub(r'\?v=\w+', '', TPL))
+TPL = re.sub(r'<script src="(?:course|lex(?:11)?-[0-9a-f]{8})\.js[^"]*"></script>\n?', '', TPL); TPL = build_comic.unpage(re.sub(r'\?v=\w+', '', TPL))
 for n in DAYS:
     G = gr(n); D = days[n]
     if n > 1:
-        D['lex'] = LEXNAME
+        D['lex'] = LEXNAME(n)
+        if n > 130: D['A1'] = sorted(build_comic.A1() & build_comic.names(D, n, days))   # sounds of this day that live in the first sound folder
         open(f'day{n}.js', 'w', encoding='utf-8', newline='\n').write('const D=' + json.dumps(D, ensure_ascii=False).replace('}, {', '},\n{') + ';\n')
     label = f'Day {n}' if G['g'] == 9 else f"Grade {G['g']} · Day {n - G['first'] + 1}"
-    scripts = '<script src="course.js"></script>\n' + ('' if n == 1 else f'<script src="{LEXNAME}"></script>\n') + f'<script src="{"data" if n == 1 else f"day{n}"}.js"></script>'
+    scripts = '<script src="course.js"></script>\n' + ('' if n == 1 else f'<script src="{LEXNAME(n)}"></script>\n') + f'<script src="{"data" if n == 1 else f"day{n}"}.js"></script>'
     h = TPL.replace('>Day 1<', f'>{label}<').replace('<script src="data.js"></script>', scripts)
     if n in COMIC: h = build_comic.page(h, n)
     open(f'day{n}.html', 'w', encoding='utf-8', newline='\n').write(stamp(h))

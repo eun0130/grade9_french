@@ -1,0 +1,101 @@
+@title The first interview
+@intro Who wrote the letter? Three people may be the client: the concierge, a hotel owner on the phone and a teacher. Learn five words for interviews, review where the small words go, then read what each of them said.
+@end Personne n’a écrit la lettre, mais un témoin a entendu des petits pas mouillés ! = Nobody wrote the letter, but a witness heard small, wet steps! = *personne n’a* is nobody has. *des petits pas* are little steps: this *pas* is a noun, not the *pas* of *ne … pas*.
+@after The teacher sends the letter back with three corrections and a grade: seven out of ten.
+@next the doorbell rings, but Zoé opens the door and sees nobody.
+@pins 226,214 58,204 104,28 296,28 338,164
+@tool Review: where the small words go = A small word like *le, la, les, lui, leur, me, te, se* stands right before its verb: *je le garde*, *je lui parle*. With *ne … pas*, the two parts go around both of them: *je ne le garde pas*. When a whole verb follows, the small word moves in front of that one: *je veux lui parler*.
+Ce contrat ? Nous le gardons dans un tiroir. = This contract? We keep it in a drawer. = *le* stands for *ce contrat* and goes right before *gardons*.
+Mme Tremblay habite loin, alors je lui téléphone. = Mme Tremblay lives far away, so I phone her. = French says *téléphoner à quelqu’un*, so her is *lui* here, for a woman too.
+Les voisins sont curieux, mais nous ne leur montrons pas la lettre. = The neighbours are curious, but we don’t show them the letter. = *leur* is to them. *ne* and *pas* go around *leur montrons*.
+Est-ce que vous pouvez me décrire ce bruit ? = Can you describe that noise to me? = Two verbs: *me* goes before *décrire*, not before *pouvez*.
+Le concierge se lève tôt, et il entend tout. = The concierge gets up early, and he hears everything. = *se* points back to *le concierge*: he gets himself up.
+@word entrevue | une | f | interview | préparer | to prepare | Two people see each other | Entre is between, and vue is a look: two people face to face. The English word interview comes from an old form of this French one. Say ahn-truh-vew. | an interview
+Cette entrevue est plus longue qu’un film ! = This interview is longer than a film! = *longue* is the feminine of *long*. The u keeps the g hard.
+Monsieur, est-ce que vous êtes prêt pour l’entrevue ? = Sir, are you ready for the interview? = *prêt* for a man, *prête* for a woman. Then you hear the t.
+Avant, Léa *préparait* chaque entrevue dans son lit. = Léa used to prepare every interview in her bed. = A habit, so *imparfait*: *préparait* sounds like pray-pah-ray.
+Ce matin, nous *avons préparé* trois entrevues et une grosse assiette de biscuits. = This morning, we prepared three interviews and a big plate of cookies. = One verb, two things prepared. *une assiette de* is a plate of.
+@clue Pendant l’entrevue, le concierge dit : « Ce n’est pas ma lettre. » = During the interview, the concierge says: “It isn’t my letter.” = During the interview, the concierge says: “It isn’t my contract.” = After the interview, the concierge says: “It isn’t my letter.” = One name comes off the list. But listen to him: he hears a lot. = *lettre* is a letter. Which paper does he talk about? = *pendant* is during. When does he say it?
+@word candidat | un | m | candidate | choisir | to choose | Candidate without the e | Drop the last e of candidate, and the t goes silent: say kahn-dee-dah. For a woman, add the e and you hear the t: une candidate. | a candidate
+Ce candidat est plus sérieux que les autres. = This candidate is more serious than the others. = *les autres* is the others, with no noun after it.
+Quel candidat a perdu quelque chose cette semaine ? = Which candidate lost something this week? = *quel* matches *candidat*, masculine. *quelque chose* is something.
+Avant, la directrice *choisissait* toujours un candidat timide. = The principal always used to choose a shy candidate. = Verbs like *finir* and *choisir* add -iss- in the *imparfait*: *choisissait*.
+Hier, Zoé *a choisi* trois candidats sur une longue liste. = Yesterday, Zoé chose three candidates from a long list. = French chooses *sur une liste*, on a list. English says from.
+@clue Le dernier candidat est professeur, et il n’a rien perdu. = The last candidate is a teacher, and he hasn’t lost anything. = The first candidate is a teacher, and he hasn’t lost anything. = The last candidate is a bus driver, and he hasn’t lost anything. = *ne … rien* is nothing. A person who has lost nothing doesn’t need a detective. = *dernier* is last. When did he come in? = *professeur* is a job at a school. Does he drive?
+@word qualité | une | f | quality, strength | montrer | to show | Quality with a French ending | English words in -ty often end in -té in French: quality is qualité. For a person, une qualité is a good point. Say kah-lee-tay. | a quality | qualités
+Le courage est une qualité plus utile que la magie. = Courage is a more useful quality than magic. = Here *utile* comes after its noun, and *plus … que* goes around it.
+Est-ce que la politesse est une qualité importante ? = Is politeness an important quality? = French puts *la* before an idea: *la politesse*, *la magie*.
+Avant, Malik était timide, et il ne *montrait* pas ses qualités. = Malik used to be shy, and he didn’t show his strengths. = Two descriptions of the past, so two *imparfait*: *était* and *montrait*.
+Pendant l’entrevue, le professeur *a montré* une belle qualité : il écoute. = During the interview, the teacher showed a fine quality: he listens. = *belle* comes before the noun, like *grande* and *petite*.
+@clue Le témoin a une qualité utile : il entend tous les bruits. = The witness has a useful quality: he hears every noise. = The witness has a useful quality: he sees every colour. = The client has a useful quality: he hears every noise. = *tous les bruits* is all the noises. He even hears steps. = *entendre* is to hear. Does he use his eyes or his ears? = *le témoin* is the witness. Is that the client?
+@word défaut | un | m | flaw, fault | cacher | to hide | Not a computer default | Un défaut is a weak point in a person or a thing. It is the opposite of une qualité. The ending -aut sounds like oh, with a silent t: say day-foh. | a flaw
+Son seul défaut est plus drôle que grave. = Her only flaw is more funny than serious. = *plus drôle que grave* compares two adjectives. *seul* before a noun is only.
+Est-ce que tu connais ton plus gros défaut ? = Do you know your biggest flaw? = *connaître* is to know a person, a place or a thing. *ton plus gros* is your biggest.
+Avant, Sam *cachait* son défaut : il mangeait tard le soir. = Sam used to hide his flaw: he ate late in the evening. = *mangeait* keeps an e after the g, so the g stays soft.
+Le premier candidat *a caché* un petit défaut : il ronfle. = The first candidate hid a small flaw: he snores. = He hid it once, in the interview, so *passé composé*. He still snores, so present.
+@clue La lettre a un défaut : il n’y a pas de signature. = The letter has a flaw: there is no signature. = The letter has a flaw: there is no question. = The contract has a flaw: there is no signature. = A letter with no signature is no use, unless you can read the crumbs. = *signature* is the same word in English. What do you put at the end of a letter? = *la lettre* is the letter. Which paper is it about?
+@word témoignage | un | m | witness account, testimony | écouter | to listen to | What a témoin gives | You know témoin, a witness. Un témoignage is the story that the witness tells you. Say tay-mwah-nyazh, with ny as in canyon. | a witness account
+Ce témoignage est plus utile que ma loupe. = This witness account is more useful than my magnifying glass. = *utile* is the same for masculine and feminine.
+Nous n’avons pas encore de témoignage sérieux. = We don’t have a serious witness account yet. = After *pas encore*, *un* becomes *de*.
+Avant, l’inspecteur Roy *écoutait* chaque témoignage en silence. = Inspector Roy used to listen to every witness account in silence. = No *à* after *écouter*: it already means to listen to.
+Hier, j’*ai écouté* le témoignage du concierge deux fois. = Yesterday, I listened to the concierge’s account twice. = *deux fois* is twice, literally two times. *du* is *de* plus *le*.
+@clue Selon ce témoignage, les petits pas étaient rapides et mouillés. = According to this account, the small steps were quick and wet. = According to this account, the small steps were slow and wet. = According to this account, the small steps were quick and dry. = Three words to keep in the file: small, quick and wet. = *rapides* looks like rapid. Is that slow? = *mouillés* is wet. What does rain do to your feet?
+@talk
+Monsieur Gagnon, est-ce que vous avez écrit cette lettre ? = Mr. Gagnon, did you write this letter? = *vous* for an adult, even a kind one. *écrit* is the participle of *écrire*. = Non, mais j’ai entendu un bruit bizarre dans l’escalier. = No, but I heard a strange noise on the stairs. = *un escalier* is singular in French: the whole staircase. = non, mais j’ai entendu …
+Madame, quelle est votre plus grande qualité ? = Madam, what is your greatest strength? = *quelle* matches *qualité*. *votre* is the polite your. = J’écoute les gens, et je leur réponds poliment. = I listen to people, and I answer them politely. = *répondre à quelqu’un* gives *leur* for several people. = j’écoute … · je leur réponds …
+@model
+Solid = Pour cette entrevue, j’ai préparé dix questions. Le premier candidat est arrivé à neuf heures, et je lui ai montré la lettre. Il avait un petit défaut et une grande qualité : il écoutait bien. Son témoignage était utile, mais ce n’était pas notre client. = For this interview, I prepared ten questions. The first candidate arrived at nine o’clock, and I showed him the letter. He had a small flaw and a great strength: he listened well. His account was useful, but he was not our client.
+@gap
+Les voisins attendent dehors, alors Zoé ___ ouvre la porte. = leur / les / lui = She opens the door for them: *leur* stands for *aux voisins*. = *les* would be the thing she opens, but she opens *la porte*. = *lui* is for one person. *les voisins* are several.
+Ce contrat est important : nous ___ gardons dans un tiroir. = le / lui / la = *garder* takes a direct object, and *contrat* is masculine: *le*. = *lui* is to him or to her. A contract is a thing we keep. = *la* is for a feminine word. It is *un contrat*.
+Madame, est-ce que vous pouvez ___ décrire ce bruit ? = me / moi / je = Before the verb, to me is *me*. = *moi* stands alone or after a preposition: *avec moi*. = *je* is only for a subject. The subject here is *vous*.
+Il ronfle, mais c’est son seul ___. = défaut / témoignage / candidat = Snoring is a small weak point: *un défaut*. = *un témoignage* is what a witness tells you. = *un candidat* is a person, not a habit.
+@lie
+Je vais téléphoner lui ce soir. = Je vais lui téléphoner ce soir. = Je lui téléphone ce soir. = *lui* goes before the whole verb: *lui téléphoner*. = This one is true French: *lui* before the whole verb. = This one is true French: *lui* before *téléphone*.
+Je ne montre leur pas la lettre. = Je ne leur montre pas la lettre. = Je ne veux pas leur montrer la lettre. = *leur* goes before the verb, and *pas* comes after it. = This one is true French: *ne … pas* goes around *leur montre*. = This one is true French: *leur* before *montrer*.
+C’est une belle témoignage. = C’est un beau témoignage. = C’est une belle qualité. = Most nouns in -age are masculine, and so is this one: *un beau témoignage*. = This one is true French: *un* and *beau* match. = This one is true French: *qualité* is feminine.
+@read read = Three interviews, three times no
+Hier, Léa a collé une question sur la porte : « Qui a écrit cette lettre ? » = Yesterday, Léa stuck a question on the door: “Who wrote this letter?”
+Ce matin, nous avons préparé trois entrevues, et Zoé a accueilli les candidats. = This morning, we prepared three interviews, and Zoé welcomed the candidates.
+Le premier, c’était M. Gagnon, le concierge de notre immeuble. = The first one was Mr. Gagnon, the concierge of our building.
+Je lui ai demandé : « Monsieur, est-ce que vous avez perdu quelque chose ? » = I asked him: “Sir, have you lost something?”
+« Oui, mes clés ! Je les perds chaque semaine, et je les retrouve toujours. » = “Yes, my keys! I lose them every week, and I always find them again.”
+Il n’avait pas écrit la lettre, mais son témoignage était important. = He had not written the letter, but his account was important.
+« Hier matin, à six heures, je nettoyais l’escalier, et j’ai entendu un bruit. » = “Yesterday morning, at six o’clock, I was cleaning the stairs, and I heard a noise.”
+Je lui ai dit : « Décrivez-moi ce bruit, s’il vous plaît. » = I said to him: “Describe this noise to me, please.”
+« C’étaient des petits pas, rapides et mouillés. » = “They were small steps, quick and wet.”
+Ce détail était précis, alors je l’ai écrit dans mon carnet. = This detail was precise, so I wrote it in my notebook.
+Ensuite, nous avons téléphoné à l’hôtel de Mme Tremblay, à Québec. = Then, we phoned Mme Tremblay’s hotel, in Québec City.
+Elle offre souvent des biscuits à ses clients, alors elle était sur notre liste. = She often offers cookies to her guests, so she was on our list.
+« Vous cherchez un client ? Moi aussi, mon hôtel est vide cette semaine ! » = “You are looking for a client? Me too, my hotel is empty this week!”
+Elle n’avait rien perdu, et elle ne connaissait pas la lettre. = She had not lost anything, and she did not know the letter.
+Le dernier candidat était un professeur de français. = The last candidate was a French teacher.
+Il a lu la lettre avec un crayon rouge, sans dire un mot. = He read the letter with a red pencil, without saying a word.
+Puis il nous a montré trois erreurs et une miette. = Then he showed us three mistakes and a crumb.
+« Moi, je ne cache pas mes erreurs, je les corrige ! » = “I don’t hide my mistakes, I correct them!”
+Léa a fait un tableau avec les qualités et les défauts de chaque candidat. = Léa made a chart with the strengths and the flaws of each candidate.
+M. Gagnon entend tout, mais il perd ses clés. = Mr. Gagnon hears everything, but he loses his keys.
+Mme Tremblay est gentille, mais elle habite trop loin. = Mme Tremblay is kind, but she lives too far away.
+Zoé a hésité, puis elle a posé une bonne question. = Zoé hesitated, then she asked a good question.
+« Pourquoi est-ce que ce client ne veut pas dire son nom ? » = “Why doesn’t this client want to say his or her name?”
+Personne n’a répondu : ce soir, notre liste est vide. = Nobody answered: tonight, our list is empty.
+@rq What does Mr. Gagnon lose every week? = His keys = His notebook = His red pencil = *mes clés ! Je les perds chaque semaine*. *les* stands for the keys. = The notebook belongs to you, the inspector. Read the answer that starts with *oui*. = The teacher has the red pencil. Read the first interview again.
+@rq What was Mr. Gagnon doing when he heard the noise? = Cleaning the stairs = Sleeping = Opening the door = *je nettoyais l’escalier, et j’ai entendu un bruit*: the scene, then the event. = At six o’clock he was already at work. Look for the verb with *je* before the noise. = Nobody opens a door in his story. Look for the word *escalier*.
+@rq Why was Mme Tremblay on the list? = She often gives cookies to her guests = She had lost something = She lives beside the agency = *Elle offre souvent des biscuits à ses clients, alors elle était sur notre liste*. = The text says *elle n’avait rien perdu*. Look for the word *liste*. = She lives in Québec City, and that is too far. Look for the word *alors*.
+@rq What did the teacher find in the letter? = Three mistakes and a crumb = Three crumbs and a mistake = A name and an address = *il nous a montré trois erreurs et une miette*. = The numbers are the other way round. Read what comes after *trois*. = The letter still has no name. Read what he showed you after *puis*.
+@rq What does Zoé want to know? = Why the client hides his or her name = Why the hotel is empty = Who cleaned the stairs = *Pourquoi est-ce que ce client ne veut pas dire son nom ?* = The hotel comes up on the phone, not in Zoé’s question. Look for *pourquoi*. = Mr. Gagnon already told you that. Look for the question after *Zoé a hésité*.
+@culture French is spoken on five continents. In its 2026 report, the OIF, the organization of French-speaking countries, counts about 396 million French speakers. That makes French the fourth most spoken language in the world. About 65 percent of these speakers live in Africa.
+@source Organisation internationale de la Francophonie (OIF), La langue française dans le monde, 2026
+@cognate détail = detail = tail = retail
+@cognate précis = precise = precious = previous
+@cognate hésité = hesitated = inherited = hated
+@lex
+petits pas | noun, m | small steps | Here pas is a noun: one step you take with your foot. It looks just like the pas of ne … pas. Say puh-tee pah. | petits_pas | Noah fait des petits pas. = Noah takes small steps. ; Je marche à petits pas. = I walk with small steps.
+détail | noun, m | detail | A small thing that can solve a big case. Say day-tie. | détail détails:details | C’est un détail important. = It’s an important detail. ; Raconte tous les détails ! = Tell all the details!
+précis | adjective | precise, exact | The s is silent for a man or a masculine word. Say pray-see. | précis précise:precise précises:precise | À midi précis = at exactly noon ; Ta réponse est précise. = Your answer is precise.
+hésiter | verb | to hesitate | To wait because you are not sure. Say ay-zee-tay. | hésite:hesitates hésité:hesitated hésiter:to_hesitate | Il hésite entre deux films. = He hesitates between two films. ; N’hésite pas ! = Don’t hesitate!
+@add
+nettoyer | nettoyais:was_cleaning
+décrire | décrivez:describe
+garder | gardons:keep
+rapide | rapides:quick

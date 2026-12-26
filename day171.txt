@@ -1,0 +1,113 @@
+@title A note in the change
+@intro The agency has earned its first real cheque, so you are off to the bank. Learn five words, learn what French does after when and as soon as, then listen carefully: there is more than money in the change.
+@end Dans la monnaie, il y a un petit mot : « Jeudi, vous trouverez votre parapluie ! » = In the change, there is a note: “On Thursday, you will find your umbrella!” = *la monnaie* is change, not money in general. *un petit mot* is a little word, and also a short note.
+@after Mr. Gagnon doesn’t believe in notes that know the future. He puts this one in his pocket, just in case.
+@next the hairdresser has a note too, and it promises a very strange customer. Who will push the door open?
+@pins 200,262 62,300 66,64 330,30 200,36
+@tool Review: when, and now as soon as = English says when I arrive, even for tomorrow. French looks at the real time. If it is still ahead, both halves take the future: *quand j’arriverai, je t’appellerai*. *Dès que*, as soon as, works the same way: *dès que la banque ouvrira, nous entrerons*. For a habit, keep the present in both halves.
+Quand la banque ouvrira, nous serons devant la porte. = When the bank opens, we will be in front of the door. = Two futures in French: *ouvrira* and *serons*. English shows only the second one.
+Dès que Zoé aura son argent, elle achètera des bonbons. = As soon as Zoé has her money, she will buy candy. = *aura* is *avoir* in the future. English says has, but she doesn’t have it yet.
+Est-ce que vous nous appellerez dès que vous trouverez la clé ? = Will you call us as soon as you find the key? = *dès que* can also sit in the middle. Both verbs stay in the future.
+Qu’est-ce que tu feras quand tu auras dix-huit ans ? = What will you do when you are eighteen? = Your birthday is still ahead, so *tu auras*, not *tu as*.
+Quand il pleut, M. Gagnon cherche toujours son parapluie. = When it rains, Mr. Gagnon always looks for his umbrella. = This is a habit, not a plan, so both verbs are in the present.
+@word guichet | un | m | counter window, wicket | fermer | to close | A small window with a person behind it | A teller or a ticket seller sits behind it. English wicket is a cousin of this word, and some people in Canada still use it for a ticket window. Say ghee-sheh. | a counter window
+Ce guichet est plus petit que les autres, mais la file est plus courte. = This counter window is smaller than the others, but the line is shorter. = *la file* is a line of people. *courte* has an e because *file* is feminine.
+À quel guichet est-ce que je peux déposer un chèque, monsieur ? = At which counter window can I deposit a cheque, sir? = In French, *à* has to come first: *à quel guichet*. It can’t wait at the end.
+Hier, on *a fermé* le guichet à cinq heures. = Yesterday, they closed the counter window at five o’clock. = *on* is they here: somebody at the bank.
+Dès que le dernier client sortira, on *fermera* le guichet. = As soon as the last customer leaves, they will close the counter window. = *sortira* and *fermera*: two futures, because nobody has left yet.
+@clue Au guichet, il y avait un petit papier plié dans la monnaie. = At the counter window, there was a small folded piece of paper in the change. = At the counter window, there was a small folded piece of paper on the floor. = At the counter window, there was a large folded piece of paper in the change. = The teller counted the coins twice, and he didn’t see it. Somebody has quick hands. = *dans la monnaie* is among the coins. Is that where your feet are? = *petit* is about size. Could it hide between two coins?
+@word chèque | un | m | cheque | signer | to sign | Cheque with an accent | It is the Canadian spelling cheque, with one accent added. The è sounds like the e in bed. Say shek. | a cheque
+Ce chèque est plus vieux que Zoé ! = This cheque is older than Zoé! = *vieux* already ends in x with one cheque. Nothing changes with two.
+Vous n’avez pas signé votre chèque, madame. = You haven’t signed your cheque, madam. = In the past, *ne … pas* goes around *avez*, not around *signé*.
+Mme Tremblay *a signé* un chèque de cent dollars pour l’agence. = Mrs. Tremblay signed a hundred-dollar cheque for the agency. = French puts the amount after *de*: *un chèque de cent dollars*.
+Quand vous serez au guichet, vous *signerez* le chèque. = When you are at the counter window, you will sign the cheque. = *vous serez* is *être* in the future. English is happy with you are.
+@clue Le chèque a une signature, mais le petit mot n’en a pas. = The cheque has a signature, but the note doesn’t have one. = The cheque has a signature, and the note has one too. = The cheque has a stain, but the note doesn’t have one. = Whoever wrote the note doesn’t want to be thanked, or caught. = *n’en a pas* is doesn’t have one. Did you see *pas*? = *une signature* is a name written by hand. Can you wash it off?
+@word banque | une | f | bank | trouver | to find | Bank, dressed in French | The k of bank becomes que, and the a goes through your nose. It is only the bank with money, never the side of a river. Say bahnk. | a bank
+Cette banque est plus loin que la boulangerie. = This bank is farther than the bakery. = *plus loin que* is farther than. *loin* never changes.
+Excusez-moi, madame, est-ce que vous cherchez la banque ? = Excuse me, madam, are you looking for the bank? = *chercher* already means to look for. Don’t add *pour*.
+Hier, Malik *a trouvé* une banque près de la bibliothèque. = Yesterday, Malik found a bank near the library. = *près de* plus *la* stays *près de la*.
+Dès que vous *trouverez* la banque, vous tournerez à gauche. = As soon as you find the bank, you will turn left. = The future can give friendly directions: *vous tournerez*.
+@clue Avant d’aller à la banque, M. Gagnon n’avait parlé de son parapluie à personne. = Before going to the bank, Mr. Gagnon hadn’t told anybody about his umbrella. = Before going to the bank, Mr. Gagnon had told everybody about his umbrella. = Before going to the bank, Mr. Gagnon hadn’t told anybody about his hat. = So how did the writer of the note know that he had lost it? = *ne … personne* is nobody. Is that a crowd? = *un parapluie* is for the rain. Do you wear it?
+@word distributeur | un | m | cash machine | utiliser | to use | A machine that hands things out | It gives you banknotes, or a snack, or a drink. In Canada, the one with money is usually called un guichet automatique, a counter window that works by itself. Say dees-tree-bew-tuhr. | a cash machine
+Ce distributeur est plus rapide que le guichetier, mais il ne sourit jamais. = This cash machine is faster than the teller, but it never smiles. = *ne … jamais* is never. It goes around *sourit*.
+Au Québec, on ne dit pas souvent « distributeur » : on dit « guichet automatique ». = In Québec, people don’t often say “distributeur”: they say “guichet automatique”. = Both are correct French. On a trip, listen for the local one.
+Hier soir, j’*ai utilisé* le distributeur près du cinéma. = Last night, I used the cash machine near the movie theatre. = *près de* plus *le* gives *près du*.
+Quand la banque sera fermée, vous *utiliserez* le distributeur. = When the bank is closed, you will use the cash machine. = *sera* is still ahead. *fermée* agrees with *la banque*.
+@clue Le petit mot ne vient pas du distributeur : une personne l’a écrit à la main. = The note doesn’t come from the cash machine: a person wrote it by hand. = The note doesn’t come from the cash machine: a person printed it. = The note doesn’t come from the teller: a person wrote it by hand. = So we are looking for a person with neat handwriting and a good memory. = *à la main* is by hand. Do you need a printer for that? = *un distributeur* is a machine. Does the teller plug himself in?
+@word guichetier | un | m | teller | saluer | to greet | The person at the guichet | Add -ier to guichet, and you get the person who works there. A woman is une guichetière. Say gheesh-tyay. | a teller
+Le guichetier compte plus vite que Gaston, et il ne mange pas les chèques. = The teller counts faster than Gaston, and he doesn’t eat the cheques. = *plus vite que* is faster than, with a verb. *plus rapide que* goes with a noun.
+Est-ce que vous êtes le nouveau guichetier, monsieur ? = Are you the new teller, sir? = *nouveau* comes before the noun, like new in English.
+Gaston *a salué* le guichetier avec son aile droite. = Gaston greeted the teller with his right wing. = *droite* has an e, because *une aile* is feminine.
+Dès que le guichetier arrivera, nous le *saluerons*. = As soon as the teller arrives, we will greet him. = *le* is him, right before the verb.
+@clue Le guichetier n’a rien écrit, et il ne sait pas d’où vient le petit mot. = The teller wrote nothing, and he doesn’t know where the note comes from. = The teller wrote nothing, but he knows very well where the note comes from. = The teller said nothing, and he doesn’t know where the note comes from. = His handwriting is terrible, by the way. Nobody could read a prediction from him. = *il ne sait pas*: look at the two small words around *sait*. = *écrit* comes from *écrire*. Do you do that with your voice?
+@talk
+Bonjour, monsieur. Est-ce que vous pouvez déposer ce chèque pour moi ? = Hello, sir. Can you deposit this cheque for me? = *vous* for a teller you don’t know. *déposer* is the word for a cheque. = Oui, madame. Dès que vous signerez ici, je le déposerai. = Yes, madam. As soon as you sign here, I will deposit it. = Two futures after *dès que*. *le* is the cheque. = oui, dès que vous … · je le déposerai
+Qu’est-ce que vous ferez quand la banque fermera ? = What will you do when the bank closes? = The bank is still open, so *fermera*, in the future. = Quand elle fermera, je rentrerai à pied, sous la pluie. = When it closes, I will walk home, in the rain. = *elle* is the bank. French says under the rain: *sous la pluie*. = quand elle fermera, je …
+@model
+Solid = Lundi, nous sommes allés à la banque avec notre premier chèque. Le guichetier a compté la monnaie deux fois. Puis M. Gagnon a trouvé un petit mot : « Jeudi, vous trouverez votre parapluie. » Quand jeudi arrivera, nous saurons la vérité. = On Monday, we went to the bank with our first cheque. The teller counted the change twice. Then Mr. Gagnon found a note: “On Thursday, you will find your umbrella.” When Thursday comes, we will know the truth.
+@gap
+Quand tu ___ ton argent, tu achèteras un cadeau. = auras / as / avais = Both halves are ahead: *tu auras*, *tu achèteras*. = *tu as* follows English. French wants the future here, because the money hasn’t come yet. = *tu avais* is the past. Look at *tu achèteras*.
+Dès que la banque ___, nous entrerons. = ouvrira / a ouvert / ouvrir = *nous entrerons* is ahead, so *ouvrira* is too. = *a ouvert* is already done. Then why are we still outside? = After *la banque*, you need a verb with an ending, not the whole verb.
+Quand il pleut, je ___ mon parapluie. = prends / prendrai / prendre = A habit: *il pleut* is in the present, so *je prends* is too. = *prendrai* is one plan for later. Look at *il pleut*: which time is it? = *prendre* is the whole verb. *je* needs an ending.
+Avant de déposer un ___, il faut le signer. = chèque / guichet / distributeur = You sign it, then the bank gives you the money: *un chèque*. = *un guichet* is a window. Please don’t write on it. = *un distributeur* is a machine. It can’t fit in your pocket.
+@lie
+Quand j’arrive demain, je t’appellerai. = Quand j’arriverai demain, je t’appellerai. = Quand j’arrive chez moi, j’appelle mon chien. = With *demain*, both halves take the future: *quand j’arriverai*. = This one is true French: two futures. = This one is true French: a habit, so two presents.
+Dès que il pleuvra, nous rentrerons. = Dès qu’il pleuvra, nous rentrerons. = Dès que Léa arrivera, nous rentrerons. = *que* loses its e before a vowel: *dès qu’il*. = This one is true French: *dès qu’il*, then two futures. = This one is true French: *Léa* starts with L, so *que* stays whole.
+Elle a perdu une chèque. = Elle a perdu un chèque. = Elle a trouvé une banque. = *chèque* is masculine: *un chèque*. = This one is true French: *un chèque*. = This one is true French: *banque* is feminine.
+@read listen = Something in the change
+Lundi matin, nous sommes entrés à la banque avec notre premier vrai chèque. = On Monday morning, we walked into the bank with our first real cheque.
+D’habitude, les clients de l’agence nous paient en biscuits. = Usually, the agency’s clients pay us in cookies.
+M. Gagnon était dans la file, et l’eau coulait de son chapeau. = Mr. Gagnon was in the line, and water was running off his hat.
+« Où est votre parapluie, monsieur ? » a demandé Léa. = “Where is your umbrella, sir?” asked Léa.
+« Je l’ai perdu la semaine dernière, mais c’est un secret ! » = “I lost it last week, but it’s a secret!”
+Le guichetier a ouvert son guichet, et Gaston l’a salué avec son aile. = The teller opened his window, and Gaston greeted him with his wing.
+« Dès que vous signerez ici, je vous donnerai votre argent », m’a-t-il dit. = “As soon as you sign here, I will give you your money,” he told me.
+J’ai signé avec mes gants blancs, et il a compté les dollars deux fois. = I signed in my white gloves, and he counted the dollars twice.
+Ensuite, M. Gagnon a demandé de la monnaie pour l’autobus. = Next, Mr. Gagnon asked for change for the bus.
+Le guichetier lui en a donné, et un petit papier plié est tombé. = The teller gave him some, and a small folded piece of paper fell out.
+Dessus, quelqu’un avait écrit : « Jeudi, vous trouverez votre parapluie. » = On it, somebody had written: “On Thursday, you will find your umbrella.”
+« Ce n’est pas moi ! a dit le guichetier. Moi, j’écris seulement des chiffres. » = “It wasn’t me!” said the teller. “I only write numbers.”
+« C’est peut-être le guichet automatique ? » a demandé Malik. = “Maybe it was the cash machine?” asked Malik.
+Nous l’avons examiné, mais il ne donnait que de l’argent. = We examined it, but it only gave out money.
+Gaston lui a demandé un biscuit, et l’écran est resté noir. = Gaston asked it for a cookie, and the screen stayed black.
+M. Gagnon a relu le petit mot trois fois. = Mr. Gagnon read the note again three times.
+« Je n’en avais parlé à personne avant ce matin ! Qui peut savoir ça ? » = “I hadn’t told anybody about it before this morning! Who can know that?”
+« Quand vous le trouverez, vous nous appellerez », a dit Léa. = “When you find it, you will call us,” said Léa.
+« Et s’il pleut avant jeudi ? » a-t-il demandé. = “And what if it rains before Thursday?” he asked.
+Sam lui a offert un grand sac de la boulangerie comme chapeau. = Sam offered him a big bakery bag as a hat.
+M. Gagnon est rentré sous la pluie, et il sentait bon le pain chaud. = Mr. Gagnon went home in the rain, and he smelled nicely of warm bread.
+@rq How do the agency’s clients usually pay? = In cookies = By cheque = With dollars from the machine = *D’habitude, les clients de l’agence nous paient en biscuits.* = This is their first real cheque ever. Listen for *d’habitude*. = The machine comes later, and it isn’t for clients. Listen for *d’habitude*.
+@rq What does Mr. Gagnon ask the teller for? = Change for the bus = A new umbrella = A bag from the bakery = *M. Gagnon a demandé de la monnaie pour l’autobus.* = He has lost an umbrella, but a bank doesn’t sell them. Listen for *a demandé*. = That is a present from Sam, at the end. Listen for the words before *pour l’autobus*.
+@rq What does the note say about Thursday? = Mr. Gagnon will find his umbrella = Mr. Gagnon will lose his umbrella = It will rain all day = *Jeudi, vous trouverez votre parapluie.* = He has already lost it. Listen to the verb after *jeudi*. = Mr. Gagnon worries about rain before Thursday. What does the paper itself say?
+@rq Why does the teller say he didn’t write it? = He only writes numbers = He has no pen = He can’t see without his glasses = *Moi, j’écris seulement des chiffres.* = Nobody talks about a pen. Listen for *seulement*. = Nobody talks about glasses. Listen for the word after *j’écris seulement*.
+@rq What does Sam give Mr. Gagnon at the end? = A bakery bag to wear as a hat = A warm loaf of bread = His own umbrella = *Sam lui a offert un grand sac de la boulangerie comme chapeau.* = There is only the smell of bread. What was the bread in before? = Sam has no umbrella here. Listen for the words after *un grand sac*.
+@sound Spell your name at the bank = French uses fewer capital letters than English: *lundi*, *mai* and *français* start with a small one. Names keep their capital. To spell a name, say the letters the French way: E is uh, G is zhay, J is zhee. Then name the accent.
+Le lundi, Léa étudie le français. = On Mondays, Léa studies French.
+Zoé s’écrit Z, O, E accent aigu. = Zoé is spelled Z, O, E with an acute accent.
+Est-ce que votre nom s’écrit avec deux N, monsieur ? = Is your name spelled with two Ns, sir?
+@lex
+petit mot | phrase | note, short message | A little word, and also a few lines you leave for somebody. Say puh-tee moh. | petit_mot petits_mots:notes | J’ai laissé un petit mot sur la table. = I left a note on the table. ; Merci pour ton petit mot ! = Thanks for your note!
+guichet automatique | noun, m | bank machine | The usual name in Canada for a machine that gives you money. Say ghee-sheh oh-toh-mah-teek. | guichet_automatique guichets_automatiques:bank_machines | Le guichet automatique est dehors. = The bank machine is outside. ; Je cherche un guichet automatique. = I am looking for a bank machine.
+dessus | adverb | on it, on top | The opposite of dessous. The u is the sharp sound of tu. Say duh-sew. | dessus | Prends cette chaise et monte dessus. = Take this chair and climb on it. ; Il y a une étiquette dessus. = There is a label on it.
+chiffre | noun, m | digit, number | The signs from 0 to 9. Say sheefr. | chiffre chiffres:numbers,_digits | Écris le prix en chiffres. = Write the price in numbers. ; Mon code a quatre chiffres. = My code has four digits.
+code | noun, m | code | The same word as in English. Say kod. | code codes | Quel est le code de la porte ? = What is the code for the door? ; J’ai oublié mon code. = I forgot my code.
+dix-huit | number | eighteen | Ten and eight. Say dee-zweet. | dix-huit | Il a dix-huit ans. = He is eighteen. ; Le film dure dix-huit minutes. = The film lasts eighteen minutes.
+gant | noun, m | glove | It covers your hand and all its fingers. Say gahn. | gant gants:gloves | J’ai perdu un gant. = I lost a glove. ; Ses gants sont blancs. = His gloves are white.
+accent aigu | noun, m | acute accent | The accent on é. It goes up to the right. Say ak-sahn-tay-gew. | accent_aigu accents_aigus:acute_accents | Zoé a un accent aigu. = Zoé has an acute accent. ; N’oublie pas l’accent aigu ! = Don’t forget the acute accent!
+jeudi | noun, m | Thursday | The day after Wednesday. It starts with a small letter. Say zhuh-dee. | jeudi jeudis:Thursdays | Jeudi, il y a un match. = On Thursday, there is a game. ; Le magasin ferme tard le jeudi. = The store closes late on Thursdays.
+@add
+dès que | dès:as_soon
+acheter | achètera:will_buy achèteras:will_buy
+appeler | appellerez:will_call
+sortir | sortira:will_leave
+signer | signerez:will_sign
+utiliser | utiliserez:will_use
+saluer | saluerons:will_greet
+déposer | déposerai:will_deposit
+rentrer | rentrerai:will_go_home rentrerons:will_go_home
+savoir | saurons:will_know
+entrer | entrerons:will_go_in
+donner | donnait:gave
+relire | relu:read_again
+lettre | z:letter_Z o:letter_O e:letter_E n:letter_N
+payer | paient:pay

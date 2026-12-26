@@ -1,0 +1,98 @@
+@title The worst soup in town
+@intro Another night, another star. This time, the review describes the soup, the pot and even the steam. Learn five words from behind the kitchen door, review how to say the most and the least, then read the whole visit.
+@end La critique parle de la grande marmite : son auteur a vu la cuisine ! = The review talks about the big pot: its author has seen the kitchen! = *son* matches *auteur*, a masculine word, so it can be its, his or her. It doesn’t tell you who wrote the review.
+@after Gaston comes out of the kitchen faster than he went in. He says the big pot was looking at him.
+@next the author signs with a very strange name.
+@pins 70,30 56,330 330,30 336,232 200,50
+@tool Review: the most and the least = For the most or the least, put *le*, *la* or *les* before *plus* or *moins*. A short adjective like *petit* comes before its noun: *le plus petit bol*. Most others come after it, and the little word comes twice: *la table la plus calme*. Then *de* says in: *de la ville*. An adverb always takes *le*: *le plus vite*.
+C’est le plus petit restaurant de la ville. = It’s the smallest restaurant in town. = *petit* stands before the noun, so one *le* is enough. English says in, French says *de*.
+La table la plus calme est près de la fenêtre. = The quietest table is near the window. = *calme* stands after the noun, so *la* comes twice.
+Les desserts les moins chers sont sur cette page. = The least expensive desserts are on this page. = *les moins chers*: the least works just like the most, and *chers* takes an s.
+De toute l’équipe, Zoé mange le plus lentement. = Of the whole team, Zoé eats the most slowly. = *lentement* is an adverb, so it takes *le*, even for a girl.
+Cette question est la plus importante de toutes. = This question is the most important of all. = *toutes* stands for all the questions, so it is feminine and plural.
+@word tablier | un | m | apron | attacher | to tie, to fasten | A table you can wear | Tablier comes from table. Think of a small tablecloth tied around you. Say tah-blee-yay. | an apron
+Le tablier de Sam est le plus sale de la cuisine. = Sam’s apron is the dirtiest in the kitchen. = *le plus sale* alone, with no noun after it, because *tablier* came first.
+Est-ce que vous avez un tablier pour une oie, madame ? = Do you have an apron for a goose, madam? = After *pour*, say who will wear it.
+Le dimanche, mon père *attachait* son tablier, et il préparait des crêpes. = On Sundays, my father used to tie on his apron and make crêpes. = *le dimanche* is every Sunday: two habits, two verbs in the *imparfait*.
+Ce soir, Gaston *a attaché* un tablier blanc pour entrer dans la cuisine. = Tonight, Gaston tied on a white apron to get into the kitchen. = *pour* plus a whole verb gives the goal: *pour entrer*.
+@clue Tous les tabliers sont dans la cuisine, et les clients n’y entrent jamais. = All the aprons are in the kitchen, and the customers never go in there. = All the aprons are in the kitchen, and the customers often go in there. = All the aprons are in the garden, and the customers never go in there. = *y* stands for the kitchen. So who can describe the pots? = *ne … jamais* is never. Do the customers go in or not? = *la cuisine* is a room where people cook. Is it outside?
+@word marmite | une | f | cooking pot | remplir | to fill | A pot for a crowd | Une marmite is deep and heavy, with a lid: a pot for enough soup for a whole hockey team. Say mar-meet. | a cooking pot
+Cette marmite est la plus lourde de la cuisine. = This pot is the heaviest in the kitchen. = *lourde* is the feminine of *lourd*. You hear the d now.
+Monsieur, pourquoi est-ce que cette oie reste loin de la marmite ? = Sir, why is this goose staying far from the pot? = *loin de* is far from. Gaston has his reasons.
+Avant, un jeune cuisinier *remplissait* la marmite d’eau froide chaque matin. = A young cook used to fill the pot with cold water every morning. = French fills something *de* something: *remplir d’eau*.
+Hier, les cuisiniers *ont rempli* la marmite de légumes. = Yesterday, the cooks filled the pot with vegetables. = *de légumes*: again *de*, where English says with.
+@clue La critique dit : « La soupe était dans la grande marmite, pas dans la petite. » = The review says: “The soup was in the big pot, not in the small one.” = The review says: “The soup was in the small pot, not in the big one.” = The review says: “The sauce was in the big pot, not in the small one.” = *la petite* stands for *la petite marmite*. On the table, a customer sees only a bowl. = Look at the word after *pas dans*. Which pot was it not in? = *la soupe* or *la sauce*? Read the first noun after *dit* again.
+@word poêle | une | f | frying pan | chauffer | to heat | One letter in un or une | Une poêle is a frying pan, but un poêle is a stove that heats a room. They sound the same. Say pwahl. | a frying pan
+La plus vieille poêle est parfois la meilleure. = The oldest frying pan is sometimes the best one. = *vieille* is the feminine of *vieux*, and it goes before the noun.
+Ne touchez pas cette poêle, elle est très chaude ! = Don’t touch this frying pan, it’s very hot! = An order with *vous* and *ne … pas*. *chaude* matches *poêle*.
+Dans l’ancien temps, on *chauffait* la poêle sur un feu de bois. = In the old days, people used to heat the frying pan over a wood fire. = *on* is people in general. *un feu de bois* is a wood fire.
+Ce matin, Sam *a chauffé* la poêle, puis il a ajouté du beurre. = This morning, Sam heated the frying pan, then he added some butter. = *puis* puts the two steps in order.
+@clue La critique ne parle pas de la poêle, seulement de la marmite. = The review doesn’t talk about the frying pan, only about the pot. = The review doesn’t talk about the pot, only about the frying pan. = The menu doesn’t talk about the frying pan, only about the pot. = *parler de* is to talk about. This author knows one pot very well. = *seulement* is only. Which word comes after it? = *la critique* gives the stars. Does a menu do that?
+@word couvercle | un | m | lid | soulever | to lift | It covers the pot | Couvrir is to cover, and un couvercle covers a pot or a box. Say koo-vair-kl. | a lid
+Le couvercle rouge est le moins lourd de tous. = The red lid is the least heavy of all. = *le moins lourd* is the lightest one. The s of *tous* is pronounced here, because no noun follows.
+Où est-ce que vous avez mis le couvercle, monsieur ? = Where did you put the lid, sir? = *mis* is the participle of *mettre*. The s is silent.
+Quand il avait faim, mon frère *soulevait* tous les couvercles. = When he was hungry, my brother used to lift all the lids. = French says to have hunger: *avoir faim*.
+Hier soir, j’*ai soulevé* le couvercle, et Gaston a crié. = Last night, I lifted the lid, and Gaston screamed. = Two quick events, so two *passé composé*.
+@clue L’auteur a écrit : « Le couvercle de la marmite était trop petit. » = The author wrote: “The lid of the pot was too small.” = The author wrote: “The lid of the pot was too big.” = The author wrote: “The apron of the cook was too small.” = A customer sees a bowl, never a lid. How does the author know this? = *trop petit* describes the lid. Is *petit* big? = *un couvercle* goes on a pot. Can you wear it?
+@word vapeur | la | f | steam | sentir | to smell, to feel | Vapour from the soup | It is the English word vapour with a French ending: the white cloud above hot water. Say vah-pur. | -
+La vapeur sort de la plus grande marmite. = The steam is coming out of the biggest pot. = *sort de* is comes out of. *grande* goes before the noun.
+Est-ce que vous voyez la vapeur au-dessus de la marmite ? = Do you see the steam above the pot? = *au-dessus de* is above. *voyez* goes with *vous*.
+Près de la marmite, on *sentait* la vapeur sur son visage. = Near the pot, you could feel the steam on your face. = *sentir* is to smell, and also to feel. With *on*, your face is *son visage*.
+Hier soir, j’*ai senti* la vapeur chaude sur mes mains. = Last night, I felt the hot steam on my hands. = It happened once: *j’ai senti*. *chaude* matches *vapeur*, feminine.
+@clue « La vapeur cachait l’horloge de la cuisine », dit aussi la critique. = “The steam was hiding the kitchen clock,” the review also says. = “The steam was hiding the kitchen door,” the review also says. = “The steam was hiding the kitchen clock,” the menu also says. = There is no clock in the dining room. This author knows the kitchen wall. = *une horloge* gives you the time. Does a door do that? = *la critique* is the last word. Who is talking here?
+@talk
+Est-ce que les clients peuvent entrer dans la cuisine, monsieur ? = Can the customers go into the kitchen, sir? = *peuvent* goes with *les clients*, and *entrer* stays a whole verb. = Non, jamais. C’est la règle la plus importante du restaurant ! = No, never. It’s the most important rule in the restaurant! = *la* comes twice, because *importante* stands after *règle*. = non, jamais · la règle la plus …
+Madame, quelle est la plus grande marmite ? = Madam, which one is the biggest pot? = *quelle* matches *marmite*, a feminine word. = C’est cette marmite noire. Vous pouvez soulever le couvercle. = It’s this black pot. You can lift the lid. = *vous pouvez* plus a whole verb gives permission. = c’est cette … · vous pouvez …
+@model
+Solid = Dans la cuisine, Sam a attaché son tablier. Il y avait une poêle et trois marmites, et la plus grande marmite était sur le feu. J’ai soulevé le couvercle, et j’ai senti la vapeur sur mon visage. C’était la soupe la plus délicieuse de la ville ! = In the kitchen, Sam tied on his apron. There was a frying pan and three pots, and the biggest pot was on the stove. I lifted the lid, and I felt the steam on my face. It was the most delicious soup in town!
+@gap
+C’est la soupe ___ délicieuse de la ville. = la plus / le plus / plus la = *soupe* is feminine, and the adjective comes after it: *la plus délicieuse*. = *le plus* goes with a masculine noun, but *soupe* is feminine. = The little word comes first: *la plus*, never the other way round.
+C’est le plus petit restaurant ___ la ville. = de / dans / que = After the most, French says *de*: *de la ville*. = English says in, but after *le plus* French doesn’t say *dans*. = *que* compares two things: *plus petit que*. Here there is only one winner.
+De toute l’équipe, Zoé marche ___ vite. = le plus / la plus / plus de = *vite* is an adverb, so it always takes *le*. = *la* would match an adjective. *vite* tells you how she walks. = *plus de* needs a noun after it.
+Pour protéger sa chemise, le cuisinier porte un ___ blanc. = tablier / couvercle / tiroir = You wear *un tablier* in the kitchen. = *un couvercle* goes on a pot, not on a person. = *un tiroir* is a drawer. You can’t wear it.
+@lie
+C’est la table plus calme du restaurant. = C’est la table la plus calme du restaurant. = Cette table est plus calme que l’autre. = For the quietest, *la* comes back before *plus*: *la table la plus calme*. = This one is true French: *la* comes twice. = This one is true French: it compares two tables with *que*.
+Ce sont les plus grand marmites. = Ce sont les plus grandes marmites. = C’est la plus grande marmite. = *marmites* is feminine and plural: *grandes*. = This one is true French: *les* and *grandes* match. = This one is true French: one pot, so *la* and *grande*.
+Le cuisinier porte une tablier blanc. = Le cuisinier porte un tablier blanc. = Le cuisinier porte une chemise blanche. = *tablier* is masculine: *un tablier*. = This one is true French: *un* and *blanc* match. = This one is true French: *chemise* is feminine, so *blanche*.
+@read read = Behind the kitchen door
+Ce matin, Léa a lu la dernière critique à voix haute. = This morning, Léa read the latest review out loud.
+« La soupe était dans la grande marmite, pas dans la petite. » = “The soup was in the big pot, not in the small one.”
+« Le couvercle était trop petit, et la vapeur cachait l’horloge. » = “The lid was too small, and the steam was hiding the clock.”
+Malik a regardé ses photos : il n’y a pas d’horloge dans la salle ! = Malik looked at his photos: there is no clock in the dining room!
+C’était le détail le plus bizarre de toute l’enquête. = It was the strangest detail in the whole investigation.
+Avant midi, nous étions déjà devant la porte de la cuisine. = Before noon, we were already in front of the kitchen door.
+« Les clients n’entrent jamais ici », nous a dit le serveur. = “Customers never come in here,” the waiter told us.
+« Mais vous êtes détectives, alors attachez un tablier, s’il vous plaît. » = “But you are detectives, so tie on an apron, please.”
+Gaston a choisi le tablier le plus long, et il est tombé deux fois. = Gaston chose the longest apron, and he fell twice.
+Dans la cuisine, il y avait trois marmites, six poêles et une horloge. = In the kitchen, there were three pots, six frying pans and a clock.
+La plus grande marmite était noire, et son couvercle était vraiment trop petit. = The biggest pot was black, and its lid really was too small.
+J’ai soulevé ce couvercle, et la vapeur a caché l’horloge tout de suite. = I lifted this lid, and the steam hid the clock right away.
+L’auteur avait donc dit la vérité, mais seulement sur la marmite. = So the author had told the truth, but only about the pot.
+Pour la soupe, Sam a pris sa plus grande cuillère. = For the soup, Sam took his biggest spoon.
+« C’est la soupe la plus délicieuse de ma carrière ! » = “It’s the most delicious soup of my career!”
+Un cuisinier a ri, et il lui a servi une deuxième portion. = A cook laughed, and he served him a second portion.
+Gaston regardait la marmite, et il ne parlait plus. = Gaston was looking at the pot, and he wasn’t talking any more.
+Elle était assez grande pour une oie. = It was big enough for a goose.
+Alors, Zoé lui a montré le menu : soupe aux légumes, poisson, crêpes. = So Zoé showed him the menu: vegetable soup, fish, crêpes.
+Il a lu chaque ligne deux fois, puis il a souri. = He read every line twice, then he smiled.
+À la porte, j’ai écrit la phrase la plus importante de la journée. = At the door, I wrote the most important sentence of the day.
+« L’auteur de la critique connaît cette cuisine. » = “The author of the review knows this kitchen.”
+Mais qui entre ici ? Le serveur nous a donné une longue liste. = But who comes in here? The waiter gave us a long list.
+Il y avait le facteur, la vendeuse de légumes, deux voisins et toute l’équipe. = There were the mail carrier, the vegetable seller, two neighbours and the whole team.
+@rq What surprised Malik in the review? = The clock, because the dining room has none = The lid, because it was red = The soup, because there was none = *il n’y a pas d’horloge dans la salle !* His photos prove it. = Nobody gives the colour of the lid. Look at what he checks in his photos. = There was soup, in the big pot. Look for *Malik a regardé*.
+@rq What did the waiter ask the detectives to do? = Tie on an apron = Wash the pots = Come back at noon = *attachez un tablier, s’il vous plaît*. = Nobody washes anything here. Look for the order with *vous*. = They were already there before noon. Look for *s’il vous plaît*.
+@rq What happened when you lifted the lid? = The steam hid the clock = Gaston fell twice = The lid broke = *la vapeur a caché l’horloge tout de suite*. The review was right. = He fell because of his apron. Look for *J’ai soulevé*. = Nothing broke. Look at the end of that sentence.
+@rq Why did Zoé show Gaston the menu? = He was worried about the pot = He was still hungry = He couldn’t find the crêpes = *Elle était assez grande pour une oie*: the menu proves that goose is not on it. = Sam is the hungry one. What was Gaston looking at in silence? = The crêpes are on the menu, but he wasn’t looking for them. Look for *assez grande*.
+@rq What do you know about the author at the end? = He or she knows the kitchen = He or she is a mail carrier = He or she never tells the truth = *L’auteur de la critique connaît cette cuisine*. = The mail carrier is one name on a long list. Nothing more is sure. = The author told the truth about the pot. Look for *la vérité*.
+@culture In Québec, early spring is le temps des sucres, the maple season. Families and friends share a meal at a cabane à sucre: pea soup, eggs, ham, beans and crêpes. Then comes taffy: hot maple syrup poured on snow and rolled around a little stick. Québec has recognized these traditions as part of its intangible heritage.
+@source Répertoire du patrimoine culturel du Québec, ministère de la Culture et des Communications
+@cognate délicieuse = delicious = delicate = dangerous
+@cognate auteur = author = actor = altar
+@cognate phrase = sentence = phase = praise
+@lex
+soulever | verb | to lift | To raise something a little, often something heavy: a box, a lid. Say sool-vay. | soulevait:used_to_lift soulevé:lifted soulever:to_lift | Je ne peux pas soulever cette valise. = I can’t lift this suitcase. ; Il a soulevé la boîte. = He lifted the box.
+@add
+remplir | remplissaient:used_to_fill
+toucher | touchez:touch
+attacher | attachez:tie
+entrer | entrent:go_in

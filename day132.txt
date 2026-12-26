@@ -1,0 +1,94 @@
+@title A letter with crumbs
+@intro It is raining, the agency opens its doors, and somebody has already been there: a letter lies under the door, and a contract with no name waits near the cash register. Learn five words, review your three past tenses, then listen to the first morning.
+@end Sur le contrat, il n’y a pas de nom, seulement une tache de boue ! = On the contract, there is no name, only a mud stain! = *il n’y a pas de nom*: after *pas*, *un nom* becomes *de nom*. *une tache de boue* is a mud stain, with *de* before what it is made of.
+@after Sam keeps the contract in a safe place. He has also chosen a plate for the reward.
+@next three people come in for an interview. Did one of them write the letter?
+@pins 104,28 306,274 228,104 84,274 324,28
+@tool Review: three past tenses = Tell a story in layers. The *imparfait* paints the scene: *il pleuvait*. The *passé composé* gives the event: *nous avons ouvert*. The *plus-que-parfait* steps further back, to something that was already done: *il avait déjà mangé*. Build it with *avoir* or *être* in the *imparfait*, plus the same participle as in the *passé composé*.
+Il pleuvait quand nous avons ouvert la porte. = It was raining when we opened the door. = The rain is the scene, so *imparfait*. Opening the door is the event, so *passé composé*.
+Quand Léa est arrivée, Malik avait déjà mangé. = When Léa arrived, Malik had already eaten. = Two steps: first he ate, then she arrived. The earlier step takes *avait* plus *mangé*.
+Nous étions fatigués, parce que nous avions balayé toute la journée. = We were tired, because we had swept all day. = The sweeping came before the tired feeling: *avions balayé* is we had swept.
+Le téléphone a sonné, mais Zoé était déjà partie. = The phone rang, but Zoé had already left. = *partir* takes *être* here too, so *partie* agrees with Zoé.
+Personne n’avait vu la lettre avant ce matin. = Nobody had seen the letter before this morning. = *personne ne* is nobody. *ne* becomes *n’* before *avait*.
+@word agence | une | f | agency | ouvrir | to open | Agency with a French ending | English words in -cy often end in -ce in French: agency is agence, urgency is urgence. Say ah-zhahnss. | an agency
+Notre agence est plus petite que la bibliothèque. = Our agency is smaller than the library. = *petite* has an e because *agence* is feminine.
+Est-ce que votre agence cherche aussi les chats perdus ? = Does your agency look for lost cats too? = *votre* is the polite your. *perdus* has an s, because there are several cats.
+Avant, notre voisin *ouvrait* son agence de voyages à neuf heures. = Our neighbour used to open his travel agency at nine o’clock. = *son agence*, not *sa*, because *agence* starts with a vowel. The *imparfait* shows a habit.
+Ce matin, Léa *a ouvert* la porte de l’agence avec sa nouvelle clé. = This morning, Léa opened the door of the agency with her new key. = *ouvrir* has an odd participle: *ouvert*, like *offrir*, *offert*.
+@clue Sous la porte de l’agence, nous avons trouvé une lettre pleine de miettes. = Under the agency door, we found a letter full of crumbs. = Under the agency door, we found a letter full of feathers. = Behind the agency door, we found a letter full of crumbs. = *pleine de* is full of. Somebody was eating and writing at the same time. = *miettes* come from bread or cookies. Do they come from a bird? = *sous* is under. Where exactly was the letter?
+@word contrat | un | m | contract | signer | to sign | Contract minus one c | Contrat is contract without its second c, and the t at the end is silent. Say kohn-trah. | a contract
+Ce contrat est plus court que la lettre. = This contract is shorter than the letter. = *court* has no e, because *contrat* is masculine.
+Est-ce que vous avez lu tout le contrat ? = Did you read the whole contract? = *tout le* plus a noun is the whole. The *passé composé* covers both did you read and have you read.
+Avant, on *signait* les contrats avec une plume d’oie. = In the old days, people signed contracts with a goose feather. = *on* can mean people in general. Yes, a pen was once a real feather.
+Hier soir, quelqu’un *a signé* ce contrat sans écrire son nom. = Last night, somebody signed this contract without writing their name. = After *sans*, French uses the whole verb: *sans écrire*.
+@clue Sur le contrat, la signature est une tache de boue. = On the contract, the signature is a mud stain. = On the contract, the signature is a chocolate stain. = On the letter, the signature is a mud stain. = No pen, no name: the client signed with something wet and brown. = *boue* is wet earth. Is that something to eat? = *le contrat* is the contract. Which paper is it?
+@word détective | un | b | detective | engager | to hire | Detective with an accent | The same word as in English, plus an é. Say un détective for a man and une détective for a woman. It sounds like day-tek-teev. | - | détectives
+Un détective est plus curieux qu’un chat. = A detective is more curious than a cat. = *que* becomes *qu’* before *un*. In French too, cats are famous for this.
+Notre détective n’a pas encore trouvé le client. = Our detective hasn’t found the client yet. = *pas encore* is not yet. It sits between *a* and *trouvé*.
+Avant, le musée *engageait* un détective chaque été. = The museum used to hire a detective every summer. = *engageait* keeps an e after the g, so the g still sounds soft, like zh.
+La semaine dernière, la directrice *a engagé* une détective très timide. = Last week, the principal hired a very shy detective. = *une détective* tells you it is a woman. *timide* never changes for *un* or *une*.
+@clue Le client écrit : « Je voudrais engager un détective avant vendredi. » = The client writes: “I would like to hire a detective before Friday.” = The client writes: “I would like to hire a detective before Monday.” = The client writes: “I would like to become a detective before Friday.” = *je voudrais* is polite. This client has good manners and very little time. = *vendredi* is the last day of the school week. Which day do you read? = *engager* is to hire. Does the client want the job, or does the client offer it?
+@word récompense | une | f | reward | offrir | to offer | A cousin of recompense | English has an old word, recompense: something you get for your trouble. In French, récompense is the everyday word for a reward. Say ray-kohn-pahnss. | a reward
+Cette récompense est plus intéressante qu’un gros salaire. = This reward is more interesting than a big salary. = *intéressante* ends in -te for a feminine noun, and then you hear the t.
+Est-ce qu’il y a une récompense pour le chat perdu ? = Is there a reward for the lost cat? = *est-ce qu’il y a* is the question is there.
+Dans le conte, le roi *offrait* toujours une récompense au héros. = In the tale, the king always offered the hero a reward. = French offers something *à* someone: *au héros*, to the hero.
+Hier, M. Gagnon *a offert* une récompense pour ses clés perdues. = Yesterday, Mr. Gagnon offered a reward for his lost keys. = *perdues* describes *clés*, feminine and plural, so it takes -es.
+@clue Le client promet une récompense : un sac de biscuits. = The client promises a reward: a bag of cookies. = The client promises a reward: a bag of money. = The client promises a reward: a photo of cookies. = Most clients pay with money. This one pays with a snack. = *biscuits* are cookies. Can you spend them in a store? = *un sac* is a bag. Can you eat what is inside?
+@word pancarte | une | f | sign, notice | lire | to read | There is a carte inside | See carte, card, inside pancarte: a big card with a message for everyone. A road sign has another name, un panneau. Say pahn-kart. | a sign
+Notre pancarte est plus grande que la fenêtre ! = Our sign is bigger than the window! = *grande* agrees with *pancarte*. *fenêtre* is feminine too.
+Est-ce que vous voyez la pancarte dans la rue ? = Do you see the sign in the street? = *voyez* goes with *vous*: *voir* changes its i to y.
+Quand il avait cinq ans, Noah *lisait* chaque pancarte à voix haute. = When he was five, Noah used to read every sign out loud. = *avait cinq ans*: French gives an age with *avoir*. *à voix haute* is out loud.
+Ce matin, une voisine *a lu* la pancarte, et elle est entrée. = This morning, a neighbour read the sign, and she came in. = Two events in a row, so two *passé composé*: one with *avoir*, one with *être*.
+@clue Le client a lu notre pancarte avant tout le monde. = The client read our sign before everybody else. = The client read our sign after everybody else. = The client read our letter before everybody else. = The sign went up only last night. This client is quick, or lives very near. = *avant* is before. Was the client first or last? = *pancarte* is the sign outside. Which text did the client read?
+@talk
+Bonjour, est-ce que vous êtes l’inspecteur de l’agence ? = Hello, are you the inspector of the agency? = Clients say *vous* to you now. You are the boss! = Oui, entrez ! Est-ce que vous avez perdu quelque chose ? = Yes, come in! Have you lost something? = *entrez* is a polite order: the *vous* form without *vous*. = oui, entrez … · vous avez perdu …
+Qu’est-ce que vous avez trouvé sous la porte ? = What did you find under the door? = *vous* can be one adult or a whole team. = J’ai trouvé une lettre, et elle était pleine de miettes. = I found a letter, and it was full of crumbs. = The event first, *j’ai trouvé*, then the description, *elle était*. = j’ai trouvé … · elle était …
+@model
+Solid = Hier, notre agence a ouvert ses portes. Il pleuvait, mais nous avions déjà installé la pancarte. À côté de la caisse, j’ai trouvé un contrat sans nom. Quelqu’un voulait engager un détective, et la récompense était un sac de biscuits ! = Yesterday, our agency opened its doors. It was raining, but we had already put up the sign. Beside the cash register, I found a contract with no name. Somebody wanted to hire a detective, and the reward was a bag of cookies!
+@gap
+Quand Léa est arrivée, Sam ___ déjà mangé tous les biscuits. = avait / a / était = Sam ate first, Léa arrived later: the earlier step takes *avait mangé*. = *a mangé* puts both events on the same step, but *déjà* and *est arrivée* ask for a step further back. = *manger* takes *avoir*, never *être*.
+Il ___ encore quand nous avons ouvert l’agence. = pleuvait / pleut / pleuvra = The rain is the scene behind the event: *pleuvait*. = *pleut* is now, but *avons ouvert* is in the past. = *pleuvra* is still to come, but this story is over.
+Avant, mon voisin ___ son agence à sept heures chaque matin. = ouvrait / a ouvert / ouvert = *avant* and *chaque matin* show a habit, so *imparfait*. = *a ouvert* is one single event. This happened every morning. = *ouvert* alone is only half a verb: it needs a helper.
+Le contrat promet une ___ : un sac de biscuits ! = récompense / pancarte / agence = What you get for helping is *une récompense*. = *une pancarte* is a sign that people read. = *une agence* is an office. It doesn’t fit in a bag.
+@lie
+Elle avait déjà partie quand j’ai téléphoné. = Elle était déjà partie quand j’ai téléphoné. = Elle avait déjà mangé quand j’ai téléphoné. = *partir* takes *être*: *elle était partie*. = This one is true French: *partir* with *était*. = This one is true French: *manger* with *avait*.
+Nous avions balayer la boutique. = Nous avions balayé la boutique. = Nous voulions balayer la boutique. = After *avions*, you need the participle *balayé*. They sound the same, but the spelling changes. = This one is true French: *avions* plus the participle. = This one is true French: after *voulions*, the whole verb.
+C’est un bon récompense. = C’est une bonne récompense. = C’est un bon contrat. = *récompense* is feminine: *une bonne*. = This one is true French: *une* and *bonne* match. = This one is true French: *contrat* is masculine.
+@read listen = The first morning
+Ce matin, il pleuvait encore, et la rue était vide. = This morning, it was still raining, and the street was empty.
+La veille, nous avions balayé la boutique, et elle était très propre. = The day before, we had swept the shop, and it was very clean.
+Dehors, notre nouvelle pancarte brillait sous la pluie. = Outside, our new sign was shining in the rain.
+À huit heures, Léa a ouvert la porte de l’agence avec sa clé. = At eight o’clock, Léa opened the door of the agency with her key.
+Par terre, il y avait une lettre blanche, pleine de miettes. = On the floor, there was a white letter, full of crumbs.
+Zoé a lu la lettre à voix haute : « Je voudrais engager un détective. » = Zoé read the letter out loud: “I would like to hire a detective.”
+« J’ai perdu quelque chose de très important, et je dors mal. » = “I have lost something very important, and I am sleeping badly.”
+La lettre n’avait pas de nom, pas d’adresse et pas de numéro de téléphone. = The letter had no name, no address and no phone number.
+Ensuite, Sam a trouvé un contrat à côté de la caisse. = Then, Sam found a contract beside the cash register.
+C’était bizarre : la veille, personne n’avait vu ce contrat ! = It was strange: the day before, nobody had seen this contract!
+Moi, j’ai pris ma loupe, et j’ai lu le contrat deux fois. = I took my magnifying glass, and I read the contract twice.
+Quelqu’un l’avait déjà signé, mais avec une grosse tache de boue. = Somebody had already signed it, but with a big mud stain.
+La boue était encore mouillée, et Malik a pris une photo. = The mud was still wet, and Malik took a photo.
+Zoé a regardé dans la rue, mais elle n’a vu personne. = Zoé looked out into the street, but she saw nobody.
+Sous la tache, le client promettait une récompense : un sac de biscuits. = Under the stain, the client promised a reward: a bag of cookies.
+« Des biscuits ? C’est un très bon contrat ! » a dit Sam. = “Cookies? It’s a very good contract!” said Sam.
+Puis Léa a écrit dans un cahier neuf : « Qui est notre premier client ? » = Then Léa wrote in a brand-new notebook: “Who is our first client?”
+@rq What was the weather like that morning? = It was still raining = It was snowing = It was sunny = *Ce matin, il pleuvait encore*: it was still raining. = Snow would be *il neigeait*. Listen to the first sentence again. = The sign was shining, but why? Listen for *sous la pluie*.
+@rq What had the friends done the day before? = They had swept the shop = They had written a letter = They had signed a contract = *La veille, nous avions balayé la boutique*. = A letter was waiting for them. Listen for what comes after *la veille*. = Somebody else signed it. Listen for *nous avions*.
+@rq Where did Sam find the contract? = Beside the cash register = On the floor by the door = In a new notebook = *à côté de la caisse* is beside the cash register. = That is where the letter was. Listen for the word *contrat*. = Léa writes in the notebook at the end. Listen for *Sam a trouvé*.
+@rq What is missing from the letter? = A name, an address and a phone number = Only the reward = Only the date = *pas de nom, pas d’adresse et pas de numéro de téléphone*. = The reward is in the contract. Listen for three times *pas de*. = Nobody talks about the date. Listen for *la lettre n’avait pas …*
+@rq How did somebody sign the contract? = With a big mud stain = With a feather = With chocolate = *Quelqu’un l’avait déjà signé, mais avec une grosse tache de boue*. = No feather in this text. Listen for *une grosse tache de …* = The stain is brown, but it is not food. Listen for the word after *tache de*.
+@sound The beat of French = English pushes one part of a word: de-TEC-tive. French gives every syllable the same weight and only makes the last one of a group longer: *détecTIVE*. When the group grows, the long beat moves to the new end. Say each line in one breath and stretch only its last syllable.
+Voici une lettre. = Here is a letter.
+Voici une lettre pour l’agence. = Here is a letter for the agency.
+Voici une lettre pour l’agence du quartier. = Here is a letter for the neighbourhood agency.
+@lex
+engager | verb | to hire | To give someone a job. English says engage for this too, but less often. Say ahn-gah-zhay. | engage:hires engageait:used_to_hire engagé:hired engager:to_hire | Le café engage un serveur. = The café is hiring a waiter. ; Je veux engager un chef. = I want to hire a chef.
+promettre | verb | to promise | It works like mettre: je promets, j’ai promis. Say pro-metr. | promet:promises promets:promise promettait:promised promis:promised promettre:to_promise | Je promets de venir. = I promise to come. ; Elle a promis un cadeau. = She promised a gift.
+boue | noun, f | mud | Wet earth that sticks to your boots. Say boo. | boue | Il y a de la boue sur tes bottes. = There is mud on your boots. ; La boue est brune. = The mud is brown.
+mouillé | adjective | wet | Covered with water. The ll sounds like y. Say moo-yay. | mouillé mouillée:wet mouillés:wet mouillées:wet | Mon manteau est mouillé. = My coat is wet. ; Tes bottes sont mouillées. = Your boots are wet.
+par terre | adverb | on the ground, on the floor | Literally by earth. Say par tair. | par_terre | Ton chapeau est par terre. = Your hat is on the floor. ; Il est tombé par terre. = He fell on the ground.
+@add
+balayer | balayé:swept
+perdre | perdus:lost perdues:lost
+offrir | offrait:used_to_offer
+entrer | entrez:come_in
