@@ -25,7 +25,7 @@ const stripes=(h,c)=>Array.from({length:10},(_,i)=>`<path d="M${i*40+8} 0V${h}" 
 const recep=(h,f)=>`<rect width="360" height="${h}" fill="#CFE8DF"/>${stripes(h,"#BFDDD2")}<path d="M-4 ${f}H364V${h+4}H-4z" fill="#B23F28" ${sk}/><path d="M-4 ${f-12}H364V${f}H-4z" fill="#fff" ${sk}/>`;
 // picture only: a small arm at the edge
 const nsl=(x,y,k,flip=0,r=0,s="")=>at(x,y,k,`<path d="M-120-17H-8V17H-120z" fill="#FFC52E" ${sk}/><path d="M-26-15V15M-50-15V15M-74-15V15M-98-15V15" stroke="#D9432B" stroke-width="10"/><path d="M-120-17H-8V17H-120z" fill="none" ${sk}/>${s}<path d="M-8-13Q6-20 20-12 34-12 32-4 34 6 22 8 14 18-8 13z" fill="#A8703F" ${sk}/><path d="M16-4H30M14 4H24" ${sk}/>`,flip,r);
-const small=(x,y,k,f=0,r=0)=>nsl(x,y,k,f,r,pcard(38,-14,.62,1,-12));
+const small=(x,y,k,f=0,r=0)=>nsl(x,y,k,f,r,pcard(38,-14,.62,"back",-12));
 const lampd=(x,y,k)=>at(x,y,k,`<path d="M0 60L-22 6 18-30" fill="none" stroke="${K}" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M-24 60H24" stroke="${K}" stroke-width="12" stroke-linecap="round"/><path d="M2-48L32-26 40 6-4-22z" fill="#D9432B" ${sk}/>`);
 const T=(x,y,k,o={},r=0)=>at(x,y,k,kid("tremblay",o),0,r);
 const selfie=`${mts(180)}${bag(66,214,1,-8,`<path d="M10-70L28-112 46-74z" fill="#FF9B2E" ${sk}/>`)}${at(108,190,1.1,kid("sam",{half:1,m:"grin"}))}${at(206,180,1.1,kid("malik",{half:1,e:"joy",m:"open"}))}${at(302,192,1.1,kid("lea",{half:1,m:"smile"}))}`;
